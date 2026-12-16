@@ -1,0 +1,162 @@
+{
+  "image_id": "receipt_0331",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Dopravni podnik hl, m. Prahy; akciova spolecnost Sokolavska 42/217, Vysocany; 490 00 Praha 9\n\n[Page number: 0]\n\nOB1 nebo nebo",
+  "text_raw": "Dopravni podnik hl, m. Prahy; akciova spolecnost\nSokolavska 42/217, Vysocany; 490 00 Praha 9\nICo: 00005886, DIC: (zo0005886\nJizdne je vc. sniz, sazby DPH INTECROVANA DOPRAVA huenihoneptahi Dofravnl podnit\n0\nOpzez1upni jizdenka plnoceons?\nPlaii pro pasma P;O,B nebo\nOB1 nebo nebo\nNBON Dasma JQ Minut Qd Oznateni\nKuyvIcket Whigh HASNot beely VaLDATE SIcVaLID\nHuk plu\n#J0 KC",
+  "n_regions": 12,
+  "n_accepted": 4,
+  "n_rejected": 8,
+  "mean_conf": 56.87,
+  "ocr_time_s": 2.922,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Dopravni podnik hl, m. Prahy; akciova spolecnost",
+      "confidence": 57.05,
+      "bbox": [
+        69,
+        11,
+        244,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Sokolavska 42/217, Vysocany; 490 00 Praha 9",
+      "confidence": 52.59,
+      "bbox": [
+        69,
+        31,
+        228,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "ICo: 00005886, DIC: (zo0005886",
+      "confidence": 45.12,
+      "bbox": [
+        67,
+        47,
+        166,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jizdne je vc. sniz, sazby DPH INTECROVANA DOPRAVA huenihoneptahi Dofravnl podnit",
+      "confidence": 20.95,
+      "bbox": [
+        67,
+        62,
+        430,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "0",
+      "confidence": 58.19,
+      "bbox": [
+        512,
+        64,
+        42,
+        185
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Opzez1upni jizdenka plnoceons?",
+      "confidence": 17.6,
+      "bbox": [
+        135,
+        167,
+        336,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Plaii pro pasma P;O,B nebo",
+      "confidence": 34.23,
+      "bbox": [
+        160,
+        228,
+        286,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "OB1 nebo nebo",
+      "confidence": 59.66,
+      "bbox": [
+        140,
+        256,
+        232,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "NBON Dasma JQ Minut Qd Oznateni",
+      "confidence": 21.99,
+      "bbox": [
+        65,
+        280,
+        359,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "KuyvIcket Whigh HASNot beely VaLDATE SIcVaLID",
+      "confidence": 0.19,
+      "bbox": [
+        67,
+        307,
+        450,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Huk plu",
+      "confidence": 26.72,
+      "bbox": [
+        359,
+        323,
+        86,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "#J0 KC",
+      "confidence": 15.22,
+      "bbox": [
+        174,
+        344,
+        104,
+        28
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,817 @@
+{
+  "image_id": "receipt_1048",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "02. 09.2019 ~19:11:19 Uhr ~1759 Kontaktlos ~4556002079 19:11 Uhr ~Zahlung erfolgt 02,09.2019 ~19:11 Noch keine PAYBACK Karte?\n\n4 Punkte erhalten!",
+  "text_raw": "CITY\n~UID Nr . : DE812706034\n~EUR\n~0,77 B\n~1,49 B\n~2,59 B\n~1,29 B\n~2,29 8\n~EUR\n~8,43\n~EUR\n~8,43\n~x %  Kundenbeleg * *\n02. 09.2019\n~19:11:19 Uhr\n~1759\n~261459\n~Bezahlung\nKontaktlos\n~Debit MasterCard\n~############2825 0002\n~4556002079\n~56003026\n~OO 073 00\n19:11 Uhr\n~8,43\n~Zahlung erfolgt\n~Metto\n~Steuer\n~Brutto\n~7,88\n30,55\n~8,43\n~7,88\n30,55\n~8,43\n02,09.2019\n~19:11\nBon-Nr , : 7298\n~Kasse: 1\n~Bed. : 333333\n~Markt:0073\nNoch keine PAYBACK Karte?\nFur    diesen Einkauf hitten Sie\n4 Punkte erhalten!\n~anmelden oder auf WWw. rewe. de/payhack\n~REWE Markt GmbH",
+  "n_regions": 47,
+  "n_accepted": 11,
+  "n_rejected": 36,
+  "mean_conf": 74.13,
+  "ocr_time_s": 2.77,
+  "prep_time_s": 0.095,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        366,
+        272,
+        157,
+        35
+      ],
+      "original_width": 169,
+      "original_height": 43,
+      "enlarged_width": 338,
+      "enlarged_height": 86,
+      "text": "CITY",
+      "confidence": 42.74,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        113,
+        410,
+        300,
+        25
+      ],
+      "original_width": 312,
+      "original_height": 33,
+      "enlarged_width": 624,
+      "enlarged_height": 66,
+      "text": "~UID Nr . : DE812706034",
+      "confidence": 29.96,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        446,
+        452,
+        73,
+        23
+      ],
+      "original_width": 85,
+      "original_height": 31,
+      "enlarged_width": 170,
+      "enlarged_height": 62,
+      "text": "~EUR",
+      "confidence": 42.97,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        432,
+        478,
+        114,
+        26
+      ],
+      "original_width": 126,
+      "original_height": 34,
+      "enlarged_width": 252,
+      "enlarged_height": 68,
+      "text": "~0,77 B",
+      "confidence": 26.68,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        434,
+        505,
+        112,
+        25
+      ],
+      "original_width": 124,
+      "original_height": 33,
+      "enlarged_width": 248,
+      "enlarged_height": 66,
+      "text": "~1,49 B",
+      "confidence": 27.35,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        432,
+        531,
+        114,
+        25
+      ],
+      "original_width": 126,
+      "original_height": 33,
+      "enlarged_width": 252,
+      "enlarged_height": 66,
+      "text": "~2,59 B",
+      "confidence": 28.04,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        435,
+        557,
+        111,
+        25
+      ],
+      "original_width": 123,
+      "original_height": 33,
+      "enlarged_width": 246,
+      "enlarged_height": 66,
+      "text": "~1,29 B",
+      "confidence": 16.47,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        432,
+        584,
+        114,
+        25
+      ],
+      "original_width": 126,
+      "original_height": 33,
+      "enlarged_width": 252,
+      "enlarged_height": 66,
+      "text": "~2,29 8",
+      "confidence": 20.1,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        313,
+        636,
+        74,
+        24
+      ],
+      "original_width": 86,
+      "original_height": 32,
+      "enlarged_width": 172,
+      "enlarged_height": 64,
+      "text": "~EUR",
+      "confidence": 25.69,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        433,
+        636,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "~8,43",
+      "confidence": 27.59,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        313,
+        689,
+        74,
+        24
+      ],
+      "original_width": 86,
+      "original_height": 32,
+      "enlarged_width": 172,
+      "enlarged_height": 64,
+      "text": "~EUR",
+      "confidence": 21.65,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        433,
+        689,
+        87,
+        25
+      ],
+      "original_width": 99,
+      "original_height": 33,
+      "enlarged_width": 198,
+      "enlarged_height": 66,
+      "text": "~8,43",
+      "confidence": 31.78,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        127,
+        742,
+        312,
+        26
+      ],
+      "original_width": 324,
+      "original_height": 34,
+      "enlarged_width": 648,
+      "enlarged_height": 68,
+      "text": "~x %  Kundenbeleg * *",
+      "confidence": 18.37,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        392,
+        769,
+        167,
+        24
+      ],
+      "original_width": 179,
+      "original_height": 32,
+      "enlarged_width": 358,
+      "enlarged_height": 64,
+      "text": "02. 09.2019",
+      "confidence": 65.2,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        367,
+        796,
+        191,
+        23
+      ],
+      "original_width": 203,
+      "original_height": 31,
+      "enlarged_width": 406,
+      "enlarged_height": 62,
+      "text": "~19:11:19 Uhr",
+      "confidence": 62.86,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        473,
+        822,
+        86,
+        23
+      ],
+      "original_width": 98,
+      "original_height": 31,
+      "enlarged_width": 196,
+      "enlarged_height": 62,
+      "text": "~1759",
+      "confidence": 60.58,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        446,
+        848,
+        113,
+        24
+      ],
+      "original_width": 125,
+      "original_height": 32,
+      "enlarged_width": 250,
+      "enlarged_height": 64,
+      "text": "~261459",
+      "confidence": 41.84,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        206,
+        874,
+        154,
+        26
+      ],
+      "original_width": 166,
+      "original_height": 34,
+      "enlarged_width": 332,
+      "enlarged_height": 68,
+      "text": "~Bezahlung",
+      "confidence": 38.24,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        206,
+        901,
+        167,
+        24
+      ],
+      "original_width": 179,
+      "original_height": 32,
+      "enlarged_width": 358,
+      "enlarged_height": 64,
+      "text": "Kontaktlos",
+      "confidence": 99.65,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        166,
+        927,
+        247,
+        24
+      ],
+      "original_width": 259,
+      "original_height": 32,
+      "enlarged_width": 518,
+      "enlarged_height": 64,
+      "text": "~Debit MasterCard",
+      "confidence": 48.86,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        246,
+        953,
+        313,
+        24
+      ],
+      "original_width": 325,
+      "original_height": 32,
+      "enlarged_width": 650,
+      "enlarged_height": 64,
+      "text": "~############2825 0002",
+      "confidence": 12.8,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        392,
+        979,
+        167,
+        24
+      ],
+      "original_width": 179,
+      "original_height": 32,
+      "enlarged_width": 358,
+      "enlarged_height": 64,
+      "text": "~4556002079",
+      "confidence": 60.44,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        419,
+        1006,
+        140,
+        24
+      ],
+      "original_width": 152,
+      "original_height": 32,
+      "enlarged_width": 304,
+      "enlarged_height": 64,
+      "text": "~56003026",
+      "confidence": 39.68,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        406,
+        1033,
+        153,
+        24
+      ],
+      "original_width": 165,
+      "original_height": 32,
+      "enlarged_width": 330,
+      "enlarged_height": 64,
+      "text": "~OO 073 00",
+      "confidence": 18.86,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        407,
+        1060,
+        151,
+        23
+      ],
+      "original_width": 163,
+      "original_height": 31,
+      "enlarged_width": 326,
+      "enlarged_height": 62,
+      "text": "19:11 Uhr",
+      "confidence": 90.15,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        472,
+        1165,
+        87,
+        25
+      ],
+      "original_width": 99,
+      "original_height": 33,
+      "enlarged_width": 198,
+      "enlarged_height": 66,
+      "text": "~8,43",
+      "confidence": 34.44,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        166,
+        1192,
+        232,
+        25
+      ],
+      "original_width": 244,
+      "original_height": 33,
+      "enlarged_width": 488,
+      "enlarged_height": 66,
+      "text": "~Zahlung erfolgt",
+      "confidence": 67.37,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        182,
+        1244,
+        84,
+        19
+      ],
+      "original_width": 96,
+      "original_height": 27,
+      "enlarged_width": 192,
+      "enlarged_height": 54,
+      "text": "~Metto",
+      "confidence": 40.97,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        312,
+        1244,
+        93,
+        19
+      ],
+      "original_width": 105,
+      "original_height": 27,
+      "enlarged_width": 210,
+      "enlarged_height": 54,
+      "text": "~Steuer",
+      "confidence": 37.29,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        451,
+        1244,
+        94,
+        19
+      ],
+      "original_width": 106,
+      "original_height": 27,
+      "enlarged_width": 212,
+      "enlarged_height": 54,
+      "text": "~Brutto",
+      "confidence": 35.13,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        192,
+        1271,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~7,88",
+      "confidence": 29.34,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        332,
+        1271,
+        73,
+        20
+      ],
+      "original_width": 85,
+      "original_height": 28,
+      "enlarged_width": 170,
+      "enlarged_height": 56,
+      "text": "30,55",
+      "confidence": 15.73,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        471,
+        1271,
+        74,
+        20
+      ],
+      "original_width": 86,
+      "original_height": 28,
+      "enlarged_width": 172,
+      "enlarged_height": 56,
+      "text": "~8,43",
+      "confidence": 22.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        192,
+        1298,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~7,88",
+      "confidence": 18.89,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        332,
+        1298,
+        73,
+        20
+      ],
+      "original_width": 85,
+      "original_height": 28,
+      "enlarged_width": 170,
+      "enlarged_height": 56,
+      "text": "30,55",
+      "confidence": 13.53,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        471,
+        1298,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~8,43",
+      "confidence": 16.34,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        7,
+        1351,
+        167,
+        24
+      ],
+      "original_width": 179,
+      "original_height": 32,
+      "enlarged_width": 358,
+      "enlarged_height": 64,
+      "text": "02,09.2019",
+      "confidence": 75.42,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        207,
+        1351,
+        97,
+        23
+      ],
+      "original_width": 109,
+      "original_height": 31,
+      "enlarged_width": 218,
+      "enlarged_height": 62,
+      "text": "~19:11",
+      "confidence": 63.26,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        339,
+        1351,
+        194,
+        24
+      ],
+      "original_width": 206,
+      "original_height": 32,
+      "enlarged_width": 412,
+      "enlarged_height": 64,
+      "text": "Bon-Nr , : 7298",
+      "confidence": 45.2,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        206,
+        1377,
+        124,
+        24
+      ],
+      "original_width": 136,
+      "original_height": 32,
+      "enlarged_width": 272,
+      "enlarged_height": 64,
+      "text": "~Kasse: 1",
+      "confidence": 31.19,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        339,
+        1377,
+        180,
+        24
+      ],
+      "original_width": 192,
+      "original_height": 32,
+      "enlarged_width": 384,
+      "enlarged_height": 64,
+      "text": "~Bed. : 333333",
+      "confidence": 40.72,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        7,
+        1378,
+        167,
+        23
+      ],
+      "original_width": 179,
+      "original_height": 31,
+      "enlarged_width": 358,
+      "enlarged_height": 62,
+      "text": "~Markt:0073",
+      "confidence": 42.63,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        100,
+        1456,
+        368,
+        24
+      ],
+      "original_width": 380,
+      "original_height": 32,
+      "enlarged_width": 760,
+      "enlarged_height": 64,
+      "text": "Noch keine PAYBACK Karte?",
+      "confidence": 75.48,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        60,
+        1508,
+        421,
+        24
+      ],
+      "original_width": 433,
+      "original_height": 32,
+      "enlarged_width": 866,
+      "enlarged_height": 64,
+      "text": "Fur    diesen Einkauf hitten Sie",
+      "confidence": 36.84,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        139,
+        1534,
+        272,
+        24
+      ],
+      "original_width": 284,
+      "original_height": 32,
+      "enlarged_width": 568,
+      "enlarged_height": 64,
+      "text": "4 Punkte erhalten!",
+      "confidence": 94.98,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        20,
+        1612,
+        526,
+        26
+      ],
+      "original_width": 538,
+      "original_height": 34,
+      "enlarged_width": 1076,
+      "enlarged_height": 68,
+      "text": "~anmelden oder auf WWw. rewe. de/payhack",
+      "confidence": 31.47,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        141,
+        1717,
+        233,
+        24
+      ],
+      "original_width": 245,
+      "original_height": 32,
+      "enlarged_width": 490,
+      "enlarged_height": 64,
+      "text": "~REWE Markt GmbH",
+      "confidence": 42.49,
+      "column": 0
+    }
+  ]
+}

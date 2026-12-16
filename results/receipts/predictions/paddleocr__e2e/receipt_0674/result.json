@@ -1,0 +1,318 @@
+{
+  "image_id": "receipt_0674",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "FIVE GUYS BURGE .) FRIES Store ...2023 George's Stree., Dublin\n\n01 9089 319\n\nOrder #43 Host: Xavier 14/07/2022 Order #43 7:14 PM 10049 BC 11.50 LETTUCE TOMATO --->BACON 4.90 Soda 3.85 Subtotal 18.18 Total Tax ^.07 Five Guys Total 20.25 MasterCard 20. 25 Auth: ND64C2 VAT RATE 9% NET:15.05 VAT: 1.35 23%NET:3.13 VAT:0.72 VAT No. 3423!3IH -Check Closed",
+  "text_raw": "FIVE GUYS BURGE .) FRIES\nStore ...2023\nGeorge's Stree., Dublin\n01 9089 319\nOrder #43\nHost: Xavier 14/07/2022\nOrder #43 7:14 PM\n10049\nBC 11.50\nLETTUCE\nTOMATO\n--->BACON\n4.90\nSoda 3.85\nSubtotal 18.18\nTotal Tax ^.07\nFive Guys Total 20.25\nMasterCard 20. 25\nAuth: ND64C2\nVAT RATE\n9% NET:15.05 VAT: 1.35\n23%NET:3.13 VAT:0.72\n******\nVAT No. 3423!3IH\n-Check Closed",
+  "n_regions": 25,
+  "n_accepted": 24,
+  "n_rejected": 1,
+  "mean_conf": 96.31,
+  "ocr_time_s": 2.207,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "FIVE GUYS BURGE .) FRIES",
+      "confidence": 88.35,
+      "bbox": [
+        131,
+        120,
+        355,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Store ...2023",
+      "confidence": 83.04,
+      "bbox": [
+        221,
+        151,
+        191,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "George's Stree., Dublin",
+      "confidence": 96.32,
+      "bbox": [
+        157,
+        186,
+        309,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "01 9089 319",
+      "confidence": 99.69,
+      "bbox": [
+        236,
+        222,
+        148,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Order #43",
+      "confidence": 93.66,
+      "bbox": [
+        199,
+        284,
+        242,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Host: Xavier 14/07/2022",
+      "confidence": 99.98,
+      "bbox": [
+        37,
+        350,
+        559,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Order #43 7:14 PM",
+      "confidence": 96.9,
+      "bbox": [
+        39,
+        382,
+        562,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "10049",
+      "confidence": 99.99,
+      "bbox": [
+        527,
+        415,
+        72,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "BC 11.50",
+      "confidence": 99.88,
+      "bbox": [
+        36,
+        480,
+        563,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "LETTUCE",
+      "confidence": 99.9,
+      "bbox": [
+        62,
+        518,
+        98,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "TOMATO",
+      "confidence": 99.81,
+      "bbox": [
+        62,
+        546,
+        88,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "--->BACON",
+      "confidence": 93.86,
+      "bbox": [
+        71,
+        584,
+        104,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "4.90",
+      "confidence": 99.99,
+      "bbox": [
+        537,
+        612,
+        64,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Soda 3.85",
+      "confidence": 94.78,
+      "bbox": [
+        37,
+        645,
+        562,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Subtotal 18.18",
+      "confidence": 99.86,
+      "bbox": [
+        39,
+        713,
+        560,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Total Tax ^.07",
+      "confidence": 97.27,
+      "bbox": [
+        39,
+        806,
+        563,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Five Guys Total 20.25",
+      "confidence": 97.86,
+      "bbox": [
+        39,
+        909,
+        556,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "MasterCard 20. 25",
+      "confidence": 98.81,
+      "bbox": [
+        37,
+        973,
+        563,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Auth: ND64C2",
+      "confidence": 92.26,
+      "bbox": [
+        62,
+        1010,
+        150,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "VAT RATE",
+      "confidence": 99.94,
+      "bbox": [
+        39,
+        1108,
+        108,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "9% NET:15.05 VAT: 1.35",
+      "confidence": 91.55,
+      "bbox": [
+        37,
+        1139,
+        307,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "23%NET:3.13 VAT:0.72",
+      "confidence": 95.65,
+      "bbox": [
+        39,
+        1175,
+        315,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "******",
+      "confidence": 96.22,
+      "bbox": [
+        274,
+        1238,
+        88,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "VAT No. 3423!3IH",
+      "confidence": 94.47,
+      "bbox": [
+        194,
+        1298,
+        230,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "-Check Closed",
+      "confidence": 97.57,
+      "bbox": [
+        211,
+        1370,
+        186,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

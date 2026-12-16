@@ -1,0 +1,306 @@
+{
+  "image_id": "receipt_0977",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "STEAKHOUSE EAT-EARN-REDEEM www.Dine-Rewards.com\n\n85 Tabe 51 #Party 2\n\n.: D SvrCk: 6 6:03p 11/27/22 g BUD 8.75 FOSTERS 9.75\n\n11 SIRLOIN 27.49\n\nPPTME 12, teakhouse mac$ (2.99) 33.48 E .M PETALS 1.49 Sub Total: 80.96 TAX: 6.78\n\n11 27 6:49pTOTAL.: 87.74\n\nguide provided for : convenience, mates: 18% 15.79 20% 17.55 22% 19.30 WANT CONTACTLESS PAYMENT?\n\nScan the QR Code below or.\n\nvisit ReadyPay.co for help.",
+  "text_raw": "STEAKHOUSE\nEAT-EARN-REDEEM\nwww.Dine-Rewards.com\n85 Tabe 51 #Party 2\n.: D SvrCk: 6 6:03p 11/27/22\ng BUD 8.75\nFOSTERS 9.75\n11 SIRLOIN 27.49\nPPTME 12,\nteakhouse mac$ (2.99) 33.48\nE .M PETALS 1.49\nSub Total: 80.96\nTAX: 6.78\n11 27 6:49pTOTAL.: 87.74\nguide provided for\n: convenience, mates:\n18% 15.79\n20% 17.55\n22% 19.30\n**********************************\nWANT CONTACTLESS\nPAYMENT?\nScan the QR Code below or.\nvisit ReadyPay.co for help.",
+  "n_regions": 24,
+  "n_accepted": 23,
+  "n_rejected": 1,
+  "mean_conf": 96.08,
+  "ocr_time_s": 2.844,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STEAKHOUSE",
+      "confidence": 93.85,
+      "bbox": [
+        152,
+        196,
+        321,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "EAT-EARN-REDEEM",
+      "confidence": 99.52,
+      "bbox": [
+        210,
+        293,
+        203,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "www.Dine-Rewards.com",
+      "confidence": 98.95,
+      "bbox": [
+        169,
+        329,
+        270,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "85 Tabe 51 #Party 2",
+      "confidence": 96.85,
+      "bbox": [
+        26,
+        521,
+        398,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": ".: D SvrCk: 6 6:03p 11/27/22",
+      "confidence": 79.51,
+      "bbox": [
+        36,
+        554,
+        480,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "g BUD 8.75",
+      "confidence": 96.09,
+      "bbox": [
+        47,
+        653,
+        512,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "FOSTERS 9.75",
+      "confidence": 95.95,
+      "bbox": [
+        51,
+        684,
+        508,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "11 SIRLOIN 27.49",
+      "confidence": 99.4,
+      "bbox": [
+        47,
+        715,
+        516,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "PPTME 12,",
+      "confidence": 96.69,
+      "bbox": [
+        42,
+        746,
+        130,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "teakhouse mac$ (2.99) 33.48",
+      "confidence": 98.75,
+      "bbox": [
+        86,
+        779,
+        477,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "E .M PETALS 1.49",
+      "confidence": 93.38,
+      "bbox": [
+        56,
+        814,
+        505,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Sub Total: 80.96",
+      "confidence": 99.87,
+      "bbox": [
+        287,
+        878,
+        273,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "TAX: 6.78",
+      "confidence": 95.52,
+      "bbox": [
+        366,
+        913,
+        193,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "11 27 6:49pTOTAL.: 87.74",
+      "confidence": 97.93,
+      "bbox": [
+        24,
+        949,
+        535,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "guide provided for",
+      "confidence": 99.4,
+      "bbox": [
+        75,
+        1015,
+        240,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": ": convenience, mates:",
+      "confidence": 96.45,
+      "bbox": [
+        73,
+        1048,
+        272,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "18% 15.79",
+      "confidence": 99.99,
+      "bbox": [
+        129,
+        1079,
+        179,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "20% 17.55",
+      "confidence": 97.35,
+      "bbox": [
+        126,
+        1108,
+        185,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "22% 19.30",
+      "confidence": 98.35,
+      "bbox": [
+        126,
+        1138,
+        183,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "**********************************",
+      "confidence": 85.75,
+      "bbox": [
+        62,
+        1213,
+        495,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "WANT CONTACTLESS",
+      "confidence": 96.16,
+      "bbox": [
+        75,
+        1242,
+        424,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "PAYMENT?",
+      "confidence": 84.26,
+      "bbox": [
+        182,
+        1277,
+        212,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Scan the QR Code below or.",
+      "confidence": 97.85,
+      "bbox": [
+        113,
+        1308,
+        337,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "visit ReadyPay.co for help.",
+      "confidence": 97.82,
+      "bbox": [
+        118,
+        1343,
+        347,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

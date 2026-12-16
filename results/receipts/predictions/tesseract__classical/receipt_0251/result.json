@@ -1,0 +1,477 @@
+{
+  "image_id": "receipt_0251",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "SSP Premium Gastronomie GmbH USt-ID-Nr. DE 811 362 273 14JUL'19 7:11 Im Haus\n\n1 Latte_V\n\n4,79 Fettarm_1.5%\n\n1 Blaubeer Muffin\n\n2,99 Master Card 7,78 Zahlung EUR 1,24\n\n19 % MwSt Food\n\n7,78 NETTO TOTAL 6,54 Starbucks Squaire Airport Frankfurt a.M.\n\nCC 31010313 Waren Sie zufrieden?\n\nHow did we do?\n\nEtiez-vous satisfaits?\n\nScan this QR Code with your smartphone.",
+  "text_raw": "SSP Premium Gastronomie GmbH\nUSt-ID-Nr. DE 811 362 273\n14JUL'19\n7:11\nIm Haus\n1 Latte_V\n4,79\nFettarm_1.5%\n1 Blaubeer Muffin\n2,99\nMaster Card\n7,78\nZahlung EUR\n¢,/78\n1,24\n19 % MwSt Food\n7,78\nNETTO TOTAL\n6,54\nStarbucks Squaire\nAirport Frankfurt a.M.\nCC 31010313\nWaren Sie zufrieden?\nHow did we do?\nEtiez-vous satisfaits?\nScan this QR Code\nwith your smartphone.",
+  "n_regions": 27,
+  "n_accepted": 26,
+  "n_rejected": 1,
+  "mean_conf": 91.34,
+  "ocr_time_s": 4.66,
+  "prep_time_s": 0.072,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        33,
+        154,
+        526,
+        26
+      ],
+      "original_width": 538,
+      "original_height": 34,
+      "enlarged_width": 1076,
+      "enlarged_height": 68,
+      "text": "SSP Premium Gastronomie GmbH",
+      "confidence": 93.75,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        51,
+        187,
+        472,
+        25
+      ],
+      "original_width": 484,
+      "original_height": 33,
+      "enlarged_width": 968,
+      "enlarged_height": 66,
+      "text": "USt-ID-Nr. DE 811 362 273",
+      "confidence": 94.2,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        159,
+        321,
+        170,
+        25
+      ],
+      "original_width": 182,
+      "original_height": 33,
+      "enlarged_width": 364,
+      "enlarged_height": 66,
+      "text": "14JUL'19",
+      "confidence": 68.0,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        335,
+        322,
+        97,
+        25
+      ],
+      "original_width": 109,
+      "original_height": 33,
+      "enlarged_width": 218,
+      "enlarged_height": 66,
+      "text": "7:11",
+      "confidence": 83.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        69,
+        389,
+        153,
+        25
+      ],
+      "original_width": 165,
+      "original_height": 33,
+      "enlarged_width": 330,
+      "enlarged_height": 66,
+      "text": "Im Haus",
+      "confidence": 94.5,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        36,
+        422,
+        186,
+        27
+      ],
+      "original_width": 198,
+      "original_height": 35,
+      "enlarged_width": 396,
+      "enlarged_height": 70,
+      "text": "1 Latte_V",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        441,
+        423,
+        100,
+        26
+      ],
+      "original_width": 112,
+      "original_height": 34,
+      "enlarged_width": 224,
+      "enlarged_height": 68,
+      "text": "4,79",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        105,
+        454,
+        242,
+        27
+      ],
+      "original_width": 254,
+      "original_height": 35,
+      "enlarged_width": 508,
+      "enlarged_height": 70,
+      "text": "Fettarm_1.5%",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        36,
+        487,
+        328,
+        25
+      ],
+      "original_width": 340,
+      "original_height": 33,
+      "enlarged_width": 680,
+      "enlarged_height": 66,
+      "text": "1 Blaubeer Muffin",
+      "confidence": 92.33,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        440,
+        489,
+        101,
+        27
+      ],
+      "original_width": 113,
+      "original_height": 35,
+      "enlarged_width": 226,
+      "enlarged_height": 70,
+      "text": "2,99",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        68,
+        520,
+        225,
+        25
+      ],
+      "original_width": 237,
+      "original_height": 33,
+      "enlarged_width": 474,
+      "enlarged_height": 66,
+      "text": "Master Card",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        440,
+        522,
+        101,
+        27
+      ],
+      "original_width": 113,
+      "original_height": 35,
+      "enlarged_width": 226,
+      "enlarged_height": 70,
+      "text": "7,78",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        68,
+        553,
+        225,
+        28
+      ],
+      "original_width": 237,
+      "original_height": 36,
+      "enlarged_width": 474,
+      "enlarged_height": 72,
+      "text": "Zahlung EUR",
+      "confidence": 93.5,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        369,
+        554,
+        165,
+        28
+      ],
+      "original_width": 177,
+      "original_height": 36,
+      "enlarged_width": 354,
+      "enlarged_height": 72,
+      "text": "¢,/78",
+      "confidence": 1.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        53,
+        586,
+        99,
+        28
+      ],
+      "original_width": 111,
+      "original_height": 36,
+      "enlarged_width": 222,
+      "enlarged_height": 72,
+      "text": "1,24",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        159,
+        586,
+        276,
+        25
+      ],
+      "original_width": 288,
+      "original_height": 33,
+      "enlarged_width": 576,
+      "enlarged_height": 66,
+      "text": "19 % MwSt Food",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        476,
+        587,
+        100,
+        27
+      ],
+      "original_width": 112,
+      "original_height": 35,
+      "enlarged_width": 224,
+      "enlarged_height": 70,
+      "text": "7,78",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        158,
+        620,
+        223,
+        25
+      ],
+      "original_width": 235,
+      "original_height": 33,
+      "enlarged_width": 470,
+      "enlarged_height": 66,
+      "text": "NETTO TOTAL",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        476,
+        621,
+        101,
+        27
+      ],
+      "original_width": 113,
+      "original_height": 35,
+      "enlarged_width": 226,
+      "enlarged_height": 70,
+      "text": "6,54",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        121,
+        685,
+        331,
+        29
+      ],
+      "original_width": 343,
+      "original_height": 37,
+      "enlarged_width": 686,
+      "enlarged_height": 74,
+      "text": "Starbucks Squaire",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        86,
+        718,
+        416,
+        28
+      ],
+      "original_width": 428,
+      "original_height": 36,
+      "enlarged_width": 856,
+      "enlarged_height": 72,
+      "text": "Airport Frankfurt a.M.",
+      "confidence": 89.33,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        175,
+        784,
+        224,
+        25
+      ],
+      "original_width": 236,
+      "original_height": 33,
+      "enlarged_width": 472,
+      "enlarged_height": 66,
+      "text": "CC 31010313",
+      "confidence": 81.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        104,
+        881,
+        384,
+        26
+      ],
+      "original_width": 396,
+      "original_height": 34,
+      "enlarged_width": 792,
+      "enlarged_height": 68,
+      "text": "Waren Sie zufrieden?",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        157,
+        914,
+        278,
+        25
+      ],
+      "original_width": 290,
+      "original_height": 33,
+      "enlarged_width": 580,
+      "enlarged_height": 66,
+      "text": "How did we do?",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        87,
+        947,
+        418,
+        25
+      ],
+      "original_width": 430,
+      "original_height": 33,
+      "enlarged_width": 860,
+      "enlarged_height": 66,
+      "text": "Etiez-vous satisfaits?",
+      "confidence": 90.5,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        121,
+        980,
+        331,
+        25
+      ],
+      "original_width": 343,
+      "original_height": 33,
+      "enlarged_width": 686,
+      "enlarged_height": 66,
+      "text": "Scan this QR Code",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        86,
+        1013,
+        398,
+        28
+      ],
+      "original_width": 410,
+      "original_height": 36,
+      "enlarged_width": 820,
+      "enlarged_height": 72,
+      "text": "with your smartphone.",
+      "confidence": 95.67,
+      "column": 0
+    }
+  ]
+}

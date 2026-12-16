@@ -1,0 +1,330 @@
+{
+  "image_id": "receipt_0457",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Ben & Florentine 13\n\n1215 MANSFIELD\n\nMontrea1 . aB. fi3B.4G8 JEJ12SEPTEMBRE2024 ADD1110N #968757-1 TABLE #80\n\n1 JUS 0RANGE FRAIS $6.25\n\n1 COMBO CA CROUSTILLE $18.95\n\nSOUS- TOTAL $25.20 T.p.s. $1.26 T.V.Q. $2.51 TOTA.. $28-97 Merci Beaucoup la prochaine!!!\n\nHeur3: 08:37 1 CLIENT TP3 : 773064126 RT0001 TVQ : 1223782341 TQ0001 VOUS AVEZ ETE SERVI 2AR : Marie-Lou #1 TPS: 1,26 $ TVQ: 2,51 $ Totl : 28.97 $ FACTURE ORIGINALE 2024-09-12 03:37:42 MEV:11404802-10478560 Ben & Florentine 13 1215, RUE MANSFIELD MONTREAL QC H3B 4G8",
+  "text_raw": "Ben & Florentine 13\n1215 MANSFIELD\nMontrea1 . aB. fi3B.4G8\nJEJ12SEPTEMBRE2024\nADD1110N #968757-1\nTABLE #80\n1 JUS 0RANGE FRAIS $6.25\n1 COMBO CA CROUSTILLE $18.95\nSOUS- TOTAL $25.20\nT.p.s. $1.26\nT.V.Q. $2.51\nTOTA.. $28-97\nMerci Beaucoup\nla prochaine!!!\nHeur3: 08:37 1 CLIENT\nTP3 : 773064126 RT0001\nTVQ : 1223782341 TQ0001\nVOUS AVEZ ETE SERVI\n2AR : Marie-Lou #1\nTPS: 1,26 $ TVQ: 2,51 $\nTotl : 28.97 $\nFACTURE ORIGINALE\n2024-09-12 03:37:42 MEV:11404802-10478560\nBen & Florentine 13\n1215, RUE MANSFIELD MONTREAL QC\nH3B 4G8",
+  "n_regions": 26,
+  "n_accepted": 26,
+  "n_rejected": 0,
+  "mean_conf": 83.42,
+  "ocr_time_s": 2.947,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Ben & Florentine 13",
+      "confidence": 69.38,
+      "bbox": [
+        32,
+        115,
+        510,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "1215 MANSFIELD",
+      "confidence": 83.69,
+      "bbox": [
+        89,
+        147,
+        371,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Montrea1 . aB. fi3B.4G8",
+      "confidence": 71.48,
+      "bbox": [
+        6,
+        179,
+        533,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "JEJ12SEPTEMBRE2024",
+      "confidence": 87.7,
+      "bbox": [
+        140,
+        277,
+        281,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ADD1110N #968757-1",
+      "confidence": 82.08,
+      "bbox": [
+        34,
+        310,
+        472,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TABLE #80",
+      "confidence": 82.83,
+      "bbox": [
+        220,
+        344,
+        121,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1 JUS 0RANGE FRAIS $6.25",
+      "confidence": 85.86,
+      "bbox": [
+        74,
+        406,
+        428,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 COMBO CA CROUSTILLE $18.95",
+      "confidence": 83.95,
+      "bbox": [
+        73,
+        439,
+        428,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SOUS- TOTAL $25.20",
+      "confidence": 86.94,
+      "bbox": [
+        98,
+        469,
+        404,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "T.p.s. $1.26",
+      "confidence": 77.36,
+      "bbox": [
+        98,
+        502,
+        404,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "T.V.Q. $2.51",
+      "confidence": 82.73,
+      "bbox": [
+        96,
+        533,
+        405,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TOTA.. $28-97",
+      "confidence": 72.12,
+      "bbox": [
+        60,
+        568,
+        425,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Merci Beaucoup",
+      "confidence": 89.75,
+      "bbox": [
+        191,
+        632,
+        189,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "la prochaine!!!",
+      "confidence": 92.28,
+      "bbox": [
+        167,
+        667,
+        224,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Heur3: 08:37 1 CLIENT",
+      "confidence": 82.26,
+      "bbox": [
+        111,
+        827,
+        336,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "TP3 : 773064126 RT0001",
+      "confidence": 86.69,
+      "bbox": [
+        141,
+        892,
+        291,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "TVQ : 1223782341 TQ0001",
+      "confidence": 89.51,
+      "bbox": [
+        128,
+        926,
+        304,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "VOUS AVEZ ETE SERVI",
+      "confidence": 87.73,
+      "bbox": [
+        154,
+        990,
+        251,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "2AR : Marie-Lou #1",
+      "confidence": 82.88,
+      "bbox": [
+        170,
+        1022,
+        237,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "TPS: 1,26 $ TVQ: 2,51 $",
+      "confidence": 85.45,
+      "bbox": [
+        130,
+        1116,
+        325,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Totl : 28.97 $",
+      "confidence": 72.73,
+      "bbox": [
+        79,
+        1154,
+        426,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "FACTURE ORIGINALE",
+      "confidence": 88.41,
+      "bbox": [
+        177,
+        1192,
+        229,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "2024-09-12 03:37:42 MEV:11404802-10478560",
+      "confidence": 85.31,
+      "bbox": [
+        7,
+        1317,
+        561,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Ben & Florentine 13",
+      "confidence": 85.3,
+      "bbox": [
+        7,
+        1344,
+        255,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "1215, RUE MANSFIELD MONTREAL QC",
+      "confidence": 93.01,
+      "bbox": [
+        8,
+        1375,
+        413,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "H3B 4G8",
+      "confidence": 81.51,
+      "bbox": [
+        6,
+        1406,
+        98,
+        29
+      ],
+      "column": 0
+    }
+  ]
+}

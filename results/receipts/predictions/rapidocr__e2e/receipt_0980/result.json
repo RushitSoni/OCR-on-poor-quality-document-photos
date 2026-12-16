@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0980",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Pacific Park\n\n380 Santa Monica Pier\n\nSanta Monica, CA 90401 310-260-8744\n\n20677 188\n\nDevice Id:CoffeeBean PoS R 25 Nov 2021 Cashier: Ariana 12:08 PM Large Ice Tea 3.50 T B1ack 0.00 N Subtotal: 3.50 Sales Tax 2: 0.36 Total: 3.86 Paid Master Card: 3.86 Change Due Uss: 0.00 Thank You!\n\nwuu.PatPark.con\n\n300 236 735 300",
+  "text_raw": "Pacific Park\n380 Santa Monica Pier\nSanta Monica, CA\n90401\n310-260-8744\n20677 188\nDevice Id:CoffeeBean PoS R 25 Nov 2021\nCashier: Ariana 12:08 PM\nLarge Ice Tea 3.50 T\nB1ack 0.00 N\nSubtotal: 3.50\nSales Tax 2: 0.36\nTotal: 3.86\nPaid Master Card: 3.86\nChange Due Uss: 0.00\nThank You!\nwuu.PatPark.con\n300 236 735 300",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 82.98,
+  "ocr_time_s": 1.689,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pacific Park",
+      "confidence": 89.61,
+      "bbox": [
+        222,
+        151,
+        162,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "380 Santa Monica Pier",
+      "confidence": 87.23,
+      "bbox": [
+        164,
+        183,
+        280,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Santa Monica, CA",
+      "confidence": 87.03,
+      "bbox": [
+        197,
+        218,
+        214,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "90401",
+      "confidence": 83.07,
+      "bbox": [
+        268,
+        249,
+        72,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "310-260-8744",
+      "confidence": 88.39,
+      "bbox": [
+        223,
+        282,
+        162,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "20677 188",
+      "confidence": 75.05,
+      "bbox": [
+        86,
+        347,
+        166,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Device Id:CoffeeBean PoS R 25 Nov 2021",
+      "confidence": 83.28,
+      "bbox": [
+        93,
+        401,
+        421,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Cashier: Ariana 12:08 PM",
+      "confidence": 85.17,
+      "bbox": [
+        95,
+        434,
+        421,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Large Ice Tea 3.50 T",
+      "confidence": 78.98,
+      "bbox": [
+        152,
+        500,
+        366,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "B1ack 0.00 N",
+      "confidence": 78.01,
+      "bbox": [
+        151,
+        532,
+        367,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Subtotal: 3.50",
+      "confidence": 84.86,
+      "bbox": [
+        153,
+        598,
+        344,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Sales Tax 2: 0.36",
+      "confidence": 84.98,
+      "bbox": [
+        153,
+        631,
+        343,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Total: 3.86",
+      "confidence": 79.02,
+      "bbox": [
+        152,
+        663,
+        345,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Paid Master Card: 3.86",
+      "confidence": 82.45,
+      "bbox": [
+        153,
+        697,
+        342,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Change Due Uss: 0.00",
+      "confidence": 83.95,
+      "bbox": [
+        152,
+        728,
+        345,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Thank You!",
+      "confidence": 86.89,
+      "bbox": [
+        252,
+        893,
+        103,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "wuu.PatPark.con",
+      "confidence": 75.18,
+      "bbox": [
+        229,
+        928,
+        151,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "300 236 735 300",
+      "confidence": 80.53,
+      "bbox": [
+        205,
+        994,
+        198,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

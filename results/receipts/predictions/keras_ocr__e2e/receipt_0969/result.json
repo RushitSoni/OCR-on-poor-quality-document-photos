@@ -1,0 +1,462 @@
+{
+  "image_id": "receipt_0969",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "only vou factura fecha hotel atocha\n\n88319024895 2110919\n\npag walter jens huesped i grupos walter jens reserva alemania chihjr21c llegada salida pax tipo habitacion\n\n16109119 21109119\n\nno bonol 2562215473 fecha habitacion concepto cargo abono saldo\n\n16109119 606 habitacion 168 130 168130\n\n16109119 608 habitacion 1681 30 33660\n\n1 7109119 606 angelita 15 00 351 60\n\n17109119 608 habitacion 199 80 551 40\n\n17109119 606 habitacion 199 80 751 20\n\n18109119 608 habitacion 17280 92400\n\n18109119 606 habitacion 17280 106680\n\n19109119 606 habitacion 21760 131460\n\n1910919 608 habitacion 21780 1532 40\n\n2010919 606 habitacion 21780 175020\n\n2010919 608 habitacion 21780 196800\n\n10000 iva l 178909 17891 19681 00\n\ndepositos fecha numero importe f pago euros total factura 196800 total a cuenta 3366 60 forma de pago importe visa 163140 total a pagar 1631 40 only you hotel atocha taak your styles our way paseo infanta isabel 13 28014 madrid atochaoonlyouhotels com only you hotels sil avda bartolome rosello 18 07600 ibiza clf b16606576",
+  "text_raw": "only\nvou\nfactura fecha hotel atocha\n88319024895 2110919\npag\nwalter jens\nhuesped i grupos walter jens\nreserva\nalemania\nchihjr21c\nllegada salida pax tipo habitacion\n16109119 21109119\nno bonol 2562215473\nfecha habitacion concepto cargo abono saldo\n16109119 606 habitacion 168 130 168130\n16109119 608 habitacion 1681 30 33660\n1 7109119 606 angelita 15 00 351 60\n17109119 608 habitacion 199 80 551 40\n17109119 606 habitacion 199 80 751 20\n18109119 608 habitacion 17280 92400\n18109119 606 habitacion 17280 106680\n19109119 606 habitacion 21760 131460\n1910919 608 habitacion 21780 1532 40\n2010919 606 habitacion 21780 175020\n2010919 608 habitacion 21780 196800\n10000 iva l 178909 17891 19681 00\ndepositos\nfecha numero importe f pago\neuros\ntotal factura 196800\ntotal a cuenta 3366 60\nforma de pago importe\nvisa 163140\ntotal a pagar 1631 40\nonly you hotel atocha taak your styles our way\npaseo infanta isabel 13 28014 madrid atochaoonlyouhotels com\nonly you hotels sil avda bartolome rosello 18 07600 ibiza clf b16606576",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 25.211,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "only",
+      "confidence": null,
+      "bbox": [
+        1287,
+        65,
+        283,
+        140
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "vou",
+      "confidence": null,
+      "bbox": [
+        1304,
+        188,
+        252,
+        125
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "factura fecha hotel atocha",
+      "confidence": null,
+      "bbox": [
+        261,
+        327,
+        1295,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "88319024895 2110919",
+      "confidence": null,
+      "bbox": [
+        236,
+        381,
+        379,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "pag",
+      "confidence": null,
+      "bbox": [
+        1398,
+        413,
+        61,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "walter jens",
+      "confidence": null,
+      "bbox": [
+        1032,
+        486,
+        186,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "huesped i grupos walter jens",
+      "confidence": null,
+      "bbox": [
+        158,
+        548,
+        387,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "reserva",
+      "confidence": null,
+      "bbox": [
+        210,
+        608,
+        103,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "alemania",
+      "confidence": null,
+      "bbox": [
+        1032,
+        627,
+        109,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "chihjr21c",
+      "confidence": null,
+      "bbox": [
+        1032,
+        652,
+        143,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "llegada salida pax tipo habitacion",
+      "confidence": null,
+      "bbox": [
+        165,
+        709,
+        518,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "16109119 21109119",
+      "confidence": null,
+      "bbox": [
+        163,
+        734,
+        211,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "no bonol 2562215473",
+      "confidence": null,
+      "bbox": [
+        154,
+        788,
+        225,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "fecha habitacion concepto cargo abono saldo",
+      "confidence": null,
+      "bbox": [
+        186,
+        850,
+        1373,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "16109119 606 habitacion 168 130 168130",
+      "confidence": null,
+      "bbox": [
+        172,
+        874,
+        1401,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "16109119 608 habitacion 1681 30 33660",
+      "confidence": null,
+      "bbox": [
+        172,
+        902,
+        1400,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "1 7109119 606 angelita 15 00 351 60",
+      "confidence": null,
+      "bbox": [
+        175,
+        929,
+        1400,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "17109119 608 habitacion 199 80 551 40",
+      "confidence": null,
+      "bbox": [
+        172,
+        957,
+        1400,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "17109119 606 habitacion 199 80 751 20",
+      "confidence": null,
+      "bbox": [
+        172,
+        986,
+        1398,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "18109119 608 habitacion 17280 92400",
+      "confidence": null,
+      "bbox": [
+        172,
+        1013,
+        1400,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "18109119 606 habitacion 17280 106680",
+      "confidence": null,
+      "bbox": [
+        172,
+        1043,
+        1400,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "19109119 606 habitacion 21760 131460",
+      "confidence": null,
+      "bbox": [
+        172,
+        1070,
+        1398,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "1910919 608 habitacion 21780 1532 40",
+      "confidence": null,
+      "bbox": [
+        170,
+        1100,
+        1402,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "2010919 606 habitacion 21780 175020",
+      "confidence": null,
+      "bbox": [
+        169,
+        1126,
+        1401,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "2010919 608 habitacion 21780 196800",
+      "confidence": null,
+      "bbox": [
+        168,
+        1157,
+        1404,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "10000 iva l 178909 17891 19681 00",
+      "confidence": null,
+      "bbox": [
+        459,
+        1214,
+        1113,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "depositos",
+      "confidence": null,
+      "bbox": [
+        481,
+        1664,
+        118,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "fecha numero importe f pago",
+      "confidence": null,
+      "bbox": [
+        159,
+        1689,
+        756,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "euros",
+      "confidence": null,
+      "bbox": [
+        1449,
+        1729,
+        69,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "total factura 196800",
+      "confidence": null,
+      "bbox": [
+        1229,
+        1768,
+        297,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "total a cuenta 3366 60",
+      "confidence": null,
+      "bbox": [
+        1225,
+        1850,
+        295,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "forma de pago importe",
+      "confidence": null,
+      "bbox": [
+        218,
+        1886,
+        381,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "visa 163140",
+      "confidence": null,
+      "bbox": [
+        159,
+        1911,
+        525,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "total a pagar 1631 40",
+      "confidence": null,
+      "bbox": [
+        1229,
+        1934,
+        295,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "only you hotel atocha taak your styles our way",
+      "confidence": null,
+      "bbox": [
+        443,
+        2092,
+        763,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "paseo infanta isabel 13 28014 madrid atochaoonlyouhotels com",
+      "confidence": null,
+      "bbox": [
+        296,
+        2147,
+        1053,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "only you hotels sil avda bartolome rosello 18 07600 ibiza clf b16606576",
+      "confidence": null,
+      "bbox": [
+        327,
+        2191,
+        984,
+        31
+      ],
+      "column": 0
+    }
+  ]
+}

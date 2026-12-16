@@ -1,0 +1,306 @@
+{
+  "image_id": "receipt_0792",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIM BLOOK Das hamburger oRiginaL Jim Block Restaurant Dammtorstra3e 29-321 20354 Hamburg Te1. 040 32 08 83 60 www.jim-b1ock.de RECHNUNG\n\n06.02.2019 19:09 K.3\n\n* Ploner StraBe *\n\n1 JB Cheese Menu 9,70\n\nPommes Frites Cola 0,3 1\n\n1 JB Ketchup 0,40\n\nEndbetrag: 10.10 Bar 10,10 Netto Steuer Brutto incl. 19% Must: 8,49e 1,61e 10,10 Steuernr.: 50/719/01221 Rechnung Nr.: 424/ ID3-6097 Burgertarier`s Paradise Der Online Fanshop von Jim Block.\n\nBekenne dich zu deinen Leidenschaften.\n\nwww.jb-fanshop.de",
+  "text_raw": "JB\nJIM BLOOK\nDas hamburger oRiginaL\n:\nJim Block Restaurant\nDammtorstra3e 29-321 20354 Hamburg\nTe1. 040 32 08 83 60  www.jim-b1ock.de\nRECHNUNG\n06.02.2019 19:09 K.3\n* Ploner StraBe *\n1 JB Cheese Menu 9,70\nPommes Frites\nCola 0,3 1\n1 JB Ketchup 0,40\nEndbetrag: 10.10\nBar 10,10\nNetto Steuer Brutto\nincl. 19% Must: 8,49e 1,61e 10,10\nSteuernr.: 50/719/01221\nRechnung Nr.: 424/ ID3-6097\nBurgertarier`s Paradise\nDer Online Fanshop von Jim Block.\nBekenne dich zu deinen Leidenschaften.\nwww.jb-fanshop.de",
+  "n_regions": 24,
+  "n_accepted": 23,
+  "n_rejected": 1,
+  "mean_conf": 96.42,
+  "ocr_time_s": 2.726,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 99.87,
+      "bbox": [
+        214,
+        158,
+        162,
+        119
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIM BLOOK",
+      "confidence": 92.43,
+      "bbox": [
+        29,
+        352,
+        524,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Das hamburger oRiginaL",
+      "confidence": 69.32,
+      "bbox": [
+        69,
+        427,
+        446,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": ":",
+      "confidence": 55.67,
+      "bbox": [
+        15,
+        485,
+        16,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Jim Block Restaurant",
+      "confidence": 99.85,
+      "bbox": [
+        168,
+        538,
+        264,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Dammtorstra3e 29-321 20354 Hamburg",
+      "confidence": 95.63,
+      "bbox": [
+        69,
+        564,
+        459,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Te1. 040 32 08 83 60  www.jim-b1ock.de",
+      "confidence": 90.84,
+      "bbox": [
+        44,
+        600,
+        513,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "RECHNUNG",
+      "confidence": 99.57,
+      "bbox": [
+        13,
+        690,
+        205,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "06.02.2019 19:09 K.3",
+      "confidence": 97.38,
+      "bbox": [
+        308,
+        752,
+        267,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "* Ploner StraBe *",
+      "confidence": 98.2,
+      "bbox": [
+        129,
+        843,
+        340,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 JB Cheese Menu 9,70",
+      "confidence": 99.9,
+      "bbox": [
+        50,
+        988,
+        503,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Pommes Frites",
+      "confidence": 99.99,
+      "bbox": [
+        90,
+        1017,
+        180,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Cola 0,3 1",
+      "confidence": 96.39,
+      "bbox": [
+        93,
+        1050,
+        140,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 JB Ketchup 0,40",
+      "confidence": 99.78,
+      "bbox": [
+        50,
+        1106,
+        503,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Endbetrag: 10.10",
+      "confidence": 95.54,
+      "bbox": [
+        11,
+        1170,
+        506,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Bar 10,10",
+      "confidence": 99.85,
+      "bbox": [
+        31,
+        1297,
+        520,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Netto Steuer Brutto",
+      "confidence": 99.91,
+      "bbox": [
+        243,
+        1348,
+        313,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "incl. 19% Must: 8,49e 1,61e 10,10",
+      "confidence": 94.53,
+      "bbox": [
+        25,
+        1371,
+        531,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Steuernr.: 50/719/01221",
+      "confidence": 99.57,
+      "bbox": [
+        15,
+        1420,
+        228,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Rechnung Nr.: 424/ ID3-6097",
+      "confidence": 94.72,
+      "bbox": [
+        13,
+        1462,
+        322,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Burgertarier`s Paradise",
+      "confidence": 95.61,
+      "bbox": [
+        145,
+        1518,
+        306,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Der Online Fanshop von Jim Block.",
+      "confidence": 99.09,
+      "bbox": [
+        73,
+        1543,
+        440,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Bekenne dich zu deinen Leidenschaften.",
+      "confidence": 99.98,
+      "bbox": [
+        46,
+        1578,
+        502,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "www.jb-fanshop.de",
+      "confidence": 99.74,
+      "bbox": [
+        183,
+        1610,
+        230,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

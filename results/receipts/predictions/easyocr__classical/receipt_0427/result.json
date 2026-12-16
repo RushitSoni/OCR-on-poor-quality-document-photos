@@ -1,0 +1,324 @@
+{
+  "image_id": "receipt_0427",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~ Zangenabdruck ~ 30.11. ab 19.09 6 Seite 1 /1",
+  "text_raw": "~@B\n~Online-Ticket\n~ Zangenabdruck\n7TT13TQ\n~Bonn-Oberkassel Nord  %at47bJ18.10 Gleis   Groiobte_Reservierung\n~ STR 66\n  Siegburg Bahnhof\n_ 30.11._ an 18.51 __\nSegkun Eo Fughalen Ferbi _ 30 . 8 808 Fernb _ ICE208  NatzeacheWKeanR8o5, 9eod22,Gro8raum\n  Siegburg/Bonn\n~ 30.11.   ab 19.09 6\n  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.\nESE X5SESE Sa a  E nadGsnen\n~@B\n~C\n~%9 BahnBonus\n TT13TQ\n Seite 1 /1",
+  "n_regions": 18,
+  "n_accepted": 3,
+  "n_rejected": 15,
+  "mean_conf": 69.4,
+  "ocr_time_s": 2.319,
+  "prep_time_s": 0.082,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        71,
+        96,
+        188,
+        70
+      ],
+      "original_width": 220,
+      "original_height": 90,
+      "enlarged_width": 440,
+      "enlarged_height": 180,
+      "text": "~@B",
+      "confidence": 17.32,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        568,
+        113,
+        409,
+        44
+      ],
+      "original_width": 441,
+      "original_height": 64,
+      "enlarged_width": 882,
+      "enlarged_height": 128,
+      "text": "~Online-Ticket",
+      "confidence": 41.86,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        1337,
+        692,
+        231,
+        24
+      ],
+      "original_width": 263,
+      "original_height": 44,
+      "enlarged_width": 526,
+      "enlarged_height": 88,
+      "text": "~ Zangenabdruck",
+      "confidence": 75.9,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        1369,
+        758,
+        199,
+        28
+      ],
+      "original_width": 231,
+      "original_height": 48,
+      "enlarged_width": 462,
+      "enlarged_height": 96,
+      "text": "7TT13TQ",
+      "confidence": 31.01,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        54,
+        960,
+        1515,
+        59
+      ],
+      "original_width": 1547,
+      "original_height": 79,
+      "enlarged_width": 3094,
+      "enlarged_height": 158,
+      "text": "~Bonn-Oberkassel Nord  %at47bJ18.10 Gleis   Groiobte_Reservierung",
+      "confidence": 5.21,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        772,
+        995,
+        179,
+        26
+      ],
+      "original_width": 211,
+      "original_height": 46,
+      "enlarged_width": 422,
+      "enlarged_height": 92,
+      "text": "~ STR 66",
+      "confidence": 45.62,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        56,
+        1023,
+        295,
+        31
+      ],
+      "original_width": 327,
+      "original_height": 51,
+      "enlarged_width": 654,
+      "enlarged_height": 102,
+      "text": "  Siegburg Bahnhof",
+      "confidence": 31.08,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        432,
+        1024,
+        310,
+        31
+      ],
+      "original_width": 342,
+      "original_height": 51,
+      "enlarged_width": 684,
+      "enlarged_height": 102,
+      "text": "_ 30.11._ an 18.51 __",
+      "confidence": 19.61,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        55,
+        1047,
+        1529,
+        70
+      ],
+      "original_width": 1561,
+      "original_height": 90,
+      "enlarged_width": 3122,
+      "enlarged_height": 180,
+      "text": "Segkun Eo Fughalen Ferbi _ 30 . 8 808 Fernb _ ICE208  NatzeacheWKeanR8o5, 9eod22,Gro8raum",
+      "confidence": 0.4,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        56,
+        1055,
+        259,
+        30
+      ],
+      "original_width": 291,
+      "original_height": 50,
+      "enlarged_width": 582,
+      "enlarged_height": 100,
+      "text": "  Siegburg/Bonn",
+      "confidence": 25.59,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        433,
+        1056,
+        322,
+        25
+      ],
+      "original_width": 354,
+      "original_height": 45,
+      "enlarged_width": 708,
+      "enlarged_height": 90,
+      "text": "~ 30.11.   ab 19.09 6",
+      "confidence": 54.11,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        56,
+        1395,
+        1229,
+        27
+      ],
+      "original_width": 1261,
+      "original_height": 47,
+      "enlarged_width": 2522,
+      "enlarged_height": 94,
+      "text": "  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.",
+      "confidence": 45.54,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        55,
+        1434,
+        1510,
+        84
+      ],
+      "original_width": 1542,
+      "original_height": 104,
+      "enlarged_width": 3084,
+      "enlarged_height": 208,
+      "text": "ESE X5SESE Sa a  E nadGsnen",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        1287,
+        1950,
+        151,
+        44
+      ],
+      "original_width": 183,
+      "original_height": 64,
+      "enlarged_width": 366,
+      "enlarged_height": 128,
+      "text": "~@B",
+      "confidence": 12.48,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        1261,
+        1996,
+        203,
+        57
+      ],
+      "original_width": 235,
+      "original_height": 77,
+      "enlarged_width": 470,
+      "enlarged_height": 154,
+      "text": "~C",
+      "confidence": 1.74,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        54,
+        2111,
+        372,
+        57
+      ],
+      "original_width": 404,
+      "original_height": 77,
+      "enlarged_width": 808,
+      "enlarged_height": 154,
+      "text": "~%9 BahnBonus",
+      "confidence": 20.48,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        58,
+        2246,
+        177,
+        23
+      ],
+      "original_width": 209,
+      "original_height": 43,
+      "enlarged_width": 418,
+      "enlarged_height": 86,
+      "text": " TT13TQ",
+      "confidence": 47.46,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        1373,
+        2246,
+        194,
+        23
+      ],
+      "original_width": 226,
+      "original_height": 43,
+      "enlarged_width": 452,
+      "enlarged_height": 86,
+      "text": " Seite 1 /1",
+      "confidence": 78.2,
+      "column": 0
+    }
+  ]
+}

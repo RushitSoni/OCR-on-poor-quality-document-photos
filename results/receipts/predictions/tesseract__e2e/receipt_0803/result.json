@@ -1,0 +1,270 @@
+{
+  "image_id": "receipt_0803",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "JIM BLOCK DAS HAMGURGER ORIGINAL Jim Block Restaurant Dammtarstrage 29-32| 20354 Hamburg Tel. 040 32 08 83 60 | www. jim-block.de RECHNUNG\n\n30.01.2020 20:23 K.1\n\n* Klosterallee * | JB Cheese Menu 9,90 Pommes Frites Cola 0,3 1 | JB Mayonnaise 0,50 Endbetrag: 10,40¢€ Bar 10, 40¢€ Netto Steuer Brutto incl. 19% Hust: 8,74€ 1,66€ 10,40¢€ Steuernr.: 50/719/01221 Rechnung Nr.: 541 / 1D 1-0535 Fir kurze Zeit!Unser JB\"Chakalaka\" exotisch & leicht scharf!",
+  "text_raw": "JIM BLOCK\nDAS HAMGURGER ORIGINAL\nJim Block Restaurant\nDammtarstrage 29-32| 20354 Hamburg\nTel. 040 32 08 83 60 | www. jim-block.de\nRECHNUNG\n30.01.2020 20:23 K.1\n* Klosterallee *\n| JB Cheese Menu 9,90\nPommes Frites\nCola 0,3 1\n| JB Mayonnaise 0,50\nEndbetrag: 10,40¢€\nBar 10, 40¢€\nNetto Steuer Brutto\nincl. 19% Hust: 8,74€ 1,66€ 10,40¢€\nSteuernr.: 50/719/01221\nRechnung Nr.: 541 / 1D 1-0535\nFir kurze Zeit!Unser JB\"Chakalaka\"\nsliBliches Maisgemtise & Wei8koh]\nexotisch & leicht scharf!",
+  "n_regions": 21,
+  "n_accepted": 20,
+  "n_rejected": 1,
+  "mean_conf": 82.91,
+  "ocr_time_s": 0.55,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JIM BLOCK",
+      "confidence": 95.5,
+      "bbox": [
+        31,
+        445,
+        537,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "DAS HAMGURGER ORIGINAL",
+      "confidence": 64.0,
+      "bbox": [
+        80,
+        525,
+        443,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Jim Block Restaurant",
+      "confidence": 96.0,
+      "bbox": [
+        178,
+        636,
+        262,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Dammtarstrage 29-32| 20354 Hamburg",
+      "confidence": 69.75,
+      "bbox": [
+        85,
+        665,
+        449,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Tel. 040 32 08 83 60 | www. jim-block.de",
+      "confidence": 77.11,
+      "bbox": [
+        52,
+        695,
+        516,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "RECHNUNG",
+      "confidence": 90.0,
+      "bbox": [
+        28,
+        790,
+        197,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "30.01.2020 20:23 K.1",
+      "confidence": 91.67,
+      "bbox": [
+        321,
+        846,
+        260,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "* Klosterallee *",
+      "confidence": 90.33,
+      "bbox": [
+        153,
+        939,
+        314,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "| JB Cheese Menu 9,90",
+      "confidence": 87.8,
+      "bbox": [
+        72,
+        1086,
+        487,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Pommes Frites",
+      "confidence": 90.5,
+      "bbox": [
+        110,
+        1119,
+        170,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Cola 0,3 1",
+      "confidence": 91.67,
+      "bbox": [
+        110,
+        1148,
+        127,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "| JB Mayonnaise 0,50",
+      "confidence": 89.25,
+      "bbox": [
+        73,
+        1207,
+        487,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Endbetrag: 10,40¢€",
+      "confidence": 75.0,
+      "bbox": [
+        31,
+        1268,
+        493,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Bar 10, 40¢€",
+      "confidence": 65.33,
+      "bbox": [
+        58,
+        1392,
+        502,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Netto Steuer Brutto",
+      "confidence": 94.0,
+      "bbox": [
+        261,
+        1447,
+        306,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "incl. 19% Hust: 8,74€ 1,66€ 10,40¢€",
+      "confidence": 71.17,
+      "bbox": [
+        43,
+        1468,
+        524,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Steuernr.: 50/719/01221",
+      "confidence": 85.5,
+      "bbox": [
+        32,
+        1513,
+        224,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Rechnung Nr.: 541 / 1D 1-0535",
+      "confidence": 73.83,
+      "bbox": [
+        32,
+        1556,
+        316,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Fir kurze Zeit!Unser JB\"Chakalaka\"",
+      "confidence": 68.0,
+      "bbox": [
+        91,
+        1606,
+        447,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "sliBliches Maisgemtise & Wei8koh]",
+      "confidence": 34.0,
+      "bbox": [
+        109,
+        1636,
+        407,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "exotisch & leicht scharf!",
+      "confidence": 91.75,
+      "bbox": [
+        149,
+        1667,
+        326,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "image_id": "receipt_0850",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "LUISE Cafe Luise 1 0341-9611488 www.luise-leipzig.de RECHNUNG Nr.: 165912 09.06.2021 21:08 Seite: Tisch: 240 / 2 Gaste\n\n1 Pfefferminzaufgu3 in der Kanne 4,80 4,80\n\n2 Abendangebot 8,90e 17,80\n\n2 Strongbow 0.5 1 5,50 11,00\n\n1 Joghurt kirsch 4,50e 4,50\n\n1 groBer Kaffee 3,60e 3,60t\n\n1 groBer Kakao 4,50 4,50\n\n2 Torte 3,50 3,50e 7,00e\n\nSumme: 53,20e Bargeld 53,20 Netto Steuer Brutto\n\n193 Hwst 7% Must : 23.87e 23.18 4:63e 28.40 24.80\n\nSteuernr.: DE 231 107 13525 Vorgangsbeginn : 09.06.2021 19:08:32 Vorgangsende : 09.06.2021 21:08:33 TSE Serienummer: 57F989E93619AFBEE9008687EC72FC510996F771C7 C809569499658F418E786C Kassenseriennr.: CafeLuise-Leipzig-POS-M01 Transaktionsnummer: 13323 Signaturzahler : 28286 Signatur: ZUQx4IoIxBdTP/uWrLGc2wnwtQagSzZoEoJgByA2CM S7Dh00km3aDxuF3QH48b i YP51IcrYr6v6byMsoA+I0 Myk2wb0Hypp35Azy 1eD7dCGMg+Q5PV5xnhyfZEDfRu WN Rechnungssignatur: 3b916acf549ab9109161e52398d66c9b alen Dank fur Ihren Besuch.\n\nQF 231 107 13525 AA109 Leipzig",
+  "text_raw": "LUISE\nCafe Luise 1 0341-9611488\nwww.luise-leipzig.de\nRECHNUNG\nNr.: 165912 09.06.2021 21:08\nSeite:\nTisch: 240 / 2 Gaste\n1 Pfefferminzaufgu3 in der Kanne 4,80 4,80\n2 Abendangebot 8,90e 17,80\n2 Strongbow 0.5 1 5,50 11,00\n1 Joghurt kirsch 4,50e 4,50\n1 groBer Kaffee 3,60e 3,60t\n1 groBer Kakao 4,50 4,50\n2 Torte 3,50 3,50e 7,00e\nSumme: 53,20e\nBargeld 53,20\nNetto Steuer Brutto\n193 Hwst 7% Must : 23.87e 23.18 4:63e 28.40 24.80\nSteuernr.: DE 231 107 13525\nVorgangsbeginn : 09.06.2021 19:08:32\nVorgangsende  : 09.06.2021 21:08:33\nTSE Serienummer:\n57F989E93619AFBEE9008687EC72FC510996F771C7\nC809569499658F418E786C\nKassenseriennr.:\nCafeLuise-Leipzig-POS-M01\nTransaktionsnummer: 13323\nSignaturzahler : 28286\nSignatur:\nZUQx4IoIxBdTP/uWrLGc2wnwtQagSzZoEoJgByA2CM\nS7Dh00km3aDxuF3QH48b i YP51IcrYr6v6byMsoA+I0\nMyk2wb0Hypp35Azy 1eD7dCGMg+Q5PV5xnhyfZEDfRu\nWN\nRechnungssignatur:\n3b916acf549ab9109161e52398d66c9b\nalen Dank fur Ihren Besuch.\nQF 231 107 13525\nAA109 Leipzig",
+  "n_regions": 38,
+  "n_accepted": 38,
+  "n_rejected": 0,
+  "mean_conf": 97.88,
+  "ocr_time_s": 3.718,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "LUISE",
+      "confidence": 99.35,
+      "bbox": [
+        142,
+        103,
+        316,
+        160
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Cafe Luise 1 0341-9611488",
+      "confidence": 97.64,
+      "bbox": [
+        145,
+        341,
+        303,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "www.luise-leipzig.de",
+      "confidence": 99.86,
+      "bbox": [
+        171,
+        377,
+        239,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "RECHNUNG",
+      "confidence": 99.62,
+      "bbox": [
+        10,
+        439,
+        185,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Nr.: 165912 09.06.2021 21:08",
+      "confidence": 98.04,
+      "bbox": [
+        7,
+        468,
+        564,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Seite:",
+      "confidence": 99.35,
+      "bbox": [
+        458,
+        494,
+        96,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Tisch: 240 / 2 Gaste",
+      "confidence": 99.95,
+      "bbox": [
+        7,
+        516,
+        244,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 Pfefferminzaufgu3 in der Kanne 4,80 4,80",
+      "confidence": 95.43,
+      "bbox": [
+        22,
+        558,
+        562,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "2 Abendangebot 8,90e 17,80",
+      "confidence": 96.32,
+      "bbox": [
+        22,
+        584,
+        562,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "2 Strongbow 0.5 1 5,50 11,00",
+      "confidence": 99.66,
+      "bbox": [
+        19,
+        616,
+        564,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Joghurt kirsch 4,50e 4,50",
+      "confidence": 96.92,
+      "bbox": [
+        19,
+        645,
+        564,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 groBer Kaffee 3,60e 3,60t",
+      "confidence": 94.32,
+      "bbox": [
+        17,
+        668,
+        569,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1 groBer Kakao 4,50 4,50",
+      "confidence": 99.19,
+      "bbox": [
+        24,
+        696,
+        558,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "2 Torte 3,50 3,50e 7,00e",
+      "confidence": 95.52,
+      "bbox": [
+        22,
+        726,
+        564,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Summe: 53,20e",
+      "confidence": 96.41,
+      "bbox": [
+        4,
+        778,
+        579,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Bargeld 53,20",
+      "confidence": 99.46,
+      "bbox": [
+        31,
+        852,
+        483,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Netto Steuer Brutto",
+      "confidence": 99.41,
+      "bbox": [
+        217,
+        902,
+        287,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "193 Hwst 7% Must : 23.87e 23.18 4:63e 28.40 24.80",
+      "confidence": 88.25,
+      "bbox": [
+        26,
+        922,
+        479,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Steuernr.: DE 231 107 13525",
+      "confidence": 99.55,
+      "bbox": [
+        7,
+        984,
+        323,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Vorgangsbeginn : 09.06.2021 19:08:32",
+      "confidence": 99.59,
+      "bbox": [
+        7,
+        1065,
+        434,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Vorgangsende  : 09.06.2021 21:08:33",
+      "confidence": 97.69,
+      "bbox": [
+        2,
+        1115,
+        439,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "TSE Serienummer:",
+      "confidence": 97.66,
+      "bbox": [
+        7,
+        1172,
+        198,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "57F989E93619AFBEE9008687EC72FC510996F771C7",
+      "confidence": 99.79,
+      "bbox": [
+        7,
+        1201,
+        504,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "C809569499658F418E786C",
+      "confidence": 98.54,
+      "bbox": [
+        2,
+        1225,
+        275,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Kassenseriennr.:",
+      "confidence": 98.29,
+      "bbox": [
+        2,
+        1282,
+        205,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "CafeLuise-Leipzig-POS-M01",
+      "confidence": 97.94,
+      "bbox": [
+        5,
+        1311,
+        303,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Transaktionsnummer: 13323",
+      "confidence": 99.75,
+      "bbox": [
+        5,
+        1363,
+        306,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Signaturzahler : 28286",
+      "confidence": 99.9,
+      "bbox": [
+        5,
+        1418,
+        270,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Signatur:",
+      "confidence": 99.98,
+      "bbox": [
+        7,
+        1475,
+        114,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "ZUQx4IoIxBdTP/uWrLGc2wnwtQagSzZoEoJgByA2CM",
+      "confidence": 98.55,
+      "bbox": [
+        5,
+        1497,
+        504,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "S7Dh00km3aDxuF3QH48b i YP51IcrYr6v6byMsoA+I0",
+      "confidence": 98.41,
+      "bbox": [
+        2,
+        1526,
+        507,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Myk2wb0Hypp35Azy 1eD7dCGMg+Q5PV5xnhyfZEDfRu",
+      "confidence": 98.83,
+      "bbox": [
+        5,
+        1557,
+        506,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "WN",
+      "confidence": 98.14,
+      "bbox": [
+        7,
+        1588,
+        32,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Rechnungssignatur:",
+      "confidence": 99.16,
+      "bbox": [
+        2,
+        2058,
+        225,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "3b916acf549ab9109161e52398d66c9b",
+      "confidence": 99.93,
+      "bbox": [
+        63,
+        2089,
+        385,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "alen Dank fur Ihren Besuch.",
+      "confidence": 96.45,
+      "bbox": [
+        137,
+        2165,
+        326,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "QF 231 107 13525",
+      "confidence": 95.8,
+      "bbox": [
+        251,
+        2223,
+        202,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "AA109 Leipzig",
+      "confidence": 90.81,
+      "bbox": [
+        354,
+        2244,
+        172,
+        41
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "image_id": "receipt_0116",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dm dm-drogerle markt Rathausmarkt / Mica Hin icm Mtns(i (im 20095 Hamburg 040/28059786 28,02.2018 19;20 2147/3 264069/3 4574 EUR Vi s/olax Kolbl Hyal 360m | 7,95 1 Sunme 7,95 BAR EUR -8 ,00 RuckgeI d EUR 0,05 MwSt-Satz Brutto Netto MwSt 1=19,00% 7,95 6,68 1,27 Fur diesen Elnkauf hatten Sle\n\n7 PAYBACK Punkte erhal ten\n\nMontag-Samstag 09:00-20:00 Uhr Geanderte 0f fnungszel ten: Sonntag 25.03_ 13:00-18; 00 Uhr Steuer-Nr 35039/20203 28,02.2018 19:20 2147/3 264069/3 4574",
+  "text_raw": "dm dm-drogerle markt\nRathausmarkt /\nMica Hin icm Mtns(i (im 20095 Hamburg 040/28059786\nMilm KaUT i(m\n28,02.2018 19;20 2147/3 264069/3 4574\nEUR\nVi s/olax Kolbl Hyal 360m | 7,95 1\nSunme 7,95\nBAR EUR -8 ,00\nRuckgeI d EUR 0,05\nMwSt-Satz Brutto Netto MwSt\n1=19,00% 7,95 6,68 1,27\nFur diesen Elnkauf hatten Sle\n7 PAYBACK Punkte erhal ten\nMontag-Samstag 09:00-20:00 Uhr\nGeanderte 0f fnungszel ten:\nSonntag 25.03_ 13:00-18; 00 Uhr\nSteuer-Nr 35039/20203\n28,02.2018 19:20 2147/3 264069/3 4574",
+  "n_regions": 19,
+  "n_accepted": 18,
+  "n_rejected": 1,
+  "mean_conf": 81.58,
+  "ocr_time_s": 19.969,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dm dm-drogerle markt",
+      "confidence": 83.74,
+      "bbox": [
+        567,
+        335,
+        619,
+        114
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Rathausmarkt /",
+      "confidence": 90.6,
+      "bbox": [
+        909,
+        405,
+        248,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Mica Hin icm Mtns(i (im 20095 Hamburg 040/28059786",
+      "confidence": 56.92,
+      "bbox": [
+        466,
+        440,
+        692,
+        90
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Milm KaUT i(m",
+      "confidence": 12.69,
+      "bbox": [
+        599,
+        499,
+        168,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "28,02.2018 19;20 2147/3 264069/3 4574",
+      "confidence": 72.22,
+      "bbox": [
+        423,
+        607,
+        849,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "EUR",
+      "confidence": 99.98,
+      "bbox": [
+        1139,
+        717,
+        72,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Vi s/olax Kolbl Hyal 360m | 7,95 1",
+      "confidence": 69.54,
+      "bbox": [
+        426,
+        767,
+        837,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Sunme 7,95",
+      "confidence": 99.5,
+      "bbox": [
+        427,
+        874,
+        785,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "BAR EUR -8 ,00",
+      "confidence": 87.37,
+      "bbox": [
+        427,
+        977,
+        782,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "RuckgeI d EUR 0,05",
+      "confidence": 71.96,
+      "bbox": [
+        423,
+        1025,
+        787,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MwSt-Satz Brutto Netto MwSt",
+      "confidence": 93.02,
+      "bbox": [
+        424,
+        1126,
+        846,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1=19,00% 7,95 6,68 1,27",
+      "confidence": 91.36,
+      "bbox": [
+        427,
+        1178,
+        843,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Fur diesen Elnkauf hatten Sle",
+      "confidence": 77.37,
+      "bbox": [
+        543,
+        1333,
+        588,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "7 PAYBACK Punkte erhal ten",
+      "confidence": 71.64,
+      "bbox": [
+        586,
+        1382,
+        507,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Montag-Samstag 09:00-20:00 Uhr",
+      "confidence": 86.44,
+      "bbox": [
+        540,
+        1484,
+        612,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Geanderte 0f fnungszel ten:",
+      "confidence": 75.05,
+      "bbox": [
+        581,
+        1586,
+        508,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Sonntag 25.03_ 13:00-18; 00 Uhr",
+      "confidence": 73.14,
+      "bbox": [
+        540,
+        1640,
+        611,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuer-Nr 35039/20203",
+      "confidence": 86.53,
+      "bbox": [
+        605,
+        1744,
+        469,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "28,02.2018 19:20 2147/3 264069/3 4574",
+      "confidence": 82.03,
+      "bbox": [
+        427,
+        1851,
+        846,
+        44
+      ],
+      "column": 0
+    }
+  ]
+}

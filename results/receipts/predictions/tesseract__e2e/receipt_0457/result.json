@@ -1,0 +1,354 @@
+{
+  "image_id": "receipt_0457",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Ben & Florentine 13\n\n1215 MANSFIELD\n\nMontreal. Qc. H3B4G8 JEJ 12 SEPTEMBRE 2024 ADDITION #968757-1 TABLE #80\n\n1 JUS ORANGE FRAIS $6.25\n\n1 COMBO CA CROUSTILLE $18.95\n\nT.P.S, $1.26 T.V.Q. $2.51 TOTAL $28 .97 Merci Beaucoup a la prochaine!!!\n\nHeur2: 08:37 1 CLIENT TPS : 773064126 RT0001 VIUS AVEZ ETE SERVI JAR : Marie-Lou #1 TPE: 1,26$ VO: 2,518 Total : 28.97 §$ HANSPTELD",
+  "text_raw": "Ben & Florentine 13\n1215 MANSFIELD\nMontreal. Qc. H3B4G8\nJEJ 12 SEPTEMBRE 2024\nADDITION #968757-1\nTABLE #80\n1 JUS ORANGE FRAIS $6.25\n1 COMBO CA CROUSTILLE $18.95\nSOUS- TOTAL : $25.20\nT.P.S, $1.26\nT.V.Q. $2.51\nTOTAL $28 .97\nMerci Beaucoup\na la prochaine!!!\nHeur2: 08:37 1 CLIENT\nTPS : 773064126 RT0001\nTV@ + 1223782341 TQO001\nVIUS AVEZ ETE SERVI\nJAR : Marie-Lou #1\nTPE: 1,26$ VO: 2,518\nTotal : 28.97 §$\nFACTURE ORIGINALE\ni) By NEV: 11404802 10478560\nBen’ 8 OPiorentine't\nHANSPTELD\n1215, RUE HONTRFAL AC\nHOB 468\nTiKir #-Bwaze",
+  "n_regions": 28,
+  "n_accepted": 20,
+  "n_rejected": 8,
+  "mean_conf": 81.7,
+  "ocr_time_s": 0.635,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Ben & Florentine 13",
+      "confidence": 92.75,
+      "bbox": [
+        34,
+        118,
+        503,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "1215 MANSFIELD",
+      "confidence": 95.0,
+      "bbox": [
+        92,
+        150,
+        365,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Montreal. Qc. H3B4G8",
+      "confidence": 92.0,
+      "bbox": [
+        8,
+        182,
+        529,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "JEJ 12 SEPTEMBRE 2024",
+      "confidence": 95.0,
+      "bbox": [
+        141,
+        280,
+        279,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ADDITION #968757-1",
+      "confidence": 84.0,
+      "bbox": [
+        35,
+        312,
+        469,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TABLE #80",
+      "confidence": 94.5,
+      "bbox": [
+        221,
+        345,
+        118,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1 JUS ORANGE FRAIS $6.25",
+      "confidence": 80.2,
+      "bbox": [
+        76,
+        409,
+        422,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 COMBO CA CROUSTILLE $18.95",
+      "confidence": 92.4,
+      "bbox": [
+        76,
+        441,
+        422,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SOUS- TOTAL : $25.20",
+      "confidence": 35.0,
+      "bbox": [
+        101,
+        473,
+        397,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "T.P.S, $1.26",
+      "confidence": 70.5,
+      "bbox": [
+        101,
+        505,
+        397,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "T.V.Q. $2.51",
+      "confidence": 87.0,
+      "bbox": [
+        101,
+        538,
+        394,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TOTAL $28 .97",
+      "confidence": 88.67,
+      "bbox": [
+        61,
+        570,
+        420,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Merci Beaucoup",
+      "confidence": 95.0,
+      "bbox": [
+        194,
+        636,
+        184,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "a la prochaine!!!",
+      "confidence": 84.33,
+      "bbox": [
+        170,
+        667,
+        218,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Heur2: 08:37 1 CLIENT",
+      "confidence": 66.5,
+      "bbox": [
+        114,
+        830,
+        331,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "TPS : 773064126 RT0001",
+      "confidence": 75.5,
+      "bbox": [
+        141,
+        895,
+        288,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "TV@ + 1223782341 TQO001",
+      "confidence": 47.25,
+      "bbox": [
+        129,
+        927,
+        300,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "VIUS AVEZ ETE SERVI",
+      "confidence": 90.0,
+      "bbox": [
+        155,
+        991,
+        249,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "JAR : Marie-Lou #1",
+      "confidence": 62.5,
+      "bbox": [
+        170,
+        1024,
+        232,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "TPE: 1,26$ VO: 2,518",
+      "confidence": 59.75,
+      "bbox": [
+        132,
+        1102,
+        327,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Total : 28.97 §$",
+      "confidence": 77.5,
+      "bbox": [
+        80,
+        1158,
+        422,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "FACTURE ORIGINALE",
+      "confidence": 27.5,
+      "bbox": [
+        180,
+        1196,
+        225,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "i) By NEV: 11404802 10478560",
+      "confidence": 35.4,
+      "bbox": [
+        171,
+        1290,
+        395,
+        78
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Ben’ 8 OPiorentine't",
+      "confidence": 31.0,
+      "bbox": [
+        8,
+        1316,
+        235,
+        63
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "HANSPTELD",
+      "confidence": 51.0,
+      "bbox": [
+        142,
+        1346,
+        118,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "1215, RUE HONTRFAL AC",
+      "confidence": 45.75,
+      "bbox": [
+        11,
+        1378,
+        408,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "HOB 468",
+      "confidence": 49.0,
+      "bbox": [
+        9,
+        1409,
+        91,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "TiKir #-Bwaze",
+      "confidence": 13.5,
+      "bbox": [
+        9,
+        1436,
+        357,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

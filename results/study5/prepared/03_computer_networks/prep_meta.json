@@ -1,0 +1,44 @@
+{
+  "image_id": "03_computer_networks",
+  "image_shape": [
+    556,
+    506,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 9,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 35,
+    "filtered_boxes": 9
+  },
+  "diagnostics": {
+    "otsu_threshold": 143.0,
+    "denoise": {
+      "noisy": {
+        "mse": 354.13,
+        "psnr_db": 22.64
+      },
+      "gaussian": {
+        "mse": 511.61,
+        "psnr_db": 21.04
+      },
+      "median": {
+        "mse": 1100.67,
+        "psnr_db": 17.71
+      },
+      "bilateral": {
+        "mse": 164.89,
+        "psnr_db": 25.96
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 7.014,
+      "remaining_error": 0.014
+    }
+  },
+  "diagnostics_time_s": 6.005,
+  "prep_time_s": 1.872
+}

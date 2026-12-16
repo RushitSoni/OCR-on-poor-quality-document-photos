@@ -1,0 +1,282 @@
+{
+  "image_id": "receipt_0803",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIM BLOCK DAS Hamburger ORiginal Jim Block Restaurant Dammtorstrafe 29-32| 20354 Hamburg Tel _ 040 32 08 83 60 Www j im-block .de 30,01,2020 20:23 K.1 JB Cheese Meriu 9,90 Pommes Frites Cola 0,3 JB Mayonnaise 0,50 Endbetrag: 10,408 Bar 10,40e Netto Steuer Brutto inc] 192 Mlust: 8,74€ 1,66e 10,406 Steuernr 50/719/01221 Rechnung Mr . : 541 Id 1-0535 Ftir kurze Zeit!Unser JB\"Chakalaka' sU6 | iches Ma isgemiise & WeiBkoh] exot isch & Ieicht scharf!",
+  "text_raw": "JB\nJIM BLOCK\nDAS Hamburger ORiginal\nJim Block Restaurant\nDammtorstrafe 29-32| 20354 Hamburg\nTel _ 040 32 08 83 60 Www j im-block .de\nR E C H N U N G\n30,01,2020 20:23 K.1\nX Klosteral lee *\nJB Cheese Meriu 9,90\nPommes Frites\nCola 0,3\nJB Mayonnaise 0,50\nEndbetrag: 10,408\nBar 10,40e\nNetto Steuer Brutto\ninc] 192 Mlust: 8,74€ 1,66e 10,406\nSteuernr 50/719/01221\nRechnung Mr . : 541 Id 1-0535\nFtir kurze Zeit!Unser  JB\"Chakalaka'\nsU6 | iches Ma isgemiise & WeiBkoh]\nexot isch & Ieicht scharf!",
+  "n_regions": 22,
+  "n_accepted": 20,
+  "n_rejected": 2,
+  "mean_conf": 74.83,
+  "ocr_time_s": 7.852,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 99.32,
+      "bbox": [
+        215,
+        255,
+        162,
+        124
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIM BLOCK",
+      "confidence": 99.84,
+      "bbox": [
+        19,
+        433,
+        559,
+        92
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "DAS Hamburger ORiginal",
+      "confidence": 51.08,
+      "bbox": [
+        75,
+        518,
+        453,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jim Block Restaurant",
+      "confidence": 76.71,
+      "bbox": [
+        171,
+        631,
+        276,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Dammtorstrafe 29-32| 20354 Hamburg",
+      "confidence": 60.99,
+      "bbox": [
+        79,
+        657,
+        462,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Tel _ 040 32 08 83 60 Www j im-block .de",
+      "confidence": 79.93,
+      "bbox": [
+        48,
+        692,
+        526,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "R E C H N U N G",
+      "confidence": 34.4,
+      "bbox": [
+        21,
+        785,
+        212,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "30,01,2020 20:23 K.1",
+      "confidence": 54.33,
+      "bbox": [
+        315,
+        841,
+        272,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "X Klosteral lee *",
+      "confidence": 33.61,
+      "bbox": [
+        148,
+        931,
+        328,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "JB Cheese Meriu 9,90",
+      "confidence": 62.2,
+      "bbox": [
+        91,
+        1082,
+        475,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pommes Frites",
+      "confidence": 95.16,
+      "bbox": [
+        105,
+        1111,
+        182,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Cola 0,3",
+      "confidence": 95.78,
+      "bbox": [
+        103,
+        1145,
+        120,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "JB Mayonnaise 0,50",
+      "confidence": 97.89,
+      "bbox": [
+        91,
+        1204,
+        475,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Endbetrag: 10,408",
+      "confidence": 80.23,
+      "bbox": [
+        22,
+        1260,
+        510,
+        54
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Bar 10,40e",
+      "confidence": 96.21,
+      "bbox": [
+        54,
+        1391,
+        513,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Netto Steuer Brutto",
+      "confidence": 79.83,
+      "bbox": [
+        256,
+        1442,
+        316,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "inc] 192 Mlust: 8,74€ 1,66e 10,406",
+      "confidence": 64.02,
+      "bbox": [
+        38,
+        1464,
+        534,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuernr 50/719/01221",
+      "confidence": 71.16,
+      "bbox": [
+        28,
+        1508,
+        236,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Rechnung Mr . : 541 Id 1-0535",
+      "confidence": 61.29,
+      "bbox": [
+        28,
+        1552,
+        324,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Ftir kurze Zeit!Unser  JB\"Chakalaka'",
+      "confidence": 56.65,
+      "bbox": [
+        85,
+        1601,
+        448,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "sU6 | iches Ma isgemiise & WeiBkoh]",
+      "confidence": 62.13,
+      "bbox": [
+        103,
+        1633,
+        421,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "exot isch & Ieicht scharf!",
+      "confidence": 51.88,
+      "bbox": [
+        143,
+        1663,
+        340,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

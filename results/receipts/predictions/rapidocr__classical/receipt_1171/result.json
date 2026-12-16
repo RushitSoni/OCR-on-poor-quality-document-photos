@@ -1,0 +1,290 @@
+{
+  "image_id": "receipt_1171",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "classical",
+  "error": null,
+  "text": "LINEA:5 ESTACION:182 VEST:1 MAQ:4 NUM.SERIE:4282 FECHA:16/05/22 19:58 TAR:************2961 OPERACION: 000000017630 AUTORIZACION:383133323238\n\n80 IRP\n\nTIPO BILLETE:Sencillo ABC NUM.SERIE BILLETE:2095095478 CANT TIDAD: CHR FUC : :28576601 TIPO TRANSACCION:Venta ARC: 00 OTH APP LABEL:Mastercard",
+  "text_raw": "LINEA:5 ESTACION:182 VEST:1 MAQ:4\nNUM.SERIE:4282 FECHA:16/05/22 19:58\nTAR:************2961\nOPERACION: 000000017630\nAUTORIZACION:383133323238\n80 IRP\nTIPO BILLETE:Sencillo ABC\nNUM.SERIE BILLETE:2095095478\nCANT TIDAD: CHR\nFUC : :28576601\nTIPO TRANSACCION:Venta\nARC: 00\nOTH\nAPP LABEL:Mastercard",
+  "n_regions": 16,
+  "n_accepted": 14,
+  "n_rejected": 2,
+  "mean_conf": 82.83,
+  "ocr_time_s": 7.016,
+  "prep_time_s": 0.035,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        161,
+        148,
+        140,
+        50
+      ],
+      "original_width": 148,
+      "original_height": 56,
+      "enlarged_width": 296,
+      "enlarged_height": 112,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        129,
+        149,
+        46,
+        49
+      ],
+      "original_width": 54,
+      "original_height": 55,
+      "enlarged_width": 108,
+      "enlarged_height": 110,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        35,
+        317,
+        341,
+        19
+      ],
+      "original_width": 349,
+      "original_height": 25,
+      "enlarged_width": 698,
+      "enlarged_height": 50,
+      "text": "LINEA:5 ESTACION:182 VEST:1 MAQ:4",
+      "confidence": 89.53,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        35,
+        340,
+        341,
+        19
+      ],
+      "original_width": 349,
+      "original_height": 25,
+      "enlarged_width": 698,
+      "enlarged_height": 50,
+      "text": "NUM.SERIE:4282 FECHA:16/05/22 19:58",
+      "confidence": 91.93,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        35,
+        386,
+        198,
+        18
+      ],
+      "original_width": 206,
+      "original_height": 24,
+      "enlarged_width": 412,
+      "enlarged_height": 48,
+      "text": "TAR:************2961",
+      "confidence": 91.3,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        35,
+        409,
+        218,
+        18
+      ],
+      "original_width": 226,
+      "original_height": 24,
+      "enlarged_width": 452,
+      "enlarged_height": 48,
+      "text": "OPERACION: 000000017630",
+      "confidence": 90.48,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        35,
+        431,
+        244,
+        19
+      ],
+      "original_width": 252,
+      "original_height": 25,
+      "enlarged_width": 504,
+      "enlarged_height": 50,
+      "text": "AUTORIZACION:383133323238",
+      "confidence": 91.39,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        36,
+        478,
+        146,
+        18
+      ],
+      "original_width": 154,
+      "original_height": 24,
+      "enlarged_width": 308,
+      "enlarged_height": 48,
+      "text": "80 IRP",
+      "confidence": 68.11,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        35,
+        500,
+        244,
+        19
+      ],
+      "original_width": 252,
+      "original_height": 25,
+      "enlarged_width": 504,
+      "enlarged_height": 50,
+      "text": "TIPO BILLETE:Sencillo ABC",
+      "confidence": 88.51,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        35,
+        523,
+        271,
+        19
+      ],
+      "original_width": 279,
+      "original_height": 25,
+      "enlarged_width": 558,
+      "enlarged_height": 50,
+      "text": "NUM.SERIE BILLETE:2095095478",
+      "confidence": 91.66,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        35,
+        547,
+        110,
+        18
+      ],
+      "original_width": 118,
+      "original_height": 24,
+      "enlarged_width": 236,
+      "enlarged_height": 48,
+      "text": "CANT TIDAD: CHR",
+      "confidence": 71.03,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        35,
+        578,
+        138,
+        18
+      ],
+      "original_width": 146,
+      "original_height": 24,
+      "enlarged_width": 292,
+      "enlarged_height": 48,
+      "text": "FUC : :28576601",
+      "confidence": 80.87,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        35,
+        600,
+        218,
+        19
+      ],
+      "original_width": 226,
+      "original_height": 25,
+      "enlarged_width": 452,
+      "enlarged_height": 50,
+      "text": "TIPO TRANSACCION:Venta",
+      "confidence": 87.44,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        35,
+        624,
+        77,
+        17
+      ],
+      "original_width": 85,
+      "original_height": 23,
+      "enlarged_width": 170,
+      "enlarged_height": 46,
+      "text": "ARC: 00",
+      "confidence": 71.76,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        35,
+        646,
+        182,
+        18
+      ],
+      "original_width": 190,
+      "original_height": 24,
+      "enlarged_width": 380,
+      "enlarged_height": 48,
+      "text": "OTH",
+      "confidence": 56.71,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        35,
+        668,
+        200,
+        19
+      ],
+      "original_width": 208,
+      "original_height": 25,
+      "enlarged_width": 416,
+      "enlarged_height": 50,
+      "text": "APP LABEL:Mastercard",
+      "confidence": 88.85,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,953 @@
+{
+  "image_id": "receipt_0470",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "BURGER KING VIRU 23 NR 2B841 Viru tanav 23, 10117 Tallinn JAATISEKOKTEIL VANIL 1 TK 2,90 Kokku EUR 2,50 Card EUR 2,50 Tagasi 0,00 K/M K/M-ta Kokku\n\n11 EST 20%\n\n0,42 2,08 2,50 Burger King Vanalinn Viru tn 23,10148 Tallinn EST 8512618 Viipemakse kyiitung Termina | NXY 31436\n\n14775213 146\n\nKuupaev ja kell\n\n26.05.2023 21:26:55\n\nMasterCard Contact less A000000004 1010 Autoriseer imine NUFDM3 731 Sumitia\n\n2.50 EUR\n\nSailitage kviitung valjavétte kontrol liks Tallink Fast Food 00 Rag.Nr. 14775213 Sadama 5, lallive.\n\niWi11, Estonia www burge:rk ing.ee HEAD TSU!\n\nOOTAME TEID ALATL TAGASL!\n\nWC / Toilet: 6718 21:27:01 26.05.2023 37236 4082 94082",
+  "text_raw": "BURGER KING\nVIRU 23\nRES TORANTI\nNR 2B841\nViru tanav 23, 10117 Tallinn\nJAATISEKOKTEIL VANIL 1 TK\n2,90\nKokku EUR\n2,50\nCard EUR\n2,50\nTagasi\n0,00\ntt K/M %\nK/M\nK/M-ta\nKokku\n11 EST 20%\n0,42\n2,08\n2,50\nBurger King Vanalinn\nViru tn 23,10148 Tallinn EST\n8512618\nViipemakse kyiitung\nMOUUK\nTermina |\nNXY 31436\nK aupmees\n14775213 146\nKyi itung\n039469\nKuupaev ja kell\n26.05.2023 21:26:55\nMasterCard\neee 4 702\nContact less\nA000000004 1010\nAutoriseer imine\nNUFDM3 731\nSumitia\n2.50 EUR\nFEHING TEOSTATUD\nSailitage kviitung\nvaljavétte kontrol liks\nTallink Fast Food 00\nRag.Nr. 14775213\nKMKR: EE S002 20641\nSadama 5, lallive.\niWi11, Estonia\nwww burge:rk ing.ee\nHEAD TSU!\nOOTAME TEID ALATL TAGASL!\nWC / Toilet: 6718\n21:27:01 26.05.2023 37236 4082 94082",
+  "n_regions": 55,
+  "n_accepted": 46,
+  "n_rejected": 9,
+  "mean_conf": 82.28,
+  "ocr_time_s": 9.473,
+  "prep_time_s": 0.1,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        149,
+        114,
+        325,
+        24
+      ],
+      "original_width": 337,
+      "original_height": 32,
+      "enlarged_width": 674,
+      "enlarged_height": 64,
+      "text": "BURGER KING",
+      "confidence": 94.5,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        203,
+        147,
+        217,
+        23
+      ],
+      "original_width": 229,
+      "original_height": 31,
+      "enlarged_width": 458,
+      "enlarged_height": 62,
+      "text": "VIRU 23",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        69,
+        180,
+        268,
+        23
+      ],
+      "original_width": 280,
+      "original_height": 31,
+      "enlarged_width": 560,
+      "enlarged_height": 62,
+      "text": "RES TORANTI",
+      "confidence": 40.0,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        338,
+        180,
+        235,
+        24
+      ],
+      "original_width": 247,
+      "original_height": 32,
+      "enlarged_width": 494,
+      "enlarged_height": 64,
+      "text": "NR 2B841",
+      "confidence": 74.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        109,
+        212,
+        406,
+        27
+      ],
+      "original_width": 418,
+      "original_height": 35,
+      "enlarged_width": 836,
+      "enlarged_height": 70,
+      "text": "Viru tanav 23, 10117 Tallinn",
+      "confidence": 83.0,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        15,
+        502,
+        366,
+        25
+      ],
+      "original_width": 378,
+      "original_height": 33,
+      "enlarged_width": 756,
+      "enlarged_height": 66,
+      "text": "JAATISEKOKTEIL VANIL 1 TK",
+      "confidence": 91.75,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        521,
+        505,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "2,90",
+      "confidence": 75.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        15,
+        569,
+        271,
+        24
+      ],
+      "original_width": 283,
+      "original_height": 32,
+      "enlarged_width": 566,
+      "enlarged_height": 64,
+      "text": "Kokku EUR",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        468,
+        571,
+        138,
+        26
+      ],
+      "original_width": 150,
+      "original_height": 34,
+      "enlarged_width": 300,
+      "enlarged_height": 68,
+      "text": "2,50",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        15,
+        602,
+        140,
+        24
+      ],
+      "original_width": 152,
+      "original_height": 32,
+      "enlarged_width": 304,
+      "enlarged_height": 64,
+      "text": "Card EUR",
+      "confidence": 95.5,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        521,
+        603,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "2,50",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        15,
+        635,
+        110,
+        27
+      ],
+      "original_width": 122,
+      "original_height": 35,
+      "enlarged_width": 244,
+      "enlarged_height": 70,
+      "text": "Tagasi",
+      "confidence": 75.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        521,
+        636,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "0,00",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        15,
+        702,
+        127,
+        26
+      ],
+      "original_width": 139,
+      "original_height": 34,
+      "enlarged_width": 278,
+      "enlarged_height": 68,
+      "text": "tt K/M %",
+      "confidence": 46.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        255,
+        702,
+        74,
+        26
+      ],
+      "original_width": 86,
+      "original_height": 34,
+      "enlarged_width": 172,
+      "enlarged_height": 68,
+      "text": "K/M",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        348,
+        703,
+        114,
+        25
+      ],
+      "original_width": 126,
+      "original_height": 33,
+      "enlarged_width": 252,
+      "enlarged_height": 66,
+      "text": "K/M-ta",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        508,
+        703,
+        100,
+        24
+      ],
+      "original_width": 112,
+      "original_height": 32,
+      "enlarged_width": 224,
+      "enlarged_height": 64,
+      "text": "Kokku",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        18,
+        735,
+        164,
+        24
+      ],
+      "original_width": 176,
+      "original_height": 32,
+      "enlarged_width": 352,
+      "enlarged_height": 64,
+      "text": "11 EST 20%",
+      "confidence": 81.67,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        241,
+        736,
+        88,
+        25
+      ],
+      "original_width": 100,
+      "original_height": 33,
+      "enlarged_width": 200,
+      "enlarged_height": 66,
+      "text": "0,42",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        375,
+        736,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "2,08",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        521,
+        736,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "2,50",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        15,
+        800,
+        300,
+        28
+      ],
+      "original_width": 312,
+      "original_height": 36,
+      "enlarged_width": 624,
+      "enlarged_height": 72,
+      "text": "Burger King Vanalinn",
+      "confidence": 91.33,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        15,
+        833,
+        404,
+        27
+      ],
+      "original_width": 416,
+      "original_height": 35,
+      "enlarged_width": 832,
+      "enlarged_height": 70,
+      "text": "Viru tn 23,10148 Tallinn EST",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        15,
+        867,
+        127,
+        23
+      ],
+      "original_width": 139,
+      "original_height": 31,
+      "enlarged_width": 278,
+      "enlarged_height": 62,
+      "text": "8512618",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        148,
+        932,
+        287,
+        28
+      ],
+      "original_width": 299,
+      "original_height": 36,
+      "enlarged_width": 598,
+      "enlarged_height": 72,
+      "text": "Viipemakse kyiitung",
+      "confidence": 81.5,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        241,
+        965,
+        86,
+        25
+      ],
+      "original_width": 98,
+      "original_height": 33,
+      "enlarged_width": 196,
+      "enlarged_height": 66,
+      "text": "MOUUK",
+      "confidence": 36.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        17,
+        1032,
+        135,
+        24
+      ],
+      "original_width": 147,
+      "original_height": 32,
+      "enlarged_width": 294,
+      "enlarged_height": 64,
+      "text": "Termina |",
+      "confidence": 66.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        296,
+        1033,
+        139,
+        24
+      ],
+      "original_width": 151,
+      "original_height": 32,
+      "enlarged_width": 302,
+      "enlarged_height": 64,
+      "text": "NXY 31436",
+      "confidence": 53.5,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        15,
+        1066,
+        140,
+        27
+      ],
+      "original_width": 152,
+      "original_height": 35,
+      "enlarged_width": 304,
+      "enlarged_height": 70,
+      "text": "K aupmees",
+      "confidence": 47.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        299,
+        1067,
+        189,
+        23
+      ],
+      "original_width": 201,
+      "original_height": 31,
+      "enlarged_width": 402,
+      "enlarged_height": 62,
+      "text": "14775213 146",
+      "confidence": 73.5,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        15,
+        1132,
+        140,
+        26
+      ],
+      "original_width": 152,
+      "original_height": 34,
+      "enlarged_width": 304,
+      "enlarged_height": 68,
+      "text": "Kyi itung",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        295,
+        1132,
+        114,
+        23
+      ],
+      "original_width": 126,
+      "original_height": 31,
+      "enlarged_width": 252,
+      "enlarged_height": 62,
+      "text": "039469",
+      "confidence": 46.0,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        15,
+        1164,
+        230,
+        27
+      ],
+      "original_width": 242,
+      "original_height": 35,
+      "enlarged_width": 484,
+      "enlarged_height": 70,
+      "text": "Kuupaev ja kell",
+      "confidence": 66.33,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        295,
+        1165,
+        287,
+        24
+      ],
+      "original_width": 299,
+      "original_height": 32,
+      "enlarged_width": 598,
+      "enlarged_height": 64,
+      "text": "26.05.2023 21:26:55",
+      "confidence": 91.5,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        15,
+        1197,
+        167,
+        25
+      ],
+      "original_width": 179,
+      "original_height": 33,
+      "enlarged_width": 358,
+      "enlarged_height": 66,
+      "text": "MasterCard",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        295,
+        1198,
+        246,
+        24
+      ],
+      "original_width": 258,
+      "original_height": 32,
+      "enlarged_width": 516,
+      "enlarged_height": 64,
+      "text": "eee 4 702",
+      "confidence": 49.33,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        295,
+        1230,
+        180,
+        24
+      ],
+      "original_width": 192,
+      "original_height": 32,
+      "enlarged_width": 384,
+      "enlarged_height": 64,
+      "text": "Contact less",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        15,
+        1231,
+        220,
+        23
+      ],
+      "original_width": 232,
+      "original_height": 31,
+      "enlarged_width": 464,
+      "enlarged_height": 62,
+      "text": "A000000004 1010",
+      "confidence": 51.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        15,
+        1264,
+        234,
+        23
+      ],
+      "original_width": 246,
+      "original_height": 31,
+      "enlarged_width": 492,
+      "enlarged_height": 62,
+      "text": "Autoriseer imine",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        296,
+        1264,
+        163,
+        23
+      ],
+      "original_width": 175,
+      "original_height": 31,
+      "enlarged_width": 350,
+      "enlarged_height": 62,
+      "text": "NUFDM3 731",
+      "confidence": 71.5,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        15,
+        1330,
+        100,
+        24
+      ],
+      "original_width": 112,
+      "original_height": 32,
+      "enlarged_width": 224,
+      "enlarged_height": 64,
+      "text": "Sumitia",
+      "confidence": 80.0,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        441,
+        1330,
+        141,
+        24
+      ],
+      "original_width": 153,
+      "original_height": 32,
+      "enlarged_width": 306,
+      "enlarged_height": 64,
+      "text": "2.50 EUR",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        164,
+        1396,
+        245,
+        24
+      ],
+      "original_width": 257,
+      "original_height": 32,
+      "enlarged_width": 514,
+      "enlarged_height": 64,
+      "text": "FEHING TEOSTATUD",
+      "confidence": 49.0,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        148,
+        1462,
+        274,
+        27
+      ],
+      "original_width": 286,
+      "original_height": 35,
+      "enlarged_width": 572,
+      "enlarged_height": 70,
+      "text": "Sailitage kviitung",
+      "confidence": 80.5,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        122,
+        1494,
+        327,
+        27
+      ],
+      "original_width": 339,
+      "original_height": 35,
+      "enlarged_width": 678,
+      "enlarged_height": 70,
+      "text": "valjavétte kontrol liks",
+      "confidence": 59.0,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        164,
+        1591,
+        299,
+        25
+      ],
+      "original_width": 311,
+      "original_height": 33,
+      "enlarged_width": 622,
+      "enlarged_height": 66,
+      "text": "Tallink Fast Food 00",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        189,
+        1625,
+        247,
+        26
+      ],
+      "original_width": 259,
+      "original_height": 34,
+      "enlarged_width": 518,
+      "enlarged_height": 68,
+      "text": "Rag.Nr. 14775213",
+      "confidence": 78.0,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        175,
+        1658,
+        258,
+        24
+      ],
+      "original_width": 270,
+      "original_height": 32,
+      "enlarged_width": 540,
+      "enlarged_height": 64,
+      "text": "KMKR: EE S002 20641",
+      "confidence": 26.5,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        69,
+        1689,
+        238,
+        28
+      ],
+      "original_width": 250,
+      "original_height": 36,
+      "enlarged_width": 500,
+      "enlarged_height": 72,
+      "text": "Sadama 5, lallive.",
+      "confidence": 61.33,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        328,
+        1691,
+        214,
+        26
+      ],
+      "original_width": 226,
+      "original_height": 34,
+      "enlarged_width": 452,
+      "enlarged_height": 68,
+      "text": "iWi11, Estonia",
+      "confidence": 67.0,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        69,
+        1723,
+        485,
+        27
+      ],
+      "original_width": 497,
+      "original_height": 35,
+      "enlarged_width": 994,
+      "enlarged_height": 70,
+      "text": "www burge:rk ing.ee",
+      "confidence": 55.33,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        229,
+        1789,
+        150,
+        23
+      ],
+      "original_width": 162,
+      "original_height": 31,
+      "enlarged_width": 324,
+      "enlarged_height": 62,
+      "text": "HEAD TSU!",
+      "confidence": 76.5,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        123,
+        1821,
+        363,
+        24
+      ],
+      "original_width": 375,
+      "original_height": 32,
+      "enlarged_width": 750,
+      "enlarged_height": 64,
+      "text": "OOTAME TEID ALATL TAGASL!",
+      "confidence": 86.5,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        176,
+        1885,
+        260,
+        27
+      ],
+      "original_width": 272,
+      "original_height": 35,
+      "enlarged_width": 544,
+      "enlarged_height": 70,
+      "text": "WC / Toilet: 6718",
+      "confidence": 82.5,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        56,
+        1952,
+        514,
+        24
+      ],
+      "original_width": 526,
+      "original_height": 32,
+      "enlarged_width": 1052,
+      "enlarged_height": 64,
+      "text": "21:27:01 26.05.2023 37236 4082 94082",
+      "confidence": 93.6,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "image_id": "receipt_0601",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "UAB \"DELANO\" Ozo g.18,Vilnius Imones k0dasiz554z554 PVM k0das:LT255425515 Data: 2019.03.21 Sveciu.sk..1 Pradetas 13:15 Atspausdintas13:49 Padavejas: Viktorija S Stalas # 5.2 Patiekalas Kiekis Suna Pepsi,7 UPMirinda 1,00 1,99 0,51 Pepsi 0,51 Supreme (Maxi) 1,00 6,95 Is viso moketi: 8,94 Hokek su HoQ: Saskaita faktora israsoma ta pacia diena NEFISKALINIS KVITAS 2019-03-21 13:49 @HH0000106401 08595",
+  "text_raw": "UAB \"DELANO\"\nOzo g.18,Vilnius\nImones k0dasiz554z554\nPVM k0das:LT255425515\nData: 2019.03.21 Sveciu.sk..1\nPradetas 13:15 Atspausdintas13:49\nPadavejas: Viktorija S Stalas # 5.2\nPatiekalas Kiekis Suna\nPepsi,7 UPMirinda 1,00 1,99\n0,51\nPepsi 0,51\nSupreme (Maxi) 1,00 6,95\nIs viso moketi: 8,94\nHokek su HoQ:\nSaskaita faktora israsoma ta pacia diena\nNEFISKALINIS KVITAS\n2019-03-21 13:49\n@HH0000106401\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n08595",
+  "n_regions": 29,
+  "n_accepted": 19,
+  "n_rejected": 10,
+  "mean_conf": 94.41,
+  "ocr_time_s": 2.706,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "UAB \"DELANO\"",
+      "confidence": 90.28,
+      "bbox": [
+        245,
+        74,
+        120,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Ozo g.18,Vilnius",
+      "confidence": 91.57,
+      "bbox": [
+        212,
+        95,
+        184,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Imones k0dasiz554z554",
+      "confidence": 75.4,
+      "bbox": [
+        195,
+        114,
+        227,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "PVM k0das:LT255425515",
+      "confidence": 90.7,
+      "bbox": [
+        202,
+        132,
+        221,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Data: 2019.03.21 Sveciu.sk..1",
+      "confidence": 94.47,
+      "bbox": [
+        14,
+        169,
+        402,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Pradetas 13:15 Atspausdintas13:49",
+      "confidence": 96.81,
+      "bbox": [
+        13,
+        188,
+        395,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Padavejas: Viktorija S Stalas # 5.2",
+      "confidence": 96.0,
+      "bbox": [
+        14,
+        207,
+        402,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Patiekalas Kiekis Suna",
+      "confidence": 99.28,
+      "bbox": [
+        15,
+        227,
+        401,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Pepsi,7 UPMirinda 1,00 1,99",
+      "confidence": 95.01,
+      "bbox": [
+        15,
+        264,
+        403,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "0,51",
+      "confidence": 94.64,
+      "bbox": [
+        13,
+        285,
+        42,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pepsi 0,51",
+      "confidence": 94.74,
+      "bbox": [
+        43,
+        306,
+        102,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Supreme (Maxi) 1,00 6,95",
+      "confidence": 95.13,
+      "bbox": [
+        15,
+        324,
+        401,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Is viso moketi: 8,94",
+      "confidence": 97.4,
+      "bbox": [
+        15,
+        363,
+        403,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Hokek su HoQ:",
+      "confidence": 95.19,
+      "bbox": [
+        143,
+        404,
+        132,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Saskaita faktora israsoma ta pacia diena",
+      "confidence": 96.1,
+      "bbox": [
+        16,
+        615,
+        398,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "NEFISKALINIS KVITAS",
+      "confidence": 95.66,
+      "bbox": [
+        193,
+        634,
+        193,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "2019-03-21 13:49",
+      "confidence": 96.26,
+      "bbox": [
+        15,
+        654,
+        163,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "@HH0000106401",
+      "confidence": 99.12,
+      "bbox": [
+        13,
+        673,
+        172,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "#",
+      "confidence": 97.19,
+      "bbox": [
+        563,
+        171,
+        12,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 20,
+      "text": "#",
+      "confidence": 97.13,
+      "bbox": [
+        563,
+        190,
+        12,
+        19
+      ],
+      "column": 1
+    },
+    {
+      "region": 21,
+      "text": "#",
+      "confidence": 86.13,
+      "bbox": [
+        563,
+        209,
+        12,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 22,
+      "text": "#",
+      "confidence": 87.18,
+      "bbox": [
+        563,
+        228,
+        12,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 23,
+      "text": "#",
+      "confidence": 81.9,
+      "bbox": [
+        563,
+        247,
+        12,
+        23
+      ],
+      "column": 1
+    },
+    {
+      "region": 24,
+      "text": "#",
+      "confidence": 84.48,
+      "bbox": [
+        563,
+        268,
+        12,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 25,
+      "text": "#",
+      "confidence": 68.55,
+      "bbox": [
+        563,
+        287,
+        12,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 26,
+      "text": "#",
+      "confidence": 79.45,
+      "bbox": [
+        563,
+        366,
+        12,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 27,
+      "text": "#",
+      "confidence": 64.09,
+      "bbox": [
+        563,
+        384,
+        12,
+        22
+      ],
+      "column": 1
+    },
+    {
+      "region": 28,
+      "text": "#",
+      "confidence": 99.46,
+      "bbox": [
+        562,
+        594,
+        16,
+        22
+      ],
+      "column": 1
+    },
+    {
+      "region": 29,
+      "text": "08595",
+      "confidence": 99.98,
+      "bbox": [
+        524,
+        670,
+        55,
+        26
+      ],
+      "column": 1
+    }
+  ]
+}

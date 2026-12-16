@@ -1,0 +1,681 @@
+{
+  "image_id": "receipt_1027",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "classical",
+  "error": null,
+  "text": "PIZZERIA N0.900-12\n\n444 Rue McGill, Montreal, Qc\n\nH2Y 2G1, Tel: (514) 379-4900 MAR 10 SEPTEMBRE 2024 ADDITION #338604-1 TAB..\n\n[Page number: 00]\n\nBOREALE ROUSSE\n\n[Page number: 00]\n\nZZA JAMBON $32. 00 SOU TOT $3 $36 T.P.S.# 726418692 RT0001 T.V.Q.# 1224468600 TQ0001 NO.900MC marque de commerce de Groupe NO.900 Pizzeria Napolitaine Inc. employee sous icence\n\n55 Heure :\n\nMERCI THANK YOL VOUS AVEZ ETE SERVI PAR Maya TPS: 1,60 $ TVQ: 3,19 $ MCGILL RUE MONTREAL 444",
+  "text_raw": " PIZZERIA N0.900-12 \n444 Rue McGill, Montreal, Qc\nH2Y 2G1, Tel: (514) 379-4900\nMAR 10 SEPTEMBRE 2024\n ADDITION #338604-1\nTAB..\n00\n BOREALE ROUSSE\n00\nZZA JAMBON\n$32. 00\n SOU TOT\n$3\n$36\nT.P.S.# 726418692 RT0001\nT.V.Q.# 1224468600 TQ0001\nNO.900MC marque de commerce\nde Groupe NO.900 Pizzeria\nNapolitaine Inc. employee sous\nicence\n55 Heure :\nMERCI\n THANK YOL\nVOUS AVEZ ETE SERVI\nPAR Maya\nTPS: 1,60 $ TVQ: 3,19 $\nMCGILL RUE MONTREAL 444",
+  "n_regions": 39,
+  "n_accepted": 27,
+  "n_rejected": 12,
+  "mean_conf": 78.94,
+  "ocr_time_s": 18.927,
+  "prep_time_s": 0.067,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        23,
+        118,
+        512,
+        29
+      ],
+      "original_width": 524,
+      "original_height": 37,
+      "enlarged_width": 1048,
+      "enlarged_height": 74,
+      "text": " PIZZERIA N0.900-12 ",
+      "confidence": 85.71,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        90,
+        151,
+        406,
+        29
+      ],
+      "original_width": 418,
+      "original_height": 37,
+      "enlarged_width": 836,
+      "enlarged_height": 74,
+      "text": "444 Rue McGill, Montreal, Qc",
+      "confidence": 92.47,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        90,
+        184,
+        406,
+        30
+      ],
+      "original_width": 418,
+      "original_height": 38,
+      "enlarged_width": 836,
+      "enlarged_height": 76,
+      "text": "H2Y 2G1, Tel: (514) 379-4900",
+      "confidence": 89.55,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        130,
+        284,
+        315,
+        28
+      ],
+      "original_width": 327,
+      "original_height": 36,
+      "enlarged_width": 654,
+      "enlarged_height": 72,
+      "text": "MAR 10 SEPTEMBRE 2024",
+      "confidence": 89.8,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        24,
+        316,
+        505,
+        29
+      ],
+      "original_width": 517,
+      "original_height": 37,
+      "enlarged_width": 1034,
+      "enlarged_height": 74,
+      "text": " ADDITION #338604-1",
+      "confidence": 84.19,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        210,
+        349,
+        155,
+        26
+      ],
+      "original_width": 167,
+      "original_height": 34,
+      "enlarged_width": 334,
+      "enlarged_height": 68,
+      "text": "TAB..",
+      "confidence": 76.78,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        411,
+        413,
+        113,
+        28
+      ],
+      "original_width": 125,
+      "original_height": 36,
+      "enlarged_width": 250,
+      "enlarged_height": 72,
+      "text": "00",
+      "confidence": 53.04,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        65,
+        415,
+        247,
+        27
+      ],
+      "original_width": 259,
+      "original_height": 35,
+      "enlarged_width": 518,
+      "enlarged_height": 70,
+      "text": " BOREALE ROUSSE",
+      "confidence": 84.66,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        411,
+        446,
+        114,
+        27
+      ],
+      "original_width": 126,
+      "original_height": 35,
+      "enlarged_width": 252,
+      "enlarged_height": 70,
+      "text": "00",
+      "confidence": 66.62,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        67,
+        448,
+        219,
+        27
+      ],
+      "original_width": 231,
+      "original_height": 35,
+      "enlarged_width": 462,
+      "enlarged_height": 70,
+      "text": "ZZA JAMBON",
+      "confidence": 73.72,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        411,
+        479,
+        114,
+        27
+      ],
+      "original_width": 126,
+      "original_height": 35,
+      "enlarged_width": 252,
+      "enlarged_height": 70,
+      "text": "$32. 00",
+      "confidence": 65.01,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        92,
+        481,
+        167,
+        26
+      ],
+      "original_width": 179,
+      "original_height": 34,
+      "enlarged_width": 358,
+      "enlarged_height": 68,
+      "text": " SOU TOT",
+      "confidence": 70.34,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        349,
+        487,
+        40,
+        7
+      ],
+      "original_width": 52,
+      "original_height": 15,
+      "enlarged_width": 104,
+      "enlarged_height": 30,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        425,
+        512,
+        100,
+        26
+      ],
+      "original_width": 112,
+      "original_height": 34,
+      "enlarged_width": 224,
+      "enlarged_height": 68,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        92,
+        515,
+        111,
+        25
+      ],
+      "original_width": 123,
+      "original_height": 33,
+      "enlarged_width": 246,
+      "enlarged_height": 66,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        425,
+        545,
+        100,
+        27
+      ],
+      "original_width": 112,
+      "original_height": 35,
+      "enlarged_width": 224,
+      "enlarged_height": 70,
+      "text": "$3",
+      "confidence": 58.41,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        92,
+        548,
+        110,
+        25
+      ],
+      "original_width": 122,
+      "original_height": 33,
+      "enlarged_width": 244,
+      "enlarged_height": 66,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        318,
+        577,
+        193,
+        30
+      ],
+      "original_width": 205,
+      "original_height": 38,
+      "enlarged_width": 410,
+      "enlarged_height": 76,
+      "text": "$36",
+      "confidence": 59.36,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        53,
+        581,
+        165,
+        27
+      ],
+      "original_width": 177,
+      "original_height": 35,
+      "enlarged_width": 354,
+      "enlarged_height": 70,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        107,
+        644,
+        363,
+        28
+      ],
+      "original_width": 375,
+      "original_height": 36,
+      "enlarged_width": 750,
+      "enlarged_height": 72,
+      "text": "T.P.S.# 726418692 RT0001",
+      "confidence": 90.52,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        107,
+        676,
+        364,
+        29
+      ],
+      "original_width": 376,
+      "original_height": 37,
+      "enlarged_width": 752,
+      "enlarged_height": 74,
+      "text": "T.V.Q.# 1224468600 TQ0001",
+      "confidence": 91.1,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        82,
+        709,
+        392,
+        29
+      ],
+      "original_width": 404,
+      "original_height": 37,
+      "enlarged_width": 808,
+      "enlarged_height": 74,
+      "text": "NO.900MC marque de commerce",
+      "confidence": 93.7,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        108,
+        742,
+        366,
+        30
+      ],
+      "original_width": 378,
+      "original_height": 38,
+      "enlarged_width": 756,
+      "enlarged_height": 76,
+      "text": "de Groupe NO.900 Pizzeria",
+      "confidence": 88.94,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        82,
+        774,
+        432,
+        32
+      ],
+      "original_width": 444,
+      "original_height": 40,
+      "enlarged_width": 888,
+      "enlarged_height": 80,
+      "text": "Napolitaine Inc. employee sous",
+      "confidence": 95.38,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        231,
+        808,
+        124,
+        26
+      ],
+      "original_width": 136,
+      "original_height": 34,
+      "enlarged_width": 272,
+      "enlarged_height": 68,
+      "text": "icence",
+      "confidence": 79.48,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        337,
+        840,
+        137,
+        25
+      ],
+      "original_width": 149,
+      "original_height": 33,
+      "enlarged_width": 298,
+      "enlarged_height": 66,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        108,
+        842,
+        194,
+        27
+      ],
+      "original_width": 206,
+      "original_height": 35,
+      "enlarged_width": 412,
+      "enlarged_height": 70,
+      "text": "55 Heure :",
+      "confidence": 68.88,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        229,
+        907,
+        123,
+        25
+      ],
+      "original_width": 135,
+      "original_height": 33,
+      "enlarged_width": 270,
+      "enlarged_height": 66,
+      "text": "MERCI",
+      "confidence": 67.95,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        202,
+        940,
+        177,
+        25
+      ],
+      "original_width": 189,
+      "original_height": 33,
+      "enlarged_width": 378,
+      "enlarged_height": 66,
+      "text": " THANK YOL",
+      "confidence": 73.66,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        150,
+        1004,
+        286,
+        27
+      ],
+      "original_width": 298,
+      "original_height": 35,
+      "enlarged_width": 596,
+      "enlarged_height": 70,
+      "text": "VOUS AVEZ ETE SERVI",
+      "confidence": 90.48,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        217,
+        1037,
+        166,
+        27
+      ],
+      "original_width": 178,
+      "original_height": 35,
+      "enlarged_width": 356,
+      "enlarged_height": 70,
+      "text": "PAR Maya",
+      "confidence": 77.1,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        129,
+        1134,
+        354,
+        29
+      ],
+      "original_width": 366,
+      "original_height": 37,
+      "enlarged_width": 732,
+      "enlarged_height": 74,
+      "text": "TPS: 1,60 $ TVQ: 3,19 $",
+      "confidence": 88.22,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        316,
+        1173,
+        219,
+        29
+      ],
+      "original_width": 231,
+      "original_height": 37,
+      "enlarged_width": 462,
+      "enlarged_height": 74,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        77,
+        1174,
+        159,
+        28
+      ],
+      "original_width": 171,
+      "original_height": 36,
+      "enlarged_width": 342,
+      "enlarged_height": 72,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        245,
+        1181,
+        44,
+        7
+      ],
+      "original_width": 56,
+      "original_height": 15,
+      "enlarged_width": 112,
+      "enlarged_height": 30,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        245,
+        1192,
+        44,
+        7
+      ],
+      "original_width": 56,
+      "original_height": 15,
+      "enlarged_width": 112,
+      "enlarged_height": 30,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        177,
+        1213,
+        261,
+        27
+      ],
+      "original_width": 273,
+      "original_height": 35,
+      "enlarged_width": 546,
+      "enlarged_height": 70,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        7,
+        1334,
+        593,
+        59
+      ],
+      "original_width": 605,
+      "original_height": 67,
+      "enlarged_width": 1210,
+      "enlarged_height": 134,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        9,
+        1397,
+        408,
+        58
+      ],
+      "original_width": 420,
+      "original_height": 66,
+      "enlarged_width": 840,
+      "enlarged_height": 132,
+      "text": "MCGILL RUE MONTREAL 444",
+      "confidence": 76.38,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "image_id": "receipt_1048",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "REWE CITY REWECity Neuer Steinweg18 20459Hamburg Telefon:040/3480994 UID Nr.:DE812706034 EUR BIERSCHINKEN 0, 77 GOURMETSALAMI 1, 49 HOEHLENKAESE 2. 59 DASVOLLEKORN 1, 29 TOM.INTENSE 2, 29 SUMME EUR 8,43 Geg.Mastercard EUR 8, 43 Kundenbeleg 02. 09.2019 Uhrzeit: 19:11:19Uhr Beleg-Nr. 1759 Trace-Nr. 261459 Bezahlung Kontaktlos Debit MasterCard Nr. ###########28250002 VU-Nr. 4556002079 Terminal-ID 56003026 Pos-Info 00 07300 AS-Zeit 02.09. 19:11 Uhr AS-Proc-Code=0007500 Capt.-Ref.= 0000 CO GENEHMIGT Betrag EUR 8, 43 Zahlung erfolgt steuer% Netto Steuer Brutto B=7,0% 7,88 0,55 8,43 Gesantbetrag 7,88 0,55 8,43\n\n02.09.2019 19:11 Bon-Nr.:7298\n\nMarkt:0073 Kasse:1 Bed.:333333 Nochkeine PAYBACKKarte?\n\nFur diesenEinkauf hattenSie\n\n4 Punkte erhalten!\n\nGleichhieramREwEService-PunktimMarkt anmelden oder auf www.rewe.de/payback REWEMarktGmbH ihren Einkauf",
+  "text_raw": "REWE\nCITY\nREWECity\nNeuer Steinweg18\n20459Hamburg\nTelefon:040/3480994\nUID Nr.:DE812706034\nEUR\nBIERSCHINKEN 0, 77\nGOURMETSALAMI 1, 49\nHOEHLENKAESE 2. 59\nDASVOLLEKORN 1, 29\nTOM.INTENSE 2, 29\nSUMME EUR 8,43\nGeg.Mastercard EUR 8, 43\nKundenbeleg\n02. 09.2019\nUhrzeit: 19:11:19Uhr\nBeleg-Nr. 1759\nTrace-Nr. 261459\nBezahlung\nKontaktlos\nDebit MasterCard\nNr. ###########28250002\nVU-Nr. 4556002079\nTerminal-ID 56003026\nPos-Info 00 07300\nAS-Zeit 02.09. 19:11 Uhr\nAS-Proc-Code=0007500\nCapt.-Ref.= 0000\nCO GENEHMIGT\nBetrag EUR 8, 43\nZahlung erfolgt\nsteuer% Netto Steuer Brutto\nB=7,0% 7,88 0,55 8,43\nGesantbetrag 7,88 0,55 8,43\n02.09.2019 19:11 Bon-Nr.:7298\nMarkt:0073 Kasse:1 Bed.:333333\nNochkeine PAYBACKKarte?\nFur diesenEinkauf hattenSie\n4 Punkte erhalten!\nGleichhieramREwEService-PunktimMarkt\nanmelden oder auf www.rewe.de/payback\nREWEMarktGmbH\nihren Einkauf",
+  "n_regions": 45,
+  "n_accepted": 45,
+  "n_rejected": 0,
+  "mean_conf": 83.24,
+  "ocr_time_s": 4.113,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "REWE",
+      "confidence": 79.59,
+      "bbox": [
+        73,
+        152,
+        407,
+        118
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CITY",
+      "confidence": 74.05,
+      "bbox": [
+        382,
+        269,
+        124,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "REWECity",
+      "confidence": 88.28,
+      "bbox": [
+        178,
+        298,
+        167,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Neuer Steinweg18",
+      "confidence": 87.6,
+      "bbox": [
+        141,
+        328,
+        230,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "20459Hamburg",
+      "confidence": 88.93,
+      "bbox": [
+        167,
+        355,
+        178,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Telefon:040/3480994",
+      "confidence": 89.39,
+      "bbox": [
+        129,
+        382,
+        268,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "UID Nr.:DE812706034",
+      "confidence": 85.38,
+      "bbox": [
+        128,
+        407,
+        269,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "EUR",
+      "confidence": 74.79,
+      "bbox": [
+        459,
+        448,
+        46,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "BIERSCHINKEN 0, 77",
+      "confidence": 79.43,
+      "bbox": [
+        8,
+        473,
+        496,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "GOURMETSALAMI 1, 49",
+      "confidence": 80.61,
+      "bbox": [
+        11,
+        500,
+        495,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "HOEHLENKAESE 2. 59",
+      "confidence": 77.47,
+      "bbox": [
+        10,
+        524,
+        497,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "DASVOLLEKORN 1, 29",
+      "confidence": 81.4,
+      "bbox": [
+        11,
+        551,
+        496,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "TOM.INTENSE 2, 29",
+      "confidence": 80.37,
+      "bbox": [
+        11,
+        578,
+        497,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "SUMME EUR 8,43",
+      "confidence": 76.24,
+      "bbox": [
+        8,
+        631,
+        501,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Geg.Mastercard EUR 8, 43",
+      "confidence": 80.58,
+      "bbox": [
+        11,
+        683,
+        498,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Kundenbeleg",
+      "confidence": 90.61,
+      "bbox": [
+        204,
+        739,
+        153,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "02. 09.2019",
+      "confidence": 81.25,
+      "bbox": [
+        407,
+        765,
+        136,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Uhrzeit: 19:11:19Uhr",
+      "confidence": 85.69,
+      "bbox": [
+        10,
+        792,
+        531,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Beleg-Nr. 1759",
+      "confidence": 83.89,
+      "bbox": [
+        8,
+        818,
+        534,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Trace-Nr. 261459",
+      "confidence": 86.85,
+      "bbox": [
+        11,
+        844,
+        534,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Bezahlung",
+      "confidence": 88.6,
+      "bbox": [
+        220,
+        869,
+        125,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Kontaktlos",
+      "confidence": 86.92,
+      "bbox": [
+        221,
+        898,
+        137,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Debit MasterCard",
+      "confidence": 88.27,
+      "bbox": [
+        183,
+        928,
+        214,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Nr. ###########28250002",
+      "confidence": 74.79,
+      "bbox": [
+        8,
+        950,
+        534,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "VU-Nr. 4556002079",
+      "confidence": 80.12,
+      "bbox": [
+        9,
+        974,
+        534,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Terminal-ID 56003026",
+      "confidence": 81.37,
+      "bbox": [
+        7,
+        1001,
+        536,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Pos-Info 00 07300",
+      "confidence": 83.15,
+      "bbox": [
+        8,
+        1030,
+        536,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "AS-Zeit 02.09. 19:11 Uhr",
+      "confidence": 83.94,
+      "bbox": [
+        7,
+        1056,
+        535,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "AS-Proc-Code=0007500",
+      "confidence": 89.0,
+      "bbox": [
+        8,
+        1082,
+        323,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Capt.-Ref.= 0000",
+      "confidence": 86.97,
+      "bbox": [
+        10,
+        1110,
+        215,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "CO GENEHMIGT",
+      "confidence": 82.01,
+      "bbox": [
+        11,
+        1138,
+        159,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Betrag EUR 8, 43",
+      "confidence": 79.88,
+      "bbox": [
+        8,
+        1159,
+        539,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Zahlung erfolgt",
+      "confidence": 86.36,
+      "bbox": [
+        184,
+        1189,
+        198,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "steuer% Netto Steuer Brutto",
+      "confidence": 75.54,
+      "bbox": [
+        8,
+        1238,
+        523,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "B=7,0% 7,88 0,55 8,43",
+      "confidence": 76.84,
+      "bbox": [
+        7,
+        1266,
+        525,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Gesantbetrag 7,88 0,55 8,43",
+      "confidence": 71.01,
+      "bbox": [
+        7,
+        1293,
+        525,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "02.09.2019 19:11 Bon-Nr.:7298",
+      "confidence": 83.81,
+      "bbox": [
+        23,
+        1347,
+        493,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Markt:0073 Kasse:1 Bed.:333333",
+      "confidence": 81.1,
+      "bbox": [
+        22,
+        1376,
+        482,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Nochkeine PAYBACKKarte?",
+      "confidence": 85.79,
+      "bbox": [
+        115,
+        1452,
+        336,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Fur diesenEinkauf hattenSie",
+      "confidence": 88.98,
+      "bbox": [
+        76,
+        1507,
+        387,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "4 Punkte erhalten!",
+      "confidence": 88.13,
+      "bbox": [
+        155,
+        1534,
+        240,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "GleichhieramREwEService-PunktimMarkt",
+      "confidence": 90.83,
+      "bbox": [
+        11,
+        1584,
+        557,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "anmelden oder auf www.rewe.de/payback",
+      "confidence": 86.41,
+      "bbox": [
+        36,
+        1613,
+        495,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "REWEMarktGmbH",
+      "confidence": 90.59,
+      "bbox": [
+        158,
+        1716,
+        200,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "ihren Einkauf",
+      "confidence": 83.17,
+      "bbox": [
+        270,
+        1767,
+        179,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

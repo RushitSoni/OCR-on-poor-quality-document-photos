@@ -1,0 +1,290 @@
+{
+  "image_id": "receipt_0006",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~ ICE 1513, Das Bonusprogramm der Bahn Seite 1 /1",
+  "text_raw": "~@B\n~Online-Ticket\nTE7 Zangenabdruck\nL  8M1XML\nJZZa88 Benowg\n~ ICE 1513,\n_ 08.06. _ an 19.06 18\n  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.\nESE X==ESE Sa a  E nadgsnen\n7u677e Ho\n~@B\n~C\n~bahn bonus\n  Das Bonusprogramm der Bahn\n 8MIXML\n Seite 1 /1",
+  "n_regions": 16,
+  "n_accepted": 3,
+  "n_rejected": 13,
+  "mean_conf": 66.22,
+  "ocr_time_s": 1.871,
+  "prep_time_s": 0.083,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        71,
+        96,
+        188,
+        70
+      ],
+      "original_width": 220,
+      "original_height": 90,
+      "enlarged_width": 440,
+      "enlarged_height": 180,
+      "text": "~@B",
+      "confidence": 17.32,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        568,
+        113,
+        409,
+        44
+      ],
+      "original_width": 441,
+      "original_height": 64,
+      "enlarged_width": 882,
+      "enlarged_height": 128,
+      "text": "~Online-Ticket",
+      "confidence": 41.86,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        1337,
+        692,
+        231,
+        24
+      ],
+      "original_width": 263,
+      "original_height": 44,
+      "enlarged_width": 526,
+      "enlarged_height": 88,
+      "text": "TE7 Zangenabdruck",
+      "confidence": 10.74,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        1362,
+        759,
+        206,
+        27
+      ],
+      "original_width": 238,
+      "original_height": 47,
+      "enlarged_width": 476,
+      "enlarged_height": 94,
+      "text": "L  8M1XML",
+      "confidence": 11.4,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        54,
+        900,
+        1515,
+        89
+      ],
+      "original_width": 1547,
+      "original_height": 109,
+      "enlarged_width": 3094,
+      "enlarged_height": 218,
+      "text": "JZZa88 Benowg",
+      "confidence": 0.63,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        773,
+        935,
+        204,
+        29
+      ],
+      "original_width": 236,
+      "original_height": 49,
+      "enlarged_width": 472,
+      "enlarged_height": 98,
+      "text": "~ ICE 1513,",
+      "confidence": 58.82,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        434,
+        964,
+        335,
+        25
+      ],
+      "original_width": 367,
+      "original_height": 45,
+      "enlarged_width": 734,
+      "enlarged_height": 90,
+      "text": "_ 08.06. _ an 19.06 18",
+      "confidence": 22.61,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        56,
+        1275,
+        1229,
+        27
+      ],
+      "original_width": 1261,
+      "original_height": 47,
+      "enlarged_width": 2522,
+      "enlarged_height": 94,
+      "text": "  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.",
+      "confidence": 45.54,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        55,
+        1313,
+        1510,
+        84
+      ],
+      "original_width": 1542,
+      "original_height": 104,
+      "enlarged_width": 3084,
+      "enlarged_height": 208,
+      "text": "ESE X==ESE Sa a  E nadgsnen",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        598,
+        1919,
+        109,
+        19
+      ],
+      "original_width": 141,
+      "original_height": 39,
+      "enlarged_width": 282,
+      "enlarged_height": 78,
+      "text": "7u677e Ho",
+      "confidence": 2.44,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        1287,
+        1950,
+        151,
+        44
+      ],
+      "original_width": 183,
+      "original_height": 64,
+      "enlarged_width": 366,
+      "enlarged_height": 128,
+      "text": "~@B",
+      "confidence": 12.48,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        1261,
+        1996,
+        203,
+        57
+      ],
+      "original_width": 235,
+      "original_height": 77,
+      "enlarged_width": 470,
+      "enlarged_height": 154,
+      "text": "~C",
+      "confidence": 1.74,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        61,
+        2123,
+        359,
+        46
+      ],
+      "original_width": 391,
+      "original_height": 66,
+      "enlarged_width": 782,
+      "enlarged_height": 132,
+      "text": "~bahn bonus",
+      "confidence": 37.06,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        61,
+        2171,
+        359,
+        23
+      ],
+      "original_width": 391,
+      "original_height": 43,
+      "enlarged_width": 782,
+      "enlarged_height": 86,
+      "text": "  Das Bonusprogramm der Bahn",
+      "confidence": 61.64,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        56,
+        2246,
+        184,
+        23
+      ],
+      "original_width": 216,
+      "original_height": 43,
+      "enlarged_width": 432,
+      "enlarged_height": 86,
+      "text": " 8MIXML",
+      "confidence": 26.15,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        1373,
+        2246,
+        194,
+        23
+      ],
+      "original_width": 226,
+      "original_height": 43,
+      "enlarged_width": 452,
+      "enlarged_height": 86,
+      "text": " Seite 1 /1",
+      "confidence": 78.2,
+      "column": 0
+    }
+  ]
+}

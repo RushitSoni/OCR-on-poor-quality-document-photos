@@ -1,0 +1,970 @@
+{
+  "image_id": "receipt_0479",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "E.Breuninger GmbH & Co.\n\nMarkt 12\n\n04109 Leipzig\n\n09448777 K. Ra&mann OLYMP 0122/ 4049445178789 MM 1 49,99 A SUMME M1 EUR 49,99 Mastercard EUR 49,99 MwSt. A = 19% 42,01 7,98 Datum:30.03.2019 Zeit:12:35:22 Bon:00076 Filiale:\n\n6 Kasse:023 Bediener :09445291\n\n-K-U-N-D-E-N-B~E-L-E-G- Terminal-ID : 54008723 TA-Nr 179701 BNr 4279 Debit MasterCard EUR 49,99 PAN Karte 2 EMV-AID VU-Nr 11455025 AIDPara 0100000002 Genehmisungs-Nr N7IQ9Q Datum 30.03.19 12:34 Uhr EMV-Daten Zahlung erfolat AS-Proc-Code = 00 055 00 Capt.-Ref.= 0000 BITTE BELEG AUFBEWAHREN Umtausch ist innerhalb von 30 Tagen mit Etikett am Artikel und Kassenbon méglich.\n\nHerzlichen Dank fur Ihren Besuch !\n\nWir freuen uns, Sie auch in unserem Online-Shop unter breuninger.com zu",
+  "text_raw": "E.Breuninger GmbH & Co.\nMarkt 12\n04109 Leipzig\n09448777\nK. Ra&mann\nOLYMP\nBus inesshemd\n0122/ 4049445178789 MM 1\n49,99 A\nSUMME\nM1 EUR\n49,99\nMastercard\nEUR\n49,99\nMwSt. A = 19%\n42,01\n7,98\nDatum:30.03.2019 Zeit:12:35:22 Bon:00076\nFiliale:\n6 Kasse:023 Bediener :09445291\n-K-U-N-D-E-N-B~E-L-E-G-\nTerminal-ID :\n54008723\nTA-Nr 179701\nBNr 4279\nKar tenzahluna\nDebit MasterCard\nEUR 49,99\nPAN\nHHFLAHRHAKEHZB25\nKarte 2\nEMV-AID\nAD000000041010\nVU-Nr\n11455025\nAIDPara\n0100000002\nGenehmisungs-Nr\nN7IQ9Q\nDatum 30.03.19\n12:34 Uhr\nEMV-Daten\n0000048000/E800/0400000000/F8S50ACF80\n0/FCS50ACF800/420300///516C79E7/40\nZahlung erfolat\nAS-Proc-Code = 00 055 00\nCapt.-Ref.= 0000\nBITTE BELEG AUFBEWAHREN\nUmtausch ist innerhalb von 30 Tagen mit\nEtikett am Artikel und Kassenbon méglich.\nHerzlichen Dank fur Ihren Besuch !\nWir freuen uns, Sie auch in unserem\nOnline-Shop unter breuninger.com zu\nbesriBen.",
+  "n_regions": 56,
+  "n_accepted": 48,
+  "n_rejected": 8,
+  "mean_conf": 86.64,
+  "ocr_time_s": 9.648,
+  "prep_time_s": 0.102,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        132,
+        156,
+        322,
+        20
+      ],
+      "original_width": 334,
+      "original_height": 28,
+      "enlarged_width": 668,
+      "enlarged_height": 56,
+      "text": "E.Breuninger GmbH & Co.",
+      "confidence": 92.75,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        233,
+        189,
+        136,
+        19
+      ],
+      "original_width": 148,
+      "original_height": 27,
+      "enlarged_width": 296,
+      "enlarged_height": 54,
+      "text": "Markt 12",
+      "confidence": 95.5,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        195,
+        221,
+        199,
+        23
+      ],
+      "original_width": 211,
+      "original_height": 31,
+      "enlarged_width": 422,
+      "enlarged_height": 62,
+      "text": "04109 Leipzig",
+      "confidence": 63.0,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        16,
+        288,
+        136,
+        19
+      ],
+      "original_width": 148,
+      "original_height": 27,
+      "enlarged_width": 296,
+      "enlarged_height": 54,
+      "text": "09448777",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        156,
+        288,
+        162,
+        20
+      ],
+      "original_width": 174,
+      "original_height": 28,
+      "enlarged_width": 348,
+      "enlarged_height": 56,
+      "text": "K. Ra&mann",
+      "confidence": 66.0,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        16,
+        320,
+        97,
+        20
+      ],
+      "original_width": 109,
+      "original_height": 28,
+      "enlarged_width": 218,
+      "enlarged_height": 56,
+      "text": "OLYMP",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        16,
+        353,
+        186,
+        21
+      ],
+      "original_width": 198,
+      "original_height": 29,
+      "enlarged_width": 396,
+      "enlarged_height": 58,
+      "text": "Bus inesshemd",
+      "confidence": 40.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        16,
+        386,
+        335,
+        21
+      ],
+      "original_width": 347,
+      "original_height": 29,
+      "enlarged_width": 694,
+      "enlarged_height": 58,
+      "text": "0122/ 4049445178789 MM 1",
+      "confidence": 67.25,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        463,
+        389,
+        122,
+        21
+      ],
+      "original_width": 134,
+      "original_height": 29,
+      "enlarged_width": 268,
+      "enlarged_height": 58,
+      "text": "49,99 A",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        15,
+        486,
+        99,
+        21
+      ],
+      "original_width": 111,
+      "original_height": 29,
+      "enlarged_width": 222,
+      "enlarged_height": 58,
+      "text": "SUMME",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        271,
+        487,
+        136,
+        21
+      ],
+      "original_width": 148,
+      "original_height": 29,
+      "enlarged_width": 296,
+      "enlarged_height": 58,
+      "text": "M1 EUR",
+      "confidence": 66.0,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        462,
+        489,
+        99,
+        21
+      ],
+      "original_width": 111,
+      "original_height": 29,
+      "enlarged_width": 222,
+      "enlarged_height": 58,
+      "text": "49,99",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        16,
+        553,
+        162,
+        21
+      ],
+      "original_width": 174,
+      "original_height": 29,
+      "enlarged_width": 348,
+      "enlarged_height": 58,
+      "text": "Mastercard",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        335,
+        555,
+        73,
+        20
+      ],
+      "original_width": 85,
+      "original_height": 28,
+      "enlarged_width": 170,
+      "enlarged_height": 56,
+      "text": "EUR",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        462,
+        556,
+        99,
+        20
+      ],
+      "original_width": 111,
+      "original_height": 28,
+      "enlarged_width": 222,
+      "enlarged_height": 56,
+      "text": "49,99",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        15,
+        620,
+        200,
+        19
+      ],
+      "original_width": 212,
+      "original_height": 27,
+      "enlarged_width": 424,
+      "enlarged_height": 54,
+      "text": "MwSt. A = 19%",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        309,
+        621,
+        94,
+        21
+      ],
+      "original_width": 106,
+      "original_height": 29,
+      "enlarged_width": 212,
+      "enlarged_height": 58,
+      "text": "42,01",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        475,
+        622,
+        85,
+        21
+      ],
+      "original_width": 97,
+      "original_height": 29,
+      "enlarged_width": 194,
+      "enlarged_height": 58,
+      "text": "7,98",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        15,
+        687,
+        558,
+        23
+      ],
+      "original_width": 570,
+      "original_height": 31,
+      "enlarged_width": 1140,
+      "enlarged_height": 62,
+      "text": "Datum:30.03.2019 Zeit:12:35:22 Bon:00076",
+      "confidence": 82.67,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        15,
+        721,
+        133,
+        21
+      ],
+      "original_width": 145,
+      "original_height": 29,
+      "enlarged_width": 290,
+      "enlarged_height": 58,
+      "text": "Filiale:",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        156,
+        721,
+        413,
+        22
+      ],
+      "original_width": 425,
+      "original_height": 30,
+      "enlarged_width": 850,
+      "enlarged_height": 60,
+      "text": "6 Kasse:023 Bediener :09445291",
+      "confidence": 68.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        156,
+        789,
+        320,
+        65
+      ],
+      "original_width": 332,
+      "original_height": 73,
+      "enlarged_width": 664,
+      "enlarged_height": 146,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        118,
+        898,
+        327,
+        22
+      ],
+      "original_width": 339,
+      "original_height": 30,
+      "enlarged_width": 678,
+      "enlarged_height": 60,
+      "text": "-K-U-N-D-E-N-B~E-L-E-G-",
+      "confidence": 54.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        42,
+        1000,
+        196,
+        21
+      ],
+      "original_width": 208,
+      "original_height": 29,
+      "enlarged_width": 416,
+      "enlarged_height": 58,
+      "text": "Terminal-ID :",
+      "confidence": 90.5,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        399,
+        1002,
+        136,
+        20
+      ],
+      "original_width": 148,
+      "original_height": 28,
+      "enlarged_width": 296,
+      "enlarged_height": 56,
+      "text": "54008723",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        42,
+        1034,
+        183,
+        21
+      ],
+      "original_width": 195,
+      "original_height": 29,
+      "enlarged_width": 390,
+      "enlarged_height": 58,
+      "text": "TA-Nr 179701",
+      "confidence": 91.5,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        399,
+        1035,
+        136,
+        21
+      ],
+      "original_width": 148,
+      "original_height": 29,
+      "enlarged_width": 296,
+      "enlarged_height": 58,
+      "text": "BNr 4279",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        182,
+        1102,
+        200,
+        22
+      ],
+      "original_width": 212,
+      "original_height": 30,
+      "enlarged_width": 424,
+      "enlarged_height": 60,
+      "text": "Kar tenzahluna",
+      "confidence": 40.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        169,
+        1135,
+        239,
+        21
+      ],
+      "original_width": 251,
+      "original_height": 29,
+      "enlarged_width": 502,
+      "enlarged_height": 58,
+      "text": "Debit MasterCard",
+      "confidence": 95.5,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        169,
+        1203,
+        262,
+        22
+      ],
+      "original_width": 274,
+      "original_height": 30,
+      "enlarged_width": 548,
+      "enlarged_height": 60,
+      "text": "EUR 49,99",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        42,
+        1305,
+        72,
+        21
+      ],
+      "original_width": 84,
+      "original_height": 29,
+      "enlarged_width": 168,
+      "enlarged_height": 58,
+      "text": "PAN",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        297,
+        1306,
+        238,
+        21
+      ],
+      "original_width": 250,
+      "original_height": 29,
+      "enlarged_width": 500,
+      "enlarged_height": 58,
+      "text": "HHFLAHRHAKEHZB25",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        42,
+        1339,
+        124,
+        20
+      ],
+      "original_width": 136,
+      "original_height": 28,
+      "enlarged_width": 272,
+      "enlarged_height": 56,
+      "text": "Karte 2",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        42,
+        1372,
+        124,
+        21
+      ],
+      "original_width": 136,
+      "original_height": 29,
+      "enlarged_width": 272,
+      "enlarged_height": 58,
+      "text": "EMV-AID",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        322,
+        1373,
+        213,
+        22
+      ],
+      "original_width": 225,
+      "original_height": 30,
+      "enlarged_width": 450,
+      "enlarged_height": 60,
+      "text": "AD000000041010",
+      "confidence": 6.0,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        42,
+        1405,
+        98,
+        21
+      ],
+      "original_width": 110,
+      "original_height": 29,
+      "enlarged_width": 220,
+      "enlarged_height": 58,
+      "text": "VU-Nr",
+      "confidence": 66.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        400,
+        1407,
+        135,
+        21
+      ],
+      "original_width": 147,
+      "original_height": 29,
+      "enlarged_width": 294,
+      "enlarged_height": 58,
+      "text": "11455025",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        42,
+        1438,
+        124,
+        20
+      ],
+      "original_width": 136,
+      "original_height": 28,
+      "enlarged_width": 272,
+      "enlarged_height": 56,
+      "text": "AIDPara",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        374,
+        1439,
+        161,
+        21
+      ],
+      "original_width": 173,
+      "original_height": 29,
+      "enlarged_width": 346,
+      "enlarged_height": 58,
+      "text": "0100000002",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        42,
+        1471,
+        226,
+        22
+      ],
+      "original_width": 238,
+      "original_height": 30,
+      "enlarged_width": 476,
+      "enlarged_height": 60,
+      "text": "Genehmisungs-Nr",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        425,
+        1473,
+        110,
+        21
+      ],
+      "original_width": 122,
+      "original_height": 29,
+      "enlarged_width": 244,
+      "enlarged_height": 58,
+      "text": "N7IQ9Q",
+      "confidence": 71.0,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        42,
+        1504,
+        213,
+        21
+      ],
+      "original_width": 225,
+      "original_height": 29,
+      "enlarged_width": 450,
+      "enlarged_height": 58,
+      "text": "Datum 30.03.19",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        388,
+        1506,
+        147,
+        20
+      ],
+      "original_width": 159,
+      "original_height": 28,
+      "enlarged_width": 318,
+      "enlarged_height": 56,
+      "text": "12:34 Uhr",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        42,
+        1537,
+        149,
+        21
+      ],
+      "original_width": 161,
+      "original_height": 29,
+      "enlarged_width": 322,
+      "enlarged_height": 58,
+      "text": "EMV-Daten",
+      "confidence": 66.0,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        42,
+        1571,
+        494,
+        22
+      ],
+      "original_width": 506,
+      "original_height": 30,
+      "enlarged_width": 1012,
+      "enlarged_height": 60,
+      "text": "0000048000/E800/0400000000/F8S50ACF80",
+      "confidence": 29.0,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        43,
+        1604,
+        455,
+        22
+      ],
+      "original_width": 467,
+      "original_height": 30,
+      "enlarged_width": 934,
+      "enlarged_height": 60,
+      "text": "0/FCS50ACF800/420300///516C79E7/40",
+      "confidence": 39.0,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        43,
+        1673,
+        224,
+        22
+      ],
+      "original_width": 236,
+      "original_height": 30,
+      "enlarged_width": 472,
+      "enlarged_height": 60,
+      "text": "Zahlung erfolat",
+      "confidence": 63.0,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        43,
+        1739,
+        340,
+        22
+      ],
+      "original_width": 352,
+      "original_height": 30,
+      "enlarged_width": 704,
+      "enlarged_height": 60,
+      "text": "AS-Proc-Code = 00 055 00",
+      "confidence": 94.4,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        43,
+        1772,
+        238,
+        21
+      ],
+      "original_width": 250,
+      "original_height": 29,
+      "enlarged_width": 500,
+      "enlarged_height": 58,
+      "text": "Capt.-Ref.= 0000",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        120,
+        1873,
+        327,
+        22
+      ],
+      "original_width": 339,
+      "original_height": 30,
+      "enlarged_width": 678,
+      "enlarged_height": 60,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 91.67,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        18,
+        2110,
+        530,
+        24
+      ],
+      "original_width": 542,
+      "original_height": 32,
+      "enlarged_width": 1084,
+      "enlarged_height": 64,
+      "text": "Umtausch ist innerhalb von 30 Tagen mit",
+      "confidence": 93.14,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        18,
+        2142,
+        553,
+        25
+      ],
+      "original_width": 565,
+      "original_height": 33,
+      "enlarged_width": 1130,
+      "enlarged_height": 66,
+      "text": "Etikett am Artikel und Kassenbon méglich.",
+      "confidence": 91.5,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        69,
+        2209,
+        464,
+        24
+      ],
+      "original_width": 476,
+      "original_height": 32,
+      "enlarged_width": 952,
+      "enlarged_height": 64,
+      "text": "Herzlichen Dank fur Ihren Besuch !",
+      "confidence": 90.83,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        57,
+        2242,
+        480,
+        25
+      ],
+      "original_width": 492,
+      "original_height": 33,
+      "enlarged_width": 984,
+      "enlarged_height": 66,
+      "text": "Wir freuen uns, Sie auch in unserem",
+      "confidence": 94.86,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        56,
+        2275,
+        481,
+        24
+      ],
+      "original_width": 493,
+      "original_height": 32,
+      "enlarged_width": 986,
+      "enlarged_height": 64,
+      "text": "Online-Shop unter breuninger.com zu",
+      "confidence": 91.5,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        222,
+        2309,
+        144,
+        21
+      ],
+      "original_width": 156,
+      "original_height": 29,
+      "enlarged_width": 312,
+      "enlarged_height": 58,
+      "text": "besriBen.",
+      "confidence": 29.0,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "image_id": "receipt_0103",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Cafe Crepe\n\n1032 Risin Ave,\n\n604-488-0045 Ordert 2476569 To Go Order Server: PHT Date: 2018-08-31, 6:14 PA Stranberry and Banana $10.00 Add Nutella Subtotal: $12.50 Total Tax: $0.63 Total $13.13 Order Balanoe due: $13.13 Currencies Dollars $13.13 We now have Gift Cards and Reusable Purchase a ne bl and receive a",
+  "text_raw": "Cafe Crepe\n1032 Risin Ave,\n604-488-0045\nOrdert 2476569\nTo Go Order\nServer: PHT\nDate: 2018-08-31, 6:14 PA\nStranberry and Banana $10.00\ndons $2.50\nAdd Nutella\nSubtotal: $12.50\nTotal Tax: $0.63\nTotal $13.13\nOrder Balanoe due: $13.13\nCurrencies\nDollars $13.13\n(S$) $11.82\nWe now have Gift Cards and Reusable\nTeablers!\nPurchase a ne bl and receive a\n(ST i ¢ i am",
+  "n_regions": 21,
+  "n_accepted": 17,
+  "n_rejected": 4,
+  "mean_conf": 78.84,
+  "ocr_time_s": 0.476,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Cafe Crepe",
+      "confidence": 82.0,
+      "bbox": [
+        198,
+        276,
+        116,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "1032 Risin Ave,",
+      "confidence": 74.67,
+      "bbox": [
+        165,
+        290,
+        182,
+        76
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "604-488-0045",
+      "confidence": 67.0,
+      "bbox": [
+        186,
+        372,
+        140,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Ordert 2476569",
+      "confidence": 52.5,
+      "bbox": [
+        340,
+        446,
+        162,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "To Go Order",
+      "confidence": 94.0,
+      "bbox": [
+        375,
+        493,
+        127,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Server: PHT",
+      "confidence": 71.5,
+      "bbox": [
+        363,
+        541,
+        139,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Date: 2018-08-31, 6:14 PA",
+      "confidence": 83.0,
+      "bbox": [
+        210,
+        587,
+        292,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Stranberry and Banana $10.00",
+      "confidence": 69.5,
+      "bbox": [
+        10,
+        679,
+        492,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "dons $2.50",
+      "confidence": 40.5,
+      "bbox": [
+        34,
+        726,
+        468,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Add Nutella",
+      "confidence": 81.0,
+      "bbox": [
+        46,
+        772,
+        127,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Subtotal: $12.50",
+      "confidence": 81.5,
+      "bbox": [
+        10,
+        865,
+        492,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Total Tax: $0.63",
+      "confidence": 87.67,
+      "bbox": [
+        11,
+        911,
+        491,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Total $13.13",
+      "confidence": 93.0,
+      "bbox": [
+        11,
+        1005,
+        493,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Order Balanoe due: $13.13",
+      "confidence": 87.0,
+      "bbox": [
+        11,
+        1110,
+        492,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Currencies",
+      "confidence": 71.0,
+      "bbox": [
+        199,
+        1214,
+        116,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Dollars $13.13",
+      "confidence": 87.0,
+      "bbox": [
+        11,
+        1258,
+        492,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "(S$) $11.82",
+      "confidence": 41.5,
+      "bbox": [
+        7,
+        1300,
+        496,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "We now have Gift Cards and Reusable",
+      "confidence": 85.57,
+      "bbox": [
+        59,
+        1408,
+        409,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Teablers!",
+      "confidence": 20.0,
+      "bbox": [
+        211,
+        1456,
+        101,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Purchase a ne bl and receive a",
+      "confidence": 72.29,
+      "bbox": [
+        24,
+        1489,
+        480,
+        97
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "(ST i ¢ i am",
+      "confidence": 25.8,
+      "bbox": [
+        129,
+        1548,
+        267,
+        85
+      ],
+      "column": 0
+    }
+  ]
+}

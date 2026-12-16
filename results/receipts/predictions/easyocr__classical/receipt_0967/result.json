@@ -1,0 +1,766 @@
+{
+  "image_id": "receipt_0967",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~Dammstrasse 2 ~Te] ; 0341 - 4807833 7,40e 3,80e\n\n2 Metaxa Platte\n\n17,30e ~Vielen Dank fur Ihren Besuch",
+  "text_raw": "Pni\n730\n~Restaurant Olymp\n~Dammstrasse 2\n~04229 Leipzig\n~Te] ; 0341 - 4807833\n~#tttrtrttttttttttrrtrrkttttt\n~05, 01 ,2022 19.44\n~Seite: 1\n~2 0,4 1 Bitburger\n~3,60e\n~7,20e\n~2 0,4 1 Schwarzbier\n~3,70e\n7,40e\n~1 0,4 1 Apfelschor]\n~3,80e\n3,80e\n2 Metaxa Platte\n17,30e\n~34,60e\n~1 Odysseus Platte\n~15,90e\n~15,90e\n~1 0,2 4,Schorle\n~2,308\n~2,30e\n~71,20e\n~Eurocard / Mastercard\n~71,20e\n~Wetto\n~Steuer\n~Brutto\n37 } Hwst\n~47,20€\n~3,joe\n450,506\n~17,396\n~3,31€\n~20,70e\n~1o39cbdscf69b7Oac7c30d5be415e960\n~Es bediente Sie Ihr   Bediener 2 (2) .\n~Vielen Dank fur Ihren Besuch ,\n~Vielen Dank fur Ihren Besuch",
+  "n_regions": 44,
+  "n_accepted": 7,
+  "n_rejected": 37,
+  "mean_conf": 77.63,
+  "ocr_time_s": 3.078,
+  "prep_time_s": 0.094,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        59,
+        132,
+        165,
+        20
+      ],
+      "original_width": 177,
+      "original_height": 28,
+      "enlarged_width": 354,
+      "enlarged_height": 56,
+      "text": "Pni",
+      "confidence": 3.15,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        434,
+        276,
+        69,
+        12
+      ],
+      "original_width": 81,
+      "original_height": 20,
+      "enlarged_width": 162,
+      "enlarged_height": 40,
+      "text": "730",
+      "confidence": 25.78,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        181,
+        361,
+        221,
+        26
+      ],
+      "original_width": 233,
+      "original_height": 34,
+      "enlarged_width": 466,
+      "enlarged_height": 68,
+      "text": "~Restaurant Olymp",
+      "confidence": 49.5,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        198,
+        393,
+        187,
+        23
+      ],
+      "original_width": 199,
+      "original_height": 31,
+      "enlarged_width": 398,
+      "enlarged_height": 62,
+      "text": "~Dammstrasse 2",
+      "confidence": 55.07,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        198,
+        425,
+        187,
+        25
+      ],
+      "original_width": 199,
+      "original_height": 33,
+      "enlarged_width": 398,
+      "enlarged_height": 66,
+      "text": "~04229 Leipzig",
+      "confidence": 23.22,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        164,
+        456,
+        256,
+        23
+      ],
+      "original_width": 268,
+      "original_height": 31,
+      "enlarged_width": 536,
+      "enlarged_height": 62,
+      "text": "~Te] ; 0341 - 4807833",
+      "confidence": 63.36,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        87,
+        489,
+        410,
+        20
+      ],
+      "original_width": 422,
+      "original_height": 28,
+      "enlarged_width": 844,
+      "enlarged_height": 56,
+      "text": "~#tttrtrttttttttttrrtrrkttttt",
+      "confidence": 0.14,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        276,
+        615,
+        222,
+        24
+      ],
+      "original_width": 234,
+      "original_height": 32,
+      "enlarged_width": 468,
+      "enlarged_height": 64,
+      "text": "~05, 01 ,2022 19.44",
+      "confidence": 18.83,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        358,
+        639,
+        136,
+        23
+      ],
+      "original_width": 148,
+      "original_height": 31,
+      "enlarged_width": 296,
+      "enlarged_height": 62,
+      "text": "~Seite: 1",
+      "confidence": 48.2,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        29,
+        706,
+        232,
+        26
+      ],
+      "original_width": 244,
+      "original_height": 34,
+      "enlarged_width": 488,
+      "enlarged_height": 68,
+      "text": "~2 0,4 1 Bitburger",
+      "confidence": 43.65,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        288,
+        709,
+        91,
+        24
+      ],
+      "original_width": 103,
+      "original_height": 32,
+      "enlarged_width": 206,
+      "enlarged_height": 64,
+      "text": "~3,60e",
+      "confidence": 27.79,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        405,
+        710,
+        92,
+        24
+      ],
+      "original_width": 104,
+      "original_height": 32,
+      "enlarged_width": 208,
+      "enlarged_height": 64,
+      "text": "~7,20e",
+      "confidence": 30.99,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        29,
+        733,
+        256,
+        25
+      ],
+      "original_width": 268,
+      "original_height": 33,
+      "enlarged_width": 536,
+      "enlarged_height": 66,
+      "text": "~2 0,4 1 Schwarzbier",
+      "confidence": 48.34,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        288,
+        736,
+        91,
+        23
+      ],
+      "original_width": 103,
+      "original_height": 31,
+      "enlarged_width": 206,
+      "enlarged_height": 62,
+      "text": "~3,70e",
+      "confidence": 24.42,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        405,
+        737,
+        92,
+        23
+      ],
+      "original_width": 104,
+      "original_height": 31,
+      "enlarged_width": 208,
+      "enlarged_height": 62,
+      "text": "7,40e",
+      "confidence": 90.76,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        31,
+        760,
+        251,
+        25
+      ],
+      "original_width": 263,
+      "original_height": 33,
+      "enlarged_width": 526,
+      "enlarged_height": 66,
+      "text": "~1 0,4 1 Apfelschor]",
+      "confidence": 30.45,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        288,
+        762,
+        91,
+        24
+      ],
+      "original_width": 103,
+      "original_height": 32,
+      "enlarged_width": 206,
+      "enlarged_height": 64,
+      "text": "~3,80e",
+      "confidence": 30.85,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        405,
+        764,
+        92,
+        24
+      ],
+      "original_width": 104,
+      "original_height": 32,
+      "enlarged_width": 208,
+      "enlarged_height": 64,
+      "text": "3,80e",
+      "confidence": 95.88,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        29,
+        787,
+        209,
+        22
+      ],
+      "original_width": 221,
+      "original_height": 30,
+      "enlarged_width": 442,
+      "enlarged_height": 60,
+      "text": "2 Metaxa Platte",
+      "confidence": 99.13,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        278,
+        789,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "17,30e",
+      "confidence": 85.61,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        394,
+        791,
+        103,
+        23
+      ],
+      "original_width": 115,
+      "original_height": 31,
+      "enlarged_width": 230,
+      "enlarged_height": 62,
+      "text": "~34,60e",
+      "confidence": 40.37,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        31,
+        813,
+        230,
+        25
+      ],
+      "original_width": 242,
+      "original_height": 33,
+      "enlarged_width": 484,
+      "enlarged_height": 66,
+      "text": "~1 Odysseus Platte",
+      "confidence": 29.66,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        278,
+        815,
+        101,
+        25
+      ],
+      "original_width": 113,
+      "original_height": 33,
+      "enlarged_width": 226,
+      "enlarged_height": 66,
+      "text": "~15,90e",
+      "confidence": 31.36,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        395,
+        817,
+        102,
+        24
+      ],
+      "original_width": 114,
+      "original_height": 32,
+      "enlarged_width": 228,
+      "enlarged_height": 64,
+      "text": "~15,90e",
+      "confidence": 33.34,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        31,
+        841,
+        207,
+        24
+      ],
+      "original_width": 219,
+      "original_height": 32,
+      "enlarged_width": 438,
+      "enlarged_height": 64,
+      "text": "~1 0,2 4,Schorle",
+      "confidence": 29.98,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        288,
+        842,
+        91,
+        25
+      ],
+      "original_width": 103,
+      "original_height": 33,
+      "enlarged_width": 206,
+      "enlarged_height": 66,
+      "text": "~2,308",
+      "confidence": 18.68,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        406,
+        844,
+        92,
+        24
+      ],
+      "original_width": 104,
+      "original_height": 32,
+      "enlarged_width": 208,
+      "enlarged_height": 64,
+      "text": "~2,30e",
+      "confidence": 16.8,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        364,
+        897,
+        137,
+        34
+      ],
+      "original_width": 149,
+      "original_height": 42,
+      "enlarged_width": 298,
+      "enlarged_height": 84,
+      "text": "~71,20e",
+      "confidence": 30.23,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        18,
+        972,
+        279,
+        25
+      ],
+      "original_width": 291,
+      "original_height": 33,
+      "enlarged_width": 582,
+      "enlarged_height": 66,
+      "text": "~Eurocard / Mastercard",
+      "confidence": 46.79,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        394,
+        975,
+        103,
+        25
+      ],
+      "original_width": 115,
+      "original_height": 33,
+      "enlarged_width": 230,
+      "enlarged_height": 66,
+      "text": "~71,20e",
+      "confidence": 39.21,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        196,
+        1020,
+        78,
+        17
+      ],
+      "original_width": 90,
+      "original_height": 25,
+      "enlarged_width": 180,
+      "enlarged_height": 50,
+      "text": "~Wetto",
+      "confidence": 27.86,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        294,
+        1020,
+        85,
+        18
+      ],
+      "original_width": 97,
+      "original_height": 26,
+      "enlarged_width": 194,
+      "enlarged_height": 52,
+      "text": "~Steuer",
+      "confidence": 49.23,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        418,
+        1021,
+        85,
+        18
+      ],
+      "original_width": 97,
+      "original_height": 26,
+      "enlarged_width": 194,
+      "enlarged_height": 52,
+      "text": "~Brutto",
+      "confidence": 39.49,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        20,
+        1037,
+        103,
+        18
+      ],
+      "original_width": 115,
+      "original_height": 26,
+      "enlarged_width": 230,
+      "enlarged_height": 52,
+      "text": "37 } Hwst",
+      "confidence": 11.36,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        188,
+        1039,
+        86,
+        17
+      ],
+      "original_width": 98,
+      "original_height": 25,
+      "enlarged_width": 196,
+      "enlarged_height": 50,
+      "text": "~47,20€",
+      "confidence": 13.56,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        303,
+        1039,
+        76,
+        18
+      ],
+      "original_width": 88,
+      "original_height": 26,
+      "enlarged_width": 176,
+      "enlarged_height": 52,
+      "text": "~3,joe",
+      "confidence": 11.28,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        418,
+        1040,
+        85,
+        19
+      ],
+      "original_width": 97,
+      "original_height": 27,
+      "enlarged_width": 194,
+      "enlarged_height": 54,
+      "text": "450,506",
+      "confidence": 10.45,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        189,
+        1057,
+        85,
+        19
+      ],
+      "original_width": 97,
+      "original_height": 27,
+      "enlarged_width": 194,
+      "enlarged_height": 54,
+      "text": "~17,396",
+      "confidence": 14.12,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        303,
+        1059,
+        76,
+        17
+      ],
+      "original_width": 88,
+      "original_height": 25,
+      "enlarged_width": 176,
+      "enlarged_height": 50,
+      "text": "~3,31€",
+      "confidence": 20.48,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        418,
+        1060,
+        85,
+        18
+      ],
+      "original_width": 97,
+      "original_height": 26,
+      "enlarged_width": 194,
+      "enlarged_height": 52,
+      "text": "~20,70e",
+      "confidence": 46.8,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        56,
+        2002,
+        408,
+        24
+      ],
+      "original_width": 420,
+      "original_height": 32,
+      "enlarged_width": 840,
+      "enlarged_height": 64,
+      "text": "~1o39cbdscf69b7Oac7c30d5be415e960",
+      "confidence": 41.04,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        66,
+        2055,
+        454,
+        27
+      ],
+      "original_width": 466,
+      "original_height": 35,
+      "enlarged_width": 932,
+      "enlarged_height": 70,
+      "text": "~Es bediente Sie Ihr   Bediener 2 (2) .",
+      "confidence": 21.52,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        107,
+        2081,
+        371,
+        26
+      ],
+      "original_width": 383,
+      "original_height": 34,
+      "enlarged_width": 766,
+      "enlarged_height": 68,
+      "text": "~Vielen Dank fur Ihren Besuch ,",
+      "confidence": 40.68,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        113,
+        2135,
+        362,
+        25
+      ],
+      "original_width": 374,
+      "original_height": 33,
+      "enlarged_width": 748,
+      "enlarged_height": 66,
+      "text": "~Vielen Dank fur Ihren Besuch",
+      "confidence": 53.58,
+      "column": 0
+    }
+  ]
+}

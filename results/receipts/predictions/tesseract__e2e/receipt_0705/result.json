@@ -1,0 +1,390 @@
+{
+  "image_id": "receipt_0705",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "CHECK # 2336091 DATE 9/29/22 FABLE # B3 TIME —2:42P ~ DOWN-DINE : Cecilia -- TTEMS ORDERED AMOUNT\n\n1 SML STF MEAT &MORE 28.95\n\n2 TALL SAM ADAMS LAGER 22.50\n\nSUBTOTAL 51.45 Surcharge 1.54 TOTAL DUE 59.21 # OF GUESTS ] Giordano's Gold Coast / Magnificent Mile (312) 951-0747 How did we do? Tell us at: This Giordano's restaurant is temporarily administering a 3% surcharge on all guest checks.\n\nPlease scan the code below to pay * For your convenience we are * * providing a suggested gratuity * IK >a * $10.29 BY",
+  "text_raw": "bbb bbe eC RRS EEA AAR RRR A RPE\nCHECK # 2336091 DATE 9/29/22\nFABLE # B3 TIME —2:42P\n~ DOWN-DINE : Cecilia --\nTTEMS ORDERED AMOUNT\n1 SML STF MEAT &MORE 28.95\n2 TALL SAM ADAMS LAGER 22.50\nRARER SERRA AAR ERA RARER RARE ARAA BARA\nSUBTOTAL 51.45\nSurcharge 1.54\nTAX (ey ee\nTOTAL DUE 59.21\n# OF GUESTS ]\nGiordano's Gold Coast / Magnificent Mile\n(312) 951-0747\nHow did we do? Tell us at:\ngiordanos.com/talk-to-us\nThis Giordano's restaurant is\ntemporarily administering a\n3% surcharge\non all guest checks.\nPlease scan the code below to pay\nett ttetrititetolitotte rier ese less to eg\n* For your convenience we are *\n* providing a suggested gratuity *\n* *\nk WY 15% : 97,72 ce\n4 & 1% $9.26 :\nIK >a *\n$10.29 BY\nJERE NR RRR ERRRRERE RE *",
+  "n_regions": 31,
+  "n_accepted": 22,
+  "n_rejected": 9,
+  "mean_conf": 86.39,
+  "ocr_time_s": 0.937,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "bbb bbe eC RRS EEA AAR RRR A RPE",
+      "confidence": 6.78,
+      "bbox": [
+        47,
+        112,
+        533,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CHECK # 2336091 DATE 9/29/22",
+      "confidence": 91.8,
+      "bbox": [
+        60,
+        152,
+        503,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "FABLE # B3 TIME —2:42P",
+      "confidence": 62.6,
+      "bbox": [
+        64,
+        185,
+        486,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "~ DOWN-DINE : Cecilia --",
+      "confidence": 65.2,
+      "bbox": [
+        88,
+        283,
+        434,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "TTEMS ORDERED AMOUNT",
+      "confidence": 89.33,
+      "bbox": [
+        114,
+        349,
+        462,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "1 SML STF MEAT &MORE 28.95",
+      "confidence": 82.67,
+      "bbox": [
+        115,
+        416,
+        462,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 TALL SAM ADAMS LAGER 22.50",
+      "confidence": 92.83,
+      "bbox": [
+        113,
+        448,
+        464,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "RARER SERRA AAR ERA RARER RARE ARAA BARA",
+      "confidence": 16.25,
+      "bbox": [
+        47,
+        513,
+        534,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SUBTOTAL 51.45",
+      "confidence": 84.5,
+      "bbox": [
+        100,
+        576,
+        475,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Surcharge 1.54",
+      "confidence": 95.0,
+      "bbox": [
+        73,
+        612,
+        504,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "TAX (ey ee",
+      "confidence": 49.67,
+      "bbox": [
+        234,
+        640,
+        341,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TOTAL DUE 59.21",
+      "confidence": 92.67,
+      "bbox": [
+        74,
+        744,
+        494,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "# OF GUESTS ]",
+      "confidence": 87.75,
+      "bbox": [
+        287,
+        876,
+        287,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Giordano's Gold Coast / Magnificent Mile",
+      "confidence": 84.17,
+      "bbox": [
+        48,
+        941,
+        529,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "(312) 951-0747",
+      "confidence": 95.5,
+      "bbox": [
+        222,
+        974,
+        182,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "How did we do? Tell us at:",
+      "confidence": 95.29,
+      "bbox": [
+        141,
+        1040,
+        340,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "giordanos.com/talk-to-us",
+      "confidence": 31.0,
+      "bbox": [
+        154,
+        1073,
+        317,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "This Giordano's restaurant is",
+      "confidence": 91.0,
+      "bbox": [
+        114,
+        1139,
+        384,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "temporarily administering a",
+      "confidence": 95.33,
+      "bbox": [
+        128,
+        1171,
+        357,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "3% surcharge",
+      "confidence": 96.0,
+      "bbox": [
+        234,
+        1204,
+        157,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "on all guest checks.",
+      "confidence": 95.0,
+      "bbox": [
+        181,
+        1238,
+        261,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Please scan the code below to pay",
+      "confidence": 96.0,
+      "bbox": [
+        88,
+        1303,
+        437,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "ett ttetrititetolitotte rier ese less to eg",
+      "confidence": 5.0,
+      "bbox": [
+        49,
+        1562,
+        533,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "* For your convenience we are *",
+      "confidence": 93.57,
+      "bbox": [
+        49,
+        1602,
+        530,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "* providing a suggested gratuity *",
+      "confidence": 90.67,
+      "bbox": [
+        49,
+        1633,
+        530,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "* *",
+      "confidence": 68.0,
+      "bbox": [
+        49,
+        1668,
+        530,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "k WY 15% : 97,72 ce",
+      "confidence": 42.5,
+      "bbox": [
+        49,
+        1686,
+        530,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "4 & 1% $9.26 :",
+      "confidence": 45.0,
+      "bbox": [
+        49,
+        1718,
+        530,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "IK >a *",
+      "confidence": 67.67,
+      "bbox": [
+        26,
+        1742,
+        553,
+        108
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "$10.29 BY",
+      "confidence": 56.0,
+      "bbox": [
+        315,
+        1764,
+        264,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "JERE NR RRR ERRRRERE RE *",
+      "confidence": 23.33,
+      "bbox": [
+        50,
+        1819,
+        529,
+        40
+      ],
+      "column": 0
+    }
+  ]
+}

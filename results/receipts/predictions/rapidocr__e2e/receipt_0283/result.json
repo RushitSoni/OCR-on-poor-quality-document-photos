@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0283",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "FIVE GUYS BURGERSANDFRIES ST0RE # 5008 7/8/2019 8:29:50 PM FIVE GUYS Order Number : 11\n\n1 BC 95. 00\n\nLETTUCE TOMATO [(( BACON 73了?\n\n1 Fry 50. 00\n\n1 Soda 35. 00\n\nFive Guys Total 180.00 Credit $180. 00 Register: 3 Trans No# 30167 Cashier: Janice H L.\n\nThank you, come again!\n\n#fiveguyshk",
+  "text_raw": "FIVE GUYS\nBURGERSANDFRIES\nST0RE # 5008\n7/8/2019 8:29:50 PM\nFIVE GUYS\nOrder Number : 11\n1 BC 95. 00\nLETTUCE\nTOMATO\n[(( BACON 73了?\n1 Fry 50. 00\n1 Soda 35. 00\nFive Guys Total 180.00\nCredit $180. 00\nRegister: 3 Trans No# 30167\nCashier: Janice H L.\nThank you, come again!\n#fiveguyshk",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 81.82,
+  "ocr_time_s": 1.94,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "FIVE GUYS",
+      "confidence": 85.81,
+      "bbox": [
+        245,
+        189,
+        122,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "BURGERSANDFRIES",
+      "confidence": 90.3,
+      "bbox": [
+        196,
+        224,
+        224,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "ST0RE # 5008",
+      "confidence": 78.3,
+      "bbox": [
+        232,
+        254,
+        164,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "7/8/2019 8:29:50 PM",
+      "confidence": 91.87,
+      "bbox": [
+        182,
+        387,
+        253,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "FIVE GUYS",
+      "confidence": 87.38,
+      "bbox": [
+        188,
+        451,
+        250,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Order Number : 11",
+      "confidence": 79.1,
+      "bbox": [
+        35,
+        569,
+        424,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1 BC 95. 00",
+      "confidence": 71.76,
+      "bbox": [
+        29,
+        635,
+        567,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "LETTUCE",
+      "confidence": 78.95,
+      "bbox": [
+        82,
+        671,
+        100,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "TOMATO",
+      "confidence": 82.8,
+      "bbox": [
+        85,
+        703,
+        85,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "[(( BACON 73了?",
+      "confidence": 58.75,
+      "bbox": [
+        87,
+        737,
+        197,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Fry 50. 00",
+      "confidence": 76.44,
+      "bbox": [
+        29,
+        765,
+        566,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 Soda 35. 00",
+      "confidence": 71.06,
+      "bbox": [
+        28,
+        797,
+        568,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Five Guys Total 180.00",
+      "confidence": 84.22,
+      "bbox": [
+        31,
+        864,
+        565,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Credit $180. 00",
+      "confidence": 80.4,
+      "bbox": [
+        30,
+        931,
+        565,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Register: 3 Trans No# 30167",
+      "confidence": 85.81,
+      "bbox": [
+        31,
+        997,
+        562,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Cashier: Janice H L.",
+      "confidence": 90.77,
+      "bbox": [
+        32,
+        1032,
+        260,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Thank you, come again!",
+      "confidence": 89.11,
+      "bbox": [
+        165,
+        1160,
+        294,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "#fiveguyshk",
+      "confidence": 89.86,
+      "bbox": [
+        228,
+        1193,
+        152,
+        31
+      ],
+      "column": 0
+    }
+  ]
+}

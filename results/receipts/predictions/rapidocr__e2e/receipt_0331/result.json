@@ -1,0 +1,162 @@
+{
+  "image_id": "receipt_0331",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Dopravnipodnikhl.m.Prahy,akciovaspolecnost Sokolovska42/217,Vysocany.190.00Praha9 PiD ICO:00005886,DIC:CZ00005886 Jizdnejevc.sniz.sazbyDPH INTECROVANADOPRAVA PRAZSK4 hlamihomestaPrahy Depravnpodnik\n\n002821 *118069\n\nPPastupns iizdenka pinocenna 88G PlatiDro pasmaP.0,Bnebo\n\n0.8.1 neboB.1/2 nebo 3 vneis1\n\nNEOZNAGSMaZOEMiUENEPLOZTaLeni.\n\nANY TICKET WHICHHAS NOT BEEN VALIDATEDISINVALID EOOTGMMM *30K",
+  "text_raw": "Dopravnipodnikhl.m.Prahy,akciovaspolecnost\nSokolovska42/217,Vysocany.190.00Praha9 PiD\nICO:00005886,DIC:CZ00005886\nJizdnejevc.sniz.sazbyDPH INTECROVANADOPRAVA PRAZSK4 hlamihomestaPrahy Depravnpodnik\n002821 *118069\nPPastupns iizdenka pinocenna\n88G PlatiDro pasmaP.0,Bnebo\n0.8.1 neboB.1/2 nebo 3 vneis1\nNEOZNAGSMaZOEMiUENEPLOZTaLeni.\nANY TICKET WHICHHAS NOT BEEN VALIDATEDISINVALID\nEOOTGMMM\n*30K",
+  "n_regions": 12,
+  "n_accepted": 12,
+  "n_rejected": 0,
+  "mean_conf": 73.47,
+  "ocr_time_s": 2.337,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Dopravnipodnikhl.m.Prahy,akciovaspolecnost",
+      "confidence": 91.1,
+      "bbox": [
+        70,
+        13,
+        240,
+        14
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Sokolovska42/217,Vysocany.190.00Praha9 PiD",
+      "confidence": 78.48,
+      "bbox": [
+        69,
+        28,
+        286,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "ICO:00005886,DIC:CZ00005886",
+      "confidence": 89.73,
+      "bbox": [
+        70,
+        49,
+        161,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jizdnejevc.sniz.sazbyDPH INTECROVANADOPRAVA PRAZSK4 hlamihomestaPrahy Depravnpodnik",
+      "confidence": 81.27,
+      "bbox": [
+        69,
+        64,
+        425,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "002821 *118069",
+      "confidence": 76.55,
+      "bbox": [
+        143,
+        173,
+        321,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "PPastupns iizdenka pinocenna",
+      "confidence": 76.46,
+      "bbox": [
+        155,
+        202,
+        302,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "88G PlatiDro pasmaP.0,Bnebo",
+      "confidence": 63.35,
+      "bbox": [
+        22,
+        230,
+        422,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "0.8.1 neboB.1/2 nebo 3 vneis1",
+      "confidence": 55.44,
+      "bbox": [
+        142,
+        257,
+        323,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "NEOZNAGSMaZOEMiUENEPLOZTaLeni.",
+      "confidence": 63.57,
+      "bbox": [
+        70,
+        286,
+        357,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "ANY TICKET WHICHHAS NOT BEEN VALIDATEDISINVALID",
+      "confidence": 88.25,
+      "bbox": [
+        72,
+        309,
+        443,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "EOOTGMMM",
+      "confidence": 56.37,
+      "bbox": [
+        359,
+        323,
+        107,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "*30K",
+      "confidence": 61.03,
+      "bbox": [
+        176,
+        345,
+        99,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

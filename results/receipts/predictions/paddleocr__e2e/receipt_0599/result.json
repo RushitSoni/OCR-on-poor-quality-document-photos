@@ -1,0 +1,414 @@
+{
+  "image_id": "receipt_0599",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "D DEICHMANN Deichmann SE sagt Danke fur Ihren Einkauf und Auf Wiedersehen Petersstrae 22 - 24\n\n04109 Leipzig\n\nUSt-IdNr.: DE119663402\n\n1 8416418 1 144 |21|0| 54,99\n\nAdidas SUMME EUR 54,99 Mastercard EUR 54,99 Ruckge1d EUR 0,00 MwSt 0=19,00 % 46,21 8,78 000005880100183100620223 Datum:10.06.2022 Zeit:15:46:27 Bon: 183 Firma:0000 VkSt:0588 Kasse:01 Bed:221870 Trends rund um die Uhr online einkaufen oder uber 0800/5020500 bestellen www.deichmann.com Kassen-Seriennummer: Root.0000.00.0588.01 TSE-Seriennummer: fXoHL0v61xLP1oM3FvQ0 Transaktionsnummer: 127609 Signaturzahler: 257304 Beginn: 2022-06-10 15:46:10 Ende: 2022-06-10 15:46:26 Signatur: vXNtxzyLn1ZEPRfkVQu10FrpgZ jPLxY+xbI2gnXwtzhQaXFQ3tekF3N9 wCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDF faQ8zB jJs3V/h9hD xdroMJXqD88srsQp",
+  "text_raw": "D\nDEICHMANN\nDeichmann SE\nsagt Danke fur Ihren Einkauf\nund Auf Wiedersehen\nPetersstrae 22 - 24\n04109 Leipzig\n******************************\nUSt-IdNr.: DE119663402\n1 8416418 1 144 |21|0| 54,99\nAdidas\nSUMME EUR 54,99\nMastercard EUR 54,99\nRuckge1d EUR 0,00\nMwSt 0=19,00 % 46,21 8,78\n000005880100183100620223\nDatum:10.06.2022 Zeit:15:46:27 Bon: 183\nFirma:0000 VkSt:0588 Kasse:01 Bed:221870\nTrends rund um die Uhr\nonline einkaufen\noder uber 0800/5020500\nbestellen\nwww.deichmann.com\nKassen-Seriennummer: Root.0000.00.0588.01\nTSE-Seriennummer: fXoHL0v61xLP1oM3FvQ0\nTransaktionsnummer: 127609\nSignaturzahler: 257304\nBeginn: 2022-06-10 15:46:10\nEnde: 2022-06-10 15:46:26\nSignatur:\nvXNtxzyLn1ZEPRfkVQu10FrpgZ jPLxY+xbI2gnXwtzhQaXFQ3tekF3N9\nwCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDF faQ8zB jJs3V/h9hD\nxdroMJXqD88srsQp",
+  "n_regions": 33,
+  "n_accepted": 32,
+  "n_rejected": 1,
+  "mean_conf": 98.5,
+  "ocr_time_s": 3.149,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "D",
+      "confidence": 97.83,
+      "bbox": [
+        243,
+        130,
+        123,
+        114
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "DEICHMANN",
+      "confidence": 90.27,
+      "bbox": [
+        205,
+        271,
+        202,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Deichmann SE",
+      "confidence": 99.66,
+      "bbox": [
+        219,
+        380,
+        167,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "sagt Danke fur Ihren Einkauf",
+      "confidence": 98.83,
+      "bbox": [
+        113,
+        415,
+        376,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "und Auf Wiedersehen",
+      "confidence": 99.78,
+      "bbox": [
+        166,
+        449,
+        261,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Petersstrae 22 - 24",
+      "confidence": 97.75,
+      "bbox": [
+        169,
+        481,
+        270,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "04109 Leipzig",
+      "confidence": 99.96,
+      "bbox": [
+        205,
+        510,
+        183,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "******************************",
+      "confidence": 99.96,
+      "bbox": [
+        106,
+        549,
+        398,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "USt-IdNr.: DE119663402",
+      "confidence": 99.2,
+      "bbox": [
+        154,
+        579,
+        299,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 8416418 1 144 |21|0| 54,99",
+      "confidence": 93.67,
+      "bbox": [
+        36,
+        642,
+        499,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Adidas",
+      "confidence": 99.97,
+      "bbox": [
+        33,
+        674,
+        93,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "SUMME EUR 54,99",
+      "confidence": 99.8,
+      "bbox": [
+        36,
+        772,
+        499,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Mastercard EUR 54,99",
+      "confidence": 98.49,
+      "bbox": [
+        31,
+        806,
+        502,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Ruckge1d EUR 0,00",
+      "confidence": 99.4,
+      "bbox": [
+        34,
+        838,
+        499,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "MwSt 0=19,00 % 46,21 8,78",
+      "confidence": 98.26,
+      "bbox": [
+        36,
+        907,
+        501,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "000005880100183100620223",
+      "confidence": 99.96,
+      "bbox": [
+        135,
+        1046,
+        345,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Datum:10.06.2022 Zeit:15:46:27 Bon: 183",
+      "confidence": 98.89,
+      "bbox": [
+        39,
+        1135,
+        532,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Firma:0000 VkSt:0588 Kasse:01 Bed:221870",
+      "confidence": 99.67,
+      "bbox": [
+        34,
+        1164,
+        537,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Trends rund um die Uhr",
+      "confidence": 99.26,
+      "bbox": [
+        157,
+        1232,
+        296,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "online einkaufen",
+      "confidence": 98.9,
+      "bbox": [
+        195,
+        1267,
+        220,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "oder uber 0800/5020500",
+      "confidence": 97.3,
+      "bbox": [
+        157,
+        1296,
+        299,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "bestellen",
+      "confidence": 95.02,
+      "bbox": [
+        234,
+        1330,
+        130,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "www.deichmann.com",
+      "confidence": 97.69,
+      "bbox": [
+        181,
+        1362,
+        234,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Kassen-Seriennummer: Root.0000.00.0588.01",
+      "confidence": 99.28,
+      "bbox": [
+        27,
+        1463,
+        544,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "TSE-Seriennummer: fXoHL0v61xLP1oM3FvQ0",
+      "confidence": 99.1,
+      "bbox": [
+        29,
+        1494,
+        545,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Transaktionsnummer: 127609",
+      "confidence": 99.98,
+      "bbox": [
+        24,
+        1526,
+        364,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Signaturzahler: 257304",
+      "confidence": 99.98,
+      "bbox": [
+        24,
+        1561,
+        366,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Beginn: 2022-06-10 15:46:10",
+      "confidence": 99.86,
+      "bbox": [
+        24,
+        1592,
+        535,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Ende: 2022-06-10 15:46:26",
+      "confidence": 99.87,
+      "bbox": [
+        18,
+        1621,
+        544,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Signatur:",
+      "confidence": 99.99,
+      "bbox": [
+        24,
+        1658,
+        125,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "vXNtxzyLn1ZEPRfkVQu10FrpgZ jPLxY+xbI2gnXwtzhQaXFQ3tekF3N9",
+      "confidence": 98.9,
+      "bbox": [
+        24,
+        1688,
+        564,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "wCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDF faQ8zB jJs3V/h9hD",
+      "confidence": 97.36,
+      "bbox": [
+        24,
+        1720,
+        564,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "xdroMJXqD88srsQp",
+      "confidence": 98.18,
+      "bbox": [
+        27,
+        1756,
+        161,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

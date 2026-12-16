@@ -1,0 +1,545 @@
+{
+  "image_id": "receipt_0186",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~McDonald's Deutschland LLC QUITTUNG ~1 Big Cheese '/1 Beef Bacon MS ~7.79 ~1 Pommes Frites mittel\n\n1 Coke Zero 0,4\n\n~Credit Sales ~7.79 ~St.Nr . /UStIDNr . 143/311/00138 ~INCL . MwSt 19.00% ~7.79 Feedback geben und Ix kleinen Softdrink oder Ix kleinen Kaffee gratis erhaltenl",
+  "text_raw": "~McDonald's Deutschland LLC\n~Glockengiesser Wal | 8-10\n~20095 Hamburg\n~Telefon: 040 32 69 34\nQUITTUNG\n~#ORD 75 -KS . 27\n~04/11/2018 21:30:06\n~ANZ ARTIKEL\n~GESAMT\n~1 Big Cheese '/1 Beef Bacon MS\n~7.79\n~1 Pommes Frites mittel\n~1 Ketctup\n1 Coke Zero 0,4\n~INNEN   TOTAL\n~7.79\n~Credit Sales\n~7.79\n~St.Nr . /UStIDNr . 143/311/00138\n~SATZ\n~BRUTTO\n~MWST\n~INCL . MwSt   19.00%\n~7.79\n~1.24\n~Hat Ihnen Ihr Besuch gefal Ien?\nFeedback geben und Ix kleinen Softdrink\noder Ix kleinen Kaffee gratis erhaltenl\n~www. mcdonalds.de/deinfeedback\n~b8lo-I6qj-zft9\n~Vielen Dank fuer  Ihren Besuchl",
+  "n_regions": 31,
+  "n_accepted": 13,
+  "n_rejected": 18,
+  "mean_conf": 63.38,
+  "ocr_time_s": 2.917,
+  "prep_time_s": 0.061,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        139,
+        304,
+        368,
+        22
+      ],
+      "original_width": 380,
+      "original_height": 30,
+      "enlarged_width": 760,
+      "enlarged_height": 60,
+      "text": "~McDonald's Deutschland LLC",
+      "confidence": 59.53,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        152,
+        331,
+        342,
+        25
+      ],
+      "original_width": 354,
+      "original_height": 33,
+      "enlarged_width": 708,
+      "enlarged_height": 66,
+      "text": "~Glockengiesser Wal | 8-10",
+      "confidence": 28.05,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        229,
+        356,
+        201,
+        26
+      ],
+      "original_width": 213,
+      "original_height": 34,
+      "enlarged_width": 426,
+      "enlarged_height": 68,
+      "text": "~20095 Hamburg",
+      "confidence": 46.82,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        178,
+        383,
+        303,
+        22
+      ],
+      "original_width": 315,
+      "original_height": 30,
+      "enlarged_width": 630,
+      "enlarged_height": 60,
+      "text": "~Telefon: 040 32 69 34",
+      "confidence": 45.07,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        192,
+        437,
+        236,
+        40
+      ],
+      "original_width": 248,
+      "original_height": 48,
+      "enlarged_width": 496,
+      "enlarged_height": 96,
+      "text": "QUITTUNG",
+      "confidence": 99.86,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        63,
+        509,
+        225,
+        21
+      ],
+      "original_width": 237,
+      "original_height": 29,
+      "enlarged_width": 474,
+      "enlarged_height": 58,
+      "text": "~#ORD 75 -KS . 27",
+      "confidence": 24.14,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        318,
+        509,
+        277,
+        21
+      ],
+      "original_width": 289,
+      "original_height": 29,
+      "enlarged_width": 578,
+      "enlarged_height": 58,
+      "text": "~04/11/2018 21:30:06",
+      "confidence": 45.91,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        63,
+        536,
+        174,
+        20
+      ],
+      "original_width": 186,
+      "original_height": 28,
+      "enlarged_width": 372,
+      "enlarged_height": 56,
+      "text": "~ANZ ARTIKEL",
+      "confidence": 48.86,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        484,
+        536,
+        109,
+        21
+      ],
+      "original_width": 121,
+      "original_height": 29,
+      "enlarged_width": 242,
+      "enlarged_height": 58,
+      "text": "~GESAMT",
+      "confidence": 42.69,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        90,
+        561,
+        390,
+        25
+      ],
+      "original_width": 402,
+      "original_height": 33,
+      "enlarged_width": 804,
+      "enlarged_height": 66,
+      "text": "~1 Big Cheese '/1 Beef Bacon MS",
+      "confidence": 53.45,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        510,
+        561,
+        85,
+        21
+      ],
+      "original_width": 97,
+      "original_height": 29,
+      "enlarged_width": 194,
+      "enlarged_height": 58,
+      "text": "~7.79",
+      "confidence": 55.28,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        115,
+        588,
+        309,
+        21
+      ],
+      "original_width": 321,
+      "original_height": 29,
+      "enlarged_width": 642,
+      "enlarged_height": 58,
+      "text": "~1 Pommes Frites mittel",
+      "confidence": 52.1,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        140,
+        614,
+        148,
+        24
+      ],
+      "original_width": 160,
+      "original_height": 32,
+      "enlarged_width": 320,
+      "enlarged_height": 64,
+      "text": "~1 Ketctup",
+      "confidence": 44.42,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        115,
+        640,
+        224,
+        22
+      ],
+      "original_width": 236,
+      "original_height": 30,
+      "enlarged_width": 472,
+      "enlarged_height": 60,
+      "text": "1 Coke Zero 0,4",
+      "confidence": 96.53,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        63,
+        693,
+        184,
+        21
+      ],
+      "original_width": 196,
+      "original_height": 29,
+      "enlarged_width": 392,
+      "enlarged_height": 58,
+      "text": "~INNEN   TOTAL",
+      "confidence": 21.87,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        509,
+        693,
+        86,
+        20
+      ],
+      "original_width": 98,
+      "original_height": 28,
+      "enlarged_width": 196,
+      "enlarged_height": 56,
+      "text": "~7.79",
+      "confidence": 38.47,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        63,
+        719,
+        187,
+        21
+      ],
+      "original_width": 199,
+      "original_height": 29,
+      "enlarged_width": 398,
+      "enlarged_height": 58,
+      "text": "~Credit Sales",
+      "confidence": 63.66,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        509,
+        719,
+        86,
+        21
+      ],
+      "original_width": 98,
+      "original_height": 29,
+      "enlarged_width": 196,
+      "enlarged_height": 58,
+      "text": "~7.79",
+      "confidence": 58.18,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        63,
+        771,
+        404,
+        21
+      ],
+      "original_width": 416,
+      "original_height": 29,
+      "enlarged_width": 832,
+      "enlarged_height": 58,
+      "text": "~St.Nr . /UStIDNr . 143/311/00138",
+      "confidence": 55.55,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        241,
+        796,
+        85,
+        21
+      ],
+      "original_width": 97,
+      "original_height": 29,
+      "enlarged_width": 194,
+      "enlarged_height": 58,
+      "text": "~SATZ",
+      "confidence": 26.02,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        356,
+        797,
+        111,
+        21
+      ],
+      "original_width": 123,
+      "original_height": 29,
+      "enlarged_width": 246,
+      "enlarged_height": 58,
+      "text": "~BRUTTO",
+      "confidence": 47.71,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        497,
+        797,
+        83,
+        21
+      ],
+      "original_width": 95,
+      "original_height": 29,
+      "enlarged_width": 190,
+      "enlarged_height": 58,
+      "text": "~MWST",
+      "confidence": 34.3,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        63,
+        823,
+        263,
+        21
+      ],
+      "original_width": 275,
+      "original_height": 29,
+      "enlarged_width": 550,
+      "enlarged_height": 58,
+      "text": "~INCL . MwSt   19.00%",
+      "confidence": 50.78,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        382,
+        823,
+        85,
+        21
+      ],
+      "original_width": 97,
+      "original_height": 29,
+      "enlarged_width": 194,
+      "enlarged_height": 58,
+      "text": "~7.79",
+      "confidence": 50.7,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        510,
+        824,
+        84,
+        20
+      ],
+      "original_width": 96,
+      "original_height": 28,
+      "enlarged_width": 192,
+      "enlarged_height": 56,
+      "text": "~1.24",
+      "confidence": 29.36,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        113,
+        874,
+        418,
+        24
+      ],
+      "original_width": 430,
+      "original_height": 32,
+      "enlarged_width": 860,
+      "enlarged_height": 64,
+      "text": "~Hat Ihnen Ihr Besuch gefal Ien?",
+      "confidence": 38.91,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        62,
+        900,
+        531,
+        24
+      ],
+      "original_width": 543,
+      "original_height": 32,
+      "enlarged_width": 1086,
+      "enlarged_height": 64,
+      "text": "Feedback geben und Ix kleinen Softdrink",
+      "confidence": 77.85,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        62,
+        925,
+        528,
+        25
+      ],
+      "original_width": 540,
+      "original_height": 33,
+      "enlarged_width": 1080,
+      "enlarged_height": 66,
+      "text": "oder Ix kleinen Kaffee gratis erhaltenl",
+      "confidence": 50.49,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        126,
+        951,
+        405,
+        22
+      ],
+      "original_width": 417,
+      "original_height": 30,
+      "enlarged_width": 834,
+      "enlarged_height": 60,
+      "text": "~www. mcdonalds.de/deinfeedback",
+      "confidence": 48.04,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        216,
+        977,
+        213,
+        26
+      ],
+      "original_width": 225,
+      "original_height": 34,
+      "enlarged_width": 450,
+      "enlarged_height": 68,
+      "text": "~b8lo-I6qj-zft9",
+      "confidence": 31.38,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        113,
+        1108,
+        415,
+        22
+      ],
+      "original_width": 427,
+      "original_height": 30,
+      "enlarged_width": 854,
+      "enlarged_height": 60,
+      "text": "~Vielen Dank fuer  Ihren Besuchl",
+      "confidence": 49.78,
+      "column": 0
+    }
+  ]
+}

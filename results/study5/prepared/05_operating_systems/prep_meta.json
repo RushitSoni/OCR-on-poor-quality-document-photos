@@ -1,0 +1,44 @@
+{
+  "image_id": "05_operating_systems",
+  "image_shape": [
+    456,
+    554,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 10,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 24,
+    "filtered_boxes": 10
+  },
+  "diagnostics": {
+    "otsu_threshold": 135.0,
+    "denoise": {
+      "noisy": {
+        "mse": 364.11,
+        "psnr_db": 22.52
+      },
+      "gaussian": {
+        "mse": 443.32,
+        "psnr_db": 21.66
+      },
+      "median": {
+        "mse": 934.74,
+        "psnr_db": 18.42
+      },
+      "bilateral": {
+        "mse": 131.07,
+        "psnr_db": 26.96
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 7.001,
+      "remaining_error": 0.001
+    }
+  },
+  "diagnostics_time_s": 6.244,
+  "prep_time_s": 1.909
+}

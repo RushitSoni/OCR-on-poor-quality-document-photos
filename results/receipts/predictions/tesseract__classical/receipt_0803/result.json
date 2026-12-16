@@ -1,0 +1,579 @@
+{
+  "image_id": "receipt_0803",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "DAS HAMBURGER ORIGINAL Jim Block Restaurant DammtorstraBe 29-32] 20354 Hamburg — Tel, 040 32 08 83 60 | waw.jim-block.de RECHNUNG\n\n30.01.2020 20:23 K.1\n\nx Klosterallee * 9,90 | JB Cheese Menu Pommes Frites Cola 0,3 | 0,50\n\n1 JB Mayonnaise\n\n10, 40€ Endbetrag: 10, 40€ Bar Brutto Steuer Netto 10,40€ 1,66€ 8, 74€ incl. 19% Hust: Steuernr.: 50/719/01221 Rechnung Wr.: 541 / ID 1-0535 siigliches Maisgemlise & WeiB®koh] exotisch & leicht scharf!",
+  "text_raw": "JUV BLOCK\nDAS HAMBURGER ORIGINAL\n-\nJim Block Restaurant\nDammtorstraBe 29-32] 20354 Hamburg —\nTel, 040 32 08 83 60 | waw.jim-block.de\nRECHNUNG\n30.01.2020 20:23 K.1\nx Klosterallee *\n9,90\n| JB Cheese Menu\nPommes Frites\nCola 0,3 |\n0,50\n1 JB Mayonnaise\n10, 40€\nEndbetrag:\nom a Ree oo ee Oe a ee ee ee\ner cue Sane Te ee Se oe ee ee eee oe\n10, 40€\nBar\nBrutto\nSteuer\nNetto\n10,40€\n1,66€\n8, 74€\nincl. 19% Hust:\nSteuernr.: 50/719/01221\nRechnung Wr.: 541 / ID 1-0535\nFiir kurze Zeit! Unser JB’Chakalaka\"\nsiigliches Maisgemlise & WeiB®koh]\nexotisch & leicht scharf!",
+  "n_regions": 33,
+  "n_accepted": 28,
+  "n_rejected": 5,
+  "mean_conf": 81.05,
+  "ocr_time_s": 6.045,
+  "prep_time_s": 0.059,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        14,
+        445,
+        572,
+        69
+      ],
+      "original_width": 584,
+      "original_height": 77,
+      "enlarged_width": 1168,
+      "enlarged_height": 154,
+      "text": "JUV BLOCK",
+      "confidence": 46.5,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        63,
+        525,
+        478,
+        24
+      ],
+      "original_width": 490,
+      "original_height": 32,
+      "enlarged_width": 980,
+      "enlarged_height": 64,
+      "text": "DAS HAMBURGER ORIGINAL",
+      "confidence": 79.33,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        11,
+        587,
+        43,
+        18
+      ],
+      "original_width": 55,
+      "original_height": 26,
+      "enlarged_width": 110,
+      "enlarged_height": 52,
+      "text": "-",
+      "confidence": 9.0,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        161,
+        636,
+        297,
+        26
+      ],
+      "original_width": 309,
+      "original_height": 34,
+      "enlarged_width": 618,
+      "enlarged_height": 68,
+      "text": "Jim Block Restaurant",
+      "confidence": 95.67,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        68,
+        665,
+        484,
+        29
+      ],
+      "original_width": 496,
+      "original_height": 37,
+      "enlarged_width": 992,
+      "enlarged_height": 74,
+      "text": "DammtorstraBe 29-32] 20354 Hamburg —",
+      "confidence": 53.6,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        35,
+        695,
+        551,
+        29
+      ],
+      "original_width": 563,
+      "original_height": 37,
+      "enlarged_width": 1126,
+      "enlarged_height": 74,
+      "text": "Tel, 040 32 08 83 60 | waw.jim-block.de",
+      "confidence": 84.38,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        11,
+        790,
+        232,
+        25
+      ],
+      "original_width": 244,
+      "original_height": 33,
+      "enlarged_width": 488,
+      "enlarged_height": 66,
+      "text": "RECHNUNG",
+      "confidence": 81.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        304,
+        846,
+        295,
+        26
+      ],
+      "original_width": 307,
+      "original_height": 34,
+      "enlarged_width": 614,
+      "enlarged_height": 68,
+      "text": "30.01.2020 20:23 K.1",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        136,
+        939,
+        349,
+        38
+      ],
+      "original_width": 361,
+      "original_height": 46,
+      "enlarged_width": 722,
+      "enlarged_height": 92,
+      "text": "x Klosterallee *",
+      "confidence": 70.0,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        491,
+        1086,
+        86,
+        26
+      ],
+      "original_width": 98,
+      "original_height": 34,
+      "enlarged_width": 196,
+      "enlarged_height": 68,
+      "text": "9,90",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        55,
+        1089,
+        243,
+        25
+      ],
+      "original_width": 255,
+      "original_height": 33,
+      "enlarged_width": 510,
+      "enlarged_height": 66,
+      "text": "| JB Cheese Menu",
+      "confidence": 91.25,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        93,
+        1119,
+        205,
+        25
+      ],
+      "original_width": 217,
+      "original_height": 33,
+      "enlarged_width": 434,
+      "enlarged_height": 66,
+      "text": "Pommes Frites",
+      "confidence": 90.5,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        93,
+        1148,
+        162,
+        28
+      ],
+      "original_width": 174,
+      "original_height": 36,
+      "enlarged_width": 348,
+      "enlarged_height": 72,
+      "text": "Cola 0,3 |",
+      "confidence": 93.67,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        492,
+        1207,
+        86,
+        27
+      ],
+      "original_width": 98,
+      "original_height": 35,
+      "enlarged_width": 196,
+      "enlarged_height": 70,
+      "text": "0,50",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        56,
+        1212,
+        229,
+        26
+      ],
+      "original_width": 241,
+      "original_height": 34,
+      "enlarged_width": 482,
+      "enlarged_height": 68,
+      "text": "1 JB Mayonnaise",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        395,
+        1268,
+        147,
+        38
+      ],
+      "original_width": 159,
+      "original_height": 46,
+      "enlarged_width": 318,
+      "enlarged_height": 92,
+      "text": "10, 40€",
+      "confidence": 59.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        14,
+        1272,
+        225,
+        36
+      ],
+      "original_width": 237,
+      "original_height": 44,
+      "enlarged_width": 474,
+      "enlarged_height": 88,
+      "text": "Endbetrag:",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        333,
+        1320,
+        249,
+        8
+      ],
+      "original_width": 261,
+      "original_height": 16,
+      "enlarged_width": 522,
+      "enlarged_height": 32,
+      "text": "om a Ree oo ee Oe a ee ee ee",
+      "confidence": 28.2,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        333,
+        1333,
+        249,
+        8
+      ],
+      "original_width": 261,
+      "original_height": 16,
+      "enlarged_width": 522,
+      "enlarged_height": 32,
+      "text": "er cue Sane Te ee Se oe ee ee eee oe",
+      "confidence": 24.55,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        468,
+        1397,
+        110,
+        25
+      ],
+      "original_width": 122,
+      "original_height": 33,
+      "enlarged_width": 244,
+      "enlarged_height": 66,
+      "text": "10, 40€",
+      "confidence": 58.5,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        41,
+        1401,
+        72,
+        22
+      ],
+      "original_width": 84,
+      "original_height": 30,
+      "enlarged_width": 168,
+      "enlarged_height": 60,
+      "text": "Bar",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        493,
+        1447,
+        92,
+        18
+      ],
+      "original_width": 104,
+      "original_height": 26,
+      "enlarged_width": 208,
+      "enlarged_height": 52,
+      "text": "Brutto",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        353,
+        1448,
+        92,
+        18
+      ],
+      "original_width": 104,
+      "original_height": 26,
+      "enlarged_width": 208,
+      "enlarged_height": 52,
+      "text": "Steuer",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        244,
+        1449,
+        82,
+        18
+      ],
+      "original_width": 94,
+      "original_height": 26,
+      "enlarged_width": 188,
+      "enlarged_height": 52,
+      "text": "Netto",
+      "confidence": 57.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        494,
+        1468,
+        91,
+        20
+      ],
+      "original_width": 103,
+      "original_height": 28,
+      "enlarged_width": 206,
+      "enlarged_height": 56,
+      "text": "10,40€",
+      "confidence": 80.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        365,
+        1469,
+        81,
+        20
+      ],
+      "original_width": 93,
+      "original_height": 28,
+      "enlarged_width": 186,
+      "enlarged_height": 56,
+      "text": "1,66€",
+      "confidence": 85.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        244,
+        1470,
+        83,
+        19
+      ],
+      "original_width": 95,
+      "original_height": 27,
+      "enlarged_width": 190,
+      "enlarged_height": 54,
+      "text": "8, 74€",
+      "confidence": 72.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        26,
+        1472,
+        178,
+        19
+      ],
+      "original_width": 190,
+      "original_height": 27,
+      "enlarged_width": 380,
+      "enlarged_height": 54,
+      "text": "incl. 19% Hust:",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        15,
+        1513,
+        259,
+        21
+      ],
+      "original_width": 271,
+      "original_height": 29,
+      "enlarged_width": 542,
+      "enlarged_height": 58,
+      "text": "Steuernr.: 50/719/01221",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        15,
+        1556,
+        351,
+        22
+      ],
+      "original_width": 363,
+      "original_height": 30,
+      "enlarged_width": 726,
+      "enlarged_height": 60,
+      "text": "Rechnung Wr.: 541 / ID 1-0535",
+      "confidence": 65.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        74,
+        1606,
+        482,
+        27
+      ],
+      "original_width": 494,
+      "original_height": 35,
+      "enlarged_width": 988,
+      "enlarged_height": 70,
+      "text": "Fiir kurze Zeit! Unser JB’Chakalaka\"",
+      "confidence": 40.6,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        92,
+        1636,
+        442,
+        29
+      ],
+      "original_width": 454,
+      "original_height": 37,
+      "enlarged_width": 908,
+      "enlarged_height": 74,
+      "text": "siigliches Maisgemlise & WeiB®koh]",
+      "confidence": 51.0,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        132,
+        1667,
+        361,
+        26
+      ],
+      "original_width": 373,
+      "original_height": 34,
+      "enlarged_width": 746,
+      "enlarged_height": 68,
+      "text": "exotisch & leicht scharf!",
+      "confidence": 90.5,
+      "column": 0
+    }
+  ]
+}

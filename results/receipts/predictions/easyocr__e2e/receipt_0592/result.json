@@ -1,0 +1,378 @@
+{
+  "image_id": "receipt_0592",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "D DEICHMANN Und Auf Wiedersehen Wi Tly-Brandt-Platz 7\n\n04109 Leipzig\n\nUSt-IdNr , DE119663402\n\n8417500 145 128/0| 39,99\n\nPuma 49,99 Raba t t 20 , Qu% 10,00 - SUMP E EUR 39 ,_ 99 Mastercard EUR 39,99 Ruckge Id EUR 0,00 MwSt 0-19,00 % 33,61 6 , 38 000o16960100099030920225 Datu M;03,09,2022 Zeit:13;12:59 Bon: 99 onl ine einkaufen oder tber 0800/5020500 beste] Ten TSE-Ser iennummer ; dobo3u] GMuppGtexU0td Transakt ionsnuler ; 106044 Siga' turzahler ; 247137 Eegirn: 2022-09-03 13:12:38 Ende 2022-09-03 13: 12:57",
+  "text_raw": "D\nDEICHMANN\nDeichiann SE\nsagt Darike fur  Ihren Einkauf\nUnd  Auf Wiedersehen\nWi Tly-Brandt-Platz 7\n04109 Leipzig\n#4444004444++84+44444+4\nUSt-IdNr , DE119663402\n8417500 145 128/0| 39,99\nPuma 49,99\nRaba t t 20 , Qu% 10,00 -\nSUMP E EUR 39 ,_ 99\nMastercard EUR 39,99\nRuckge Id EUR 0,00\nMwSt 0-19,00 % 33,61 6 , 38\n000o16960100099030920225\nDatu M;03,09,2022 Zeit:13;12:59 Bon: 99\nFirma:Q000 Vkst : 1696 Kasse;01 Bed:002958\nTrerds   r Urd  Um die Uhr\nonl ine einkaufen\noder  tber  0800/5020500\nbeste] Ten\nWww . de ichmarn . COM\nKasser-Ser ierrlmer ; Root . OOOO , Oo , 1696 , 01\nTSE-Ser iennummer ; dobo3u] GMuppGtexU0td\nTransakt ionsnuler ; 106044\nSiga' turzahler ; 247137\nEegirn: 2022-09-03 13:12:38\nEnde 2022-09-03 13: 12:57",
+  "n_regions": 30,
+  "n_accepted": 23,
+  "n_rejected": 7,
+  "mean_conf": 75.03,
+  "ocr_time_s": 9.554,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "D",
+      "confidence": 99.87,
+      "bbox": [
+        253,
+        143,
+        92,
+        98
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "DEICHMANN",
+      "confidence": 99.52,
+      "bbox": [
+        196,
+        270,
+        204,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Deichiann SE",
+      "confidence": 49.83,
+      "bbox": [
+        210,
+        380,
+        168,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "sagt Darike fur  Ihren Einkauf",
+      "confidence": 42.24,
+      "bbox": [
+        105,
+        411,
+        380,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Und  Auf Wiedersehen",
+      "confidence": 64.82,
+      "bbox": [
+        157,
+        443,
+        264,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Wi Tly-Brandt-Platz 7",
+      "confidence": 86.85,
+      "bbox": [
+        154,
+        474,
+        275,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "04109 Leipzig",
+      "confidence": 97.45,
+      "bbox": [
+        197,
+        509,
+        184,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "#4444004444++84+44444+4",
+      "confidence": 0.46,
+      "bbox": [
+        94,
+        544,
+        322,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "USt-IdNr , DE119663402",
+      "confidence": 82.03,
+      "bbox": [
+        144,
+        576,
+        302,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "8417500 145 128/0| 39,99",
+      "confidence": 72.49,
+      "bbox": [
+        52,
+        640,
+        474,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Puma 49,99",
+      "confidence": 99.26,
+      "bbox": [
+        26,
+        672,
+        354,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Raba t t 20 , Qu% 10,00 -",
+      "confidence": 66.17,
+      "bbox": [
+        26,
+        706,
+        364,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "SUMP E EUR 39 ,_ 99",
+      "confidence": 75.78,
+      "bbox": [
+        26,
+        804,
+        500,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Mastercard EUR 39,99",
+      "confidence": 99.79,
+      "bbox": [
+        26,
+        836,
+        501,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Ruckge Id EUR 0,00",
+      "confidence": 87.15,
+      "bbox": [
+        23,
+        867,
+        503,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "MwSt 0-19,00 % 33,61 6 , 38",
+      "confidence": 65.82,
+      "bbox": [
+        23,
+        933,
+        503,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "000o16960100099030920225",
+      "confidence": 51.56,
+      "bbox": [
+        121,
+        1065,
+        356,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Datu M;03,09,2022 Zeit:13;12:59 Bon: 99",
+      "confidence": 70.52,
+      "bbox": [
+        23,
+        1157,
+        543,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Firma:Q000 Vkst : 1696 Kasse;01 Bed:002958",
+      "confidence": 22.83,
+      "bbox": [
+        23,
+        1191,
+        544,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Trerds   r Urd  Um die Uhr",
+      "confidence": 33.85,
+      "bbox": [
+        143,
+        1257,
+        303,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "onl ine einkaufen",
+      "confidence": 69.81,
+      "bbox": [
+        183,
+        1289,
+        224,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "oder  tber  0800/5020500",
+      "confidence": 53.67,
+      "bbox": [
+        143,
+        1323,
+        304,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "beste] Ten",
+      "confidence": 53.54,
+      "bbox": [
+        223,
+        1354,
+        130,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Www . de ichmarn . COM",
+      "confidence": 35.78,
+      "bbox": [
+        169,
+        1387,
+        236,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Kasser-Ser ierrlmer ; Root . OOOO , Oo , 1696 , 01",
+      "confidence": 17.45,
+      "bbox": [
+        9,
+        1485,
+        554,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "TSE-Ser iennummer ; dobo3u] GMuppGtexU0td",
+      "confidence": 54.7,
+      "bbox": [
+        11,
+        1516,
+        553,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Transakt ionsnuler ; 106044",
+      "confidence": 80.8,
+      "bbox": [
+        9,
+        1549,
+        369,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Siga' turzahler ; 247137",
+      "confidence": 74.63,
+      "bbox": [
+        6,
+        1578,
+        369,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Eegirn: 2022-09-03 13:12:38",
+      "confidence": 54.17,
+      "bbox": [
+        11,
+        1615,
+        541,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Ende 2022-09-03 13: 12:57",
+      "confidence": 65.37,
+      "bbox": [
+        12,
+        1648,
+        538,
+        34
+      ],
+      "column": 0
+    }
+  ]
+}

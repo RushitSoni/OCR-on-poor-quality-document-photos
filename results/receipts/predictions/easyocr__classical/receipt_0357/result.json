@@ -1,0 +1,171 @@
+{
+  "image_id": "receipt_0357",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "SpacelCar Not Valid Before/ After",
+  "text_raw": "'@E57wLTeR ` Zsep221064n  /=   {{ly\"5645452336733 _ WASHINGTON,DC\n  . Name of Passenger\n SpacelCar\n  Not Valid Before/ After\n !   Carrier   Train\ni Accom   Space/Car\n  Accom Charge\n  Total\n  : Total Charge",
+  "n_regions": 9,
+  "n_accepted": 2,
+  "n_rejected": 7,
+  "mean_conf": 52.86,
+  "ocr_time_s": 0.794,
+  "prep_time_s": 0.044,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        75,
+        107,
+        1373,
+        92
+      ],
+      "original_width": 1405,
+      "original_height": 110,
+      "enlarged_width": 2810,
+      "enlarged_height": 220,
+      "text": "'@E57wLTeR ` Zsep221064n  /=   {{ly\"5645452336733 _ WASHINGTON,DC",
+      "confidence": 0.2,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        75,
+        149,
+        252,
+        22
+      ],
+      "original_width": 284,
+      "original_height": 40,
+      "enlarged_width": 568,
+      "enlarged_height": 80,
+      "text": "  . Name of Passenger",
+      "confidence": 39.08,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        849,
+        214,
+        149,
+        17
+      ],
+      "original_width": 181,
+      "original_height": 35,
+      "enlarged_width": 362,
+      "enlarged_height": 70,
+      "text": " SpacelCar",
+      "confidence": 53.41,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        511,
+        246,
+        227,
+        16
+      ],
+      "original_width": 259,
+      "original_height": 34,
+      "enlarged_width": 518,
+      "enlarged_height": 68,
+      "text": "  Not Valid Before/ After",
+      "confidence": 52.32,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        1112,
+        274,
+        257,
+        20
+      ],
+      "original_width": 289,
+      "original_height": 38,
+      "enlarged_width": 578,
+      "enlarged_height": 76,
+      "text": " !   Carrier   Train",
+      "confidence": 28.09,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        1164,
+        345,
+        236,
+        17
+      ],
+      "original_width": 268,
+      "original_height": 35,
+      "enlarged_width": 536,
+      "enlarged_height": 70,
+      "text": "i Accom   Space/Car",
+      "confidence": 49.06,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        1389,
+        441,
+        177,
+        18
+      ],
+      "original_width": 209,
+      "original_height": 36,
+      "enlarged_width": 418,
+      "enlarged_height": 72,
+      "text": "  Accom Charge",
+      "confidence": 49.71,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        1389,
+        475,
+        122,
+        16
+      ],
+      "original_width": 154,
+      "original_height": 34,
+      "enlarged_width": 308,
+      "enlarged_height": 68,
+      "text": "  Total",
+      "confidence": 44.52,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        75,
+        571,
+        203,
+        21
+      ],
+      "original_width": 235,
+      "original_height": 39,
+      "enlarged_width": 470,
+      "enlarged_height": 78,
+      "text": "  : Total Charge",
+      "confidence": 42.89,
+      "column": 0
+    }
+  ]
+}

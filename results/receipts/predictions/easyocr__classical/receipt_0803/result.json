@@ -1,0 +1,579 @@
+{
+  "image_id": "receipt_0803",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "JIM BLOCK ~Jim Block Restaurant * Klosterallee * Pomles Frites 10,40e Endbetrag: ~Brutto 1,66e",
+  "text_raw": "JIM BLOCK\n~DAS hamburger Original\n41\n~Jim Block Restaurant\n~Dammtorstrafe 29-32| 20354 Hamburg\n~Tel ,. 040 32 08 83 60 | WWw. jim-block.de\n4R E € H N U N G\n~30,01,2020 20:23 K.1\n* Klosterallee *\n~9,90\n~1 JB Cneese Meriu\nPomles Frites\n~Cola 0,3 1\n~0,50\n~1 JB Mayonnaise\n10,40e\nEndbetrag:\nCCr3rt35t35\n iiri333335[\n~10,40e\n~Bar\n~Brutto\n~Steuer\n~Netto\n~10,40€\n1,66e\n~8,740\n~inc]. 192 Mlist:\n~Steuernr . : 50/719/01221\n~Rechnung Nr . : 541 / ID 1-0535\n~Fur kurze Zeit!Unser  JB\"Chakalaka\"\n~SU6 ] iches Ma isgeiiise & WeiBkoh]\n~exotisch & Ieicht scharf!",
+  "n_regions": 33,
+  "n_accepted": 8,
+  "n_rejected": 25,
+  "mean_conf": 82.37,
+  "ocr_time_s": 3.119,
+  "prep_time_s": 0.059,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        14,
+        445,
+        572,
+        69
+      ],
+      "original_width": 584,
+      "original_height": 77,
+      "enlarged_width": 1168,
+      "enlarged_height": 154,
+      "text": "JIM BLOCK",
+      "confidence": 99.81,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        63,
+        525,
+        478,
+        24
+      ],
+      "original_width": 490,
+      "original_height": 32,
+      "enlarged_width": 980,
+      "enlarged_height": 64,
+      "text": "~DAS hamburger Original",
+      "confidence": 24.71,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        11,
+        587,
+        43,
+        18
+      ],
+      "original_width": 55,
+      "original_height": 26,
+      "enlarged_width": 110,
+      "enlarged_height": 52,
+      "text": "41",
+      "confidence": 7.51,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        161,
+        636,
+        297,
+        26
+      ],
+      "original_width": 309,
+      "original_height": 34,
+      "enlarged_width": 618,
+      "enlarged_height": 68,
+      "text": "~Jim Block Restaurant",
+      "confidence": 74.61,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        68,
+        665,
+        484,
+        29
+      ],
+      "original_width": 496,
+      "original_height": 37,
+      "enlarged_width": 992,
+      "enlarged_height": 74,
+      "text": "~Dammtorstrafe 29-32| 20354 Hamburg",
+      "confidence": 37.92,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        35,
+        695,
+        551,
+        29
+      ],
+      "original_width": 563,
+      "original_height": 37,
+      "enlarged_width": 1126,
+      "enlarged_height": 74,
+      "text": "~Tel ,. 040 32 08 83 60 | WWw. jim-block.de",
+      "confidence": 35.97,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        11,
+        790,
+        232,
+        25
+      ],
+      "original_width": 244,
+      "original_height": 33,
+      "enlarged_width": 488,
+      "enlarged_height": 66,
+      "text": "4R E € H N U N G",
+      "confidence": 11.62,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        304,
+        846,
+        295,
+        26
+      ],
+      "original_width": 307,
+      "original_height": 34,
+      "enlarged_width": 614,
+      "enlarged_height": 68,
+      "text": "~30,01,2020 20:23 K.1",
+      "confidence": 26.99,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        136,
+        939,
+        349,
+        38
+      ],
+      "original_width": 361,
+      "original_height": 46,
+      "enlarged_width": 722,
+      "enlarged_height": 92,
+      "text": "* Klosterallee *",
+      "confidence": 80.3,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        491,
+        1086,
+        86,
+        26
+      ],
+      "original_width": 98,
+      "original_height": 34,
+      "enlarged_width": 196,
+      "enlarged_height": 68,
+      "text": "~9,90",
+      "confidence": 37.26,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        55,
+        1089,
+        243,
+        25
+      ],
+      "original_width": 255,
+      "original_height": 33,
+      "enlarged_width": 510,
+      "enlarged_height": 66,
+      "text": "~1 JB Cneese Meriu",
+      "confidence": 30.59,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        93,
+        1119,
+        205,
+        25
+      ],
+      "original_width": 217,
+      "original_height": 33,
+      "enlarged_width": 434,
+      "enlarged_height": 66,
+      "text": "Pomles Frites",
+      "confidence": 83.16,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        93,
+        1148,
+        162,
+        28
+      ],
+      "original_width": 174,
+      "original_height": 36,
+      "enlarged_width": 348,
+      "enlarged_height": 72,
+      "text": "~Cola 0,3 1",
+      "confidence": 34.05,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        492,
+        1207,
+        86,
+        27
+      ],
+      "original_width": 98,
+      "original_height": 35,
+      "enlarged_width": 196,
+      "enlarged_height": 70,
+      "text": "~0,50",
+      "confidence": 14.64,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        56,
+        1212,
+        229,
+        26
+      ],
+      "original_width": 241,
+      "original_height": 34,
+      "enlarged_width": 482,
+      "enlarged_height": 68,
+      "text": "~1 JB Mayonnaise",
+      "confidence": 31.37,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        395,
+        1268,
+        147,
+        38
+      ],
+      "original_width": 159,
+      "original_height": 46,
+      "enlarged_width": 318,
+      "enlarged_height": 92,
+      "text": "10,40e",
+      "confidence": 72.52,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        14,
+        1272,
+        225,
+        36
+      ],
+      "original_width": 237,
+      "original_height": 44,
+      "enlarged_width": 474,
+      "enlarged_height": 88,
+      "text": "Endbetrag:",
+      "confidence": 99.91,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        333,
+        1320,
+        249,
+        8
+      ],
+      "original_width": 261,
+      "original_height": 16,
+      "enlarged_width": 522,
+      "enlarged_height": 32,
+      "text": "CCr3rt35t35",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        333,
+        1333,
+        249,
+        8
+      ],
+      "original_width": 261,
+      "original_height": 16,
+      "enlarged_width": 522,
+      "enlarged_height": 32,
+      "text": " iiri333335[",
+      "confidence": 0.02,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        468,
+        1397,
+        110,
+        25
+      ],
+      "original_width": 122,
+      "original_height": 33,
+      "enlarged_width": 244,
+      "enlarged_height": 66,
+      "text": "~10,40e",
+      "confidence": 24.21,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        41,
+        1401,
+        72,
+        22
+      ],
+      "original_width": 84,
+      "original_height": 30,
+      "enlarged_width": 168,
+      "enlarged_height": 60,
+      "text": "~Bar",
+      "confidence": 31.39,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        493,
+        1447,
+        92,
+        18
+      ],
+      "original_width": 104,
+      "original_height": 26,
+      "enlarged_width": 208,
+      "enlarged_height": 52,
+      "text": "~Brutto",
+      "confidence": 51.06,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        353,
+        1448,
+        92,
+        18
+      ],
+      "original_width": 104,
+      "original_height": 26,
+      "enlarged_width": 208,
+      "enlarged_height": 52,
+      "text": "~Steuer",
+      "confidence": 26.77,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        244,
+        1449,
+        82,
+        18
+      ],
+      "original_width": 94,
+      "original_height": 26,
+      "enlarged_width": 188,
+      "enlarged_height": 52,
+      "text": "~Netto",
+      "confidence": 23.85,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        494,
+        1468,
+        91,
+        20
+      ],
+      "original_width": 103,
+      "original_height": 28,
+      "enlarged_width": 206,
+      "enlarged_height": 56,
+      "text": "~10,40€",
+      "confidence": 20.91,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        365,
+        1469,
+        81,
+        20
+      ],
+      "original_width": 93,
+      "original_height": 28,
+      "enlarged_width": 186,
+      "enlarged_height": 56,
+      "text": "1,66e",
+      "confidence": 97.6,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        244,
+        1470,
+        83,
+        19
+      ],
+      "original_width": 95,
+      "original_height": 27,
+      "enlarged_width": 190,
+      "enlarged_height": 54,
+      "text": "~8,740",
+      "confidence": 25.36,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        26,
+        1472,
+        178,
+        19
+      ],
+      "original_width": 190,
+      "original_height": 27,
+      "enlarged_width": 380,
+      "enlarged_height": 54,
+      "text": "~inc]. 192 Mlist:",
+      "confidence": 13.72,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        15,
+        1513,
+        259,
+        21
+      ],
+      "original_width": 271,
+      "original_height": 29,
+      "enlarged_width": 542,
+      "enlarged_height": 58,
+      "text": "~Steuernr . : 50/719/01221",
+      "confidence": 47.75,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        15,
+        1556,
+        351,
+        22
+      ],
+      "original_width": 363,
+      "original_height": 30,
+      "enlarged_width": 726,
+      "enlarged_height": 60,
+      "text": "~Rechnung Nr . : 541 / ID 1-0535",
+      "confidence": 37.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        74,
+        1606,
+        482,
+        27
+      ],
+      "original_width": 494,
+      "original_height": 35,
+      "enlarged_width": 988,
+      "enlarged_height": 70,
+      "text": "~Fur kurze Zeit!Unser  JB\"Chakalaka\"",
+      "confidence": 37.9,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        92,
+        1636,
+        442,
+        29
+      ],
+      "original_width": 454,
+      "original_height": 37,
+      "enlarged_width": 908,
+      "enlarged_height": 74,
+      "text": "~SU6 ] iches Ma isgeiiise & WeiBkoh]",
+      "confidence": 30.47,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        132,
+        1667,
+        361,
+        26
+      ],
+      "original_width": 373,
+      "original_height": 34,
+      "enlarged_width": 746,
+      "enlarged_height": 68,
+      "text": "~exotisch & Ieicht scharf!",
+      "confidence": 36.21,
+      "column": 0
+    }
+  ]
+}

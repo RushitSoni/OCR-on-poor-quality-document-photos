@@ -1,0 +1,851 @@
+{
+  "image_id": "receipt_1247",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~10000186 James TBL 20/1\n\n20 WALTER\n\n[Page number: 2]\n\n~2 Singing Frog Lager @ 8.00 16.00 ~1 Creme Brulee ~Subtotal ~Total : (Please Print Last Name)",
+  "text_raw": "~Wynn/Encore\n~3131 S Las Vegas Blvd\n~Las Vegas , NV 89109\n~(702)  770-7000\n~SW Steakhouse\n~10000186   James\nTBL 20/1\n~CHK  180178\n~GST 2\n20 WALTER\n~12/1/2022 7:29 PM\n~1 Bread Basket\n~0,00\n2\n~2 Singing Frog Lager @ 8.00 16.00\n~1 Bud Light\n~9.00\n~1 Tuna Checkerboad\n~33 , 00\n'2 ###*\n~0.00\n~1 New York\n~78 , 00\n~1 Filet I202\n~94,00\n~1 Gratin\n~19.00\n~1 Spinach Grat\n~19,00\n~1 Mac & Cheese\n~19.00\n~1 Wild Mushrooms\n~19.00\n~2 Double Espresso   @ 7,00\n~14,00\n~1 Creme Brulee\n~18,00\n~Subtotal\n~5338. 00\n~Tax\n~828,31\n~Total\n'Due\n~$366.31\n~Gratuity :_\n~Total :\n~Wynn/Encore Rm # _\n(Please Print Last Name)\n~Signature",
+  "n_regions": 49,
+  "n_accepted": 9,
+  "n_rejected": 40,
+  "mean_conf": 70.4,
+  "ocr_time_s": 3.373,
+  "prep_time_s": 0.09,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        199,
+        153,
+        181,
+        29
+      ],
+      "original_width": 193,
+      "original_height": 37,
+      "enlarged_width": 386,
+      "enlarged_height": 74,
+      "text": "~Wynn/Encore",
+      "confidence": 32.91,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        133,
+        187,
+        314,
+        29
+      ],
+      "original_width": 326,
+      "original_height": 37,
+      "enlarged_width": 652,
+      "enlarged_height": 74,
+      "text": "~3131 S Las Vegas Blvd",
+      "confidence": 48.31,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        147,
+        220,
+        286,
+        29
+      ],
+      "original_width": 298,
+      "original_height": 37,
+      "enlarged_width": 596,
+      "enlarged_height": 74,
+      "text": "~Las Vegas , NV 89109",
+      "confidence": 32.96,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        188,
+        254,
+        219,
+        28
+      ],
+      "original_width": 231,
+      "original_height": 36,
+      "enlarged_width": 462,
+      "enlarged_height": 72,
+      "text": "~(702)  770-7000",
+      "confidence": 25.76,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        186,
+        286,
+        208,
+        26
+      ],
+      "original_width": 220,
+      "original_height": 34,
+      "enlarged_width": 440,
+      "enlarged_height": 68,
+      "text": "~SW Steakhouse",
+      "confidence": 36.78,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        15,
+        321,
+        218,
+        24
+      ],
+      "original_width": 230,
+      "original_height": 32,
+      "enlarged_width": 460,
+      "enlarged_height": 64,
+      "text": "~10000186   James",
+      "confidence": 56.17,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        212,
+        385,
+        138,
+        28
+      ],
+      "original_width": 150,
+      "original_height": 36,
+      "enlarged_width": 300,
+      "enlarged_height": 72,
+      "text": "TBL 20/1",
+      "confidence": 99.9,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        13,
+        387,
+        167,
+        24
+      ],
+      "original_width": 179,
+      "original_height": 32,
+      "enlarged_width": 358,
+      "enlarged_height": 64,
+      "text": "~CHK  180178",
+      "confidence": 27.92,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        479,
+        387,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "~GST 2",
+      "confidence": 16.19,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        212,
+        419,
+        155,
+        25
+      ],
+      "original_width": 167,
+      "original_height": 33,
+      "enlarged_width": 334,
+      "enlarged_height": 66,
+      "text": "20 WALTER",
+      "confidence": 94.58,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        161,
+        452,
+        259,
+        29
+      ],
+      "original_width": 271,
+      "original_height": 37,
+      "enlarged_width": 542,
+      "enlarged_height": 74,
+      "text": "~12/1/2022 7:29 PM",
+      "confidence": 41.28,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        28,
+        518,
+        218,
+        25
+      ],
+      "original_width": 230,
+      "original_height": 33,
+      "enlarged_width": 460,
+      "enlarged_height": 66,
+      "text": "~1 Bread Basket",
+      "confidence": 42.88,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        412,
+        519,
+        88,
+        24
+      ],
+      "original_width": 100,
+      "original_height": 32,
+      "enlarged_width": 200,
+      "enlarged_height": 64,
+      "text": "~0,00",
+      "confidence": 28.16,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        53,
+        552,
+        47,
+        24
+      ],
+      "original_width": 59,
+      "original_height": 32,
+      "enlarged_width": 118,
+      "enlarged_height": 64,
+      "text": "2",
+      "confidence": 99.97,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        26,
+        584,
+        474,
+        28
+      ],
+      "original_width": 486,
+      "original_height": 36,
+      "enlarged_width": 972,
+      "enlarged_height": 72,
+      "text": "~2 Singing Frog Lager @ 8.00 16.00",
+      "confidence": 53.33,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        28,
+        617,
+        178,
+        28
+      ],
+      "original_width": 190,
+      "original_height": 36,
+      "enlarged_width": 380,
+      "enlarged_height": 72,
+      "text": "~1 Bud Light",
+      "confidence": 29.71,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        412,
+        618,
+        88,
+        24
+      ],
+      "original_width": 100,
+      "original_height": 32,
+      "enlarged_width": 200,
+      "enlarged_height": 64,
+      "text": "~9.00",
+      "confidence": 47.34,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        28,
+        649,
+        272,
+        26
+      ],
+      "original_width": 284,
+      "original_height": 34,
+      "enlarged_width": 568,
+      "enlarged_height": 68,
+      "text": "~1 Tuna Checkerboad",
+      "confidence": 47.55,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        399,
+        651,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "~33 , 00",
+      "confidence": 25.71,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        26,
+        683,
+        220,
+        24
+      ],
+      "original_width": 232,
+      "original_height": 32,
+      "enlarged_width": 464,
+      "enlarged_height": 64,
+      "text": "'2 ###*",
+      "confidence": 10.71,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        412,
+        683,
+        88,
+        24
+      ],
+      "original_width": 100,
+      "original_height": 32,
+      "enlarged_width": 200,
+      "enlarged_height": 64,
+      "text": "~0.00",
+      "confidence": 26.32,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        28,
+        716,
+        165,
+        25
+      ],
+      "original_width": 177,
+      "original_height": 33,
+      "enlarged_width": 354,
+      "enlarged_height": 66,
+      "text": "~1 New York",
+      "confidence": 33.52,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        399,
+        716,
+        101,
+        25
+      ],
+      "original_width": 113,
+      "original_height": 33,
+      "enlarged_width": 226,
+      "enlarged_height": 66,
+      "text": "~78 , 00",
+      "confidence": 44.39,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        28,
+        748,
+        191,
+        26
+      ],
+      "original_width": 203,
+      "original_height": 34,
+      "enlarged_width": 406,
+      "enlarged_height": 68,
+      "text": "~1 Filet I202",
+      "confidence": 27.6,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        398,
+        750,
+        102,
+        24
+      ],
+      "original_width": 114,
+      "original_height": 32,
+      "enlarged_width": 228,
+      "enlarged_height": 64,
+      "text": "~94,00",
+      "confidence": 32.14,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        28,
+        783,
+        139,
+        24
+      ],
+      "original_width": 151,
+      "original_height": 32,
+      "enlarged_width": 302,
+      "enlarged_height": 64,
+      "text": "~1 Gratin",
+      "confidence": 35.62,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        401,
+        783,
+        99,
+        24
+      ],
+      "original_width": 111,
+      "original_height": 32,
+      "enlarged_width": 222,
+      "enlarged_height": 64,
+      "text": "~19.00",
+      "confidence": 44.14,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        28,
+        815,
+        217,
+        29
+      ],
+      "original_width": 229,
+      "original_height": 37,
+      "enlarged_width": 458,
+      "enlarged_height": 74,
+      "text": "~1 Spinach Grat",
+      "confidence": 34.29,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        401,
+        816,
+        99,
+        25
+      ],
+      "original_width": 111,
+      "original_height": 33,
+      "enlarged_width": 222,
+      "enlarged_height": 66,
+      "text": "~19,00",
+      "confidence": 39.29,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        28,
+        848,
+        218,
+        25
+      ],
+      "original_width": 230,
+      "original_height": 33,
+      "enlarged_width": 460,
+      "enlarged_height": 66,
+      "text": "~1 Mac & Cheese",
+      "confidence": 43.66,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        401,
+        849,
+        99,
+        24
+      ],
+      "original_width": 111,
+      "original_height": 32,
+      "enlarged_width": 222,
+      "enlarged_height": 64,
+      "text": "~19.00",
+      "confidence": 33.93,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        28,
+        881,
+        245,
+        25
+      ],
+      "original_width": 257,
+      "original_height": 33,
+      "enlarged_width": 514,
+      "enlarged_height": 66,
+      "text": "~1 Wild Mushrooms",
+      "confidence": 48.26,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        401,
+        882,
+        98,
+        24
+      ],
+      "original_width": 110,
+      "original_height": 32,
+      "enlarged_width": 220,
+      "enlarged_height": 64,
+      "text": "~19.00",
+      "confidence": 45.54,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        26,
+        914,
+        367,
+        28
+      ],
+      "original_width": 379,
+      "original_height": 36,
+      "enlarged_width": 758,
+      "enlarged_height": 72,
+      "text": "~2 Double Espresso   @ 7,00",
+      "confidence": 49.45,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        401,
+        915,
+        98,
+        24
+      ],
+      "original_width": 110,
+      "original_height": 32,
+      "enlarged_width": 220,
+      "enlarged_height": 64,
+      "text": "~14,00",
+      "confidence": 24.53,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        28,
+        947,
+        218,
+        25
+      ],
+      "original_width": 230,
+      "original_height": 33,
+      "enlarged_width": 460,
+      "enlarged_height": 66,
+      "text": "~1 Creme Brulee",
+      "confidence": 54.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        401,
+        948,
+        99,
+        24
+      ],
+      "original_width": 111,
+      "original_height": 32,
+      "enlarged_width": 222,
+      "enlarged_height": 64,
+      "text": "~18,00",
+      "confidence": 32.23,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        52,
+        1012,
+        138,
+        26
+      ],
+      "original_width": 150,
+      "original_height": 34,
+      "enlarged_width": 300,
+      "enlarged_height": 68,
+      "text": "~Subtotal",
+      "confidence": 52.71,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        372,
+        1013,
+        128,
+        27
+      ],
+      "original_width": 140,
+      "original_height": 35,
+      "enlarged_width": 280,
+      "enlarged_height": 70,
+      "text": "~5338. 00",
+      "confidence": 12.82,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        53,
+        1046,
+        74,
+        25
+      ],
+      "original_width": 86,
+      "original_height": 33,
+      "enlarged_width": 172,
+      "enlarged_height": 66,
+      "text": "~Tax",
+      "confidence": 42.0,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        385,
+        1046,
+        111,
+        28
+      ],
+      "original_width": 123,
+      "original_height": 36,
+      "enlarged_width": 246,
+      "enlarged_height": 72,
+      "text": "~828,31",
+      "confidence": 10.25,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        12,
+        1079,
+        159,
+        26
+      ],
+      "original_width": 171,
+      "original_height": 34,
+      "enlarged_width": 342,
+      "enlarged_height": 68,
+      "text": "~Total",
+      "confidence": 46.86,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        172,
+        1080,
+        112,
+        25
+      ],
+      "original_width": 124,
+      "original_height": 33,
+      "enlarged_width": 248,
+      "enlarged_height": 66,
+      "text": "'Due",
+      "confidence": 21.61,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        358,
+        1080,
+        212,
+        27
+      ],
+      "original_width": 224,
+      "original_height": 35,
+      "enlarged_width": 448,
+      "enlarged_height": 70,
+      "text": "~$366.31",
+      "confidence": 29.28,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        12,
+        1178,
+        556,
+        27
+      ],
+      "original_width": 568,
+      "original_height": 35,
+      "enlarged_width": 1136,
+      "enlarged_height": 70,
+      "text": "~Gratuity :_",
+      "confidence": 40.73,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        26,
+        1241,
+        529,
+        28
+      ],
+      "original_width": 541,
+      "original_height": 36,
+      "enlarged_width": 1082,
+      "enlarged_height": 72,
+      "text": "~Total :",
+      "confidence": 51.12,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        13,
+        1307,
+        555,
+        28
+      ],
+      "original_width": 567,
+      "original_height": 36,
+      "enlarged_width": 1134,
+      "enlarged_height": 72,
+      "text": "~Wynn/Encore Rm # _",
+      "confidence": 45.52,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        121,
+        1437,
+        350,
+        28
+      ],
+      "original_width": 362,
+      "original_height": 36,
+      "enlarged_width": 724,
+      "enlarged_height": 72,
+      "text": "(Please Print Last Name)",
+      "confidence": 71.85,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        212,
+        1567,
+        154,
+        28
+      ],
+      "original_width": 166,
+      "original_height": 36,
+      "enlarged_width": 332,
+      "enlarged_height": 72,
+      "text": "~Signature",
+      "confidence": 40.99,
+      "column": 0
+    }
+  ]
+}

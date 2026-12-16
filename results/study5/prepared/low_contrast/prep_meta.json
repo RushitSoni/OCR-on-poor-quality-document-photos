@@ -1,0 +1,44 @@
+{
+  "image_id": "low_contrast",
+  "image_shape": [
+    1474,
+    1165,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 0,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 1,
+    "filtered_boxes": 0
+  },
+  "diagnostics": {
+    "otsu_threshold": 145.0,
+    "denoise": {
+      "noisy": {
+        "mse": 400.42,
+        "psnr_db": 22.11
+      },
+      "gaussian": {
+        "mse": 31.06,
+        "psnr_db": 33.21
+      },
+      "median": {
+        "mse": 26.59,
+        "psnr_db": 33.88
+      },
+      "bilateral": {
+        "mse": 12.32,
+        "psnr_db": 37.23
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 6.927,
+      "remaining_error": 0.073
+    }
+  },
+  "diagnostics_time_s": 9.607,
+  "prep_time_s": 2.15
+}

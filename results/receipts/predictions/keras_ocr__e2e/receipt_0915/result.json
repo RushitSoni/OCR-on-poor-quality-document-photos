@@ -1,0 +1,438 @@
+{
+  "image_id": "receipt_0915",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "room no 17003 jens walter conf no 895557014 apimeister consulting gmbh arrival 11128121 freidrichstr 123 departure 12102121\n\n101 17 berlin\n\ndate description room charges payments\n\n1128121 deposit applied 209975\n\n128121 deposit applied 1 222 32\n\ni 1128121 room rate 185 00\n\n1 1128121 room tax 24 75\n\nt 128121 resort fee 391 00\n\n1 128121 resort fee tax 51 22\n\n1 128121 guest overnight parking fee 15 00\n\n1 129121 room rate 22500\n\n1 129121 room tax 30 11\n\n1 129121 resort fee 399 00\n\n1 129121 resort fee tax 51 22\n\n1 129121 guest overnight parking fee 15 00\n\n1 130121 room rate 138 75\n\n1 130121 room tax 18 56\n\n1 130121 resort fee 39 00\n\nl 130121 resort fee tax 522\n\n1 130121 guest overnight parking fee 15 00\n\n1210121 room rate 329 00\n\n1210121 room tax 44 02\n\n1210121 resort fee 39 00\n\n1210121 resort fee tax 51 22\n\n12101121 guest overnight parking fee 15 00\n\n12102121 mastercard 200 00\n\nxxxxerxesissz xxixx mastercard xxxxexexist total usd 200 00 aid tvri tsi iadi arci",
+  "text_raw": "room no 17003\njens walter conf no 895557014\napimeister consulting gmbh arrival 11128121\nfreidrichstr 123 departure 12102121\n101 17 berlin\ndate description room charges payments\n1128121 deposit applied 209975\n128121 deposit applied 1 222 32\ni 1128121 room rate 185 00\n1 1128121 room tax 24 75\nt 128121 resort fee 391 00\n1 128121 resort fee tax 51 22\n1 128121 guest overnight parking fee 15 00\n1 129121 room rate 22500\n1 129121 room tax 30 11\n1 129121 resort fee 399 00\n1 129121 resort fee tax 51 22\n1 129121 guest overnight parking fee 15 00\n1 130121 room rate 138 75\n1 130121 room tax 18 56\n1 130121 resort fee 39 00\nl 130121 resort fee tax 522\n1 130121 guest overnight parking fee 15 00\n1210121 room rate 329 00\n1210121 room tax 44 02\n1210121 resort fee 39 00\n1210121 resort fee tax 51 22\n12101121 guest overnight parking fee 15 00\n12102121 mastercard 200 00\nxxxxerxesissz xxixx\nmastercard xxxxexexist\ntotal usd 200 00\naid\ntvri tsi\niadi arci",
+  "n_regions": 35,
+  "n_accepted": 35,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 25.811,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "room no 17003",
+      "confidence": null,
+      "bbox": [
+        1173,
+        260,
+        245,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "jens walter conf no 895557014",
+      "confidence": null,
+      "bbox": [
+        160,
+        284,
+        1318,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "apimeister consulting gmbh arrival 11128121",
+      "confidence": null,
+      "bbox": [
+        162,
+        317,
+        1284,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "freidrichstr 123 departure 12102121",
+      "confidence": null,
+      "bbox": [
+        160,
+        359,
+        1286,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "101 17 berlin",
+      "confidence": null,
+      "bbox": [
+        162,
+        395,
+        198,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "date description room charges payments",
+      "confidence": null,
+      "bbox": [
+        228,
+        510,
+        1266,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1128121 deposit applied 209975",
+      "confidence": null,
+      "bbox": [
+        230,
+        579,
+        1263,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "128121 deposit applied 1 222 32",
+      "confidence": null,
+      "bbox": [
+        239,
+        622,
+        1254,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "i 1128121 room rate 185 00",
+      "confidence": null,
+      "bbox": [
+        233,
+        664,
+        1008,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 1128121 room tax 24 75",
+      "confidence": null,
+      "bbox": [
+        230,
+        707,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "t 128121 resort fee 391 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        750,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 128121 resort fee tax 51 22",
+      "confidence": null,
+      "bbox": [
+        230,
+        793,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1 128121 guest overnight parking fee 15 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        832,
+        1011,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 129121 room rate 22500",
+      "confidence": null,
+      "bbox": [
+        230,
+        876,
+        1011,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "1 129121 room tax 30 11",
+      "confidence": null,
+      "bbox": [
+        230,
+        917,
+        1004,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "1 129121 resort fee 399 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        961,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "1 129121 resort fee tax 51 22",
+      "confidence": null,
+      "bbox": [
+        230,
+        1004,
+        1008,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "1 129121 guest overnight parking fee 15 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        1044,
+        1008,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "1 130121 room rate 138 75",
+      "confidence": null,
+      "bbox": [
+        230,
+        1090,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "1 130121 room tax 18 56",
+      "confidence": null,
+      "bbox": [
+        230,
+        1132,
+        1008,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "1 130121 resort fee 39 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        1175,
+        1008,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "l 130121 resort fee tax 522",
+      "confidence": null,
+      "bbox": [
+        230,
+        1216,
+        1006,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "1 130121 guest overnight parking fee 15 00",
+      "confidence": null,
+      "bbox": [
+        230,
+        1257,
+        1008,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "1210121 room rate 329 00",
+      "confidence": null,
+      "bbox": [
+        228,
+        1301,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "1210121 room tax 44 02",
+      "confidence": null,
+      "bbox": [
+        228,
+        1344,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "1210121 resort fee 39 00",
+      "confidence": null,
+      "bbox": [
+        224,
+        1379,
+        1015,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "1210121 resort fee tax 51 22",
+      "confidence": null,
+      "bbox": [
+        228,
+        1430,
+        1011,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "12101121 guest overnight parking fee 15 00",
+      "confidence": null,
+      "bbox": [
+        228,
+        1469,
+        1011,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "12102121 mastercard 200 00",
+      "confidence": null,
+      "bbox": [
+        226,
+        1513,
+        1265,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "xxxxerxesissz xxixx",
+      "confidence": null,
+      "bbox": [
+        491,
+        1554,
+        470,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "mastercard xxxxexexist",
+      "confidence": null,
+      "bbox": [
+        498,
+        1601,
+        483,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "total usd 200 00",
+      "confidence": null,
+      "bbox": [
+        498,
+        1628,
+        243,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "aid",
+      "confidence": null,
+      "bbox": [
+        498,
+        1660,
+        53,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "tvri tsi",
+      "confidence": null,
+      "bbox": [
+        498,
+        1688,
+        121,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "iadi arci",
+      "confidence": null,
+      "bbox": [
+        495,
+        1718,
+        128,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

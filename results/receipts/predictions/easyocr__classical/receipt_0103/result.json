@@ -1,0 +1,392 @@
+{
+  "image_id": "receipt_0103",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "604-488-0045 Order# 2420569 To Go Order Server; PH T 82,50 Add Hutella 813,13 Currercics 813,13 81,82 He nw have Gift Cards ad Feusable Tublers!\n\nPurchase & Reusable Tubler and receive a",
+  "text_raw": "604-488-0045\nOrder# 2420569\nTo Go Order\nServer; PH T\nDate; 2018-08*31 , 6,14 PH\nS1O,OO\n82,50\nAdd Hutella\n4812,50\n80,68\n4813,13\n813,13\nCurrercics\n4\n813,13\n81,82\nHe nw have Gift Cards ad Feusable\nTublers!\nPurchase & Reusable Tubler and receive a\n4\nS1O Gift Card?\nCST # 86601 2420 RTOOOL",
+  "n_regions": 22,
+  "n_accepted": 13,
+  "n_rejected": 9,
+  "mean_conf": 76.3,
+  "ocr_time_s": 1.134,
+  "prep_time_s": 0.048,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        169,
+        372,
+        175,
+        41
+      ],
+      "original_width": 187,
+      "original_height": 49,
+      "enlarged_width": 374,
+      "enlarged_height": 98,
+      "text": "604-488-0045",
+      "confidence": 70.31,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        323,
+        446,
+        197,
+        43
+      ],
+      "original_width": 209,
+      "original_height": 51,
+      "enlarged_width": 418,
+      "enlarged_height": 102,
+      "text": "Order# 2420569",
+      "confidence": 58.24,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        358,
+        493,
+        162,
+        42
+      ],
+      "original_width": 174,
+      "original_height": 50,
+      "enlarged_width": 348,
+      "enlarged_height": 100,
+      "text": "To Go Order",
+      "confidence": 58.1,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        346,
+        541,
+        174,
+        41
+      ],
+      "original_width": 186,
+      "original_height": 49,
+      "enlarged_width": 372,
+      "enlarged_height": 98,
+      "text": "Server; PH T",
+      "confidence": 95.12,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        193,
+        587,
+        327,
+        46
+      ],
+      "original_width": 339,
+      "original_height": 54,
+      "enlarged_width": 678,
+      "enlarged_height": 108,
+      "text": "Date; 2018-08*31 , 6,14 PH",
+      "confidence": 26.59,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        416,
+        680,
+        104,
+        45
+      ],
+      "original_width": 116,
+      "original_height": 53,
+      "enlarged_width": 232,
+      "enlarged_height": 106,
+      "text": "S1O,OO",
+      "confidence": 33.43,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        428,
+        727,
+        92,
+        45
+      ],
+      "original_width": 104,
+      "original_height": 53,
+      "enlarged_width": 208,
+      "enlarged_height": 106,
+      "text": "82,50",
+      "confidence": 96.3,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        29,
+        772,
+        162,
+        43
+      ],
+      "original_width": 174,
+      "original_height": 51,
+      "enlarged_width": 348,
+      "enlarged_height": 102,
+      "text": "Add Hutella",
+      "confidence": 79.73,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        416,
+        866,
+        104,
+        45
+      ],
+      "original_width": 116,
+      "original_height": 53,
+      "enlarged_width": 232,
+      "enlarged_height": 106,
+      "text": "4812,50",
+      "confidence": 23.77,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        428,
+        913,
+        92,
+        44
+      ],
+      "original_width": 104,
+      "original_height": 52,
+      "enlarged_width": 208,
+      "enlarged_height": 104,
+      "text": "80,68",
+      "confidence": 38.92,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        417,
+        1006,
+        105,
+        45
+      ],
+      "original_width": 117,
+      "original_height": 53,
+      "enlarged_width": 234,
+      "enlarged_height": 106,
+      "text": "4813,13",
+      "confidence": 36.39,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        417,
+        1111,
+        104,
+        43
+      ],
+      "original_width": 116,
+      "original_height": 51,
+      "enlarged_width": 232,
+      "enlarged_height": 102,
+      "text": "813,13",
+      "confidence": 63.63,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        182,
+        1214,
+        151,
+        40
+      ],
+      "original_width": 163,
+      "original_height": 48,
+      "enlarged_width": 326,
+      "enlarged_height": 96,
+      "text": "Currercics",
+      "confidence": 90.88,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        268,
+        1215,
+        38,
+        7
+      ],
+      "original_width": 50,
+      "original_height": 15,
+      "enlarged_width": 100,
+      "enlarged_height": 30,
+      "text": "4",
+      "confidence": 43.49,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        417,
+        1260,
+        104,
+        44
+      ],
+      "original_width": 116,
+      "original_height": 52,
+      "enlarged_width": 232,
+      "enlarged_height": 104,
+      "text": "813,13",
+      "confidence": 97.79,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        417,
+        1305,
+        104,
+        45
+      ],
+      "original_width": 116,
+      "original_height": 53,
+      "enlarged_width": 232,
+      "enlarged_height": 106,
+      "text": "81,82",
+      "confidence": 63.73,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        42,
+        1408,
+        444,
+        43
+      ],
+      "original_width": 456,
+      "original_height": 51,
+      "enlarged_width": 912,
+      "enlarged_height": 102,
+      "text": "He nw have Gift Cards ad Feusable",
+      "confidence": 62.01,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        194,
+        1454,
+        136,
+        41
+      ],
+      "original_width": 148,
+      "original_height": 49,
+      "enlarged_width": 296,
+      "enlarged_height": 98,
+      "text": "Tublers!",
+      "confidence": 87.81,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        7,
+        1499,
+        515,
+        43
+      ],
+      "original_width": 527,
+      "original_height": 51,
+      "enlarged_width": 1054,
+      "enlarged_height": 102,
+      "text": "Purchase & Reusable Tubler and receive a",
+      "confidence": 68.3,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        433,
+        1502,
+        38,
+        7
+      ],
+      "original_width": 50,
+      "original_height": 15,
+      "enlarged_width": 100,
+      "enlarged_height": 30,
+      "text": "4",
+      "confidence": 28.76,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        159,
+        1545,
+        196,
+        46
+      ],
+      "original_width": 208,
+      "original_height": 54,
+      "enlarged_width": 416,
+      "enlarged_height": 108,
+      "text": "S1O Gift Card?",
+      "confidence": 46.52,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        112,
+        1593,
+        302,
+        41
+      ],
+      "original_width": 314,
+      "original_height": 49,
+      "enlarged_width": 628,
+      "enlarged_height": 98,
+      "text": "CST # 86601 2420 RTOOOL",
+      "confidence": 33.29,
+      "column": 0
+    }
+  ]
+}

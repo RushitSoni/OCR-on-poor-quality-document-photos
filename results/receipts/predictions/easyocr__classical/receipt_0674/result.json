@@ -1,0 +1,528 @@
+{
+  "image_id": "receipt_0674",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Subtotal ~Total VAT RATE ~- Check Llosed",
+  "text_raw": "00z\n~FIVE GUYS BURGF : - J FRIES\n~Store . 1 -3(23\n~George' s Stree -, Dubl in\n~01 9089 319\n~Order #43\n~Host: Xavier\n~Order #43\n~BC\n~LETTUCE\n~TOMATO\n~_->BACON\n~4.90\nf . :\n3| . $\n~3.85\n~Sod? .\nSubtotal\n~Total Tax\n~Total\n~20.25\n\"Five Guys\n~MasterCerd\nAuth:i'064C2\nVAT RATE\n~9% NET: 15.05 VAT: 1.35\n~23 NET:   3.13 VAT: 0. 72\n~XxWyx\n~WAT No. 342312311\n~- Check Llosed",
+  "n_regions": 30,
+  "n_accepted": 4,
+  "n_rejected": 26,
+  "mean_conf": 79.6,
+  "ocr_time_s": 2.327,
+  "prep_time_s": 0.064,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        394,
+        27,
+        172,
+        70
+      ],
+      "original_width": 184,
+      "original_height": 78,
+      "enlarged_width": 368,
+      "enlarged_height": 156,
+      "text": "00z",
+      "confidence": 33.31,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        115,
+        123,
+        392,
+        26
+      ],
+      "original_width": 404,
+      "original_height": 34,
+      "enlarged_width": 808,
+      "enlarged_height": 68,
+      "text": "~FIVE GUYS BURGF : - J FRIES",
+      "confidence": 34.06,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        208,
+        157,
+        219,
+        24
+      ],
+      "original_width": 231,
+      "original_height": 32,
+      "enlarged_width": 462,
+      "enlarged_height": 64,
+      "text": "~Store . 1 -3(23",
+      "confidence": 13.4,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        142,
+        190,
+        338,
+        27
+      ],
+      "original_width": 350,
+      "original_height": 35,
+      "enlarged_width": 700,
+      "enlarged_height": 70,
+      "text": "~George' s Stree -, Dubl in",
+      "confidence": 42.57,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        221,
+        223,
+        180,
+        24
+      ],
+      "original_width": 192,
+      "original_height": 32,
+      "enlarged_width": 384,
+      "enlarged_height": 64,
+      "text": "~01 9089 319",
+      "confidence": 29.76,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        183,
+        289,
+        271,
+        24
+      ],
+      "original_width": 283,
+      "original_height": 32,
+      "enlarged_width": 566,
+      "enlarged_height": 64,
+      "text": "~Order #43",
+      "confidence": 39.83,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        23,
+        356,
+        191,
+        24
+      ],
+      "original_width": 203,
+      "original_height": 32,
+      "enlarged_width": 406,
+      "enlarged_height": 64,
+      "text": "~Host: Xavier",
+      "confidence": 42.01,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        23,
+        389,
+        153,
+        24
+      ],
+      "original_width": 165,
+      "original_height": 32,
+      "enlarged_width": 330,
+      "enlarged_height": 64,
+      "text": "~Order #43",
+      "confidence": 40.34,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        23,
+        488,
+        61,
+        24
+      ],
+      "original_width": 73,
+      "original_height": 32,
+      "enlarged_width": 146,
+      "enlarged_height": 64,
+      "text": "~BC",
+      "confidence": 12.17,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        49,
+        521,
+        127,
+        23
+      ],
+      "original_width": 139,
+      "original_height": 31,
+      "enlarged_width": 278,
+      "enlarged_height": 62,
+      "text": "~LETTUCE",
+      "confidence": 40.6,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        50,
+        554,
+        113,
+        23
+      ],
+      "original_width": 125,
+      "original_height": 31,
+      "enlarged_width": 250,
+      "enlarged_height": 62,
+      "text": "~TOMATO",
+      "confidence": 46.04,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        50,
+        586,
+        139,
+        24
+      ],
+      "original_width": 151,
+      "original_height": 32,
+      "enlarged_width": 302,
+      "enlarged_height": 64,
+      "text": "~_->BACON",
+      "confidence": 18.54,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        524,
+        618,
+        88,
+        24
+      ],
+      "original_width": 99,
+      "original_height": 32,
+      "enlarged_width": 198,
+      "enlarged_height": 64,
+      "text": "~4.90",
+      "confidence": 16.54,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        23,
+        620,
+        73,
+        10
+      ],
+      "original_width": 85,
+      "original_height": 18,
+      "enlarged_width": 170,
+      "enlarged_height": 36,
+      "text": "f . :",
+      "confidence": 8.85,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        23,
+        634,
+        69,
+        12
+      ],
+      "original_width": 81,
+      "original_height": 20,
+      "enlarged_width": 162,
+      "enlarged_height": 40,
+      "text": "3| . $",
+      "confidence": 8.3,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        525,
+        651,
+        87,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "~3.85",
+      "confidence": 34.18,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        23,
+        653,
+        85,
+        25
+      ],
+      "original_width": 97,
+      "original_height": 33,
+      "enlarged_width": 194,
+      "enlarged_height": 66,
+      "text": "~Sod? .",
+      "confidence": 17.62,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        22,
+        719,
+        136,
+        24
+      ],
+      "original_width": 148,
+      "original_height": 32,
+      "enlarged_width": 296,
+      "enlarged_height": 64,
+      "text": "Subtotal",
+      "confidence": 96.65,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        23,
+        818,
+        153,
+        24
+      ],
+      "original_width": 165,
+      "original_height": 32,
+      "enlarged_width": 330,
+      "enlarged_height": 64,
+      "text": "~Total Tax",
+      "confidence": 30.13,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        288,
+        915,
+        156,
+        23
+      ],
+      "original_width": 168,
+      "original_height": 31,
+      "enlarged_width": 336,
+      "enlarged_height": 62,
+      "text": "~Total",
+      "confidence": 61.53,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        447,
+        915,
+        164,
+        23
+      ],
+      "original_width": 176,
+      "original_height": 31,
+      "enlarged_width": 352,
+      "enlarged_height": 62,
+      "text": "~20.25",
+      "confidence": 47.41,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        24,
+        916,
+        270,
+        25
+      ],
+      "original_width": 282,
+      "original_height": 33,
+      "enlarged_width": 564,
+      "enlarged_height": 66,
+      "text": "\"Five Guys",
+      "confidence": 34.97,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        23,
+        981,
+        166,
+        24
+      ],
+      "original_width": 178,
+      "original_height": 32,
+      "enlarged_width": 356,
+      "enlarged_height": 64,
+      "text": "~MasterCerd",
+      "confidence": 34.9,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        48,
+        1014,
+        181,
+        24
+      ],
+      "original_width": 193,
+      "original_height": 32,
+      "enlarged_width": 386,
+      "enlarged_height": 64,
+      "text": "Auth:i'064C2",
+      "confidence": 22.14,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        22,
+        1112,
+        140,
+        23
+      ],
+      "original_width": 152,
+      "original_height": 31,
+      "enlarged_width": 304,
+      "enlarged_height": 62,
+      "text": "VAT RATE",
+      "confidence": 92.4,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        22,
+        1143,
+        338,
+        25
+      ],
+      "original_width": 350,
+      "original_height": 33,
+      "enlarged_width": 700,
+      "enlarged_height": 66,
+      "text": "~9% NET: 15.05 VAT: 1.35",
+      "confidence": 38.78,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        22,
+        1176,
+        352,
+        24
+      ],
+      "original_width": 364,
+      "original_height": 32,
+      "enlarged_width": 728,
+      "enlarged_height": 64,
+      "text": "~23 NET:   3.13 VAT: 0. 72",
+      "confidence": 35.56,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        260,
+        1244,
+        114,
+        16
+      ],
+      "original_width": 126,
+      "original_height": 24,
+      "enlarged_width": 252,
+      "enlarged_height": 48,
+      "text": "~XxWyx",
+      "confidence": 2.98,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        181,
+        1306,
+        259,
+        24
+      ],
+      "original_width": 271,
+      "original_height": 32,
+      "enlarged_width": 542,
+      "enlarged_height": 64,
+      "text": "~WAT No. 342312311",
+      "confidence": 21.99,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        196,
+        1372,
+        217,
+        23
+      ],
+      "original_width": 229,
+      "original_height": 31,
+      "enlarged_width": 458,
+      "enlarged_height": 62,
+      "text": "~- Check Llosed",
+      "confidence": 67.82,
+      "column": 0
+    }
+  ]
+}

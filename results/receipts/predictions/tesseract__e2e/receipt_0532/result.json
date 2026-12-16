@@ -1,0 +1,222 @@
+{
+  "image_id": "receipt_0532",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "CHOWDER HUT\n\n2890 Taylor Street\n\nSan Francisco, CA 94133\n\n346923 EduarcoR\n\nEat COKE 3.09 | SPICY FISH 16.29 XXXXXXXXXXXX4702 M/C 21015 Food 16.29 Beverage 3.09 Tax 1.68 Payment",
+  "text_raw": "CHOWDER HUT\n2890 Taylor Street\nSan Francisco, CA 94133\n346923 EduarcoR\nUnk 1883 ‘huge ‘2 02: 45 “Ost ]\nHERE\nEat\nCOKE 3.09\n| SPICY FISH 16.29\nXXXXXXXXXXXX4702\nM/C 21015\nFood 16.29\nBeverage 3.09\nTax 1.68\nSF EnpHnd cs, a \\\n5008\nPayment",
+  "n_regions": 17,
+  "n_accepted": 13,
+  "n_rejected": 4,
+  "mean_conf": 83.27,
+  "ocr_time_s": 0.379,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "CHOWDER HUT",
+      "confidence": 95.5,
+      "bbox": [
+        168,
+        118,
+        288,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "2890 Taylor Street",
+      "confidence": 96.0,
+      "bbox": [
+        208,
+        143,
+        236,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "San Francisco, CA 94133",
+      "confidence": 95.5,
+      "bbox": [
+        168,
+        170,
+        304,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "346923 EduarcoR",
+      "confidence": 75.0,
+      "bbox": [
+        75,
+        219,
+        197,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Unk 1883 ‘huge ‘2 02: 45 “Ost ]",
+      "confidence": 46.75,
+      "bbox": [
+        62,
+        252,
+        526,
+        63
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "HERE",
+      "confidence": 21.0,
+      "bbox": [
+        199,
+        309,
+        124,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Eat",
+      "confidence": 64.0,
+      "bbox": [
+        103,
+        311,
+        86,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "COKE 3.09",
+      "confidence": 95.5,
+      "bbox": [
+        115,
+        349,
+        437,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "| SPICY FISH 16.29",
+      "confidence": 83.0,
+      "bbox": [
+        91,
+        375,
+        461,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "XXXXXXXXXXXX4702",
+      "confidence": 52.0,
+      "bbox": [
+        102,
+        402,
+        210,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "M/C 21015",
+      "confidence": 66.0,
+      "bbox": [
+        115,
+        427,
+        437,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Food 16.29",
+      "confidence": 95.5,
+      "bbox": [
+        116,
+        475,
+        436,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Beverage 3.09",
+      "confidence": 94.0,
+      "bbox": [
+        115,
+        500,
+        437,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Tax 1.68",
+      "confidence": 75.5,
+      "bbox": [
+        115,
+        518,
+        437,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "SF EnpHnd cs, a \\",
+      "confidence": 42.8,
+      "bbox": [
+        115,
+        521,
+        352,
+        70
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "5008",
+      "confidence": 19.0,
+      "bbox": [
+        488,
+        553,
+        64,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Payment",
+      "confidence": 95.0,
+      "bbox": [
+        115,
+        582,
+        90,
+        26
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "image_id": "receipt_0705",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "CHECK # 2336091 DATE 9/29/22 TABLE # B3 TIME 2 : 42PM DOWN-DINE Cecilia ITEMS ORDERED AMQUNT\n\n2 TALL SAM ADAMS LAGER 22,50\n\nSUBTOTAL 51 45 Surcharge 1.54 TAX 6.22 TOTAL DUE 59 21 # OF GUESTS Giordano ' s Gold Coast Magnif icert Mile (312) 951-0747 giordanos. com/talk-to-us This Giordano '$ restaurant is temporarily administering 3% surcharge Please scan the code below to pay For vour convenience we are providing suggested gratuity\n\n203 810,29",
+  "text_raw": "# #\nCHECK # 2336091 DATE 9/29/22\nTABLE # B3 TIME 2 : 42PM\nDOWN-DINE Cecilia\nITEMS  ORDERED AMQUNT\nSML  STF MEAT &MORE 28. 95\n2 TALL SAM ADAMS LAGER 22,50\nSUBTOTAL 51 45\nSurcharge 1.54\nTAX 6.22\nTOTAL DUE 59 21\n# OF  GUESTS\nGiordano ' s Gold Coast Magnif icert Mile\n(312) 951-0747\nHow did we do? TelI Us at:\ngiordanos. com/talk-to-us\nThis Giordano '$ restaurant is\ntemporarily administering\n3% surcharge\n0n a/1 guest checks\nPlease scan the code below to pay\nFor vour convenience we are\nproviding suggested gratuity\nKXonv 18% 89,26\n158 47,72\n3\n203 810,29",
+  "n_regions": 27,
+  "n_accepted": 20,
+  "n_rejected": 7,
+  "mean_conf": 84.05,
+  "ocr_time_s": 8.273,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "# #",
+      "confidence": 71.68,
+      "bbox": [
+        42,
+        118,
+        538,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CHECK # 2336091 DATE 9/29/22",
+      "confidence": 91.88,
+      "bbox": [
+        54,
+        147,
+        515,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "TABLE # B3 TIME 2 : 42PM",
+      "confidence": 81.25,
+      "bbox": [
+        56,
+        179,
+        513,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "DOWN-DINE Cecilia",
+      "confidence": 78.81,
+      "bbox": [
+        162,
+        280,
+        260,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ITEMS  ORDERED AMQUNT",
+      "confidence": 87.11,
+      "bbox": [
+        107,
+        343,
+        476,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "SML  STF MEAT &MORE 28. 95",
+      "confidence": 42.72,
+      "bbox": [
+        136,
+        412,
+        446,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 TALL SAM ADAMS LAGER 22,50",
+      "confidence": 73.2,
+      "bbox": [
+        109,
+        443,
+        471,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "SUBTOTAL 51 45",
+      "confidence": 99.98,
+      "bbox": [
+        95,
+        575,
+        485,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Surcharge 1.54",
+      "confidence": 99.87,
+      "bbox": [
+        67,
+        607,
+        513,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "TAX 6.22",
+      "confidence": 98.77,
+      "bbox": [
+        230,
+        639,
+        351,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "TOTAL DUE 59 21",
+      "confidence": 99.18,
+      "bbox": [
+        69,
+        739,
+        506,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "# OF  GUESTS",
+      "confidence": 67.41,
+      "bbox": [
+        283,
+        871,
+        156,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Giordano ' s Gold Coast Magnif icert Mile",
+      "confidence": 61.96,
+      "bbox": [
+        41,
+        935,
+        544,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "(312) 951-0747",
+      "confidence": 95.51,
+      "bbox": [
+        215,
+        969,
+        196,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "How did we do? TelI Us at:",
+      "confidence": 44.65,
+      "bbox": [
+        135,
+        1035,
+        354,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "giordanos. com/talk-to-us",
+      "confidence": 78.24,
+      "bbox": [
+        147,
+        1069,
+        330,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "This Giordano '$ restaurant is",
+      "confidence": 78.58,
+      "bbox": [
+        109,
+        1135,
+        395,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "temporarily administering",
+      "confidence": 81.52,
+      "bbox": [
+        123,
+        1166,
+        342,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "3% surcharge",
+      "confidence": 98.34,
+      "bbox": [
+        229,
+        1201,
+        170,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "0n a/1 guest checks",
+      "confidence": 44.14,
+      "bbox": [
+        176,
+        1235,
+        264,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Please scan the code below to pay",
+      "confidence": 93.99,
+      "bbox": [
+        81,
+        1299,
+        450,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "For vour convenience we are",
+      "confidence": 63.66,
+      "bbox": [
+        123,
+        1597,
+        368,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "providing suggested gratuity",
+      "confidence": 93.96,
+      "bbox": [
+        107,
+        1626,
+        412,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "KXonv 18% 89,26",
+      "confidence": 41.39,
+      "bbox": [
+        5,
+        1656,
+        380,
+        207
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "158 47,72",
+      "confidence": 47.75,
+      "bbox": [
+        232,
+        1696,
+        154,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "3",
+      "confidence": 46.1,
+      "bbox": [
+        112,
+        1732,
+        129,
+        130
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "203 810,29",
+      "confidence": 57.84,
+      "bbox": [
+        230,
+        1760,
+        168,
+        32
+      ],
+      "column": 0
+    }
+  ]
+}

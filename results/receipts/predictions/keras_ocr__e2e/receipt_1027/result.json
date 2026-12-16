@@ -1,0 +1,378 @@
+{
+  "image_id": "receipt_1027",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "pizzeria no gooa1z\n\n444 rue mcgill montreal qc\n\nhzy 2g1 j tell 15144 3794490 mar 10 septembre 2024 addiion hssesoa 1 table 714\n\n2 boreale rousse 513300\n\nl pizza jambon s1900 sous total s32800 tps s1160 tyq s3 19 total ss6 79 tpsh 726416697 rtooo1 tvah 122488800 tgoo01 no soomc marque de commerce de groupe no900 pizzeria napol itai ine incs emp loyee sous licence heureh 19155 t client merci thank you vous avez ete servi par maya tpsa 160 s tyqi 35 19 s total 5e 79 st facture originale\n\n202409 10 199 55 43 meva 15746601061649\n\npizzeria no 90012\n\n444 rue mcgill montreal\n\nx s es r s c sa n tt",
+  "text_raw": "pizzeria no gooa1z\n444 rue mcgill montreal qc\nhzy 2g1 j tell 15144 3794490\nmar 10 septembre 2024\naddiion hssesoa 1\ntable 714\n2 boreale rousse 513300\nl pizza jambon s1900\nsous total s32800\ntps s1160\ntyq s3 19\ntotal ss6 79\ntpsh 726416697 rtooo1\ntvah 122488800 tgoo01\nno soomc marque de commerce\nde groupe no900 pizzeria\nnapol itai ine incs emp loyee sous\nlicence\nheureh 19155 t client\nmerci\nthank you\nvous avez ete servi\npar maya\ntpsa 160 s tyqi 35 19 s\ntotal 5e 79 st\nfacture originale\n202409 10 199 55 43 meva 15746601061649\npizzeria no 90012\n444 rue mcgill montreal\nx s es r s c sa n tt",
+  "n_regions": 30,
+  "n_accepted": 30,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 23.196,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "pizzeria no gooa1z",
+      "confidence": null,
+      "bbox": [
+        38,
+        114,
+        484,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "444 rue mcgill montreal qc",
+      "confidence": null,
+      "bbox": [
+        105,
+        148,
+        376,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "hzy 2g1 j tell 15144 3794490",
+      "confidence": null,
+      "bbox": [
+        104,
+        179,
+        378,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "mar 10 septembre 2024",
+      "confidence": null,
+      "bbox": [
+        144,
+        281,
+        286,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "addiion hssesoa 1",
+      "confidence": null,
+      "bbox": [
+        40,
+        312,
+        474,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "table 714",
+      "confidence": null,
+      "bbox": [
+        226,
+        345,
+        124,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 boreale rousse 513300",
+      "confidence": null,
+      "bbox": [
+        80,
+        408,
+        429,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "l pizza jambon s1900",
+      "confidence": null,
+      "bbox": [
+        85,
+        443,
+        424,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "sous total s32800",
+      "confidence": null,
+      "bbox": [
+        107,
+        475,
+        402,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "tps s1160",
+      "confidence": null,
+      "bbox": [
+        108,
+        508,
+        402,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "tyq s3 19",
+      "confidence": null,
+      "bbox": [
+        108,
+        542,
+        402,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "total ss6 79",
+      "confidence": null,
+      "bbox": [
+        69,
+        572,
+        427,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "tpsh 726416697 rtooo1",
+      "confidence": null,
+      "bbox": [
+        121,
+        640,
+        335,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "tvah 122488800 tgoo01",
+      "confidence": null,
+      "bbox": [
+        122,
+        673,
+        334,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "no soomc marque de commerce",
+      "confidence": null,
+      "bbox": [
+        96,
+        706,
+        362,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "de groupe no900 pizzeria",
+      "confidence": null,
+      "bbox": [
+        122,
+        740,
+        335,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "napol itai ine incs emp loyee sous",
+      "confidence": null,
+      "bbox": [
+        97,
+        771,
+        401,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "licence",
+      "confidence": null,
+      "bbox": [
+        247,
+        808,
+        93,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "heureh 19155 t client",
+      "confidence": null,
+      "bbox": [
+        122,
+        836,
+        337,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "merci",
+      "confidence": null,
+      "bbox": [
+        244,
+        904,
+        69,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "thank you",
+      "confidence": null,
+      "bbox": [
+        219,
+        937,
+        122,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "vous avez ete servi",
+      "confidence": null,
+      "bbox": [
+        163,
+        1001,
+        258,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "par maya",
+      "confidence": null,
+      "bbox": [
+        231,
+        1033,
+        138,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "tpsa 160 s tyqi 35 19 s",
+      "confidence": null,
+      "bbox": [
+        144,
+        1131,
+        324,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "total 5e 79 st",
+      "confidence": null,
+      "bbox": [
+        93,
+        1169,
+        427,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "facture originale",
+      "confidence": null,
+      "bbox": [
+        192,
+        1208,
+        232,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "202409 10 199 55 43 meva 15746601061649",
+      "confidence": null,
+      "bbox": [
+        23,
+        1331,
+        563,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "pizzeria no 90012",
+      "confidence": null,
+      "bbox": [
+        21,
+        1360,
+        246,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "444 rue mcgill montreal",
+      "confidence": null,
+      "bbox": [
+        24,
+        1391,
+        323,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "x s es r s c sa n tt",
+      "confidence": null,
+      "bbox": [
+        24,
+        1424,
+        376,
+        31
+      ],
+      "column": 0
+    }
+  ]
+}

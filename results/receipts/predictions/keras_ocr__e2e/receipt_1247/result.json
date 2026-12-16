@@ -1,0 +1,390 @@
+{
+  "image_id": "receipt_1247",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "wynnl encore\n\n3131 s las vegas blvd\n\nlas vegas nv 89109\n\n17022 707000\n\nsw steakhouse\n\n1000016 james\n\nchk 180176 tbl 2011 gst z\n\n20 walter\n\n12112022 7129 pm\n\nt bread basket o 00\n\n[Page number: 2]\n\n2 singing frog lager o 8100 1600\n\nbud light 9100 tuna checkerboad 33100\n\n2 kxttttttt 0100\n\nnew york 78100 filet 120z 9400 grat in 1900 spinach grat 1900 mac 9 cheese 1900 wild mushrooms 1900\n\n2 double espresso 700 1400\n\ncreme brulee 1800 subtotal 5338100 tax 528131 tota 7 due 9366 51 gratuity total wynnl encore rm h please print last namel signature",
+  "text_raw": "wynnl encore\n3131 s las vegas blvd\nlas vegas nv 89109\n17022 707000\nsw steakhouse\n1000016 james\nchk 180176 tbl 2011 gst z\n20 walter\n12112022 7129 pm\nt bread basket o 00\n2\n2 singing frog lager o 8100 1600\nbud light 9100\ntuna checkerboad 33100\n2 kxttttttt 0100\nnew york 78100\nfilet 120z 9400\ngrat in 1900\nspinach grat 1900\nmac 9 cheese 1900\nwild mushrooms 1900\n2 double espresso 700 1400\ncreme brulee 1800\nsubtotal 5338100\ntax 528131\ntota 7 due 9366 51\ngratuity\ntotal\nwynnl encore rm h\nplease print last namel\nsignature",
+  "n_regions": 31,
+  "n_accepted": 31,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 13.09,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "wynnl encore",
+      "confidence": null,
+      "bbox": [
+        213,
+        152,
+        152,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "3131 s las vegas blvd",
+      "confidence": null,
+      "bbox": [
+        147,
+        184,
+        284,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "las vegas nv 89109",
+      "confidence": null,
+      "bbox": [
+        162,
+        216,
+        254,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "17022 707000",
+      "confidence": null,
+      "bbox": [
+        201,
+        251,
+        188,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "sw steakhouse",
+      "confidence": null,
+      "bbox": [
+        200,
+        283,
+        177,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "1000016 james",
+      "confidence": null,
+      "bbox": [
+        28,
+        316,
+        190,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "chk 180176 tbl 2011 gst z",
+      "confidence": null,
+      "bbox": [
+        26,
+        382,
+        536,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "20 walter",
+      "confidence": null,
+      "bbox": [
+        226,
+        415,
+        124,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "12112022 7129 pm",
+      "confidence": null,
+      "bbox": [
+        175,
+        448,
+        230,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "t bread basket o 00",
+      "confidence": null,
+      "bbox": [
+        46,
+        516,
+        438,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "2",
+      "confidence": null,
+      "bbox": [
+        69,
+        551,
+        13,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "2 singing frog lager o 8100 1600",
+      "confidence": null,
+      "bbox": [
+        43,
+        580,
+        441,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "bud light 9100",
+      "confidence": null,
+      "bbox": [
+        67,
+        614,
+        417,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "tuna checkerboad 33100",
+      "confidence": null,
+      "bbox": [
+        69,
+        647,
+        415,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "2 kxttttttt 0100",
+      "confidence": null,
+      "bbox": [
+        43,
+        681,
+        441,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "new york 78100",
+      "confidence": null,
+      "bbox": [
+        69,
+        713,
+        415,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "filet 120z 9400",
+      "confidence": null,
+      "bbox": [
+        67,
+        746,
+        417,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "grat in 1900",
+      "confidence": null,
+      "bbox": [
+        67,
+        779,
+        417,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "spinach grat 1900",
+      "confidence": null,
+      "bbox": [
+        66,
+        812,
+        418,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "mac 9 cheese 1900",
+      "confidence": null,
+      "bbox": [
+        66,
+        845,
+        418,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "wild mushrooms 1900",
+      "confidence": null,
+      "bbox": [
+        65,
+        876,
+        418,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "2 double espresso 700 1400",
+      "confidence": null,
+      "bbox": [
+        43,
+        910,
+        440,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "creme brulee 1800",
+      "confidence": null,
+      "bbox": [
+        66,
+        943,
+        418,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "subtotal 5338100",
+      "confidence": null,
+      "bbox": [
+        66,
+        1009,
+        418,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "tax 528131",
+      "confidence": null,
+      "bbox": [
+        69,
+        1042,
+        412,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "tota 7 due 9366 51",
+      "confidence": null,
+      "bbox": [
+        29,
+        1074,
+        527,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "gratuity",
+      "confidence": null,
+      "bbox": [
+        26,
+        1175,
+        110,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "total",
+      "confidence": null,
+      "bbox": [
+        41,
+        1238,
+        67,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "wynnl encore rm h",
+      "confidence": null,
+      "bbox": [
+        26,
+        1306,
+        216,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "please print last namel",
+      "confidence": null,
+      "bbox": [
+        134,
+        1433,
+        321,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "signature",
+      "confidence": null,
+      "bbox": [
+        225,
+        1564,
+        125,
+        31
+      ],
+      "column": 0
+    }
+  ]
+}

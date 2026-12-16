@@ -1,0 +1,774 @@
+{
+  "image_id": "receipt_1058",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "REWE REWE Patrick Vorig oHG An der Kotsche 9\n\n04207 Leipzig 0T.Lausen-Grunau\n\nTe1.:034194035316 Steuer. Nr. : 232/162/72501 EUR DG OLIVEN CHILI APFEL-MANGOMARK APF-BROMB-HIMB APF-QUI-BIR-BAN MARS RED BERRIES SUMME EUR 10,93 Geg.Mastercard EUR 10,93 ** Kundenbeleg ** Datum: 29.12.2022 Uhrzeit: 17:25:03 Uhr Beleg-Nr. 7503 Trace-Nr. 341719 Bezahlung Kontaktlos DEBIT MASTERCARD #####47020000 VU-Nr. 4556637533 Terminal-ID 56033853 Pos-Info 0007300 AS-Zeit 29.12. 17:25 Uhr AS-Proc-Code = 00 075 00 Capt.-Ref.=0000 APPROVED Betrag EUR 10,93 Zahlung erfolgt 8:3 Gesantbetrag TSE-Signatur QF//dafxGcjqQT8vschjpl ISE-Signaturzahler Transaktion: SE-Stop: 26:28.000 0.000 Bon-Nr.571 Markt:5827 Kasse:1 Bed.282828 Noch keine PAYBACK Karte?\n\nFur diesen Einkauf hatten Sie 5Punkte erhalten Gleich hier am REWE Service-Punkt im Markt.\n\nanmelden oder auf www.rewe.de/payback Vielen Dank fur Ihren Einkauf.\n\nWir sind fur. Sie da.\n\nSie haben Fragen?\n\nAntworten gibt es unter www. rewe. de.\n\n+++ Rabatte +++ Rabatte+++ Rabatte +++ 15% RABATT* auf das gesamte Weinfreunde-Sortiment!\n\nEinfach den Gutscheincode RWFW52 bei deinem Einkauf auf www.weinfreunde.de im Warenkorb einlosen.\n\nMONTES ANTINORI",
+  "text_raw": "REWE\nREWE Patrick Vorig oHG\nAn der Kotsche 9\n04207 Leipzig 0T.Lausen-Grunau\nTe1.:034194035316\nSteuer. Nr. : 232/162/72501\nEUR\nDG OLIVEN CHILI\nAPFEL-MANGOMARK\nAPF-BROMB-HIMB\nAPF-QUI-BIR-BAN\nMARS\nRED BERRIES\nSUMME EUR 10,93\nGeg.Mastercard EUR 10,93\n** Kundenbeleg **\nDatum: 29.12.2022\nUhrzeit: 17:25:03 Uhr\nBeleg-Nr. 7503\nTrace-Nr. 341719\nBezahlung\nKontaktlos\nDEBIT MASTERCARD\n#####47020000\nVU-Nr. 4556637533\nTerminal-ID 56033853\nPos-Info 0007300\nAS-Zeit 29.12. 17:25 Uhr\nAS-Proc-Code = 00 075 00\nCapt.-Ref.=0000\nAPPROVED\nBetrag EUR 10,93\nZahlung erfolgt\n8:3\nGesantbetrag\nTSE-Signatur\nQF//dafxGcjqQT8vschjpl\nISE-Signaturzahler\nTransaktion:\nSE-Stop: 26:28.000 0.000\nBon-Nr.571\nMarkt:5827 Kasse:1 Bed.282828\nNoch keine PAYBACK Karte?\nFur diesen Einkauf hatten Sie\n5Punkte erhalten\nGleich hier am REWE Service-Punkt im Markt.\nanmelden oder auf www.rewe.de/payback\n****************************************\nVielen Dank fur Ihren Einkauf.\nWir sind fur. Sie da.\nSie haben Fragen?\nAntworten gibt es unter www. rewe. de.\n+++ Rabatte +++ Rabatte+++ Rabatte +++\n15%\nRABATT*\nauf das gesamte\nWeinfreunde-Sortiment!\nEinfach den Gutscheincode\nRWFW52\nbei deinem Einkauf auf\nwww.weinfreunde.de im Warenkorb\neinlosen.\nMONTES ANTINORI",
+  "n_regions": 63,
+  "n_accepted": 62,
+  "n_rejected": 1,
+  "mean_conf": 95.91,
+  "ocr_time_s": 4.918,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "REWE",
+      "confidence": 99.7,
+      "bbox": [
+        96,
+        168,
+        432,
+        117
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "REWE Patrick Vorig oHG",
+      "confidence": 94.57,
+      "bbox": [
+        134,
+        282,
+        295,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "An der Kotsche 9",
+      "confidence": 95.02,
+      "bbox": [
+        166,
+        308,
+        227,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "04207 Leipzig 0T.Lausen-Grunau",
+      "confidence": 93.87,
+      "bbox": [
+        77,
+        329,
+        409,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Te1.:034194035316",
+      "confidence": 93.51,
+      "bbox": [
+        157,
+        356,
+        249,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Steuer. Nr. : 232/162/72501",
+      "confidence": 98.33,
+      "bbox": [
+        102,
+        383,
+        339,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "EUR",
+      "confidence": 97.57,
+      "bbox": [
+        470,
+        413,
+        54,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "DG OLIVEN CHILI",
+      "confidence": 97.19,
+      "bbox": [
+        26,
+        440,
+        201,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "APFEL-MANGOMARK",
+      "confidence": 97.12,
+      "bbox": [
+        26,
+        467,
+        204,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "APF-BROMB-HIMB",
+      "confidence": 93.95,
+      "bbox": [
+        19,
+        488,
+        202,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "APF-QUI-BIR-BAN",
+      "confidence": 97.49,
+      "bbox": [
+        22,
+        518,
+        211,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "MARS",
+      "confidence": 99.33,
+      "bbox": [
+        22,
+        545,
+        71,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "RED BERRIES",
+      "confidence": 91.62,
+      "bbox": [
+        22,
+        569,
+        157,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "SUMME EUR 10,93",
+      "confidence": 97.43,
+      "bbox": [
+        22,
+        623,
+        502,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Geg.Mastercard EUR 10,93",
+      "confidence": 97.93,
+      "bbox": [
+        22,
+        666,
+        502,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "** Kundenbeleg **",
+      "confidence": 94.7,
+      "bbox": [
+        153,
+        725,
+        295,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Datum: 29.12.2022",
+      "confidence": 97.11,
+      "bbox": [
+        22,
+        755,
+        541,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Uhrzeit: 17:25:03 Uhr",
+      "confidence": 93.77,
+      "bbox": [
+        18,
+        778,
+        542,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Beleg-Nr. 7503",
+      "confidence": 98.69,
+      "bbox": [
+        22,
+        801,
+        543,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Trace-Nr. 341719",
+      "confidence": 97.03,
+      "bbox": [
+        22,
+        829,
+        542,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Bezahlung",
+      "confidence": 99.13,
+      "bbox": [
+        233,
+        860,
+        135,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Kontaktlos",
+      "confidence": 99.46,
+      "bbox": [
+        233,
+        889,
+        141,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 98.47,
+      "bbox": [
+        191,
+        904,
+        228,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "#####47020000",
+      "confidence": 81.27,
+      "bbox": [
+        275,
+        940,
+        285,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "VU-Nr. 4556637533",
+      "confidence": 98.29,
+      "bbox": [
+        22,
+        964,
+        538,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Terminal-ID 56033853",
+      "confidence": 98.67,
+      "bbox": [
+        18,
+        985,
+        546,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Pos-Info 0007300",
+      "confidence": 99.24,
+      "bbox": [
+        22,
+        1015,
+        541,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "AS-Zeit 29.12. 17:25 Uhr",
+      "confidence": 95.21,
+      "bbox": [
+        19,
+        1036,
+        544,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "AS-Proc-Code = 00 075 00",
+      "confidence": 93.65,
+      "bbox": [
+        16,
+        1063,
+        336,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Capt.-Ref.=0000",
+      "confidence": 95.99,
+      "bbox": [
+        29,
+        1099,
+        217,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "APPROVED",
+      "confidence": 99.55,
+      "bbox": [
+        26,
+        1123,
+        112,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Betrag EUR 10,93",
+      "confidence": 95.9,
+      "bbox": [
+        22,
+        1150,
+        544,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Zahlung erfolgt",
+      "confidence": 98.67,
+      "bbox": [
+        192,
+        1174,
+        205,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "8:3",
+      "confidence": 50.97,
+      "bbox": [
+        349,
+        1249,
+        67,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Gesantbetrag",
+      "confidence": 98.17,
+      "bbox": [
+        18,
+        1281,
+        130,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "TSE-Signatur",
+      "confidence": 97.83,
+      "bbox": [
+        18,
+        1326,
+        133,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "QF//dafxGcjqQT8vschjpl",
+      "confidence": 85.49,
+      "bbox": [
+        294,
+        1390,
+        214,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "ISE-Signaturzahler",
+      "confidence": 96.57,
+      "bbox": [
+        26,
+        1414,
+        185,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Transaktion:",
+      "confidence": 95.62,
+      "bbox": [
+        60,
+        1428,
+        123,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "SE-Stop: 26:28.000 0.000",
+      "confidence": 94.3,
+      "bbox": [
+        38,
+        1452,
+        422,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Bon-Nr.571",
+      "confidence": 96.08,
+      "bbox": [
+        374,
+        1512,
+        138,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "Markt:5827 Kasse:1 Bed.282828",
+      "confidence": 95.23,
+      "bbox": [
+        35,
+        1539,
+        489,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Noch keine PAYBACK Karte?",
+      "confidence": 94.14,
+      "bbox": [
+        131,
+        1620,
+        333,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 98.48,
+      "bbox": [
+        83,
+        1668,
+        403,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "5Punkte erhalten",
+      "confidence": 97.35,
+      "bbox": [
+        163,
+        1698,
+        253,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "Gleich hier am REWE Service-Punkt im Markt.",
+      "confidence": 97.17,
+      "bbox": [
+        19,
+        1746,
+        569,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "anmelden oder auf www.rewe.de/payback",
+      "confidence": 96.42,
+      "bbox": [
+        48,
+        1779,
+        499,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "****************************************",
+      "confidence": 92.63,
+      "bbox": [
+        26,
+        1830,
+        534,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "Vielen Dank fur Ihren Einkauf.",
+      "confidence": 97.81,
+      "bbox": [
+        70,
+        1875,
+        394,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "Wir sind fur. Sie da.",
+      "confidence": 95.91,
+      "bbox": [
+        138,
+        1935,
+        275,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "Sie haben Fragen?",
+      "confidence": 98.4,
+      "bbox": [
+        154,
+        2012,
+        233,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 52,
+      "text": "Antworten gibt es unter www. rewe. de.",
+      "confidence": 98.54,
+      "bbox": [
+        32,
+        2039,
+        476,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 53,
+      "text": "+++ Rabatte +++ Rabatte+++ Rabatte +++",
+      "confidence": 96.34,
+      "bbox": [
+        29,
+        2132,
+        556,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 54,
+      "text": "15%",
+      "confidence": 99.94,
+      "bbox": [
+        150,
+        2213,
+        304,
+        132
+      ],
+      "column": 0
+    },
+    {
+      "region": 55,
+      "text": "RABATT*",
+      "confidence": 99.29,
+      "bbox": [
+        159,
+        2335,
+        296,
+        79
+      ],
+      "column": 0
+    },
+    {
+      "region": 56,
+      "text": "auf das gesamte",
+      "confidence": 98.59,
+      "bbox": [
+        157,
+        2426,
+        300,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 57,
+      "text": "Weinfreunde-Sortiment!",
+      "confidence": 99.92,
+      "bbox": [
+        77,
+        2462,
+        460,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 58,
+      "text": "Einfach den Gutscheincode",
+      "confidence": 99.96,
+      "bbox": [
+        134,
+        2521,
+        343,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 59,
+      "text": "RWFW52",
+      "confidence": 98.67,
+      "bbox": [
+        211,
+        2567,
+        198,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 60,
+      "text": "bei deinem Einkauf auf",
+      "confidence": 97.85,
+      "bbox": [
+        160,
+        2623,
+        294,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 61,
+      "text": "www.weinfreunde.de im Warenkorb",
+      "confidence": 98.63,
+      "bbox": [
+        67,
+        2662,
+        480,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 62,
+      "text": "einlosen.",
+      "confidence": 95.22,
+      "bbox": [
+        242,
+        2686,
+        123,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 63,
+      "text": "MONTES ANTINORI",
+      "confidence": 98.33,
+      "bbox": [
+        90,
+        2788,
+        460,
+        39
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "image_id": "04_database_systems",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "156 Database Systems\n\n8.1 Relational Model\n\nThe relational model represents data in tables.Each table consists of rows and columns ID Name Department\n\n101 Alice Computer Science\n\n102 Bob Mathematics\n\n103 Charlie Physics\n\nTable 8.1: Example Employee Table\n\n8.2 SQL Basics\n\nSQL (Structured Query Language) is used to manage and query data.\n\nSELECT * FROM Employee;",
+  "text_raw": "156 Database Systems\n8.1 Relational Model\nThe relational model represents data in tables.Each table\nconsists of rows and columns\nID Name Department\n101 Alice Computer Science\n102 Bob Mathematics\n103 Charlie Physics\nTable 8.1: Example Employee Table\n8.2 SQL Basics\nSQL (Structured Query Language) is used to manage and\nquery data.\nSELECT * FROM Employee;",
+  "n_regions": 13,
+  "n_accepted": 13,
+  "n_rejected": 0,
+  "mean_conf": 97.25,
+  "ocr_time_s": 1.808,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "156 Database Systems",
+      "confidence": 99.62,
+      "bbox": [
+        41,
+        27,
+        385,
+        21
+      ]
+    },
+    {
+      "region": 2,
+      "text": "8.1 Relational Model",
+      "confidence": 95.9,
+      "bbox": [
+        41,
+        77,
+        188,
+        18
+      ]
+    },
+    {
+      "region": 3,
+      "text": "The relational model represents data in tables.Each table",
+      "confidence": 96.26,
+      "bbox": [
+        44,
+        112,
+        437,
+        14
+      ]
+    },
+    {
+      "region": 4,
+      "text": "consists of rows and columns",
+      "confidence": 97.55,
+      "bbox": [
+        43,
+        133,
+        229,
+        18
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ID Name Department",
+      "confidence": 99.72,
+      "bbox": [
+        110,
+        167,
+        307,
+        22
+      ]
+    },
+    {
+      "region": 6,
+      "text": "101 Alice Computer Science",
+      "confidence": 98.92,
+      "bbox": [
+        109,
+        194,
+        335,
+        21
+      ]
+    },
+    {
+      "region": 7,
+      "text": "102 Bob Mathematics",
+      "confidence": 99.78,
+      "bbox": [
+        109,
+        221,
+        294,
+        20
+      ]
+    },
+    {
+      "region": 8,
+      "text": "103 Charlie Physics",
+      "confidence": 99.84,
+      "bbox": [
+        109,
+        248,
+        256,
+        20
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Table 8.1: Example Employee Table",
+      "confidence": 98.2,
+      "bbox": [
+        157,
+        282,
+        231,
+        17
+      ]
+    },
+    {
+      "region": 10,
+      "text": "8.2 SQL Basics",
+      "confidence": 93.49,
+      "bbox": [
+        42,
+        312,
+        139,
+        18
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SQL (Structured Query Language) is used to manage and",
+      "confidence": 95.99,
+      "bbox": [
+        41,
+        341,
+        451,
+        21
+      ]
+    },
+    {
+      "region": 12,
+      "text": "query data.",
+      "confidence": 98.45,
+      "bbox": [
+        42,
+        364,
+        87,
+        21
+      ]
+    },
+    {
+      "region": 13,
+      "text": "SELECT * FROM Employee;",
+      "confidence": 90.56,
+      "bbox": [
+        56,
+        401,
+        209,
+        19
+      ]
+    }
+  ]
+}

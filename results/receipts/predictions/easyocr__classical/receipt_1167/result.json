@@ -1,0 +1,528 @@
+{
+  "image_id": "receipt_1167",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~TEL . 93 2924644\n\n30 .45",
+  "text_raw": "~TapA TAPA AnG, SL\n~CENTRE COMERCIAL ARENES   LOCAL B-4C\n~08015 BARCELONA\n~863853618\n~TEL . 93 2924644\n~137\n~BRUNO   STANCIU\n~1 COMENSA\n~2 ESTRELLA 0,5\n~5.40\n~10 . 80\n~1 PATATES BRAVES\n~5,75\n~1 CROQ 3 FORM\n~5,95\n~1 RAVES ANDALUSA\n~7.95\n~B.IMP\n~TASA\n~TOTAL\n~27.68\n~IVA 10 .\n~2.77\n~30 . 45\n~Total\n30 .45\n3 0\n~VISITINS A LA NOSTRA WEB www . angrup . com\n~Recupere el   IVA de esta Fact ura `\nxen Devol uIVA.com",
+  "n_regions": 30,
+  "n_accepted": 2,
+  "n_rejected": 28,
+  "mean_conf": 75.08,
+  "ocr_time_s": 1.944,
+  "prep_time_s": 0.066,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        80,
+        222,
+        364,
+        31
+      ],
+      "original_width": 376,
+      "original_height": 39,
+      "enlarged_width": 752,
+      "enlarged_height": 78,
+      "text": "~TapA TAPA AnG, SL",
+      "confidence": 13.47,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        26,
+        260,
+        479,
+        26
+      ],
+      "original_width": 491,
+      "original_height": 34,
+      "enlarged_width": 982,
+      "enlarged_height": 68,
+      "text": "~CENTRE COMERCIAL ARENES   LOCAL B-4C",
+      "confidence": 43.5,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        153,
+        294,
+        224,
+        26
+      ],
+      "original_width": 236,
+      "original_height": 34,
+      "enlarged_width": 472,
+      "enlarged_height": 68,
+      "text": "~08015 BARCELONA",
+      "confidence": 25.11,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        226,
+        328,
+        131,
+        26
+      ],
+      "original_width": 143,
+      "original_height": 34,
+      "enlarged_width": 286,
+      "enlarged_height": 68,
+      "text": "~863853618",
+      "confidence": 24.27,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        165,
+        361,
+        225,
+        27
+      ],
+      "original_width": 237,
+      "original_height": 35,
+      "enlarged_width": 474,
+      "enlarged_height": 70,
+      "text": "~TEL . 93 2924644",
+      "confidence": 57.24,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        139,
+        419,
+        89,
+        31
+      ],
+      "original_width": 101,
+      "original_height": 39,
+      "enlarged_width": 202,
+      "enlarged_height": 78,
+      "text": "~137",
+      "confidence": 23.04,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        191,
+        457,
+        199,
+        27
+      ],
+      "original_width": 211,
+      "original_height": 35,
+      "enlarged_width": 422,
+      "enlarged_height": 70,
+      "text": "~BRUNO   STANCIU",
+      "confidence": 44.72,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        38,
+        458,
+        149,
+        26
+      ],
+      "original_width": 161,
+      "original_height": 34,
+      "enlarged_width": 322,
+      "enlarged_height": 68,
+      "text": "~1 COMENSA",
+      "confidence": 28.65,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        51,
+        515,
+        212,
+        30
+      ],
+      "original_width": 224,
+      "original_height": 38,
+      "enlarged_width": 448,
+      "enlarged_height": 76,
+      "text": "~2 ESTRELLA 0,5",
+      "confidence": 26.25,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        357,
+        515,
+        84,
+        26
+      ],
+      "original_width": 96,
+      "original_height": 34,
+      "enlarged_width": 192,
+      "enlarged_height": 68,
+      "text": "~5.40",
+      "confidence": 17.84,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        459,
+        515,
+        97,
+        25
+      ],
+      "original_width": 109,
+      "original_height": 33,
+      "enlarged_width": 218,
+      "enlarged_height": 66,
+      "text": "~10 . 80",
+      "confidence": 30.22,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        50,
+        549,
+        238,
+        27
+      ],
+      "original_width": 250,
+      "original_height": 35,
+      "enlarged_width": 500,
+      "enlarged_height": 70,
+      "text": "~1 PATATES BRAVES",
+      "confidence": 23.14,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        472,
+        549,
+        84,
+        26
+      ],
+      "original_width": 96,
+      "original_height": 34,
+      "enlarged_width": 192,
+      "enlarged_height": 68,
+      "text": "~5,75",
+      "confidence": 11.31,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        51,
+        584,
+        199,
+        25
+      ],
+      "original_width": 211,
+      "original_height": 33,
+      "enlarged_width": 422,
+      "enlarged_height": 66,
+      "text": "~1 CROQ 3 FORM",
+      "confidence": 38.61,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        472,
+        584,
+        84,
+        24
+      ],
+      "original_width": 96,
+      "original_height": 32,
+      "enlarged_width": 192,
+      "enlarged_height": 64,
+      "text": "~5,95",
+      "confidence": 12.16,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        51,
+        617,
+        237,
+        25
+      ],
+      "original_width": 249,
+      "original_height": 33,
+      "enlarged_width": 498,
+      "enlarged_height": 66,
+      "text": "~1 RAVES ANDALUSA",
+      "confidence": 30.43,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        472,
+        617,
+        84,
+        25
+      ],
+      "original_width": 96,
+      "original_height": 33,
+      "enlarged_width": 192,
+      "enlarged_height": 66,
+      "text": "~7.95",
+      "confidence": 12.12,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        216,
+        683,
+        98,
+        26
+      ],
+      "original_width": 110,
+      "original_height": 34,
+      "enlarged_width": 220,
+      "enlarged_height": 68,
+      "text": "~B.IMP",
+      "confidence": 25.67,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        357,
+        684,
+        84,
+        25
+      ],
+      "original_width": 96,
+      "original_height": 33,
+      "enlarged_width": 192,
+      "enlarged_height": 66,
+      "text": "~TASA",
+      "confidence": 33.77,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        472,
+        684,
+        97,
+        25
+      ],
+      "original_width": 109,
+      "original_height": 33,
+      "enlarged_width": 218,
+      "enlarged_height": 66,
+      "text": "~TOTAL",
+      "confidence": 36.1,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        216,
+        717,
+        98,
+        25
+      ],
+      "original_width": 110,
+      "original_height": 33,
+      "enlarged_width": 220,
+      "enlarged_height": 66,
+      "text": "~27.68",
+      "confidence": 30.71,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        28,
+        718,
+        133,
+        25
+      ],
+      "original_width": 145,
+      "original_height": 33,
+      "enlarged_width": 290,
+      "enlarged_height": 66,
+      "text": "~IVA 10 .",
+      "confidence": 10.18,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        357,
+        718,
+        84,
+        24
+      ],
+      "original_width": 96,
+      "original_height": 32,
+      "enlarged_width": 192,
+      "enlarged_height": 64,
+      "text": "~2.77",
+      "confidence": 38.37,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        472,
+        718,
+        97,
+        24
+      ],
+      "original_width": 109,
+      "original_height": 32,
+      "enlarged_width": 218,
+      "enlarged_height": 64,
+      "text": "~30 . 45",
+      "confidence": 28.29,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        5,
+        808,
+        213,
+        30
+      ],
+      "original_width": 224,
+      "original_height": 38,
+      "enlarged_width": 448,
+      "enlarged_height": 76,
+      "text": "~Total",
+      "confidence": 38.98,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        340,
+        808,
+        213,
+        30
+      ],
+      "original_width": 225,
+      "original_height": 38,
+      "enlarged_width": 450,
+      "enlarged_height": 76,
+      "text": "30 .45",
+      "confidence": 92.91,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        276,
+        915,
+        46,
+        7
+      ],
+      "original_width": 58,
+      "original_height": 15,
+      "enlarged_width": 116,
+      "enlarged_height": 30,
+      "text": "3 0",
+      "confidence": 3.48,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        13,
+        1043,
+        530,
+        29
+      ],
+      "original_width": 542,
+      "original_height": 37,
+      "enlarged_width": 1084,
+      "enlarged_height": 74,
+      "text": "~VISITINS A LA NOSTRA WEB www . angrup . com",
+      "confidence": 19.09,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        64,
+        1110,
+        463,
+        30
+      ],
+      "original_width": 475,
+      "original_height": 38,
+      "enlarged_width": 950,
+      "enlarged_height": 76,
+      "text": "~Recupere el   IVA de esta Fact ura `",
+      "confidence": 35.91,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        166,
+        1144,
+        237,
+        25
+      ],
+      "original_width": 249,
+      "original_height": 33,
+      "enlarged_width": 498,
+      "enlarged_height": 66,
+      "text": "xen Devol uIVA.com",
+      "confidence": 40.4,
+      "column": 0
+    }
+  ]
+}

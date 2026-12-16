@@ -1,0 +1,161 @@
+{
+  "image_id": "04_database_systems",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "156 database systems\n\n81 relational model\n\nthe relational model represents data in tables each table consists of rows and columns id name department\n\n101 alice computer science\n\n102 bob mathematics\n\n103 charlie physics\n\ntable 81 1 example employee table\n\n82 sql basics\n\nsql structured query languagel is used to manage and query data select from employees",
+  "text_raw": "156 database systems\n81 relational model\nthe relational model represents data in tables each table\nconsists of rows and columns\nid name department\n101 alice computer science\n102 bob mathematics\n103 charlie physics\ntable 81 1 example employee table\n82 sql basics\nsql structured query languagel is used to manage and\nquery data\nselect from employees",
+  "n_regions": 13,
+  "n_accepted": 13,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 7.725,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "156 database systems",
+      "confidence": null,
+      "bbox": [
+        42,
+        31,
+        386,
+        17
+      ]
+    },
+    {
+      "region": 2,
+      "text": "81 relational model",
+      "confidence": null,
+      "bbox": [
+        42,
+        77,
+        189,
+        18
+      ]
+    },
+    {
+      "region": 3,
+      "text": "the relational model represents data in tables each table",
+      "confidence": null,
+      "bbox": [
+        42,
+        111,
+        444,
+        20
+      ]
+    },
+    {
+      "region": 4,
+      "text": "consists of rows and columns",
+      "confidence": null,
+      "bbox": [
+        42,
+        134,
+        234,
+        16
+      ]
+    },
+    {
+      "region": 5,
+      "text": "id name department",
+      "confidence": null,
+      "bbox": [
+        113,
+        170,
+        305,
+        21
+      ]
+    },
+    {
+      "region": 6,
+      "text": "101 alice computer science",
+      "confidence": null,
+      "bbox": [
+        111,
+        196,
+        334,
+        22
+      ]
+    },
+    {
+      "region": 7,
+      "text": "102 bob mathematics",
+      "confidence": null,
+      "bbox": [
+        110,
+        224,
+        295,
+        16
+      ]
+    },
+    {
+      "region": 8,
+      "text": "103 charlie physics",
+      "confidence": null,
+      "bbox": [
+        110,
+        249,
+        256,
+        20
+      ]
+    },
+    {
+      "region": 9,
+      "text": "table 81 1 example employee table",
+      "confidence": null,
+      "bbox": [
+        157,
+        282,
+        233,
+        18
+      ]
+    },
+    {
+      "region": 10,
+      "text": "82 sql basics",
+      "confidence": null,
+      "bbox": [
+        42,
+        312,
+        140,
+        19
+      ]
+    },
+    {
+      "region": 11,
+      "text": "sql structured query languagel is used to manage and",
+      "confidence": null,
+      "bbox": [
+        42,
+        341,
+        453,
+        21
+      ]
+    },
+    {
+      "region": 12,
+      "text": "query data",
+      "confidence": null,
+      "bbox": [
+        43,
+        366,
+        88,
+        19
+      ]
+    },
+    {
+      "region": 13,
+      "text": "select from employees",
+      "confidence": null,
+      "bbox": [
+        58,
+        402,
+        207,
+        20
+      ]
+    }
+  ]
+}

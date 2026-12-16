@@ -1,0 +1,783 @@
+{
+  "image_id": "receipt_1042",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Cafe Puschkin Kar1-Liebknechtstr.74\n\n04275 Leipzig\n\nTel:0341-3910105 St.Nr. :231-157-25009 Rechnung Nr. 73548 Tisch #68\n\n3 x 3,90 Euro\n\nSchwarzbier 0,4 11,70 Euro\n\n3 x 3,50 Euro\n\n10,50 Euro Fassbrause 0,4 Bauernfruhstuck 12,90 Euro 11,90 Euro Tagesessen 2 47,00 Euro\" Total 41,84 Euro Nettoumsatz Verkaufe 19% inkl.\n\n22,20 Euro 3,54 Euro .\n\nMwst 19% Verkaufe 7% inkl.\n\n24,80 Euro 1,62 Euro Mwst 7% 47,00 Euro EC Seq.-Nr.: 202588 ! S/N: 2236271 Beginn/Ende: 3.8.2022 19:29 1 3.8.2022 21:51 Transaktion: 202587 1 Signaturzahler: 435134 bQ7vA-aqO1A-UbNPH-vfx5W-GzJe0-cz4V7-HDmE5- UKDGh-wqnFz-AR6jZ-GQt/o-PBarQ-xg6tX-7FS6I- Iiags-TJHeq-M13au-6F1Da-8LNRB-xAyox-4CrDr- qmqV6-4km+v-nsvhC-BKUnX-DTf 21:51 3.8.2022 1 Kel1.1 73548 Kasse 1 Vielen Dank fur ihren Besuch",
+  "text_raw": "Cafe Puschkin\nKar1-Liebknechtstr.74\n04275 Leipzig\nTel:0341-3910105\nSt.Nr. :231-157-25009\nRechnung Nr. 73548\nTisch #68\n3 x 3,90 Euro\nSchwarzbier 0,4\n11,70 Euro\n3 x 3,50 Euro\n10,50 Euro\nFassbrause 0,4\nBauernfruhstuck\n12,90 Euro\n11,90 Euro\nTagesessen 2\n47,00 Euro\"\nTotal\n41,84 Euro\nNettoumsatz\nVerkaufe 19% inkl.\n22,20 Euro\n3,54 Euro .\nMwst 19%\nVerkaufe 7% inkl.\n24,80 Euro\n1,62 Euro\nMwst 7%\n47,00\nEuro\nEC\nSeq.-Nr.: 202588 ! S/N: 2236271\nBeginn/Ende: 3.8.2022 19:29 1 3.8.2022\n21:51\nTransaktion: 202587 1 Signaturzahler:\n435134\nbQ7vA-aqO1A-UbNPH-vfx5W-GzJe0-cz4V7-HDmE5-\nUKDGh-wqnFz-AR6jZ-GQt/o-PBarQ-xg6tX-7FS6I-\nIiags-TJHeq-M13au-6F1Da-8LNRB-xAyox-4CrDr-\nqmqV6-4km+v-nsvhC-BKUnX-DTf\n21:51 3.8.2022 1 Kel1.1\n73548\nKasse 1\nVielen Dank fur ihren Besuch",
+  "n_regions": 45,
+  "n_accepted": 45,
+  "n_rejected": 0,
+  "mean_conf": 98.16,
+  "ocr_time_s": 3.884,
+  "prep_time_s": 0.089,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        199,
+        183,
+        208,
+        26
+      ],
+      "original_width": 220,
+      "original_height": 34,
+      "enlarged_width": 440,
+      "enlarged_height": 68,
+      "text": "Cafe Puschkin",
+      "confidence": 99.59,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        146,
+        250,
+        314,
+        26
+      ],
+      "original_width": 326,
+      "original_height": 34,
+      "enlarged_width": 652,
+      "enlarged_height": 68,
+      "text": "Kar1-Liebknechtstr.74",
+      "confidence": 98.45,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        199,
+        284,
+        208,
+        26
+      ],
+      "original_width": 220,
+      "original_height": 34,
+      "enlarged_width": 440,
+      "enlarged_height": 68,
+      "text": "04275 Leipzig",
+      "confidence": 99.66,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        186,
+        316,
+        247,
+        26
+      ],
+      "original_width": 259,
+      "original_height": 34,
+      "enlarged_width": 518,
+      "enlarged_height": 68,
+      "text": "Tel:0341-3910105",
+      "confidence": 97.57,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        160,
+        349,
+        299,
+        26
+      ],
+      "original_width": 311,
+      "original_height": 34,
+      "enlarged_width": 622,
+      "enlarged_height": 68,
+      "text": "St.Nr. :231-157-25009",
+      "confidence": 98.8,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        173,
+        415,
+        273,
+        28
+      ],
+      "original_width": 285,
+      "original_height": 36,
+      "enlarged_width": 570,
+      "enlarged_height": 72,
+      "text": "Rechnung Nr. 73548",
+      "confidence": 99.6,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        15,
+        481,
+        269,
+        26
+      ],
+      "original_width": 281,
+      "original_height": 34,
+      "enlarged_width": 562,
+      "enlarged_height": 68,
+      "text": "Tisch #68",
+      "confidence": 95.97,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        14,
+        581,
+        220,
+        27
+      ],
+      "original_width": 232,
+      "original_height": 35,
+      "enlarged_width": 464,
+      "enlarged_height": 70,
+      "text": "3 x 3,90 Euro",
+      "confidence": 98.09,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        14,
+        613,
+        233,
+        27
+      ],
+      "original_width": 245,
+      "original_height": 35,
+      "enlarged_width": 490,
+      "enlarged_height": 70,
+      "text": "Schwarzbier 0,4",
+      "confidence": 97.52,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        427,
+        613,
+        178,
+        26
+      ],
+      "original_width": 190,
+      "original_height": 34,
+      "enlarged_width": 380,
+      "enlarged_height": 68,
+      "text": "11,70 Euro",
+      "confidence": 96.08,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        14,
+        646,
+        220,
+        27
+      ],
+      "original_width": 232,
+      "original_height": 35,
+      "enlarged_width": 464,
+      "enlarged_height": 70,
+      "text": "3 x 3,50 Euro",
+      "confidence": 97.83,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        427,
+        677,
+        178,
+        27
+      ],
+      "original_width": 190,
+      "original_height": 35,
+      "enlarged_width": 380,
+      "enlarged_height": 70,
+      "text": "10,50 Euro",
+      "confidence": 94.34,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        15,
+        678,
+        220,
+        28
+      ],
+      "original_width": 232,
+      "original_height": 36,
+      "enlarged_width": 464,
+      "enlarged_height": 72,
+      "text": "Fassbrause 0,4",
+      "confidence": 98.36,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        14,
+        710,
+        233,
+        26
+      ],
+      "original_width": 245,
+      "original_height": 34,
+      "enlarged_width": 490,
+      "enlarged_height": 68,
+      "text": "Bauernfruhstuck",
+      "confidence": 99.67,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        427,
+        710,
+        178,
+        27
+      ],
+      "original_width": 190,
+      "original_height": 35,
+      "enlarged_width": 380,
+      "enlarged_height": 70,
+      "text": "12,90 Euro",
+      "confidence": 99.22,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        427,
+        742,
+        178,
+        28
+      ],
+      "original_width": 190,
+      "original_height": 36,
+      "enlarged_width": 380,
+      "enlarged_height": 72,
+      "text": "11,90 Euro",
+      "confidence": 96.46,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        14,
+        744,
+        193,
+        28
+      ],
+      "original_width": 205,
+      "original_height": 36,
+      "enlarged_width": 410,
+      "enlarged_height": 72,
+      "text": "Tagesessen 2",
+      "confidence": 97.46,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        425,
+        807,
+        179,
+        29
+      ],
+      "original_width": 191,
+      "original_height": 37,
+      "enlarged_width": 382,
+      "enlarged_height": 74,
+      "text": "47,00 Euro\"",
+      "confidence": 96.18,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        14,
+        809,
+        97,
+        25
+      ],
+      "original_width": 109,
+      "original_height": 33,
+      "enlarged_width": 218,
+      "enlarged_height": 66,
+      "text": "Total",
+      "confidence": 99.35,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        345,
+        842,
+        180,
+        28
+      ],
+      "original_width": 192,
+      "original_height": 36,
+      "enlarged_width": 384,
+      "enlarged_height": 72,
+      "text": "41,84 Euro",
+      "confidence": 99.57,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        15,
+        843,
+        177,
+        25
+      ],
+      "original_width": 189,
+      "original_height": 33,
+      "enlarged_width": 378,
+      "enlarged_height": 66,
+      "text": "Nettoumsatz",
+      "confidence": 99.36,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        14,
+        875,
+        269,
+        26
+      ],
+      "original_width": 281,
+      "original_height": 34,
+      "enlarged_width": 562,
+      "enlarged_height": 68,
+      "text": "Verkaufe 19% inkl.",
+      "confidence": 99.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        345,
+        875,
+        180,
+        27
+      ],
+      "original_width": 192,
+      "original_height": 35,
+      "enlarged_width": 384,
+      "enlarged_height": 70,
+      "text": "22,20 Euro",
+      "confidence": 99.03,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        358,
+        908,
+        192,
+        27
+      ],
+      "original_width": 204,
+      "original_height": 35,
+      "enlarged_width": 408,
+      "enlarged_height": 70,
+      "text": "3,54 Euro .",
+      "confidence": 93.55,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        13,
+        909,
+        141,
+        25
+      ],
+      "original_width": 153,
+      "original_height": 33,
+      "enlarged_width": 306,
+      "enlarged_height": 66,
+      "text": "Mwst 19%",
+      "confidence": 99.87,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        13,
+        940,
+        257,
+        25
+      ],
+      "original_width": 269,
+      "original_height": 33,
+      "enlarged_width": 538,
+      "enlarged_height": 66,
+      "text": "Verkaufe 7% inkl.",
+      "confidence": 99.39,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        345,
+        940,
+        180,
+        27
+      ],
+      "original_width": 192,
+      "original_height": 35,
+      "enlarged_width": 384,
+      "enlarged_height": 70,
+      "text": "24,80 Euro",
+      "confidence": 98.61,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        361,
+        972,
+        164,
+        26
+      ],
+      "original_width": 176,
+      "original_height": 34,
+      "enlarged_width": 352,
+      "enlarged_height": 68,
+      "text": "1,62 Euro",
+      "confidence": 99.37,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        13,
+        973,
+        127,
+        24
+      ],
+      "original_width": 139,
+      "original_height": 32,
+      "enlarged_width": 278,
+      "enlarged_height": 64,
+      "text": "Mwst 7%",
+      "confidence": 99.88,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        278,
+        1005,
+        165,
+        51
+      ],
+      "original_width": 177,
+      "original_height": 59,
+      "enlarged_width": 354,
+      "enlarged_height": 118,
+      "text": "47,00",
+      "confidence": 99.56,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        466,
+        1005,
+        136,
+        46
+      ],
+      "original_width": 148,
+      "original_height": 54,
+      "enlarged_width": 296,
+      "enlarged_height": 108,
+      "text": "Euro",
+      "confidence": 99.63,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        16,
+        1007,
+        83,
+        46
+      ],
+      "original_width": 95,
+      "original_height": 54,
+      "enlarged_width": 190,
+      "enlarged_height": 108,
+      "text": "EC",
+      "confidence": 99.16,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        13,
+        1088,
+        442,
+        30
+      ],
+      "original_width": 454,
+      "original_height": 38,
+      "enlarged_width": 908,
+      "enlarged_height": 76,
+      "text": "Seq.-Nr.: 202588 ! S/N: 2236271",
+      "confidence": 98.21,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        13,
+        1121,
+        538,
+        29
+      ],
+      "original_width": 550,
+      "original_height": 37,
+      "enlarged_width": 1100,
+      "enlarged_height": 74,
+      "text": "Beginn/Ende: 3.8.2022 19:29 1 3.8.2022",
+      "confidence": 98.62,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        13,
+        1156,
+        98,
+        24
+      ],
+      "original_width": 110,
+      "original_height": 32,
+      "enlarged_width": 220,
+      "enlarged_height": 64,
+      "text": "21:51",
+      "confidence": 99.56,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        14,
+        1186,
+        521,
+        28
+      ],
+      "original_width": 533,
+      "original_height": 36,
+      "enlarged_width": 1066,
+      "enlarged_height": 72,
+      "text": "Transaktion: 202587 1 Signaturzahler:",
+      "confidence": 96.95,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        14,
+        1221,
+        114,
+        24
+      ],
+      "original_width": 126,
+      "original_height": 32,
+      "enlarged_width": 252,
+      "enlarged_height": 64,
+      "text": "435134",
+      "confidence": 93.06,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        13,
+        1251,
+        591,
+        28
+      ],
+      "original_width": 603,
+      "original_height": 36,
+      "enlarged_width": 1206,
+      "enlarged_height": 72,
+      "text": "bQ7vA-aqO1A-UbNPH-vfx5W-GzJe0-cz4V7-HDmE5-",
+      "confidence": 95.8,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        14,
+        1282,
+        590,
+        30
+      ],
+      "original_width": 602,
+      "original_height": 38,
+      "enlarged_width": 1204,
+      "enlarged_height": 76,
+      "text": "UKDGh-wqnFz-AR6jZ-GQt/o-PBarQ-xg6tX-7FS6I-",
+      "confidence": 99.8,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        15,
+        1315,
+        588,
+        29
+      ],
+      "original_width": 600,
+      "original_height": 37,
+      "enlarged_width": 1200,
+      "enlarged_height": 74,
+      "text": "Iiags-TJHeq-M13au-6F1Da-8LNRB-xAyox-4CrDr-",
+      "confidence": 99.48,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        14,
+        1348,
+        391,
+        29
+      ],
+      "original_width": 403,
+      "original_height": 37,
+      "enlarged_width": 806,
+      "enlarged_height": 74,
+      "text": "qmqV6-4km+v-nsvhC-BKUnX-DTf",
+      "confidence": 99.31,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        14,
+        1413,
+        336,
+        26
+      ],
+      "original_width": 348,
+      "original_height": 34,
+      "enlarged_width": 696,
+      "enlarged_height": 68,
+      "text": "21:51 3.8.2022 1 Kel1.1",
+      "confidence": 95.91,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        504,
+        1413,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "73548",
+      "confidence": 99.81,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        14,
+        1448,
+        124,
+        24
+      ],
+      "original_width": 136,
+      "original_height": 32,
+      "enlarged_width": 272,
+      "enlarged_height": 64,
+      "text": "Kasse 1",
+      "confidence": 95.66,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        107,
+        1478,
+        405,
+        26
+      ],
+      "original_width": 417,
+      "original_height": 34,
+      "enlarged_width": 834,
+      "enlarged_height": 68,
+      "text": "Vielen Dank fur ihren Besuch",
+      "confidence": 98.69,
+      "column": 0
+    }
+  ]
+}

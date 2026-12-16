@@ -1,0 +1,150 @@
+{
+  "image_id": "05_operating_systems",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Operating Systems 203 10.1Process Management An operating system manages processes, which are programs in execution.\n\nKey Functions: Create and terminate processes Schedule CPU time Manage resources Process Scheduler CPU Request Fig.10.1:Process Scheduling Flow",
+  "text_raw": "Operating Systems 203\n10.1Process Management\nAn operating system manages processes, which are\nprograms in execution.\nKey Functions:\nCreate and terminate processes\nSchedule CPU time\nManage resources\nProcess\nScheduler CPU\nRequest\nFig.10.1:Process Scheduling Flow",
+  "n_regions": 12,
+  "n_accepted": 12,
+  "n_rejected": 0,
+  "mean_conf": 98.42,
+  "ocr_time_s": 0.919,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Operating Systems 203",
+      "confidence": 97.37,
+      "bbox": [
+        288,
+        27,
+        200,
+        21
+      ]
+    },
+    {
+      "region": 2,
+      "text": "10.1Process Management",
+      "confidence": 98.28,
+      "bbox": [
+        42,
+        78,
+        233,
+        18
+      ]
+    },
+    {
+      "region": 3,
+      "text": "An operating system manages processes, which are",
+      "confidence": 97.75,
+      "bbox": [
+        40,
+        111,
+        411,
+        21
+      ]
+    },
+    {
+      "region": 4,
+      "text": "programs in execution.",
+      "confidence": 98.72,
+      "bbox": [
+        40,
+        135,
+        182,
+        21
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Key Functions:",
+      "confidence": 99.45,
+      "bbox": [
+        41,
+        169,
+        124,
+        20
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Create and terminate processes",
+      "confidence": 98.22,
+      "bbox": [
+        65,
+        204,
+        251,
+        17
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Schedule CPU time",
+      "confidence": 97.4,
+      "bbox": [
+        65,
+        228,
+        167,
+        19
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Manage resources",
+      "confidence": 97.86,
+      "bbox": [
+        62,
+        255,
+        159,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Process",
+      "confidence": 99.8,
+      "bbox": [
+        72,
+        322,
+        65,
+        23
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Scheduler CPU",
+      "confidence": 99.81,
+      "bbox": [
+        235,
+        334,
+        232,
+        19
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Request",
+      "confidence": 99.91,
+      "bbox": [
+        71,
+        346,
+        70,
+        21
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Fig.10.1:Process Scheduling Flow",
+      "confidence": 96.42,
+      "bbox": [
+        161,
+        402,
+        230,
+        19
+      ]
+    }
+  ]
+}

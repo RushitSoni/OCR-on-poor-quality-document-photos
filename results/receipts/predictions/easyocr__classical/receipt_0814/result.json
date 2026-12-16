@@ -1,0 +1,698 @@
+{
+  "image_id": "receipt_0814",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "ERH Deutschland Gbh Tel.Nr . +49 34114909889 ~Steinofen Baguett ini GoudKoch ~Total in EUR Bar ~(ausgenomien sind Pfand/Leergut) , * in allen tei Inehienden Standorten ~Vielen Dank fur Ihren Besuch!",
+  "text_raw": "C BA C ks T U B € _\nERH Deutschland Gbh\n~Kamps Backstube\n~Leipz ig Hauptbahnhot\n~Willy-Brarid-Platz 7\n~04109 Leipzig\nTel.Nr . +49 34114909889\n~Fax +49 341 26186430\n~Str.-Nr . : DE 815724510\n~Rechnungs-Nr . ; 1291 1\n~15,10.2020 (08:33\n~Kasse: 101502\n~Milchkaffee L\n~3,20 EUR\n~Steinofen Baguett ini GoudKoch\n~3,70 EUR\n~Total in EUR\n~6,90 EUR\n~6,90 EUR\nBar\n~Ruckgeld: 13,10\n~gegeben: 20,00\n~Netto\n~MiSt\n~MwSt %\n~Brutto\n~6,57\n~6,90\n~0,33\n~3\n~5,00\n~####rrrrttrtttsrttkttrrtrrttttrtrtttst\n*\n~3X Rabattt bei bargeldloser  Zahlung\n~auf a]le Backwaren, Snacks und Getranke\n~(ausgenomien sind Pfand/Leergut) ,\n* in allen tei Inehienden Standorten\n~#rrrtrtts trrtrrttttrrtrrstrrttttp+\n$\n~Vielen Dank fur Ihren Besuch!",
+  "n_regions": 40,
+  "n_accepted": 8,
+  "n_rejected": 32,
+  "mean_conf": 69.38,
+  "ocr_time_s": 4.017,
+  "prep_time_s": 0.066,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        53,
+        228,
+        513,
+        34
+      ],
+      "original_width": 525,
+      "original_height": 42,
+      "enlarged_width": 1050,
+      "enlarged_height": 84,
+      "text": "C BA C ks T U B € _",
+      "confidence": 6.2,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        159,
+        266,
+        299,
+        48
+      ],
+      "original_width": 311,
+      "original_height": 56,
+      "enlarged_width": 622,
+      "enlarged_height": 112,
+      "text": "ERH Deutschland Gbh",
+      "confidence": 50.02,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        191,
+        317,
+        234,
+        31
+      ],
+      "original_width": 246,
+      "original_height": 39,
+      "enlarged_width": 492,
+      "enlarged_height": 78,
+      "text": "~Kamps Backstube",
+      "confidence": 28.95,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        159,
+        352,
+        298,
+        28
+      ],
+      "original_width": 310,
+      "original_height": 36,
+      "enlarged_width": 620,
+      "enlarged_height": 72,
+      "text": "~Leipz ig Hauptbahnhot",
+      "confidence": 43.12,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        164,
+        383,
+        288,
+        30
+      ],
+      "original_width": 300,
+      "original_height": 38,
+      "enlarged_width": 600,
+      "enlarged_height": 76,
+      "text": "~Willy-Brarid-Platz 7",
+      "confidence": 34.05,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        204,
+        417,
+        208,
+        28
+      ],
+      "original_width": 220,
+      "original_height": 36,
+      "enlarged_width": 440,
+      "enlarged_height": 72,
+      "text": "~04109 Leipzig",
+      "confidence": 23.52,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        132,
+        450,
+        353,
+        25
+      ],
+      "original_width": 365,
+      "original_height": 33,
+      "enlarged_width": 730,
+      "enlarged_height": 66,
+      "text": "Tel.Nr . +49 34114909889",
+      "confidence": 96.25,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        159,
+        482,
+        300,
+        25
+      ],
+      "original_width": 312,
+      "original_height": 33,
+      "enlarged_width": 624,
+      "enlarged_height": 66,
+      "text": "~Fax +49 341 26186430",
+      "confidence": 32.64,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        145,
+        515,
+        327,
+        25
+      ],
+      "original_width": 339,
+      "original_height": 33,
+      "enlarged_width": 678,
+      "enlarged_height": 66,
+      "text": "~Str.-Nr . : DE 815724510",
+      "confidence": 46.07,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        12,
+        612,
+        296,
+        29
+      ],
+      "original_width": 308,
+      "original_height": 37,
+      "enlarged_width": 616,
+      "enlarged_height": 74,
+      "text": "~Rechnungs-Nr . ; 1291 1",
+      "confidence": 34.27,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        359,
+        613,
+        244,
+        24
+      ],
+      "original_width": 256,
+      "original_height": 32,
+      "enlarged_width": 512,
+      "enlarged_height": 64,
+      "text": "~15,10.2020 (08:33",
+      "confidence": 32.15,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        12,
+        646,
+        207,
+        24
+      ],
+      "original_width": 219,
+      "original_height": 32,
+      "enlarged_width": 438,
+      "enlarged_height": 64,
+      "text": "~Kasse: 101502",
+      "confidence": 23.15,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        25,
+        710,
+        206,
+        26
+      ],
+      "original_width": 218,
+      "original_height": 34,
+      "enlarged_width": 436,
+      "enlarged_height": 68,
+      "text": "~Milchkaffee L",
+      "confidence": 42.68,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        463,
+        711,
+        140,
+        27
+      ],
+      "original_width": 152,
+      "original_height": 35,
+      "enlarged_width": 304,
+      "enlarged_height": 70,
+      "text": "~3,20 EUR",
+      "confidence": 29.96,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        25,
+        743,
+        419,
+        28
+      ],
+      "original_width": 431,
+      "original_height": 36,
+      "enlarged_width": 862,
+      "enlarged_height": 72,
+      "text": "~Steinofen Baguett ini GoudKoch",
+      "confidence": 59.15,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        463,
+        744,
+        140,
+        26
+      ],
+      "original_width": 152,
+      "original_height": 34,
+      "enlarged_width": 304,
+      "enlarged_height": 68,
+      "text": "~3,70 EUR",
+      "confidence": 31.79,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        12,
+        808,
+        194,
+        25
+      ],
+      "original_width": 206,
+      "original_height": 33,
+      "enlarged_width": 412,
+      "enlarged_height": 66,
+      "text": "~Total in EUR",
+      "confidence": 70.73,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        463,
+        808,
+        141,
+        27
+      ],
+      "original_width": 153,
+      "original_height": 35,
+      "enlarged_width": 306,
+      "enlarged_height": 70,
+      "text": "~6,90 EUR",
+      "confidence": 31.28,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        463,
+        873,
+        140,
+        25
+      ],
+      "original_width": 152,
+      "original_height": 33,
+      "enlarged_width": 304,
+      "enlarged_height": 66,
+      "text": "~6,90 EUR",
+      "confidence": 25.61,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        12,
+        874,
+        73,
+        24
+      ],
+      "original_width": 85,
+      "original_height": 32,
+      "enlarged_width": 170,
+      "enlarged_height": 64,
+      "text": "Bar",
+      "confidence": 96.05,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        370,
+        905,
+        233,
+        28
+      ],
+      "original_width": 245,
+      "original_height": 36,
+      "enlarged_width": 490,
+      "enlarged_height": 72,
+      "text": "~Ruckgeld: 13,10",
+      "confidence": 28.74,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        12,
+        906,
+        219,
+        27
+      ],
+      "original_width": 231,
+      "original_height": 35,
+      "enlarged_width": 462,
+      "enlarged_height": 70,
+      "text": "~gegeben: 20,00",
+      "confidence": 40.21,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        212,
+        970,
+        99,
+        25
+      ],
+      "original_width": 111,
+      "original_height": 33,
+      "enlarged_width": 222,
+      "enlarged_height": 66,
+      "text": "~Netto",
+      "confidence": 38.8,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        463,
+        970,
+        86,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "~MiSt",
+      "confidence": 18.07,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        12,
+        971,
+        113,
+        24
+      ],
+      "original_width": 125,
+      "original_height": 32,
+      "enlarged_width": 250,
+      "enlarged_height": 64,
+      "text": "~MwSt %",
+      "confidence": 25.99,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        330,
+        971,
+        114,
+        23
+      ],
+      "original_width": 126,
+      "original_height": 31,
+      "enlarged_width": 252,
+      "enlarged_height": 62,
+      "text": "~Brutto",
+      "confidence": 47.72,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        224,
+        1003,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "~6,57",
+      "confidence": 14.01,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        357,
+        1003,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "~6,90",
+      "confidence": 17.12,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        463,
+        1003,
+        87,
+        24
+      ],
+      "original_width": 99,
+      "original_height": 32,
+      "enlarged_width": 198,
+      "enlarged_height": 64,
+      "text": "~0,33",
+      "confidence": 21.54,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        12,
+        1004,
+        47,
+        23
+      ],
+      "original_width": 59,
+      "original_height": 31,
+      "enlarged_width": 118,
+      "enlarged_height": 62,
+      "text": "~3",
+      "confidence": 23.93,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        118,
+        1004,
+        88,
+        23
+      ],
+      "original_width": 100,
+      "original_height": 31,
+      "enlarged_width": 200,
+      "enlarged_height": 62,
+      "text": "~5,00",
+      "confidence": 22.16,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        26,
+        1102,
+        577,
+        20
+      ],
+      "original_width": 589,
+      "original_height": 28,
+      "enlarged_width": 1178,
+      "enlarged_height": 56,
+      "text": "~####rrrrttrtttsrttkttrrtrrttttrtrtttst",
+      "confidence": 0.32,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        12,
+        1136,
+        48,
+        17
+      ],
+      "original_width": 60,
+      "original_height": 25,
+      "enlarged_width": 120,
+      "enlarged_height": 50,
+      "text": "*",
+      "confidence": 61.65,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        52,
+        1163,
+        500,
+        28
+      ],
+      "original_width": 512,
+      "original_height": 36,
+      "enlarged_width": 1024,
+      "enlarged_height": 72,
+      "text": "~3X Rabattt bei bargeldloser  Zahlung",
+      "confidence": 36.65,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        52,
+        1195,
+        552,
+        28
+      ],
+      "original_width": 564,
+      "original_height": 36,
+      "enlarged_width": 1128,
+      "enlarged_height": 72,
+      "text": "~auf a]le Backwaren, Snacks und Getranke",
+      "confidence": 35.34,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        54,
+        1227,
+        467,
+        29
+      ],
+      "original_width": 479,
+      "original_height": 37,
+      "enlarged_width": 958,
+      "enlarged_height": 74,
+      "text": "~(ausgenomien sind Pfand/Leergut) ,",
+      "confidence": 52.18,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        52,
+        1292,
+        499,
+        25
+      ],
+      "original_width": 511,
+      "original_height": 33,
+      "enlarged_width": 1022,
+      "enlarged_height": 66,
+      "text": "* in allen tei Inehienden Standorten",
+      "confidence": 64.74,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        25,
+        1327,
+        578,
+        20
+      ],
+      "original_width": 590,
+      "original_height": 28,
+      "enlarged_width": 1180,
+      "enlarged_height": 56,
+      "text": "~#rrrtrtts trrtrrttttrrtrrstrrttttp+",
+      "confidence": 0.01,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        13,
+        1361,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "$",
+      "confidence": 20.38,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        13,
+        1421,
+        415,
+        25
+      ],
+      "original_width": 427,
+      "original_height": 33,
+      "enlarged_width": 854,
+      "enlarged_height": 66,
+      "text": "~Vielen Dank fur Ihren Besuch!",
+      "confidence": 65.93,
+      "column": 0
+    }
+  ]
+}

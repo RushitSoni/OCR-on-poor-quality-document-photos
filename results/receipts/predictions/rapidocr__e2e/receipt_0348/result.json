@@ -1,0 +1,630 @@
+{
+  "image_id": "receipt_0348",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "ALDT Str. Am See 1 UST-ID: DE 127 129 091\n\n04207 Leipzig/ Lausen\n\nUNSERE OFFNUNGSZEITEN M0. -SA. 7.00 UHR -~ 21.00 UHR BIO AGAVENDICKSAFT 2,39 GURKEN 0,39 JOGHURT NACH GRIECH. ART 1,79 DAS PURE 1,69 BUTTERTOAST 0,89 ZU ZAHLEN EURO 7, 15 -K-U-N-D-E-N-B-E-L-E-G- Terminal-ID : 54408778 TA-Nr 921530 BNr 0100 Kartenzahlung kontaktlos Debit MasterCard EUR 7.15 PAN ############5562 Karte 2 EMV-AID A0000000041010 VU-Nr 803330133 AIDPara 0100000002 Genehmigungs-Nr : 432934 Datum 05.05.22 15:07. Uhr EMV-Daten 0000008001/E800/00000000 00/F45084800C/F45084800C /1F0302///9C2AC9BC/80 Zahlung erfolgt AS-Pr0c-Code = 00 075\n\n[Page number: 00]\n\nCapt.-Ref.= 0528 AID59: NH3Z78 BITTE BELEG AUFBEWAHREN KARTENZAHLUNG 7,15 MWST Netto MWST-BETRAG BRUTTO C 7,00% 6,68 0,47 7, 15 ANZAHL ARTIKEL Vielen Dank fur Deinen Einkauf TsE Transaktionsnummer,: 359313 Seriennr. Kasse: DE02102103 Prufwert:OjtUfXohlrjLcoRXsa/Gzd+ZwyqwOA ZEbir3CUp62keeN1ZK1mgUGyi8RzD413/9F0Dt7H Q01TV31TfgmLwmdXMKja82N/zp02044m1PxeuD19 ytSMxiHcz51Nky2anL Signaturzahler: 723760 Start : 2022-05-05T13:04:36.000z Ende: 2022-05-05T13:07:23.000Z 07b3d021 0762 15:07 05.05.2022",
+  "text_raw": "ALDT\nStr. Am See 1\nUST-ID: DE 127 129 091\n04207 Leipzig/ Lausen\nUNSERE OFFNUNGSZEITEN\nM0. -SA. 7.00 UHR -~ 21.00 UHR\nBIO AGAVENDICKSAFT 2,39\nGURKEN 0,39\nJOGHURT NACH GRIECH. ART 1,79\nDAS PURE 1,69\nBUTTERTOAST 0,89\nZU ZAHLEN EURO 7, 15\n-K-U-N-D-E-N-B-E-L-E-G-\nTerminal-ID : 54408778\nTA-Nr 921530 BNr 0100\nKartenzahlung\nkontaktlos\nDebit MasterCard\nEUR 7.15\nPAN ############5562\nKarte 2\nEMV-AID A0000000041010\nVU-Nr 803330133\nAIDPara 0100000002\nGenehmigungs-Nr : 432934\nDatum 05.05.22 15:07. Uhr\nEMV-Daten\n0000008001/E800/00000000\n00/F45084800C/F45084800C\n/1F0302///9C2AC9BC/80\nZahlung erfolgt\nAS-Pr0c-Code = 00 075\n00\nCapt.-Ref.= 0528\nAID59: NH3Z78\nBITTE BELEG AUFBEWAHREN\nKARTENZAHLUNG 7,15\nMWST Netto MWST-BETRAG BRUTTO\nC 7,00% 6,68 0,47 7, 15\nANZAHL ARTIKEL\nVielen Dank fur Deinen Einkauf\nTsE Transaktionsnummer,: 359313\nSeriennr. Kasse: DE02102103\nPrufwert:OjtUfXohlrjLcoRXsa/Gzd+ZwyqwOA\nZEbir3CUp62keeN1ZK1mgUGyi8RzD413/9F0Dt7H\nQ01TV31TfgmLwmdXMKja82N/zp02044m1PxeuD19\nytSMxiHcz51Nky2anL\nSignaturzahler: 723760\nStart : 2022-05-05T13:04:36.000z\nEnde: 2022-05-05T13:07:23.000Z\n07b3d021 0762 15:07 05.05.2022",
+  "n_regions": 51,
+  "n_accepted": 51,
+  "n_rejected": 0,
+  "mean_conf": 84.71,
+  "ocr_time_s": 4.596,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ALDT",
+      "confidence": 61.82,
+      "bbox": [
+        213,
+        17,
+        185,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Str. Am See 1",
+      "confidence": 87.63,
+      "bbox": [
+        238,
+        54,
+        176,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "UST-ID: DE 127 129 091",
+      "confidence": 88.23,
+      "bbox": [
+        121,
+        87,
+        293,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "04207 Leipzig/ Lausen",
+      "confidence": 92.45,
+      "bbox": [
+        160,
+        157,
+        283,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "UNSERE OFFNUNGSZEITEN",
+      "confidence": 77.84,
+      "bbox": [
+        161,
+        224,
+        282,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "M0. -SA. 7.00 UHR -~ 21.00 UHR",
+      "confidence": 84.73,
+      "bbox": [
+        121,
+        257,
+        375,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "BIO AGAVENDICKSAFT 2,39",
+      "confidence": 81.5,
+      "bbox": [
+        30,
+        320,
+        524,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "GURKEN 0,39",
+      "confidence": 82.41,
+      "bbox": [
+        27,
+        357,
+        525,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "JOGHURT NACH GRIECH. ART 1,79",
+      "confidence": 83.57,
+      "bbox": [
+        28,
+        391,
+        524,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "DAS PURE 1,69",
+      "confidence": 79.7,
+      "bbox": [
+        29,
+        423,
+        525,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "BUTTERTOAST 0,89",
+      "confidence": 83.86,
+      "bbox": [
+        30,
+        457,
+        523,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "ZU ZAHLEN EURO 7, 15",
+      "confidence": 79.56,
+      "bbox": [
+        32,
+        524,
+        522,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "-K-U-N-D-E-N-B-E-L-E-G-",
+      "confidence": 90.76,
+      "bbox": [
+        59,
+        564,
+        302,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Terminal-ID : 54408778",
+      "confidence": 85.51,
+      "bbox": [
+        58,
+        598,
+        320,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "TA-Nr 921530 BNr 0100",
+      "confidence": 86.29,
+      "bbox": [
+        58,
+        630,
+        322,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Kartenzahlung",
+      "confidence": 82.76,
+      "bbox": [
+        121,
+        664,
+        178,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "kontaktlos",
+      "confidence": 78.16,
+      "bbox": [
+        148,
+        700,
+        138,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Debit MasterCard",
+      "confidence": 85.43,
+      "bbox": [
+        110,
+        731,
+        216,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "EUR 7.15",
+      "confidence": 78.77,
+      "bbox": [
+        111,
+        765,
+        214,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "PAN ############5562",
+      "confidence": 72.52,
+      "bbox": [
+        54,
+        799,
+        326,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Karte 2",
+      "confidence": 84.31,
+      "bbox": [
+        56,
+        836,
+        99,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "EMV-AID A0000000041010",
+      "confidence": 78.05,
+      "bbox": [
+        58,
+        868,
+        322,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "VU-Nr 803330133",
+      "confidence": 80.42,
+      "bbox": [
+        57,
+        902,
+        323,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "AIDPara 0100000002",
+      "confidence": 84.35,
+      "bbox": [
+        57,
+        935,
+        324,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Genehmigungs-Nr : 432934",
+      "confidence": 89.37,
+      "bbox": [
+        58,
+        968,
+        324,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Datum 05.05.22 15:07. Uhr",
+      "confidence": 91.42,
+      "bbox": [
+        57,
+        1003,
+        322,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "EMV-Daten",
+      "confidence": 85.18,
+      "bbox": [
+        60,
+        1041,
+        122,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "0000008001/E800/00000000",
+      "confidence": 92.74,
+      "bbox": [
+        59,
+        1072,
+        321,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "00/F45084800C/F45084800C",
+      "confidence": 90.21,
+      "bbox": [
+        59,
+        1106,
+        322,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "/1F0302///9C2AC9BC/80",
+      "confidence": 92.82,
+      "bbox": [
+        61,
+        1139,
+        279,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Zahlung erfolgt",
+      "confidence": 87.67,
+      "bbox": [
+        60,
+        1175,
+        198,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "AS-Pr0c-Code = 00 075",
+      "confidence": 87.14,
+      "bbox": [
+        59,
+        1240,
+        281,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "00",
+      "confidence": 62.47,
+      "bbox": [
+        57,
+        1275,
+        34,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Capt.-Ref.= 0528",
+      "confidence": 84.01,
+      "bbox": [
+        59,
+        1310,
+        214,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "AID59: NH3Z78",
+      "confidence": 85.25,
+      "bbox": [
+        60,
+        1344,
+        175,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 89.34,
+      "bbox": [
+        60,
+        1413,
+        306,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "KARTENZAHLUNG 7,15",
+      "confidence": 83.47,
+      "bbox": [
+        34,
+        1443,
+        522,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "MWST Netto MWST-BETRAG BRUTTO",
+      "confidence": 83.48,
+      "bbox": [
+        56,
+        1509,
+        525,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "C 7,00% 6,68 0,47 7, 15",
+      "confidence": 78.04,
+      "bbox": [
+        29,
+        1540,
+        540,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "ANZAHL ARTIKEL",
+      "confidence": 86.59,
+      "bbox": [
+        34,
+        1610,
+        184,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Vielen Dank fur Deinen Einkauf",
+      "confidence": 85.44,
+      "bbox": [
+        114,
+        1678,
+        397,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "TsE Transaktionsnummer,: 359313",
+      "confidence": 89.36,
+      "bbox": [
+        33,
+        1741,
+        415,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Seriennr. Kasse: DE02102103",
+      "confidence": 87.96,
+      "bbox": [
+        33,
+        1774,
+        402,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "Prufwert:OjtUfXohlrjLcoRXsa/Gzd+ZwyqwOA",
+      "confidence": 90.93,
+      "bbox": [
+        33,
+        1807,
+        545,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "ZEbir3CUp62keeN1ZK1mgUGyi8RzD413/9F0Dt7H",
+      "confidence": 90.93,
+      "bbox": [
+        34,
+        1839,
+        532,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "Q01TV31TfgmLwmdXMKja82N/zp02044m1PxeuD19",
+      "confidence": 90.91,
+      "bbox": [
+        33,
+        1871,
+        533,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "ytSMxiHcz51Nky2anL",
+      "confidence": 87.9,
+      "bbox": [
+        33,
+        1903,
+        240,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "Signaturzahler: 723760",
+      "confidence": 87.34,
+      "bbox": [
+        33,
+        1935,
+        294,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "Start : 2022-05-05T13:04:36.000z",
+      "confidence": 88.07,
+      "bbox": [
+        33,
+        1969,
+        411,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "Ende: 2022-05-05T13:07:23.000Z",
+      "confidence": 91.44,
+      "bbox": [
+        32,
+        2001,
+        414,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "07b3d021 0762 15:07 05.05.2022",
+      "confidence": 89.99,
+      "bbox": [
+        33,
+        2098,
+        559,
+        30
+      ],
+      "column": 0
+    }
+  ]
+}

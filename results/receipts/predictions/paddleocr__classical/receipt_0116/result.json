@@ -1,0 +1,375 @@
+{
+  "image_id": "receipt_0116",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "dm HERINECH EUR 7.951 7.95 -8.00 0.05 Netto MwSt Brutto 7.95 1.27 6.68 Fur diesen Einkauf hatten Sie\n\n7 PAYBACK Punkte erhal ten\n\nMontag-Samstag 09:00-20:00 Uhr Geanderte Offnungszeiten: Sonntag 25.03.13:00-18:00 Uhr Steuer-Nr.:35039/20203",
+  "text_raw": "dm\ndmatrogseremare\n200528039\nHERINECH\nEUR\n7.951\n7.95\n-8.00\n0.05\nNetto\nMwSt\nBrutto\n7.95\n1.27\n6.68\nFur diesen Einkauf hatten Sie\n7 PAYBACK Punkte erhal ten\nMontag-Samstag 09:00-20:00 Uhr\nGeanderte Offnungszeiten:\nSonntag 25.03.13:00-18:00 Uhr\nSteuer-Nr.:35039/20203",
+  "n_regions": 21,
+  "n_accepted": 19,
+  "n_rejected": 2,
+  "mean_conf": 87.55,
+  "ocr_time_s": 1.812,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        504,
+        344,
+        271,
+        124
+      ],
+      "original_width": 305,
+      "original_height": 144,
+      "enlarged_width": 610,
+      "enlarged_height": 288,
+      "text": "dm",
+      "confidence": 93.23,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        841,
+        367,
+        386,
+        80
+      ],
+      "original_width": 420,
+      "original_height": 100,
+      "enlarged_width": 840,
+      "enlarged_height": 200,
+      "text": "dmatrogseremare",
+      "confidence": 48.51,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        865,
+        448,
+        335,
+        80
+      ],
+      "original_width": 369,
+      "original_height": 100,
+      "enlarged_width": 738,
+      "enlarged_height": 200,
+      "text": "200528039",
+      "confidence": 40.95,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        427,
+        474,
+        429,
+        57
+      ],
+      "original_width": 463,
+      "original_height": 77,
+      "enlarged_width": 926,
+      "enlarged_height": 154,
+      "text": "HERINECH",
+      "confidence": 64.29,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        1096,
+        719,
+        157,
+        41
+      ],
+      "original_width": 191,
+      "original_height": 61,
+      "enlarged_width": 382,
+      "enlarged_height": 122,
+      "text": "EUR",
+      "confidence": 94.33,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        1077,
+        772,
+        233,
+        45
+      ],
+      "original_width": 267,
+      "original_height": 65,
+      "enlarged_width": 534,
+      "enlarged_height": 130,
+      "text": "7.951",
+      "confidence": 88.21,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        1079,
+        878,
+        176,
+        43
+      ],
+      "original_width": 210,
+      "original_height": 63,
+      "enlarged_width": 420,
+      "enlarged_height": 126,
+      "text": "7.95",
+      "confidence": 82.95,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        1059,
+        981,
+        194,
+        41
+      ],
+      "original_width": 228,
+      "original_height": 61,
+      "enlarged_width": 456,
+      "enlarged_height": 122,
+      "text": "-8.00",
+      "confidence": 81.56,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        1077,
+        1031,
+        176,
+        42
+      ],
+      "original_width": 210,
+      "original_height": 62,
+      "enlarged_width": 420,
+      "enlarged_height": 124,
+      "text": "0.05",
+      "confidence": 90.15,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        919,
+        1132,
+        196,
+        38
+      ],
+      "original_width": 230,
+      "original_height": 58,
+      "enlarged_width": 460,
+      "enlarged_height": 116,
+      "text": "Netto",
+      "confidence": 84.67,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        1136,
+        1132,
+        175,
+        38
+      ],
+      "original_width": 209,
+      "original_height": 58,
+      "enlarged_width": 418,
+      "enlarged_height": 116,
+      "text": "MwSt",
+      "confidence": 71.3,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        701,
+        1133,
+        216,
+        37
+      ],
+      "original_width": 250,
+      "original_height": 57,
+      "enlarged_width": 500,
+      "enlarged_height": 114,
+      "text": "Brutto",
+      "confidence": 92.48,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        741,
+        1182,
+        176,
+        42
+      ],
+      "original_width": 210,
+      "original_height": 62,
+      "enlarged_width": 420,
+      "enlarged_height": 124,
+      "text": "7.95",
+      "confidence": 77.38,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        1138,
+        1183,
+        175,
+        42
+      ],
+      "original_width": 209,
+      "original_height": 62,
+      "enlarged_width": 418,
+      "enlarged_height": 124,
+      "text": "1.27",
+      "confidence": 89.8,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        938,
+        1184,
+        177,
+        41
+      ],
+      "original_width": 211,
+      "original_height": 61,
+      "enlarged_width": 422,
+      "enlarged_height": 122,
+      "text": "6.68",
+      "confidence": 91.06,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        501,
+        1336,
+        673,
+        40
+      ],
+      "original_width": 707,
+      "original_height": 60,
+      "enlarged_width": 1414,
+      "enlarged_height": 120,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 94.29,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        542,
+        1386,
+        593,
+        40
+      ],
+      "original_width": 627,
+      "original_height": 60,
+      "enlarged_width": 1254,
+      "enlarged_height": 120,
+      "text": "7 PAYBACK Punkte erhal ten",
+      "confidence": 90.43,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        499,
+        1490,
+        696,
+        44
+      ],
+      "original_width": 730,
+      "original_height": 64,
+      "enlarged_width": 1460,
+      "enlarged_height": 128,
+      "text": "Montag-Samstag 09:00-20:00 Uhr",
+      "confidence": 91.36,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        540,
+        1591,
+        590,
+        45
+      ],
+      "original_width": 624,
+      "original_height": 65,
+      "enlarged_width": 1248,
+      "enlarged_height": 130,
+      "text": "Geanderte Offnungszeiten:",
+      "confidence": 95.15,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        500,
+        1644,
+        695,
+        45
+      ],
+      "original_width": 729,
+      "original_height": 65,
+      "enlarged_width": 1458,
+      "enlarged_height": 130,
+      "text": "Sonntag 25.03.13:00-18:00 Uhr",
+      "confidence": 94.92,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        561,
+        1749,
+        555,
+        39
+      ],
+      "original_width": 589,
+      "original_height": 59,
+      "enlarged_width": 1178,
+      "enlarged_height": 118,
+      "text": "Steuer-Nr.:35039/20203",
+      "confidence": 95.9,
+      "column": 0
+    }
+  ]
+}

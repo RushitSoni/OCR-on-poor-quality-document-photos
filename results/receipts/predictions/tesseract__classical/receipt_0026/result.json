@@ -1,0 +1,902 @@
+{
+  "image_id": "receipt_0026",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "Marriott Montréal Chateau Champlain * 1, Place du Canada, Montréal, QC H3B 4C9 Canada = MARRIOTT\n\n2017 WALTER/J\n\nKING Nom / Name Arrives / Arrive Heure / Time\n\n[Page number: 211]\n\nRWD#: ee aes 7 REFERENCE | FRAIS/ oe | CREDITS/CREDITS | as —_ DUE A B p A B P B P A B P A B P A B\n\n88 $1606.50 F\n\n__ CURRENT BALANCE .00 _TAXE 139.38 .00 __TAXE CREDITS 1606.50 209.22 TVQ/PST : #1225509863 TQ0001 Pour réserver votre prochain séjour, allez 4 marriott.com/ To secure your next stay, go to marriott.com",
+  "text_raw": "Marriott Montréal Chateau Champlain * 1, Place du Canada, Montréal, QC H3B 4C9 Canada\n514.878.9000» Marriott.com/YULCC.\n= MARRIOTT\n2017 WALTER/J\nKING Nom / Name\nArrives / Arrive Heure / Time\n_ type\n211\nRWD#:\nee aes 7 REFERENCE | FRAIS/ oe | CREDITS/CREDITS | as —_ DUE\nA\nB\np\nA\nB\nP\nB\nP\nA\nB\nP\nA\nB\nP\nA\nB\n88 $1606.50 F\nPp\n__ CURRENT BALANCE .00\nTAXABLE\n_TAXE\n139.38\n.00\n__ FOLIO\n__TAXE\nCREDITS\nPRAT 397 28\n00\n1606.50\n209.22\nTVQ/PST : #1225509863 TQ0001\n= Se os eet = :\nPour réserver votre prochain séjour, allez 4 marriott.com/ To secure your next stay, go to marriott.com",
+  "n_regions": 52,
+  "n_accepted": 35,
+  "n_rejected": 17,
+  "mean_conf": 82.36,
+  "ocr_time_s": 8.962,
+  "prep_time_s": 0.153,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        1169,
+        63,
+        212,
+        106
+      ],
+      "original_width": 240,
+      "original_height": 124,
+      "enlarged_width": 480,
+      "enlarged_height": 248,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        30,
+        78,
+        302,
+        46
+      ],
+      "original_width": 330,
+      "original_height": 64,
+      "enlarged_width": 660,
+      "enlarged_height": 128,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        30,
+        145,
+        899,
+        24
+      ],
+      "original_width": 927,
+      "original_height": 42,
+      "enlarged_width": 1854,
+      "enlarged_height": 84,
+      "text": "Marriott Montréal Chateau Champlain * 1, Place du Canada, Montréal, QC H3B 4C9 Canada",
+      "confidence": 91.93,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        30,
+        171,
+        418,
+        20
+      ],
+      "original_width": 446,
+      "original_height": 38,
+      "enlarged_width": 892,
+      "enlarged_height": 76,
+      "text": "514.878.9000» Marriott.com/YULCC.",
+      "confidence": 45.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        1201,
+        172,
+        216,
+        21
+      ],
+      "original_width": 244,
+      "original_height": 39,
+      "enlarged_width": 488,
+      "enlarged_height": 78,
+      "text": "= MARRIOTT",
+      "confidence": 92.5,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        596,
+        210,
+        722,
+        93
+      ],
+      "original_width": 750,
+      "original_height": 111,
+      "enlarged_width": 1500,
+      "enlarged_height": 222,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        120,
+        213,
+        317,
+        35
+      ],
+      "original_width": 345,
+      "original_height": 53,
+      "enlarged_width": 690,
+      "enlarged_height": 106,
+      "text": "2017 WALTER/J",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        113,
+        256,
+        290,
+        44
+      ],
+      "original_width": 318,
+      "original_height": 62,
+      "enlarged_width": 636,
+      "enlarged_height": 124,
+      "text": "KING Nom / Name",
+      "confidence": 59.5,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        727,
+        308,
+        353,
+        17
+      ],
+      "original_width": 381,
+      "original_height": 35,
+      "enlarged_width": 762,
+      "enlarged_height": 70,
+      "text": "Arrives / Arrive Heure / Time",
+      "confidence": 82.83,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        132,
+        310,
+        117,
+        19
+      ],
+      "original_width": 145,
+      "original_height": 37,
+      "enlarged_width": 290,
+      "enlarged_height": 74,
+      "text": "_ type",
+      "confidence": 36.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        120,
+        330,
+        133,
+        27
+      ],
+      "original_width": 161,
+      "original_height": 45,
+      "enlarged_width": 322,
+      "enlarged_height": 90,
+      "text": "211",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        1019,
+        380,
+        168,
+        30
+      ],
+      "original_width": 196,
+      "original_height": 48,
+      "enlarged_width": 392,
+      "enlarged_height": 96,
+      "text": "RWD#:",
+      "confidence": 58.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        30,
+        415,
+        1388,
+        62
+      ],
+      "original_width": 1416,
+      "original_height": 80,
+      "enlarged_width": 2832,
+      "enlarged_height": 160,
+      "text": "ee aes 7 REFERENCE | FRAIS/ oe | CREDITS/CREDITS | as —_ DUE",
+      "confidence": 58.23,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        963,
+        582,
+        101,
+        27
+      ],
+      "original_width": 129,
+      "original_height": 45,
+      "enlarged_width": 258,
+      "enlarged_height": 90,
+      "text": "A",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        964,
+        610,
+        99,
+        28
+      ],
+      "original_width": 127,
+      "original_height": 46,
+      "enlarged_width": 254,
+      "enlarged_height": 92,
+      "text": "B",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        965,
+        639,
+        98,
+        28
+      ],
+      "original_width": 126,
+      "original_height": 46,
+      "enlarged_width": 252,
+      "enlarged_height": 92,
+      "text": "p",
+      "confidence": 62.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        963,
+        697,
+        101,
+        27
+      ],
+      "original_width": 129,
+      "original_height": 45,
+      "enlarged_width": 258,
+      "enlarged_height": 90,
+      "text": "A",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        965,
+        725,
+        98,
+        28
+      ],
+      "original_width": 126,
+      "original_height": 46,
+      "enlarged_width": 252,
+      "enlarged_height": 92,
+      "text": "B",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        965,
+        754,
+        98,
+        27
+      ],
+      "original_width": 126,
+      "original_height": 45,
+      "enlarged_width": 252,
+      "enlarged_height": 90,
+      "text": "P",
+      "confidence": 58.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        964,
+        811,
+        100,
+        56
+      ],
+      "original_width": 128,
+      "original_height": 74,
+      "enlarged_width": 256,
+      "enlarged_height": 148,
+      "text": "B",
+      "confidence": 83.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        966,
+        868,
+        97,
+        28
+      ],
+      "original_width": 125,
+      "original_height": 46,
+      "enlarged_width": 250,
+      "enlarged_height": 92,
+      "text": "P",
+      "confidence": 55.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        964,
+        925,
+        101,
+        28
+      ],
+      "original_width": 129,
+      "original_height": 46,
+      "enlarged_width": 258,
+      "enlarged_height": 92,
+      "text": "A",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        966,
+        954,
+        98,
+        28
+      ],
+      "original_width": 126,
+      "original_height": 46,
+      "enlarged_width": 252,
+      "enlarged_height": 92,
+      "text": "B",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        966,
+        983,
+        98,
+        27
+      ],
+      "original_width": 126,
+      "original_height": 45,
+      "enlarged_width": 252,
+      "enlarged_height": 90,
+      "text": "P",
+      "confidence": 64.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        964,
+        1040,
+        101,
+        28
+      ],
+      "original_width": 129,
+      "original_height": 46,
+      "enlarged_width": 258,
+      "enlarged_height": 92,
+      "text": "A",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        966,
+        1069,
+        98,
+        28
+      ],
+      "original_width": 126,
+      "original_height": 46,
+      "enlarged_width": 252,
+      "enlarged_height": 92,
+      "text": "B",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        966,
+        1098,
+        98,
+        27
+      ],
+      "original_width": 126,
+      "original_height": 45,
+      "enlarged_width": 252,
+      "enlarged_height": 90,
+      "text": "P",
+      "confidence": 77.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        965,
+        1155,
+        100,
+        27
+      ],
+      "original_width": 128,
+      "original_height": 45,
+      "enlarged_width": 256,
+      "enlarged_height": 90,
+      "text": "A",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        966,
+        1184,
+        99,
+        27
+      ],
+      "original_width": 127,
+      "original_height": 45,
+      "enlarged_width": 254,
+      "enlarged_height": 90,
+      "text": "B",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        673,
+        1213,
+        355,
+        60
+      ],
+      "original_width": 383,
+      "original_height": 78,
+      "enlarged_width": 766,
+      "enlarged_height": 156,
+      "text": "88 $1606.50 F",
+      "confidence": 53.67,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        967,
+        1213,
+        97,
+        27
+      ],
+      "original_width": 125,
+      "original_height": 45,
+      "enlarged_width": 250,
+      "enlarged_height": 90,
+      "text": "Pp",
+      "confidence": 4.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        801,
+        1298,
+        447,
+        28
+      ],
+      "original_width": 475,
+      "original_height": 46,
+      "enlarged_width": 950,
+      "enlarged_height": 92,
+      "text": "__ CURRENT BALANCE .00",
+      "confidence": 56.75,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        104,
+        1299,
+        1179,
+        57
+      ],
+      "original_width": 1207,
+      "original_height": 75,
+      "enlarged_width": 2414,
+      "enlarged_height": 150,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        800,
+        1355,
+        210,
+        29
+      ],
+      "original_width": 238,
+      "original_height": 47,
+      "enlarged_width": 476,
+      "enlarged_height": 94,
+      "text": "TAXABLE",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        1112,
+        1355,
+        155,
+        28
+      ],
+      "original_width": 183,
+      "original_height": 46,
+      "enlarged_width": 366,
+      "enlarged_height": 92,
+      "text": "_TAXE",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        106,
+        1357,
+        572,
+        150
+      ],
+      "original_width": 600,
+      "original_height": 168,
+      "enlarged_width": 1200,
+      "enlarged_height": 336,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        1095,
+        1384,
+        172,
+        28
+      ],
+      "original_width": 200,
+      "original_height": 46,
+      "enlarged_width": 400,
+      "enlarged_height": 92,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        1079,
+        1413,
+        188,
+        28
+      ],
+      "original_width": 216,
+      "original_height": 46,
+      "enlarged_width": 432,
+      "enlarged_height": 92,
+      "text": "139.38",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        1136,
+        1442,
+        131,
+        27
+      ],
+      "original_width": 159,
+      "original_height": 45,
+      "enlarged_width": 318,
+      "enlarged_height": 90,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        1136,
+        1470,
+        131,
+        27
+      ],
+      "original_width": 159,
+      "original_height": 45,
+      "enlarged_width": 318,
+      "enlarged_height": 90,
+      "text": ".00",
+      "confidence": 78.0,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        1096,
+        1526,
+        172,
+        28
+      ],
+      "original_width": 200,
+      "original_height": 46,
+      "enlarged_width": 400,
+      "enlarged_height": 92,
+      "text": "__ FOLIO",
+      "confidence": 8.0,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        600,
+        1527,
+        155,
+        28
+      ],
+      "original_width": 183,
+      "original_height": 46,
+      "enlarged_width": 366,
+      "enlarged_height": 92,
+      "text": "__TAXE",
+      "confidence": 85.0,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        802,
+        1527,
+        208,
+        27
+      ],
+      "original_width": 236,
+      "original_height": 45,
+      "enlarged_width": 472,
+      "enlarged_height": 90,
+      "text": "CREDITS",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        235,
+        1529,
+        263,
+        56
+      ],
+      "original_width": 291,
+      "original_height": 74,
+      "enlarged_width": 582,
+      "enlarged_height": 148,
+      "text": "PRAT 397 28",
+      "confidence": 19.33,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        880,
+        1555,
+        130,
+        27
+      ],
+      "original_width": 158,
+      "original_height": 45,
+      "enlarged_width": 316,
+      "enlarged_height": 90,
+      "text": "00",
+      "confidence": 9.0,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        1061,
+        1555,
+        207,
+        27
+      ],
+      "original_width": 235,
+      "original_height": 45,
+      "enlarged_width": 470,
+      "enlarged_height": 90,
+      "text": "1606.50",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        565,
+        1556,
+        189,
+        27
+      ],
+      "original_width": 217,
+      "original_height": 45,
+      "enlarged_width": 434,
+      "enlarged_height": 90,
+      "text": "209.22",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        124,
+        1611,
+        1158,
+        94
+      ],
+      "original_width": 1186,
+      "original_height": 112,
+      "enlarged_width": 2372,
+      "enlarged_height": 224,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        556,
+        1706,
+        332,
+        19
+      ],
+      "original_width": 360,
+      "original_height": 37,
+      "enlarged_width": 720,
+      "enlarged_height": 74,
+      "text": "TVQ/PST : #1225509863 TQ0001",
+      "confidence": 77.5,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        113,
+        1733,
+        1253,
+        119
+      ],
+      "original_width": 1281,
+      "original_height": 137,
+      "enlarged_width": 2562,
+      "enlarged_height": 274,
+      "text": "= Se os eet = :",
+      "confidence": 23.0,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        113,
+        1856,
+        1254,
+        87
+      ],
+      "original_width": 1282,
+      "original_height": 105,
+      "enlarged_width": 2564,
+      "enlarged_height": 210,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        519,
+        2007,
+        823,
+        21
+      ],
+      "original_width": 851,
+      "original_height": 39,
+      "enlarged_width": 1702,
+      "enlarged_height": 78,
+      "text": "Pour réserver votre prochain séjour, allez 4 marriott.com/ To secure your next stay, go to marriott.com",
+      "confidence": 89.62,
+      "column": 0
+    }
+  ]
+}

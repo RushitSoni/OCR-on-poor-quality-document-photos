@@ -1,0 +1,354 @@
+{
+  "image_id": "receipt_0705",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "fttxktt ttkt check h 2386091 date 9129122 table h b3 time 25 42pm downdine ceci lia items ordered amount sml stf meat emore 28 95\n\n5 tall sam adams lager 22 50\n\nsub total 51 45 sui rcha rge 15 54 tax 6 2z total due 59 21 h of guests giordano s go ld coast magnificent mi le\n\n3122 9510747\n\nhow did we dox tell us ats giordanos coml ta tke tofus this giordano s restaurant is temporarily adm inistering a 5h surcharge on all guest checks please scan the code be low to pay for ydur convenience we are t proy iding a suggested gratuity t t itank 2ok 510 29 k t 15x 97112 f 18x p9 26 youl t",
+  "text_raw": "fttxktt ttkt\ncheck h 2386091 date 9129122\ntable h b3 time 25 42pm\ndowndine ceci lia\nitems ordered amount\nsml stf meat emore 28 95\n5 tall sam adams lager 22 50\nsub total 51 45\nsui rcha rge 15 54\ntax 6 2z\ntotal due 59 21\nh of guests\ngiordano s go ld coast magnificent mi le\n3122 9510747\nhow did we dox tell us ats\ngiordanos coml ta tke tofus\nthis giordano s restaurant is\ntemporarily adm inistering a\n5h surcharge\non all guest checks\nplease scan the code be low to pay\nfor ydur convenience we are t\nproy iding a suggested gratuity t\nt\nitank 2ok 510 29 k\nt 15x 97112 f\n18x p9 26\nyoul t",
+  "n_regions": 28,
+  "n_accepted": 28,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.454,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "fttxktt ttkt",
+      "confidence": null,
+      "bbox": [
+        43,
+        121,
+        520,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "check h 2386091 date 9129122",
+      "confidence": null,
+      "bbox": [
+        56,
+        149,
+        510,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "table h b3 time 25 42pm",
+      "confidence": null,
+      "bbox": [
+        58,
+        183,
+        508,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "downdine ceci lia",
+      "confidence": null,
+      "bbox": [
+        164,
+        281,
+        255,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "items ordered amount",
+      "confidence": null,
+      "bbox": [
+        111,
+        346,
+        469,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "sml stf meat emore 28 95",
+      "confidence": null,
+      "bbox": [
+        138,
+        414,
+        442,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "5 tall sam adams lager 22 50",
+      "confidence": null,
+      "bbox": [
+        113,
+        446,
+        467,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "sub total 51 45",
+      "confidence": null,
+      "bbox": [
+        98,
+        576,
+        480,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "sui rcha rge 15 54",
+      "confidence": null,
+      "bbox": [
+        71,
+        607,
+        507,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "tax 6 2z",
+      "confidence": null,
+      "bbox": [
+        232,
+        643,
+        346,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "total due 59 21",
+      "confidence": null,
+      "bbox": [
+        73,
+        739,
+        499,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "h of guests",
+      "confidence": null,
+      "bbox": [
+        287,
+        873,
+        147,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "giordano s go ld coast magnificent mi le",
+      "confidence": null,
+      "bbox": [
+        45,
+        938,
+        537,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "3122 9510747",
+      "confidence": null,
+      "bbox": [
+        219,
+        972,
+        189,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "how did we dox tell us ats",
+      "confidence": null,
+      "bbox": [
+        138,
+        1037,
+        348,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "giordanos coml ta tke tofus",
+      "confidence": null,
+      "bbox": [
+        151,
+        1072,
+        323,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "this giordano s restaurant is",
+      "confidence": null,
+      "bbox": [
+        111,
+        1138,
+        389,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "temporarily adm inistering a",
+      "confidence": null,
+      "bbox": [
+        124,
+        1169,
+        361,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "5h surcharge",
+      "confidence": null,
+      "bbox": [
+        230,
+        1200,
+        165,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "on all guest checks",
+      "confidence": null,
+      "bbox": [
+        179,
+        1236,
+        259,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "please scan the code be low to pay",
+      "confidence": null,
+      "bbox": [
+        85,
+        1301,
+        444,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "for ydur convenience we are t",
+      "confidence": null,
+      "bbox": [
+        126,
+        1600,
+        453,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "proy iding a suggested gratuity t",
+      "confidence": null,
+      "bbox": [
+        110,
+        1630,
+        470,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "t",
+      "confidence": null,
+      "bbox": [
+        565,
+        1664,
+        17,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "itank 2ok 510 29 k",
+      "confidence": null,
+      "bbox": [
+        12,
+        1665,
+        569,
+        189
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "t 15x 97112 f",
+      "confidence": null,
+      "bbox": [
+        47,
+        1696,
+        535,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "18x p9 26",
+      "confidence": null,
+      "bbox": [
+        234,
+        1728,
+        149,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "youl t",
+      "confidence": null,
+      "bbox": [
+        122,
+        1736,
+        458,
+        116
+      ],
+      "column": 0
+    }
+  ]
+}

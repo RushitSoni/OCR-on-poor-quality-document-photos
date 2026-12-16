@@ -1,0 +1,270 @@
+{
+  "image_id": "receipt_0601",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "UAB “DELANO” 1295492! ae 3g PUM kKodas: LT255425!\n\nPradétas 13:15 49 Padavejas: Viktoriia $ Stalas # 5.2 Patiekalas Kiekis ‘sina\n\n7 UP, Mirinda 1,00 1,99\n\npepsi Suprene (Maxi) 1,00 6,95 Hokek sw Hod: Saskaita faktdra ta sh djena 2019-03-21 13:49 @ HH 00001064 01 08595",
+  "text_raw": "UAB\n“DELANO”\ninones Ozo 9. Scones: 18, Vilnius\n1295492! ae 3g\nPUM kKodas: LT255425!\npata: 2019.03.21 Atspausdineede rH =\nee ee\nPradétas 13:15 49\nPadavejas: Viktoriia $ Stalas # 5.2\nPatiekalas Kiekis ‘sina\n7 UP, Mirinda 1,00 1,99\npepsi\n\"Pepsi 0,5]\nSuprene (Maxi) 1,00 6,95\nHokek sw Hod:\n(OFF\nSaskaita faktdra ta sh djena\n‘igrasona SKALINI Heal\n2019-03-21 13:49\n@ HH 00001064 01\n08595",
+  "n_regions": 21,
+  "n_accepted": 15,
+  "n_rejected": 6,
+  "mean_conf": 68.19,
+  "ocr_time_s": 0.513,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "UAB",
+      "confidence": 57.0,
+      "bbox": [
+        242,
+        71,
+        32,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "“DELANO”",
+      "confidence": 55.0,
+      "bbox": [
+        287,
+        76,
+        77,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "inones Ozo 9. Scones: 18, Vilnius",
+      "confidence": 29.83,
+      "bbox": [
+        196,
+        94,
+        197,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "1295492! ae 3g",
+      "confidence": 60.0,
+      "bbox": [
+        336,
+        114,
+        87,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "PUM kKodas: LT255425!",
+      "confidence": 58.33,
+      "bbox": [
+        205,
+        133,
+        188,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "pata: 2019.03.21 Atspausdineede rH =",
+      "confidence": 38.6,
+      "bbox": [
+        16,
+        171,
+        395,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "ee ee",
+      "confidence": 16.5,
+      "bbox": [
+        554,
+        173,
+        28,
+        265
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Pradétas 13:15 49",
+      "confidence": 87.0,
+      "bbox": [
+        16,
+        185,
+        388,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Padavejas: Viktoriia $ Stalas # 5.2",
+      "confidence": 69.17,
+      "bbox": [
+        16,
+        205,
+        397,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Patiekalas Kiekis ‘sina",
+      "confidence": 60.67,
+      "bbox": [
+        16,
+        212,
+        397,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "7 UP, Mirinda 1,00 1,99",
+      "confidence": 60.4,
+      "bbox": [
+        86,
+        267,
+        328,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "pepsi",
+      "confidence": 53.0,
+      "bbox": [
+        16,
+        269,
+        55,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "\"Pepsi 0,5]",
+      "confidence": 49.0,
+      "bbox": [
+        29,
+        302,
+        112,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Suprene (Maxi) 1,00 6,95",
+      "confidence": 78.0,
+      "bbox": [
+        16,
+        327,
+        398,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Hokek sw Hod:",
+      "confidence": 75.0,
+      "bbox": [
+        146,
+        406,
+        126,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "(OFF",
+      "confidence": 9.0,
+      "bbox": [
+        230,
+        451,
+        141,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Saskaita faktdra ta sh djena",
+      "confidence": 63.0,
+      "bbox": [
+        17,
+        590,
+        399,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "‘igrasona SKALINI Heal",
+      "confidence": 23.0,
+      "bbox": [
+        187,
+        618,
+        198,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "2019-03-21 13:49",
+      "confidence": 84.0,
+      "bbox": [
+        17,
+        656,
+        158,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "@ HH 00001064 01",
+      "confidence": 89.25,
+      "bbox": [
+        16,
+        675,
+        166,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "08595",
+      "confidence": 73.0,
+      "bbox": [
+        527,
+        675,
+        48,
+        18
+      ],
+      "column": 0
+    }
+  ]
+}

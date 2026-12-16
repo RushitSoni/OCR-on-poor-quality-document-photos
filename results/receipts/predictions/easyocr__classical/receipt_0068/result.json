@@ -1,0 +1,290 @@
+{
+  "image_id": "receipt_0068",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~ Zangenabdruck Das Bonusprogramm der Bahn Seite 1 /1",
+  "text_raw": "~@B\n~Online-Ticket\n~ Zangenabdruck\n' LLGNSW7\n~HankuriM) Flughaten Fernbr ' Qatm 204336 Geeis4  odzte_Beservierung\n7 ICE 74\n  Frankfurt(Main)Hbf\n7\" 03.09.   ab 13.58 8\n  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.\nESFX75E7SESmseee\n~@B\n~C\n~bahn bonus\n  Das Bonusprogramm der Bahn\n  LGNSW7\n Seite 1 /1",
+  "n_regions": 16,
+  "n_accepted": 3,
+  "n_rejected": 13,
+  "mean_conf": 71.12,
+  "ocr_time_s": 1.976,
+  "prep_time_s": 0.082,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        71,
+        96,
+        188,
+        70
+      ],
+      "original_width": 220,
+      "original_height": 90,
+      "enlarged_width": 440,
+      "enlarged_height": 180,
+      "text": "~@B",
+      "confidence": 17.32,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        568,
+        113,
+        409,
+        44
+      ],
+      "original_width": 441,
+      "original_height": 64,
+      "enlarged_width": 882,
+      "enlarged_height": 128,
+      "text": "~Online-Ticket",
+      "confidence": 41.86,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        1337,
+        692,
+        231,
+        24
+      ],
+      "original_width": 263,
+      "original_height": 44,
+      "enlarged_width": 526,
+      "enlarged_height": 88,
+      "text": "~ Zangenabdruck",
+      "confidence": 73.52,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        1357,
+        758,
+        210,
+        28
+      ],
+      "original_width": 242,
+      "original_height": 48,
+      "enlarged_width": 484,
+      "enlarged_height": 96,
+      "text": "' LLGNSW7",
+      "confidence": 45.84,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        54,
+        953,
+        1515,
+        64
+      ],
+      "original_width": 1547,
+      "original_height": 84,
+      "enlarged_width": 3094,
+      "enlarged_height": 168,
+      "text": "~HankuriM) Flughaten Fernbr ' Qatm 204336 Geeis4  odzte_Beservierung",
+      "confidence": 2.94,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        773,
+        1049,
+        171,
+        26
+      ],
+      "original_width": 203,
+      "original_height": 46,
+      "enlarged_width": 406,
+      "enlarged_height": 92,
+      "text": "7 ICE 74",
+      "confidence": 40.96,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        57,
+        1050,
+        304,
+        29
+      ],
+      "original_width": 336,
+      "original_height": 49,
+      "enlarged_width": 672,
+      "enlarged_height": 98,
+      "text": "  Frankfurt(Main)Hbf",
+      "confidence": 37.96,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        434,
+        1050,
+        321,
+        25
+      ],
+      "original_width": 353,
+      "original_height": 45,
+      "enlarged_width": 706,
+      "enlarged_height": 90,
+      "text": "7\" 03.09.   ab 13.58 8",
+      "confidence": 16.71,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        56,
+        1389,
+        1229,
+        27
+      ],
+      "original_width": 1261,
+      "original_height": 47,
+      "enlarged_width": 2522,
+      "enlarged_height": 94,
+      "text": "  Ihre Reisedaten konnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.",
+      "confidence": 45.54,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        55,
+        1428,
+        1510,
+        84
+      ],
+      "original_width": 1542,
+      "original_height": 104,
+      "enlarged_width": 3084,
+      "enlarged_height": 208,
+      "text": "ESFX75E7SESmseee",
+      "confidence": 0.03,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        1287,
+        1950,
+        151,
+        44
+      ],
+      "original_width": 183,
+      "original_height": 64,
+      "enlarged_width": 366,
+      "enlarged_height": 128,
+      "text": "~@B",
+      "confidence": 12.48,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        1261,
+        1996,
+        203,
+        57
+      ],
+      "original_width": 235,
+      "original_height": 77,
+      "enlarged_width": 470,
+      "enlarged_height": 154,
+      "text": "~C",
+      "confidence": 1.74,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        61,
+        2123,
+        359,
+        46
+      ],
+      "original_width": 391,
+      "original_height": 66,
+      "enlarged_width": 782,
+      "enlarged_height": 132,
+      "text": "~bahn bonus",
+      "confidence": 37.06,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        61,
+        2171,
+        359,
+        23
+      ],
+      "original_width": 391,
+      "original_height": 43,
+      "enlarged_width": 782,
+      "enlarged_height": 86,
+      "text": "  Das Bonusprogramm der Bahn",
+      "confidence": 61.64,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        56,
+        2246,
+        191,
+        23
+      ],
+      "original_width": 223,
+      "original_height": 43,
+      "enlarged_width": 446,
+      "enlarged_height": 86,
+      "text": "  LGNSW7",
+      "confidence": 29.32,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        1373,
+        2246,
+        194,
+        23
+      ],
+      "original_width": 226,
+      "original_height": 43,
+      "enlarged_width": 452,
+      "enlarged_height": 86,
+      "text": " Seite 1 /1",
+      "confidence": 78.2,
+      "column": 0
+    }
+  ]
+}

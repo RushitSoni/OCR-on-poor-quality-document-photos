@@ -1,0 +1,258 @@
+{
+  "image_id": "02_data_structures",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~Data Structures and Algorithms ~An array is a collection of elements of the same type, ~stored in contiguous memory locations.\n\n~Arrays allow efficient access to elements using an index: ~4.2 Linked Lists\n\n4.3 Stacks and Queues\n\n~A stack follows Last-In-First-Out (LIFO) and a queue ~follows First-In-First-Out (FIFO):",
+  "text_raw": "~Data Structures and Algorithms\n~78\n~4.1   Arrays\n~An array is a collection of elements of the same type,\n~stored in contiguous memory locations.\n~int arr[5] = {1, 2, 3, 4, 5};\n~Arrays allow efficient access to elements using an index:\n~4.2   Linked Lists\n~A linked list is a linear data structure where each element\n~points to the next element:\nCoz-2oz~oz > vuz \n~Fig: 4.1: Singly Linked List\n4.3   Stacks and Queues\n~A stack follows Last-In-First-Out (LIFO) and a queue\n~follows First-In-First-Out (FIFO):",
+  "n_regions": 15,
+  "n_accepted": 8,
+  "n_rejected": 7,
+  "mean_conf": 63.24,
+  "ocr_time_s": 2.312,
+  "prep_time_s": 2.088,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        207,
+        39,
+        258,
+        17
+      ],
+      "original_width": 268,
+      "original_height": 23,
+      "enlarged_width": 804,
+      "enlarged_height": 69,
+      "text": "~Data Structures and Algorithms",
+      "confidence": 59.97
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        32,
+        40,
+        43,
+        13
+      ],
+      "original_width": 53,
+      "original_height": 19,
+      "enlarged_width": 159,
+      "enlarged_height": 57,
+      "text": "~78",
+      "confidence": 27.11
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        32,
+        86,
+        129,
+        19
+      ],
+      "original_width": 139,
+      "original_height": 25,
+      "enlarged_width": 417,
+      "enlarged_height": 75,
+      "text": "~4.1   Arrays",
+      "confidence": 29.71
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        32,
+        117,
+        431,
+        19
+      ],
+      "original_width": 441,
+      "original_height": 25,
+      "enlarged_width": 1323,
+      "enlarged_height": 75,
+      "text": "~An array is a collection of elements of the same type,",
+      "confidence": 67.74
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        33,
+        139,
+        324,
+        19
+      ],
+      "original_width": 334,
+      "original_height": 25,
+      "enlarged_width": 1002,
+      "enlarged_height": 75,
+      "text": "~stored in contiguous memory locations.",
+      "confidence": 69.58
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        48,
+        183,
+        261,
+        16
+      ],
+      "original_width": 271,
+      "original_height": 22,
+      "enlarged_width": 813,
+      "enlarged_height": 66,
+      "text": "~int arr[5] = {1, 2, 3, 4, 5};",
+      "confidence": 40.74
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        33,
+        227,
+        441,
+        19
+      ],
+      "original_width": 451,
+      "original_height": 25,
+      "enlarged_width": 1353,
+      "enlarged_height": 75,
+      "text": "~Arrays allow efficient access to elements using an index:",
+      "confidence": 59.26
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        33,
+        271,
+        175,
+        15
+      ],
+      "original_width": 185,
+      "original_height": 21,
+      "enlarged_width": 555,
+      "enlarged_height": 63,
+      "text": "~4.2   Linked Lists",
+      "confidence": 50.04
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        34,
+        301,
+        441,
+        15
+      ],
+      "original_width": 451,
+      "original_height": 21,
+      "enlarged_width": 1353,
+      "enlarged_height": 63,
+      "text": "~A linked list is a linear data structure where each element",
+      "confidence": 46.62
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        34,
+        324,
+        229,
+        18
+      ],
+      "original_width": 239,
+      "original_height": 24,
+      "enlarged_width": 717,
+      "enlarged_height": 72,
+      "text": "~points to the next element:",
+      "confidence": 48.5
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        73,
+        363,
+        369,
+        36
+      ],
+      "original_width": 379,
+      "original_height": 42,
+      "enlarged_width": 1137,
+      "enlarged_height": 126,
+      "text": "Coz-2oz~oz > vuz ",
+      "confidence": 7.59
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        157,
+        417,
+        204,
+        17
+      ],
+      "original_width": 214,
+      "original_height": 23,
+      "enlarged_width": 642,
+      "enlarged_height": 69,
+      "text": "~Fig: 4.1: Singly Linked List",
+      "confidence": 44.82
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        35,
+        457,
+        227,
+        17
+      ],
+      "original_width": 237,
+      "original_height": 23,
+      "enlarged_width": 711,
+      "enlarged_height": 69,
+      "text": "4.3   Stacks and Queues",
+      "confidence": 79.4
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        36,
+        487,
+        430,
+        18
+      ],
+      "original_width": 440,
+      "original_height": 24,
+      "enlarged_width": 1320,
+      "enlarged_height": 72,
+      "text": "~A stack follows Last-In-First-Out (LIFO) and a queue",
+      "confidence": 64.34
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        36,
+        509,
+        276,
+        17
+      ],
+      "original_width": 286,
+      "original_height": 23,
+      "enlarged_width": 858,
+      "enlarged_height": 69,
+      "text": "~follows First-In-First-Out (FIFO):",
+      "confidence": 55.61
+    }
+  ]
+}

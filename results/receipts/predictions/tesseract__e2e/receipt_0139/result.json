@@ -1,0 +1,678 @@
+{
+  "image_id": "receipt_0139",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "H&M Hennes & Mauritz B.V, & Co, KG wow, hm, com/de PoststraBe 21\n\n0800 - 6655900\n\nSt.-Nr, 27/606/00140 Benutzer: 252923 Store: DE0673 Bon: - 8 8021 Datum: 28,07, 18 Kasse: 02 Zeit: 18:0 Wasche 19% o1g0252 = XL Grau 4,99 Basic Jersey 19%\n\n0570002 XL Heiss 7,98\n\nBasic Jersey 19%\n\n0870002 XL Weiss 7,99\n\nBasic Jersey 19%\n\n0570002 XL Weiss 7,99\n\nTotal 38, 96 € ANZAHL DER ARTIKEL 4 MuSt. % Must. Netto Gesamt 19, 00 6,23 32, 73 38, 96 Gesant 6, 23 32, 73 38, 96 Erhalten MasterCard 38, 96 Kundenbeleg Kartenzahlung Debit MasterCard Terminal nummer 66020466 Datum 28, 07. 2018 Unrzeit 18:08:25 POS/TrxNummer 2/2471 Transakt. -Nr, 00218336 Kar tenfolgenummer 2 VU-Nummer 3003184832 Autorisierungsnr. N4FWFT Betrag 38, 96 EUR Zahlung erfolgt EMV-Daten 0000048000/E800/420300//901290000330 300000048000E80001 /2DA62F 3F /40 Letzter Umtauschtag 25, 08, 18 Vielen Dank fiir Ihren Einkauf, Umtausch nur gegen Vorlage des Bons innerhalb von 28 Tagen, Home- und Beauty Artikel nur originalverpackt im Geschaft in dem der Artikel gekauft wurde, Jetzt 10 % Rabatt sichern!\n\nMelden Sie sich far den H&M Club an und Profitieren Sie von tollen Angeboten, Bei Kartenzahlung bitte Karte zum Umtausch erneut vor legen,",
+  "text_raw": "HaM\nH&M Hennes & Mauritz B.V, & Co, KG\nwow, hm, com/de\nE0673\nPoststraBe 21\n53111 Bonn\n0800 - 6655900\nSt.-Nr, 27/606/00140\nBenutzer: 252923 Store: DE0673 Bon: - 8 8021\n‘4\nDatum: 28,07, 18 Kasse: 02 Zeit: 18:0\nWasche 19%\no1g0252 = XL Grau 4,99\nBasic Jersey 19%\n0570002 XL Heiss 7,98\nBasic Jersey 19%\n0870002 XL Weiss 7,99\nBasic Jersey 19%\n0570002 XL Weiss 7,99\nTotal 38, 96 €\nANZAHL DER ARTIKEL 4\nMuSt. % Must. Netto Gesamt\n19, 00 6,23 32, 73 38, 96\nGesant 6, 23 32, 73 38, 96\nErhalten MasterCard 38, 96\nKundenbeleg\nKartenzahlung\nDebit MasterCard\nTerminal nummer 66020466\nDatum 28, 07. 2018\nUnrzeit 18:08:25\nPOS/TrxNummer 2/2471\nTransakt. -Nr, 00218336\nKar tennunmer XXXXXXXXXXXX2B25\nKar tenfolgenummer 2\nVU-Nummer 3003184832\nAutorisierungsnr. N4FWFT\nBetrag 38, 96 EUR\nZahlung erfolgt\nEMV-Daten\n0000048000/E800/420300//901290000330\n300000048000E80001 /2DA62F 3F /40\nLetzter Umtauschtag 25, 08, 18\nVielen Dank fiir Ihren Einkauf,\nUmtausch nur gegen Vorlage des Bons\ninnerhalb von 28 Tagen, Home- und Beauty\nArtikel nur originalverpackt im Geschaft\nin dem der Artikel gekauft wurde,\nJetzt 10 % Rabatt sichern!\nMelden Sie sich far den H&M Club an und\nProfitieren Sie von tollen Angeboten,\nBei Kartenzahlung bitte Karte zum\nUmtausch erneut vor legen,\n|\nNNN",
+  "n_regions": 55,
+  "n_accepted": 48,
+  "n_rejected": 7,
+  "mean_conf": 81.4,
+  "ocr_time_s": 1.266,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "HaM",
+      "confidence": 0.0,
+      "bbox": [
+        824,
+        186,
+        28,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "H&M Hennes & Mauritz B.V, & Co, KG",
+      "confidence": 73.88,
+      "bbox": [
+        681,
+        205,
+        323,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "wow, hm, com/de",
+      "confidence": 75.33,
+      "bbox": [
+        776,
+        233,
+        124,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "E0673",
+      "confidence": 19.0,
+      "bbox": [
+        815,
+        258,
+        56,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "PoststraBe 21",
+      "confidence": 87.0,
+      "bbox": [
+        777,
+        283,
+        121,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "53111 Bonn",
+      "confidence": 49.0,
+      "bbox": [
+        797,
+        308,
+        94,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "0800 - 6655900",
+      "confidence": 91.0,
+      "bbox": [
+        778,
+        332,
+        133,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "St.-Nr, 27/606/00140",
+      "confidence": 75.0,
+      "bbox": [
+        750,
+        357,
+        189,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Benutzer: 252923 Store: DE0673 Bon: - 8 8021",
+      "confidence": 64.75,
+      "bbox": [
+        615,
+        374,
+        456,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "‘4",
+      "confidence": 41.0,
+      "bbox": [
+        1061,
+        374,
+        13,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Datum: 28,07, 18 Kasse: 02 Zeit: 18:0",
+      "confidence": 79.14,
+      "bbox": [
+        615,
+        401,
+        449,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Wasche 19%",
+      "confidence": 93.5,
+      "bbox": [
+        615,
+        445,
+        345,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "o1g0252 = XL Grau 4,99",
+      "confidence": 53.2,
+      "bbox": [
+        616,
+        462,
+        459,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Basic Jersey 19%",
+      "confidence": 93.67,
+      "bbox": [
+        617,
+        500,
+        343,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "0570002 XL Heiss 7,98",
+      "confidence": 52.5,
+      "bbox": [
+        617,
+        524,
+        458,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Basic Jersey 19%",
+      "confidence": 96.0,
+      "bbox": [
+        617,
+        549,
+        344,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "0870002 XL Weiss 7,99",
+      "confidence": 60.25,
+      "bbox": [
+        618,
+        573,
+        457,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Basic Jersey 19%",
+      "confidence": 96.0,
+      "bbox": [
+        618,
+        598,
+        343,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "0570002 XL Weiss 7,99",
+      "confidence": 93.75,
+      "bbox": [
+        614,
+        616,
+        461,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Total 38, 96 €",
+      "confidence": 92.0,
+      "bbox": [
+        621,
+        671,
+        435,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "ANZAHL DER ARTIKEL 4",
+      "confidence": 93.5,
+      "bbox": [
+        620,
+        696,
+        191,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "MuSt. % Must. Netto Gesamt",
+      "confidence": 72.8,
+      "bbox": [
+        620,
+        719,
+        398,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "19, 00 6,23 32, 73 38, 96",
+      "confidence": 89.0,
+      "bbox": [
+        623,
+        745,
+        387,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Gesant 6, 23 32, 73 38, 96",
+      "confidence": 82.86,
+      "bbox": [
+        617,
+        765,
+        393,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Erhalten MasterCard 38, 96",
+      "confidence": 86.0,
+      "bbox": [
+        621,
+        818,
+        456,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Kundenbeleg",
+      "confidence": 90.0,
+      "bbox": [
+        747,
+        871,
+        103,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Kartenzahlung",
+      "confidence": 67.0,
+      "bbox": [
+        737,
+        896,
+        123,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Debit MasterCard",
+      "confidence": 96.0,
+      "bbox": [
+        718,
+        919,
+        151,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Terminal nummer 66020466",
+      "confidence": 74.33,
+      "bbox": [
+        622,
+        965,
+        342,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Datum 28, 07. 2018",
+      "confidence": 91.25,
+      "bbox": [
+        623,
+        990,
+        341,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Unrzeit 18:08:25",
+      "confidence": 77.0,
+      "bbox": [
+        623,
+        1014,
+        341,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "POS/TrxNummer 2/2471",
+      "confidence": 90.0,
+      "bbox": [
+        624,
+        1038,
+        338,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Transakt. -Nr, 00218336",
+      "confidence": 76.33,
+      "bbox": [
+        624,
+        1063,
+        341,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Kar tennunmer XXXXXXXXXXXX2B25",
+      "confidence": 35.33,
+      "bbox": [
+        620,
+        1083,
+        345,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Kar tenfolgenummer 2",
+      "confidence": 68.67,
+      "bbox": [
+        621,
+        1108,
+        343,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "VU-Nummer 3003184832",
+      "confidence": 90.0,
+      "bbox": [
+        624,
+        1132,
+        341,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Autorisierungsnr. N4FWFT",
+      "confidence": 60.5,
+      "bbox": [
+        623,
+        1161,
+        342,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Betrag 38, 96 EUR",
+      "confidence": 93.75,
+      "bbox": [
+        623,
+        1210,
+        342,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Zahlung erfolgt",
+      "confidence": 87.5,
+      "bbox": [
+        728,
+        1261,
+        141,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "EMV-Daten",
+      "confidence": 83.0,
+      "bbox": [
+        622,
+        1333,
+        85,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "0000048000/E800/420300//901290000330",
+      "confidence": 64.0,
+      "bbox": [
+        622,
+        1357,
+        345,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "300000048000E80001 /2DA62F 3F /40",
+      "confidence": 52.75,
+      "bbox": [
+        622,
+        1378,
+        291,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Letzter Umtauschtag 25, 08, 18",
+      "confidence": 87.2,
+      "bbox": [
+        621,
+        1459,
+        269,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "Vielen Dank fiir Ihren Einkauf,",
+      "confidence": 85.4,
+      "bbox": [
+        705,
+        1512,
+        286,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "Umtausch nur gegen Vorlage des Bons",
+      "confidence": 87.67,
+      "bbox": [
+        676,
+        1537,
+        341,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "innerhalb von 28 Tagen, Home- und Beauty",
+      "confidence": 94.0,
+      "bbox": [
+        658,
+        1562,
+        388,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "Artikel nur originalverpackt im Geschaft",
+      "confidence": 89.4,
+      "bbox": [
+        656,
+        1587,
+        390,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "in dem der Artikel gekauft wurde,",
+      "confidence": 91.83,
+      "bbox": [
+        687,
+        1613,
+        315,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "Jetzt 10 % Rabatt sichern!",
+      "confidence": 89.2,
+      "bbox": [
+        724,
+        1640,
+        251,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "Melden Sie sich far den H&M Club an und",
+      "confidence": 87.0,
+      "bbox": [
+        657,
+        1663,
+        381,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "Profitieren Sie von tollen Angeboten,",
+      "confidence": 80.0,
+      "bbox": [
+        668,
+        1689,
+        355,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 52,
+      "text": "Bei Kartenzahlung bitte Karte zum",
+      "confidence": 83.0,
+      "bbox": [
+        687,
+        1713,
+        322,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 53,
+      "text": "Umtausch erneut vor legen,",
+      "confidence": 69.5,
+      "bbox": [
+        725,
+        1741,
+        238,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 54,
+      "text": "|",
+      "confidence": 95.0,
+      "bbox": [
+        1108,
+        1791,
+        17,
+        239
+      ],
+      "column": 0
+    },
+    {
+      "region": 55,
+      "text": "NNN",
+      "confidence": 13.0,
+      "bbox": [
+        632,
+        1813,
+        454,
+        126
+      ],
+      "column": 0
+    }
+  ]
+}

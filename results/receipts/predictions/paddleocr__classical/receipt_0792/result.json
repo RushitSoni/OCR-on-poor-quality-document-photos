@@ -1,0 +1,511 @@
+{
+  "image_id": "receipt_0792",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "JIM BLOCK Das hamburger original Jim Block Restaurant DammtorstraBe 29-321 20354 Hamburg Te1. 040 32 08 83 60 I www.jim-block.de\n\n06.02.2019 19:09 K.3\n\n* Ploner StraBe *\n\n1 JB Cheese Menu\n\n9,70 Pommes Frites Cola 0,3 1\n\n1 JB Ketchup\n\n0,40 10,10e m s m ae eee c c Bar 10,10t Steuer Netto Brutto incl. 19% Must: 8,49e 1,61e 10,10 Burgertarier`s Paradise.\n\nDer Online Fanshop von Jim Block.\n\nBekenne dich zu deinen Leidenschaften.\n\nwww.jb-fanshop.de",
+  "text_raw": " JIM BLOCK\nDas hamburger original\nJim Block Restaurant\nDammtorstraBe 29-321 20354 Hamburg\nTe1. 040 32 08 83 60 I www.jim-block.de\n06.02.2019 19:09 K.3\n* Ploner StraBe *\n1 JB Cheese Menu\n9,70\nPommes Frites\nCola 0,3 1\n1 JB Ketchup\n0,40\n10,10e\nm    s m ae eee c c \nBar\n10,10t\nSteuer\nNetto\nBrutto\nincl. 19% Must:\n8,49e\n1,61e\n10,10\nBurgertarier`s Paradise.\nDer Online Fanshop von Jim Block.\nBekenne dich zu deinen Leidenschaften.\nwww.jb-fanshop.de",
+  "n_regions": 29,
+  "n_accepted": 28,
+  "n_rejected": 1,
+  "mean_conf": 95.3,
+  "ocr_time_s": 3.464,
+  "prep_time_s": 0.062,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        5,
+        350,
+        573,
+        65
+      ],
+      "original_width": 584,
+      "original_height": 73,
+      "enlarged_width": 1168,
+      "enlarged_height": 146,
+      "text": " JIM BLOCK",
+      "confidence": 95.55,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        54,
+        430,
+        480,
+        21
+      ],
+      "original_width": 492,
+      "original_height": 29,
+      "enlarged_width": 984,
+      "enlarged_height": 58,
+      "text": "Das hamburger original",
+      "confidence": 92.25,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        150,
+        539,
+        298,
+        26
+      ],
+      "original_width": 310,
+      "original_height": 34,
+      "enlarged_width": 620,
+      "enlarged_height": 68,
+      "text": "Jim Block Restaurant",
+      "confidence": 99.94,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        57,
+        569,
+        485,
+        29
+      ],
+      "original_width": 497,
+      "original_height": 37,
+      "enlarged_width": 994,
+      "enlarged_height": 74,
+      "text": "DammtorstraBe 29-321 20354 Hamburg",
+      "confidence": 98.17,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        24,
+        599,
+        551,
+        30
+      ],
+      "original_width": 563,
+      "original_height": 38,
+      "enlarged_width": 1126,
+      "enlarged_height": 76,
+      "text": "Te1. 040 32 08 83 60 I www.jim-block.de",
+      "confidence": 96.07,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        291,
+        754,
+        300,
+        25
+      ],
+      "original_width": 312,
+      "original_height": 33,
+      "enlarged_width": 624,
+      "enlarged_height": 66,
+      "text": "06.02.2019 19:09 K.3",
+      "confidence": 98.77,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        113,
+        844,
+        370,
+        39
+      ],
+      "original_width": 382,
+      "original_height": 47,
+      "enlarged_width": 764,
+      "enlarged_height": 94,
+      "text": "* Ploner StraBe *",
+      "confidence": 98.44,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        41,
+        993,
+        244,
+        25
+      ],
+      "original_width": 256,
+      "original_height": 33,
+      "enlarged_width": 512,
+      "enlarged_height": 66,
+      "text": "1 JB Cheese Menu",
+      "confidence": 99.68,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        477,
+        994,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "9,70",
+      "confidence": 99.57,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        79,
+        1025,
+        206,
+        25
+      ],
+      "original_width": 218,
+      "original_height": 33,
+      "enlarged_width": 436,
+      "enlarged_height": 66,
+      "text": "Pommes Frites",
+      "confidence": 97.18,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        79,
+        1055,
+        164,
+        27
+      ],
+      "original_width": 176,
+      "original_height": 35,
+      "enlarged_width": 352,
+      "enlarged_height": 70,
+      "text": "Cola 0,3 1",
+      "confidence": 95.46,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        41,
+        1116,
+        192,
+        28
+      ],
+      "original_width": 204,
+      "original_height": 36,
+      "enlarged_width": 408,
+      "enlarged_height": 72,
+      "text": "1 JB Ketchup",
+      "confidence": 99.85,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        477,
+        1116,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "0,40",
+      "confidence": 96.85,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        379,
+        1177,
+        150,
+        40
+      ],
+      "original_width": 162,
+      "original_height": 48,
+      "enlarged_width": 324,
+      "enlarged_height": 96,
+      "text": "10,10e",
+      "confidence": 92.03,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        318,
+        1231,
+        250,
+        7
+      ],
+      "original_width": 262,
+      "original_height": 15,
+      "enlarged_width": 524,
+      "enlarged_height": 30,
+      "text": "          ",
+      "confidence": 60.65,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        318,
+        1243,
+        250,
+        8
+      ],
+      "original_width": 262,
+      "original_height": 16,
+      "enlarged_width": 524,
+      "enlarged_height": 32,
+      "text": "m    s m ae eee c c ",
+      "confidence": 66.05,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        25,
+        1307,
+        75,
+        24
+      ],
+      "original_width": 87,
+      "original_height": 32,
+      "enlarged_width": 174,
+      "enlarged_height": 64,
+      "text": "Bar",
+      "confidence": 82.84,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        453,
+        1308,
+        111,
+        26
+      ],
+      "original_width": 123,
+      "original_height": 34,
+      "enlarged_width": 246,
+      "enlarged_height": 68,
+      "text": "10,10t",
+      "confidence": 88.45,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        337,
+        1358,
+        94,
+        20
+      ],
+      "original_width": 106,
+      "original_height": 28,
+      "enlarged_width": 212,
+      "enlarged_height": 56,
+      "text": "Steuer",
+      "confidence": 99.31,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        228,
+        1359,
+        84,
+        19
+      ],
+      "original_width": 96,
+      "original_height": 27,
+      "enlarged_width": 192,
+      "enlarged_height": 54,
+      "text": "Netto",
+      "confidence": 96.96,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        477,
+        1359,
+        93,
+        19
+      ],
+      "original_width": 105,
+      "original_height": 27,
+      "enlarged_width": 210,
+      "enlarged_height": 54,
+      "text": "Brutto",
+      "confidence": 99.41,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        10,
+        1380,
+        180,
+        19
+      ],
+      "original_width": 192,
+      "original_height": 27,
+      "enlarged_width": 384,
+      "enlarged_height": 54,
+      "text": "incl. 19% Must:",
+      "confidence": 96.78,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        228,
+        1380,
+        84,
+        20
+      ],
+      "original_width": 96,
+      "original_height": 28,
+      "enlarged_width": 192,
+      "enlarged_height": 56,
+      "text": "8,49e",
+      "confidence": 92.82,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        349,
+        1380,
+        82,
+        20
+      ],
+      "original_width": 94,
+      "original_height": 28,
+      "enlarged_width": 188,
+      "enlarged_height": 56,
+      "text": "1,61e",
+      "confidence": 96.77,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        478,
+        1380,
+        92,
+        20
+      ],
+      "original_width": 104,
+      "original_height": 28,
+      "enlarged_width": 208,
+      "enlarged_height": 56,
+      "text": "10,10",
+      "confidence": 93.19,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        129,
+        1518,
+        340,
+        28
+      ],
+      "original_width": 352,
+      "original_height": 36,
+      "enlarged_width": 704,
+      "enlarged_height": 72,
+      "text": "Burgertarier`s Paradise.",
+      "confidence": 97.29,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        63,
+        1548,
+        469,
+        28
+      ],
+      "original_width": 481,
+      "original_height": 36,
+      "enlarged_width": 962,
+      "enlarged_height": 72,
+      "text": "Der Online Fanshop von Jim Block.",
+      "confidence": 99.68,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        30,
+        1578,
+        535,
+        26
+      ],
+      "original_width": 547,
+      "original_height": 34,
+      "enlarged_width": 1094,
+      "enlarged_height": 68,
+      "text": "Bekenne dich zu deinen Leidenschaften.",
+      "confidence": 99.1,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        169,
+        1608,
+        259,
+        29
+      ],
+      "original_width": 271,
+      "original_height": 37,
+      "enlarged_width": 542,
+      "enlarged_height": 74,
+      "text": "www.jb-fanshop.de",
+      "confidence": 99.81,
+      "column": 0
+    }
+  ]
+}

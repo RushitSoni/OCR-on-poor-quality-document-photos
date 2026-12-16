@@ -1,0 +1,579 @@
+{
+  "image_id": "receipt_0463",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Welcome to Our Restaurant!\n\n4211 W Riverside Dr.\n\nBurbank,CA 91505 818)843-9334 Ticket: K13 11/27/216:56M Server: Virginia M Station-5,6,7,8,13 Table 43 Invoice:211127-14-13\n\n1 Bob's Famous Onion Rings\n\n5.29 Regular Ranch\n\n1 Super Big Boy Combo\n\n13.49 Dinner Salad Italian 3.29\n\n1 Coca-Cola\n\n22.07 Subtotal 2.26 Sales Tax 24.33 Total Suggested Tips 15%=3.3218%=3.9820%4.42 Thank you for visiting us!\n\nScan to Pay.\n\nDownload Our Guest App\n\n2021 Heartland Payment Systems",
+  "text_raw": "Welcome to Our Restaurant!\n4211 W Riverside Dr.\nBurbank,CA 91505\n818)843-9334\nTicket: K13\n11/27/216:56M\nServer: Virginia M\nStation-5,6,7,8,13 Table 43\nInvoice:211127-14-13\n1 Bob's Famous Onion Rings\n5.29\nRegular\nRanch\n1 Super Big Boy Combo\n13.49\nDinner Salad\nItalian\n3.29\n1 Coca-Cola\n22.07\nSubtotal\n2.26\nSales Tax\n24.33\nTotal\nSuggested Tips\n15%=3.3218%=3.9820%4.42\nThank you for visiting us!\n Scan to Pay.\nDownload Our Guest App\npsoglePiay\n2021 Heartland Payment Systems",
+  "n_regions": 33,
+  "n_accepted": 31,
+  "n_rejected": 2,
+  "mean_conf": 96.3,
+  "ocr_time_s": 2.801,
+  "prep_time_s": 0.083,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        204,
+        103,
+        164,
+        65
+      ],
+      "original_width": 176,
+      "original_height": 73,
+      "enlarged_width": 352,
+      "enlarged_height": 146,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        53,
+        305,
+        509,
+        29
+      ],
+      "original_width": 521,
+      "original_height": 37,
+      "enlarged_width": 1042,
+      "enlarged_height": 74,
+      "text": "Welcome to Our Restaurant!",
+      "confidence": 97.87,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        119,
+        346,
+        379,
+        28
+      ],
+      "original_width": 391,
+      "original_height": 36,
+      "enlarged_width": 782,
+      "enlarged_height": 72,
+      "text": "4211 W Riverside Dr.",
+      "confidence": 91.89,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        133,
+        385,
+        353,
+        33
+      ],
+      "original_width": 365,
+      "original_height": 41,
+      "enlarged_width": 730,
+      "enlarged_height": 82,
+      "text": "Burbank,CA 91505",
+      "confidence": 95.6,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        171,
+        426,
+        276,
+        36
+      ],
+      "original_width": 288,
+      "original_height": 44,
+      "enlarged_width": 576,
+      "enlarged_height": 88,
+      "text": "818)843-9334",
+      "confidence": 95.76,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        408,
+        516,
+        189,
+        21
+      ],
+      "original_width": 201,
+      "original_height": 29,
+      "enlarged_width": 402,
+      "enlarged_height": 58,
+      "text": "Ticket: K13",
+      "confidence": 89.66,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        11,
+        520,
+        273,
+        22
+      ],
+      "original_width": 285,
+      "original_height": 30,
+      "enlarged_width": 570,
+      "enlarged_height": 60,
+      "text": "11/27/216:56M",
+      "confidence": 95.53,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        11,
+        545,
+        288,
+        26
+      ],
+      "original_width": 300,
+      "original_height": 34,
+      "enlarged_width": 600,
+      "enlarged_height": 68,
+      "text": "Server: Virginia M",
+      "confidence": 95.66,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        11,
+        572,
+        472,
+        24
+      ],
+      "original_width": 484,
+      "original_height": 32,
+      "enlarged_width": 968,
+      "enlarged_height": 64,
+      "text": "Station-5,6,7,8,13 Table 43",
+      "confidence": 89.93,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        11,
+        600,
+        330,
+        21
+      ],
+      "original_width": 342,
+      "original_height": 29,
+      "enlarged_width": 684,
+      "enlarged_height": 58,
+      "text": "Invoice:211127-14-13",
+      "confidence": 98.16,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        25,
+        679,
+        401,
+        26
+      ],
+      "original_width": 413,
+      "original_height": 34,
+      "enlarged_width": 826,
+      "enlarged_height": 68,
+      "text": "1 Bob's Famous Onion Rings",
+      "confidence": 95.06,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        508,
+        681,
+        90,
+        18
+      ],
+      "original_width": 102,
+      "original_height": 26,
+      "enlarged_width": 204,
+      "enlarged_height": 52,
+      "text": "5.29",
+      "confidence": 99.16,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        67,
+        710,
+        132,
+        24
+      ],
+      "original_width": 144,
+      "original_height": 32,
+      "enlarged_width": 288,
+      "enlarged_height": 64,
+      "text": "Regular",
+      "confidence": 97.39,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        67,
+        737,
+        104,
+        20
+      ],
+      "original_width": 116,
+      "original_height": 28,
+      "enlarged_width": 232,
+      "enlarged_height": 56,
+      "text": "Ranch",
+      "confidence": 98.64,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        25,
+        762,
+        331,
+        26
+      ],
+      "original_width": 343,
+      "original_height": 34,
+      "enlarged_width": 686,
+      "enlarged_height": 68,
+      "text": "1 Super Big Boy Combo",
+      "confidence": 95.42,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        495,
+        762,
+        103,
+        17
+      ],
+      "original_width": 115,
+      "original_height": 25,
+      "enlarged_width": 230,
+      "enlarged_height": 50,
+      "text": "13.49",
+      "confidence": 99.69,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        54,
+        790,
+        203,
+        20
+      ],
+      "original_width": 215,
+      "original_height": 28,
+      "enlarged_width": 430,
+      "enlarged_height": 56,
+      "text": "Dinner Salad",
+      "confidence": 98.37,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        69,
+        816,
+        131,
+        21
+      ],
+      "original_width": 143,
+      "original_height": 29,
+      "enlarged_width": 286,
+      "enlarged_height": 58,
+      "text": "Italian",
+      "confidence": 98.67,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        509,
+        843,
+        90,
+        18
+      ],
+      "original_width": 102,
+      "original_height": 26,
+      "enlarged_width": 204,
+      "enlarged_height": 52,
+      "text": "3.29",
+      "confidence": 99.04,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        25,
+        845,
+        188,
+        19
+      ],
+      "original_width": 200,
+      "original_height": 27,
+      "enlarged_width": 400,
+      "enlarged_height": 54,
+      "text": "1 Coca-Cola",
+      "confidence": 93.89,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        494,
+        897,
+        104,
+        19
+      ],
+      "original_width": 116,
+      "original_height": 27,
+      "enlarged_width": 232,
+      "enlarged_height": 54,
+      "text": "22.07",
+      "confidence": 98.95,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        12,
+        900,
+        146,
+        19
+      ],
+      "original_width": 158,
+      "original_height": 27,
+      "enlarged_width": 316,
+      "enlarged_height": 54,
+      "text": "Subtotal",
+      "confidence": 98.04,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        509,
+        924,
+        90,
+        19
+      ],
+      "original_width": 102,
+      "original_height": 27,
+      "enlarged_width": 204,
+      "enlarged_height": 54,
+      "text": "2.26",
+      "confidence": 98.83,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        12,
+        927,
+        160,
+        20
+      ],
+      "original_width": 172,
+      "original_height": 28,
+      "enlarged_width": 344,
+      "enlarged_height": 56,
+      "text": "Sales Tax",
+      "confidence": 96.32,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        494,
+        978,
+        105,
+        19
+      ],
+      "original_width": 117,
+      "original_height": 27,
+      "enlarged_width": 234,
+      "enlarged_height": 54,
+      "text": "24.33",
+      "confidence": 99.55,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        12,
+        981,
+        103,
+        19
+      ],
+      "original_width": 115,
+      "original_height": 27,
+      "enlarged_width": 230,
+      "enlarged_height": 54,
+      "text": "Total",
+      "confidence": 96.25,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        195,
+        1086,
+        232,
+        26
+      ],
+      "original_width": 244,
+      "original_height": 34,
+      "enlarged_width": 488,
+      "enlarged_height": 68,
+      "text": "Suggested Tips",
+      "confidence": 90.91,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        111,
+        1115,
+        401,
+        21
+      ],
+      "original_width": 413,
+      "original_height": 29,
+      "enlarged_width": 826,
+      "enlarged_height": 58,
+      "text": "15%=3.3218%=3.9820%4.42",
+      "confidence": 96.96,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        79,
+        1226,
+        464,
+        36
+      ],
+      "original_width": 476,
+      "original_height": 44,
+      "enlarged_width": 952,
+      "enlarged_height": 88,
+      "text": "Thank you for visiting us!",
+      "confidence": 97.5,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        143,
+        1287,
+        340,
+        52
+      ],
+      "original_width": 352,
+      "original_height": 60,
+      "enlarged_width": 704,
+      "enlarged_height": 120,
+      "text": " Scan to Pay.",
+      "confidence": 95.61,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        149,
+        1706,
+        331,
+        23
+      ],
+      "original_width": 343,
+      "original_height": 31,
+      "enlarged_width": 686,
+      "enlarged_height": 62,
+      "text": "Download Our Guest App",
+      "confidence": 96.95,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        144,
+        1730,
+        337,
+        56
+      ],
+      "original_width": 349,
+      "original_height": 64,
+      "enlarged_width": 698,
+      "enlarged_height": 128,
+      "text": "psoglePiay",
+      "confidence": 48.9,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        163,
+        1822,
+        302,
+        17
+      ],
+      "original_width": 314,
+      "original_height": 25,
+      "enlarged_width": 628,
+      "enlarged_height": 50,
+      "text": "2021 Heartland Payment Systems",
+      "confidence": 94.09,
+      "column": 0
+    }
+  ]
+}

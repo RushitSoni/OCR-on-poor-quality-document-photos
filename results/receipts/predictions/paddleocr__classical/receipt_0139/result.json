@@ -1,0 +1,409 @@
+{
+  "image_id": "receipt_0139",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Poststrape 21 53111B\n\n0800 -665900\n\nErhaltenMastercard 66020466 28.07.2018 Uhrzeit a 18:0825 pos/TrxNummer artenfolgnummer vu-Nummer 003184832 Autorisierungsnr.\n\nBetrag 38, 96 EUR Letzter Umtauschtag 25.08.18",
+  "text_raw": "Poststrape 21\n53111B\n 0800 -665900\nErhaltenMastercard\nFTerananmer o\n66020466\n28.07.2018\nUhrzeit a\n18:0825\n pos/TrxNummer \nartenfolgnummer\nAMLOL\nvu-Nummer \n003184832\nAutorisierungsnr.\nN4WT eog\nBetrag \n38, 96 EUR\nwiben Pahung erfogto\nLetzter Umtauschtag 25.08.18",
+  "n_regions": 23,
+  "n_accepted": 16,
+  "n_rejected": 7,
+  "mean_conf": 75.09,
+  "ocr_time_s": 1.099,
+  "prep_time_s": 0.116,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        727,
+        280,
+        221,
+        24
+      ],
+      "original_width": 255,
+      "original_height": 44,
+      "enlarged_width": 510,
+      "enlarged_height": 88,
+      "text": "Poststrape 21",
+      "confidence": 85.78,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        747,
+        305,
+        194,
+        23
+      ],
+      "original_width": 228,
+      "original_height": 43,
+      "enlarged_width": 456,
+      "enlarged_height": 86,
+      "text": "53111B",
+      "confidence": 69.47,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        728,
+        329,
+        233,
+        24
+      ],
+      "original_width": 267,
+      "original_height": 44,
+      "enlarged_width": 534,
+      "enlarged_height": 88,
+      "text": " 0800 -665900",
+      "confidence": 55.82,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        572,
+        815,
+        309,
+        29
+      ],
+      "original_width": 343,
+      "original_height": 49,
+      "enlarged_width": 686,
+      "enlarged_height": 98,
+      "text": "ErhaltenMastercard",
+      "confidence": 77.77,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        668,
+        868,
+        251,
+        74
+      ],
+      "original_width": 285,
+      "original_height": 94,
+      "enlarged_width": 570,
+      "enlarged_height": 188,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        572,
+        962,
+        233,
+        47
+      ],
+      "original_width": 267,
+      "original_height": 67,
+      "enlarged_width": 534,
+      "enlarged_height": 134,
+      "text": "FTerananmer o",
+      "confidence": 41.29,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        839,
+        968,
+        175,
+        23
+      ],
+      "original_width": 209,
+      "original_height": 43,
+      "enlarged_width": 418,
+      "enlarged_height": 86,
+      "text": "66020466",
+      "confidence": 68.84,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        821,
+        992,
+        193,
+        23
+      ],
+      "original_width": 227,
+      "original_height": 43,
+      "enlarged_width": 454,
+      "enlarged_height": 86,
+      "text": "28.07.2018",
+      "confidence": 83.46,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        573,
+        1011,
+        165,
+        23
+      ],
+      "original_width": 199,
+      "original_height": 43,
+      "enlarged_width": 398,
+      "enlarged_height": 86,
+      "text": "Uhrzeit a",
+      "confidence": 64.14,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        841,
+        1016,
+        173,
+        23
+      ],
+      "original_width": 207,
+      "original_height": 43,
+      "enlarged_width": 414,
+      "enlarged_height": 86,
+      "text": "18:0825",
+      "confidence": 76.46,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        574,
+        1035,
+        222,
+        25
+      ],
+      "original_width": 256,
+      "original_height": 45,
+      "enlarged_width": 512,
+      "enlarged_height": 90,
+      "text": " pos/TrxNummer ",
+      "confidence": 84.04,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        574,
+        1041,
+        441,
+        71
+      ],
+      "original_width": 475,
+      "original_height": 91,
+      "enlarged_width": 950,
+      "enlarged_height": 182,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        575,
+        1109,
+        259,
+        25
+      ],
+      "original_width": 293,
+      "original_height": 45,
+      "enlarged_width": 586,
+      "enlarged_height": 90,
+      "text": "artenfolgnummer",
+      "confidence": 73.19,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        906,
+        1114,
+        108,
+        22
+      ],
+      "original_width": 142,
+      "original_height": 42,
+      "enlarged_width": 284,
+      "enlarged_height": 84,
+      "text": "AMLOL",
+      "confidence": 28.95,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        574,
+        1134,
+        184,
+        22
+      ],
+      "original_width": 218,
+      "original_height": 42,
+      "enlarged_width": 436,
+      "enlarged_height": 84,
+      "text": "vu-Nummer ",
+      "confidence": 77.97,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        821,
+        1137,
+        194,
+        24
+      ],
+      "original_width": 228,
+      "original_height": 44,
+      "enlarged_width": 456,
+      "enlarged_height": 88,
+      "text": "003184832",
+      "confidence": 68.13,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        573,
+        1158,
+        255,
+        25
+      ],
+      "original_width": 289,
+      "original_height": 45,
+      "enlarged_width": 578,
+      "enlarged_height": 90,
+      "text": "Autorisierungsnr.",
+      "confidence": 79.81,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        859,
+        1162,
+        156,
+        24
+      ],
+      "original_width": 190,
+      "original_height": 44,
+      "enlarged_width": 380,
+      "enlarged_height": 88,
+      "text": "N4WT eog",
+      "confidence": 23.42,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        573,
+        1207,
+        157,
+        24
+      ],
+      "original_width": 191,
+      "original_height": 44,
+      "enlarged_width": 382,
+      "enlarged_height": 88,
+      "text": "Betrag ",
+      "confidence": 81.97,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        831,
+        1211,
+        184,
+        24
+      ],
+      "original_width": 218,
+      "original_height": 44,
+      "enlarged_width": 436,
+      "enlarged_height": 88,
+      "text": "38, 96 EUR",
+      "confidence": 73.49,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        678,
+        1258,
+        241,
+        26
+      ],
+      "original_width": 275,
+      "original_height": 46,
+      "enlarged_width": 550,
+      "enlarged_height": 92,
+      "text": "wiben Pahung erfogto",
+      "confidence": 49.17,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        572,
+        1330,
+        445,
+        79
+      ],
+      "original_width": 479,
+      "original_height": 99,
+      "enlarged_width": 958,
+      "enlarged_height": 198,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        571,
+        1456,
+        369,
+        28
+      ],
+      "original_width": 403,
+      "original_height": 48,
+      "enlarged_width": 806,
+      "enlarged_height": 96,
+      "text": "Letzter Umtauschtag 25.08.18",
+      "confidence": 81.07,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "image_id": "receipt_0142",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "Zangenabdruck HQYCNA Bonn Hbf os 01.07. ab 18:46 2 EC 6 Hamburg Hbf Ihre Reisedaten kénnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.\n\nbahn.bonus Das Bonusprogramm der Bahn HQYCNA Seite 1/1",
+  "text_raw": "Online- Ticket\nZangenabdruck\nHQYCNA\nBonn Hbf os\n01.07. ab 18:46 2\nEC 6\nHamburg Hbf\n01.07. an 23:15 13\nIhre Reisedaten kénnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.\n| oO,\nbahn.bonus\nDas Bonusprogramm der Bahn\nHQYCNA\nSeite 1/1",
+  "n_regions": 18,
+  "n_accepted": 11,
+  "n_rejected": 7,
+  "mean_conf": 85.08,
+  "ocr_time_s": 3.059,
+  "prep_time_s": 0.087,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        71,
+        96,
+        188,
+        70
+      ],
+      "original_width": 220,
+      "original_height": 90,
+      "enlarged_width": 440,
+      "enlarged_height": 180,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        568,
+        113,
+        409,
+        44
+      ],
+      "original_width": 441,
+      "original_height": 64,
+      "enlarged_width": 882,
+      "enlarged_height": 128,
+      "text": "Online- Ticket",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        1337,
+        692,
+        231,
+        24
+      ],
+      "original_width": 263,
+      "original_height": 44,
+      "enlarged_width": 526,
+      "enlarged_height": 88,
+      "text": "Zangenabdruck",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        1355,
+        758,
+        213,
+        28
+      ],
+      "original_width": 245,
+      "original_height": 48,
+      "enlarged_width": 490,
+      "enlarged_height": 96,
+      "text": "HQYCNA",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        56,
+        961,
+        199,
+        25
+      ],
+      "original_width": 231,
+      "original_height": 45,
+      "enlarged_width": 462,
+      "enlarged_height": 90,
+      "text": "Bonn Hbf os",
+      "confidence": 62.0,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        434,
+        961,
+        321,
+        25
+      ],
+      "original_width": 353,
+      "original_height": 45,
+      "enlarged_width": 706,
+      "enlarged_height": 90,
+      "text": "01.07. ab 18:46 2",
+      "confidence": 71.25,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        773,
+        961,
+        149,
+        26
+      ],
+      "original_width": 181,
+      "original_height": 46,
+      "enlarged_width": 362,
+      "enlarged_height": 92,
+      "text": "EC 6",
+      "confidence": 76.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        922,
+        961,
+        519,
+        59
+      ],
+      "original_width": 551,
+      "original_height": 79,
+      "enlarged_width": 1102,
+      "enlarged_height": 158,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        57,
+        991,
+        242,
+        29
+      ],
+      "original_width": 274,
+      "original_height": 49,
+      "enlarged_width": 548,
+      "enlarged_height": 98,
+      "text": "Hamburg Hbf",
+      "confidence": 88.5,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        434,
+        991,
+        335,
+        25
+      ],
+      "original_width": 367,
+      "original_height": 45,
+      "enlarged_width": 734,
+      "enlarged_height": 90,
+      "text": "01.07. an 23:15 13",
+      "confidence": 43.75,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        56,
+        1331,
+        1229,
+        27
+      ],
+      "original_width": 1261,
+      "original_height": 47,
+      "enlarged_width": 2522,
+      "enlarged_height": 94,
+      "text": "Ihre Reisedaten kénnen sich kurzfristig durch Bauarbeiten oder andere erforderliche Fahrplananpassungen andern.",
+      "confidence": 86.42,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        55,
+        1370,
+        1510,
+        84
+      ],
+      "original_width": 1542,
+      "original_height": 104,
+      "enlarged_width": 3084,
+      "enlarged_height": 208,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        1287,
+        1950,
+        151,
+        44
+      ],
+      "original_width": 183,
+      "original_height": 64,
+      "enlarged_width": 366,
+      "enlarged_height": 128,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        1261,
+        1996,
+        203,
+        57
+      ],
+      "original_width": 235,
+      "original_height": 77,
+      "enlarged_width": 470,
+      "enlarged_height": 154,
+      "text": "| oO,",
+      "confidence": 37.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        61,
+        2123,
+        359,
+        46
+      ],
+      "original_width": 391,
+      "original_height": 66,
+      "enlarged_width": 782,
+      "enlarged_height": 132,
+      "text": "bahn.bonus",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        61,
+        2171,
+        359,
+        23
+      ],
+      "original_width": 391,
+      "original_height": 43,
+      "enlarged_width": 782,
+      "enlarged_height": 86,
+      "text": "Das Bonusprogramm der Bahn",
+      "confidence": 92.75,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        56,
+        2246,
+        190,
+        23
+      ],
+      "original_width": 222,
+      "original_height": 43,
+      "enlarged_width": 444,
+      "enlarged_height": 86,
+      "text": "HQYCNA",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        1373,
+        2246,
+        194,
+        23
+      ],
+      "original_width": 226,
+      "original_height": 43,
+      "enlarged_width": 452,
+      "enlarged_height": 86,
+      "text": "Seite 1/1",
+      "confidence": 94.0,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "image_id": "receipt_0602",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Dine In Denny's Restaurant #6373\n\n816 Mission St\n\nSan Francisco, CA 94103 (415)243-8800 www.dennys.com :/13/2019 11:46:01 AM Order: 318879 Server: LEONEL D Table: 1 12 Guests: 1 SFHI. 0.89 Doubleberry Pnckes Bfs 18.79 Sig Diner Coffee 3.59 SubTota1 23.27 Tax 2.04 Gratuity 5.06 Total 30.37 Master Card 30.37 Acct :XXXXXXXX2825 AuthCode : NLCXXF *******GRATUITY NOT INCLUDED******* Suggested Gratuity 18% 20% 22% THANKS FOR DINING WITH UJS, PLEASE VISIT US AGAIN SOON!\n\nPLEASE PAY CASHIER Go to dennys.c:om and join Denny's Rewards.\n\nto receive exclusive offers and the latest.\n\nnews delivered right to your inbox Customer Copy",
+  "text_raw": "Dine In\nDenny's Restaurant #6373\n816 Mission St\nSan Francisco, CA 94103\n(415)243-8800\nwww.dennys.com\n:/13/2019 11:46:01 AM\nOrder: 318879 Server: LEONEL D\nTable: 1 12 Guests: 1\nSFHI. 0.89\nDoubleberry Pnckes Bfs 18.79\nSig Diner Coffee 3.59\nSubTota1 23.27\nTax 2.04\nGratuity 5.06\nTotal 30.37\nMaster Card 30.37\nAcct :XXXXXXXX2825\nAuthCode : NLCXXF\n******************************************\n*******GRATUITY NOT INCLUDED*******\nSuggested Gratuity\n18%\n20%\n22%\nTHANKS FOR DINING WITH UJS,\nPLEASE VISIT US AGAIN SOON!\nPLEASE PAY CASHIER\n******************************************\n******************************************\nGo to dennys.c:om and join Denny's Rewards.\nto receive exclusive offers and the latest.\nnews delivered right to your inbox\n******************************************\nCustomer Copy",
+  "n_regions": 35,
+  "n_accepted": 31,
+  "n_rejected": 4,
+  "mean_conf": 98.45,
+  "ocr_time_s": 3.439,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Dine In",
+      "confidence": 99.99,
+      "bbox": [
+        261,
+        122,
+        101,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Denny's Restaurant #6373",
+      "confidence": 99.0,
+      "bbox": [
+        148,
+        188,
+        321,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "816 Mission St",
+      "confidence": 98.57,
+      "bbox": [
+        216,
+        223,
+        191,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "San Francisco, CA 94103",
+      "confidence": 99.25,
+      "bbox": [
+        156,
+        257,
+        309,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "(415)243-8800",
+      "confidence": 98.33,
+      "bbox": [
+        223,
+        289,
+        178,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "www.dennys.com",
+      "confidence": 97.46,
+      "bbox": [
+        216,
+        356,
+        193,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": ":/13/2019 11:46:01 AM",
+      "confidence": 99.02,
+      "bbox": [
+        26,
+        384,
+        537,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Order: 318879 Server: LEONEL D",
+      "confidence": 98.09,
+      "bbox": [
+        26,
+        419,
+        537,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Table: 1 12 Guests: 1",
+      "confidence": 97.76,
+      "bbox": [
+        28,
+        449,
+        308,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "SFHI. 0.89",
+      "confidence": 96.06,
+      "bbox": [
+        133,
+        480,
+        430,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Doubleberry Pnckes Bfs 18.79",
+      "confidence": 99.31,
+      "bbox": [
+        133,
+        512,
+        433,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Sig Diner Coffee 3.59",
+      "confidence": 99.54,
+      "bbox": [
+        133,
+        548,
+        430,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "SubTota1 23.27",
+      "confidence": 99.11,
+      "bbox": [
+        236,
+        611,
+        327,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Tax 2.04",
+      "confidence": 99.95,
+      "bbox": [
+        238,
+        645,
+        328,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Gratuity 5.06",
+      "confidence": 99.95,
+      "bbox": [
+        236,
+        674,
+        328,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Total 30.37",
+      "confidence": 99.8,
+      "bbox": [
+        129,
+        710,
+        434,
+        57
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Master Card 30.37",
+      "confidence": 99.97,
+      "bbox": [
+        240,
+        858,
+        326,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Acct :XXXXXXXX2825",
+      "confidence": 85.48,
+      "bbox": [
+        240,
+        898,
+        229,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "AuthCode : NLCXXF",
+      "confidence": 99.22,
+      "bbox": [
+        186,
+        929,
+        202,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "******************************************",
+      "confidence": 91.82,
+      "bbox": [
+        30,
+        999,
+        555,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "*******GRATUITY NOT INCLUDED*******",
+      "confidence": 99.65,
+      "bbox": [
+        28,
+        1058,
+        467,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Suggested Gratuity",
+      "confidence": 99.94,
+      "bbox": [
+        30,
+        1127,
+        238,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "18%",
+      "confidence": 99.54,
+      "bbox": [
+        251,
+        1189,
+        49,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "20%",
+      "confidence": 99.9,
+      "bbox": [
+        251,
+        1254,
+        51,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "22%",
+      "confidence": 99.81,
+      "bbox": [
+        247,
+        1314,
+        54,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "THANKS FOR DINING WITH UJS,",
+      "confidence": 96.78,
+      "bbox": [
+        122,
+        1384,
+        341,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "PLEASE VISIT US AGAIN SOON!",
+      "confidence": 98.17,
+      "bbox": [
+        122,
+        1420,
+        356,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "PLEASE PAY CASHIER",
+      "confidence": 99.29,
+      "bbox": [
+        120,
+        1486,
+        244,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "******************************************",
+      "confidence": 91.28,
+      "bbox": [
+        32,
+        1585,
+        557,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "******************************************",
+      "confidence": 99.88,
+      "bbox": [
+        30,
+        1614,
+        561,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Go to dennys.c:om and join Denny's Rewards.",
+      "confidence": 96.49,
+      "bbox": [
+        41,
+        1648,
+        546,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "to receive exclusive offers and the latest.",
+      "confidence": 98.81,
+      "bbox": [
+        32,
+        1677,
+        559,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "news delivered right to your inbox",
+      "confidence": 97.76,
+      "bbox": [
+        84,
+        1713,
+        458,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "******************************************",
+      "confidence": 91.18,
+      "bbox": [
+        36,
+        1747,
+        553,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Customer Copy",
+      "confidence": 99.9,
+      "bbox": [
+        222,
+        1839,
+        179,
+        58
+      ],
+      "column": 0
+    }
+  ]
+}

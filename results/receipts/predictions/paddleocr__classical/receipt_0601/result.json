@@ -1,0 +1,426 @@
+{
+  "image_id": "receipt_0601",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "UAB \"DELANO\" \"Suna 1,00 1,99 1,00 6,95 8,94 Hokek su MoQ: 08595",
+  "text_raw": "UAB \"DELANO\"\no0 6\n\"Suna\n1,00\n1,99\n1,00\n6,95\n8,94\nHokek su MoQ:\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n08595",
+  "n_regions": 24,
+  "n_accepted": 9,
+  "n_rejected": 15,
+  "mean_conf": 92.11,
+  "ocr_time_s": 0.781,
+  "prep_time_s": 0.148,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        228,
+        76,
+        154,
+        20
+      ],
+      "original_width": 166,
+      "original_height": 28,
+      "enlarged_width": 332,
+      "enlarged_height": 56,
+      "text": "UAB \"DELANO\"",
+      "confidence": 94.31,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        178,
+        98,
+        263,
+        54
+      ],
+      "original_width": 275,
+      "original_height": 62,
+      "enlarged_width": 550,
+      "enlarged_height": 124,
+      "text": "o0 6",
+      "confidence": 21.53,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_06.png",
+      "bbox": [
+        357,
+        230,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "\"Suna",
+      "confidence": 82.15,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_09.png",
+      "bbox": [
+        244,
+        267,
+        78,
+        36
+      ],
+      "original_width": 90,
+      "original_height": 44,
+      "enlarged_width": 180,
+      "enlarged_height": 88,
+      "text": "1,00",
+      "confidence": 87.46,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_10.png",
+      "bbox": [
+        358,
+        269,
+        74,
+        20
+      ],
+      "original_width": 86,
+      "original_height": 28,
+      "enlarged_width": 172,
+      "enlarged_height": 56,
+      "text": "1,99",
+      "confidence": 97.51,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_14.png",
+      "bbox": [
+        249,
+        327,
+        73,
+        20
+      ],
+      "original_width": 85,
+      "original_height": 28,
+      "enlarged_width": 170,
+      "enlarged_height": 56,
+      "text": "1,00",
+      "confidence": 94.11,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_15.png",
+      "bbox": [
+        357,
+        328,
+        75,
+        20
+      ],
+      "original_width": 87,
+      "original_height": 28,
+      "enlarged_width": 174,
+      "enlarged_height": 56,
+      "text": "6,95",
+      "confidence": 91.38,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_18.png",
+      "bbox": [
+        357,
+        367,
+        75,
+        20
+      ],
+      "original_width": 87,
+      "original_height": 28,
+      "enlarged_width": 174,
+      "enlarged_height": 56,
+      "text": "8,94",
+      "confidence": 93.47,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_21.png",
+      "bbox": [
+        128,
+        406,
+        162,
+        37
+      ],
+      "original_width": 174,
+      "original_height": 45,
+      "enlarged_width": 348,
+      "enlarged_height": 90,
+      "text": "Hokek su MoQ:",
+      "confidence": 91.45,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_03.png",
+      "bbox": [
+        547,
+        173,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 33.9,
+      "column": 1
+    },
+    {
+      "region": 11,
+      "filename": "region_04.png",
+      "bbox": [
+        547,
+        192,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 66.78,
+      "column": 1
+    },
+    {
+      "region": 12,
+      "filename": "region_05.png",
+      "bbox": [
+        547,
+        212,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "",
+      "confidence": 0.0,
+      "column": 1
+    },
+    {
+      "region": 13,
+      "filename": "region_07.png",
+      "bbox": [
+        547,
+        231,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 56.64,
+      "column": 1
+    },
+    {
+      "region": 14,
+      "filename": "region_08.png",
+      "bbox": [
+        547,
+        250,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 79.04,
+      "column": 1
+    },
+    {
+      "region": 15,
+      "filename": "region_11.png",
+      "bbox": [
+        547,
+        270,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 74.7,
+      "column": 1
+    },
+    {
+      "region": 16,
+      "filename": "region_12.png",
+      "bbox": [
+        547,
+        290,
+        45,
+        16
+      ],
+      "original_width": 57,
+      "original_height": 24,
+      "enlarged_width": 114,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 57.7,
+      "column": 1
+    },
+    {
+      "region": 17,
+      "filename": "region_13.png",
+      "bbox": [
+        547,
+        309,
+        44,
+        17
+      ],
+      "original_width": 56,
+      "original_height": 25,
+      "enlarged_width": 112,
+      "enlarged_height": 50,
+      "text": "#",
+      "confidence": 48.21,
+      "column": 1
+    },
+    {
+      "region": 18,
+      "filename": "region_16.png",
+      "bbox": [
+        548,
+        329,
+        44,
+        17
+      ],
+      "original_width": 56,
+      "original_height": 25,
+      "enlarged_width": 112,
+      "enlarged_height": 50,
+      "text": "#",
+      "confidence": 63.98,
+      "column": 1
+    },
+    {
+      "region": 19,
+      "filename": "region_17.png",
+      "bbox": [
+        548,
+        349,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 74.93,
+      "column": 1
+    },
+    {
+      "region": 20,
+      "filename": "region_19.png",
+      "bbox": [
+        548,
+        368,
+        43,
+        16
+      ],
+      "original_width": 55,
+      "original_height": 24,
+      "enlarged_width": 110,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 84.89,
+      "column": 1
+    },
+    {
+      "region": 21,
+      "filename": "region_20.png",
+      "bbox": [
+        548,
+        388,
+        43,
+        16
+      ],
+      "original_width": 55,
+      "original_height": 24,
+      "enlarged_width": 110,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 88.01,
+      "column": 1
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        547,
+        408,
+        45,
+        31
+      ],
+      "original_width": 57,
+      "original_height": 39,
+      "enlarged_width": 114,
+      "enlarged_height": 78,
+      "text": "#",
+      "confidence": 90.86,
+      "column": 1
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        548,
+        598,
+        44,
+        16
+      ],
+      "original_width": 56,
+      "original_height": 24,
+      "enlarged_width": 112,
+      "enlarged_height": 48,
+      "text": "#",
+      "confidence": 79.29,
+      "column": 1
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        509,
+        675,
+        84,
+        19
+      ],
+      "original_width": 96,
+      "original_height": 27,
+      "enlarged_width": 192,
+      "enlarged_height": 54,
+      "text": "08595",
+      "confidence": 97.11,
+      "column": 1
+    }
+  ]
+}

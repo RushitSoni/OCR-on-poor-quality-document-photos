@@ -1,0 +1,462 @@
+{
+  "image_id": "receipt_0969",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Onl YOU FACTURA FECHA HOTEL ATOCHA 883/19024895 21/09/19 Pag: WALTER, JENS Huésped / Grupo: WALTER, JENs Reserva: Alemania CH1HJR21C Llegada Salida Pax Tipo habitacion 16/09/19 21/09/19 No Bono: 2562215473 Fecha Habitacion Concepto Cargo Abono Saldo 16/09/19 606 Habitacion 168,30 168,30 16/09/19 608 Habitacion 168,30 336,60 17/09/19 606 Angelita 15,00 351,60 17/09/19 608 Habitacion 199,80 551,40 17/09/19 606 Habitacion 199,80 751,20] 18/09/19 608 Habitacion 172,80 924,00 18/09/19 606 Habitacion 172,80 1096,80 19/09/19 606 Habitacion 217,80 1314,60 6//60/61 608 Habitacion 217,80 1532,40 20/09/19 606 Habitacion 217,80 1750,20] 20/09/19 608 Habitacion 217,80 1968,00] 10,00% IVA / 1789,09 178,91 1968,00 Depositos Fecha Numero Importe F. Pago Euros Tota! Factura 1968,00 Total a cuenta 336,60 Forma de Pago Importe VISA 1631,40 Total a pagar 1631,40 Only YOU Hotel Atocha ***. Your style, Our way Paseo Infanta lsabel 13, 28014 Madrid - atocha@onlyyouhotels.com ONLY YOU HOTELS S.L. Avda. Bartolome Rosell6, 18 - 07800 Ibiza C.I.F: B-16606576",
+  "text_raw": "Onl\nYOU\nFACTURA FECHA HOTEL ATOCHA\n883/19024895 21/09/19\nPag:\nWALTER, JENS\nHuésped / Grupo: WALTER, JENs\nReserva:\nAlemania\nCH1HJR21C\nLlegada Salida Pax Tipo habitacion\n16/09/19 21/09/19\nNo Bono: 2562215473\nFecha Habitacion Concepto Cargo Abono Saldo\n16/09/19 606 Habitacion 168,30 168,30\n16/09/19 608 Habitacion 168,30 336,60\n17/09/19 606 Angelita 15,00 351,60\n17/09/19 608 Habitacion 199,80 551,40\n17/09/19 606 Habitacion 199,80 751,20]\n18/09/19 608 Habitacion 172,80 924,00\n18/09/19 606 Habitacion 172,80 1096,80\n19/09/19 606 Habitacion 217,80 1314,60\n6//60/61 608 Habitacion 217,80 1532,40\n20/09/19 606 Habitacion 217,80 1750,20]\n20/09/19 608 Habitacion 217,80 1968,00]\n10,00% IVA / 1789,09 178,91 1968,00\nDepositos\nFecha Numero Importe F. Pago\nEuros\nTota! Factura 1968,00\nTotal a cuenta 336,60\nForma de Pago Importe\nVISA 1631,40\nTotal a pagar 1631,40\nOnly YOU Hotel Atocha ***. Your style, Our way\nPaseo Infanta lsabel 13, 28014 Madrid - atocha@onlyyouhotels.com\nONLY YOU HOTELS S.L. Avda. Bartolome Rosell6, 18 - 07800 Ibiza C.I.F: B-16606576",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": 82.3,
+  "ocr_time_s": 5.211,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Onl",
+      "confidence": 63.09,
+      "bbox": [
+        1286,
+        79,
+        244,
+        110
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "YOU",
+      "confidence": 54.35,
+      "bbox": [
+        1300,
+        183,
+        261,
+        139
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "FACTURA FECHA HOTEL ATOCHA",
+      "confidence": 83.08,
+      "bbox": [
+        259,
+        326,
+        1298,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "883/19024895 21/09/19",
+      "confidence": 79.04,
+      "bbox": [
+        240,
+        384,
+        378,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Pag:",
+      "confidence": 79.69,
+      "bbox": [
+        1398,
+        413,
+        62,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "WALTER, JENS",
+      "confidence": 81.95,
+      "bbox": [
+        1032,
+        483,
+        187,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Huésped / Grupo: WALTER, JENs",
+      "confidence": 85.16,
+      "bbox": [
+        161,
+        550,
+        386,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Reserva:",
+      "confidence": 84.64,
+      "bbox": [
+        210,
+        608,
+        104,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Alemania",
+      "confidence": 88.18,
+      "bbox": [
+        1033,
+        625,
+        110,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "CH1HJR21C",
+      "confidence": 88.7,
+      "bbox": [
+        1031,
+        652,
+        144,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Llegada Salida Pax Tipo habitacion",
+      "confidence": 83.55,
+      "bbox": [
+        166,
+        707,
+        518,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "16/09/19 21/09/19",
+      "confidence": 85.9,
+      "bbox": [
+        159,
+        732,
+        217,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "No Bono: 2562215473",
+      "confidence": 85.84,
+      "bbox": [
+        155,
+        788,
+        224,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Fecha Habitacion Concepto Cargo Abono Saldo",
+      "confidence": 82.56,
+      "bbox": [
+        186,
+        850,
+        1379,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "16/09/19 606 Habitacion 168,30 168,30",
+      "confidence": 82.17,
+      "bbox": [
+        174,
+        874,
+        1404,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "16/09/19 608 Habitacion 168,30 336,60",
+      "confidence": 82.01,
+      "bbox": [
+        175,
+        902,
+        1402,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "17/09/19 606 Angelita 15,00 351,60",
+      "confidence": 78.53,
+      "bbox": [
+        175,
+        931,
+        1402,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "17/09/19 608 Habitacion 199,80 551,40",
+      "confidence": 79.98,
+      "bbox": [
+        172,
+        958,
+        1404,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "17/09/19 606 Habitacion 199,80 751,20]",
+      "confidence": 80.5,
+      "bbox": [
+        173,
+        986,
+        1404,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "18/09/19 608 Habitacion 172,80 924,00",
+      "confidence": 82.0,
+      "bbox": [
+        173,
+        1014,
+        1403,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "18/09/19 606 Habitacion 172,80 1096,80",
+      "confidence": 81.48,
+      "bbox": [
+        173,
+        1043,
+        1403,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "19/09/19 606 Habitacion 217,80 1314,60",
+      "confidence": 81.8,
+      "bbox": [
+        171,
+        1071,
+        1406,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "6//60/61 608 Habitacion 217,80 1532,40",
+      "confidence": 75.64,
+      "bbox": [
+        171,
+        1099,
+        1406,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "20/09/19 606 Habitacion 217,80 1750,20]",
+      "confidence": 82.57,
+      "bbox": [
+        169,
+        1129,
+        1409,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "20/09/19 608 Habitacion 217,80 1968,00]",
+      "confidence": 76.22,
+      "bbox": [
+        169,
+        1157,
+        1407,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "10,00% IVA / 1789,09 178,91 1968,00",
+      "confidence": 87.22,
+      "bbox": [
+        459,
+        1214,
+        1113,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Depositos",
+      "confidence": 89.29,
+      "bbox": [
+        481,
+        1663,
+        120,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Fecha Numero Importe F. Pago",
+      "confidence": 78.23,
+      "bbox": [
+        156,
+        1687,
+        759,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Euros",
+      "confidence": 77.32,
+      "bbox": [
+        1448,
+        1726,
+        74,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Tota! Factura 1968,00",
+      "confidence": 87.0,
+      "bbox": [
+        1230,
+        1765,
+        300,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Total a cuenta 336,60",
+      "confidence": 87.86,
+      "bbox": [
+        1224,
+        1849,
+        297,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Forma de Pago Importe",
+      "confidence": 86.01,
+      "bbox": [
+        219,
+        1885,
+        384,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "VISA 1631,40",
+      "confidence": 82.02,
+      "bbox": [
+        153,
+        1908,
+        534,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Total a pagar 1631,40",
+      "confidence": 88.66,
+      "bbox": [
+        1229,
+        1934,
+        300,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Only YOU Hotel Atocha ***. Your style, Our way",
+      "confidence": 91.54,
+      "bbox": [
+        441,
+        2083,
+        768,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Paseo Infanta lsabel 13, 28014 Madrid - atocha@onlyyouhotels.com",
+      "confidence": 91.86,
+      "bbox": [
+        295,
+        2143,
+        1057,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "ONLY YOU HOTELS S.L. Avda. Bartolome Rosell6, 18 - 07800 Ibiza C.I.F: B-16606576",
+      "confidence": 89.49,
+      "bbox": [
+        327,
+        2190,
+        985,
+        33
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "image_id": "02_data_structures",
+  "image_shape": [
+    556,
+    503,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 15,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 30,
+    "filtered_boxes": 15
+  },
+  "diagnostics": {
+    "otsu_threshold": 141.0,
+    "denoise": {
+      "noisy": {
+        "mse": 351.59,
+        "psnr_db": 22.67
+      },
+      "gaussian": {
+        "mse": 615.97,
+        "psnr_db": 20.24
+      },
+      "median": {
+        "mse": 1346.0,
+        "psnr_db": 16.84
+      },
+      "bilateral": {
+        "mse": 176.23,
+        "psnr_db": 25.67
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 6.953,
+      "remaining_error": 0.047
+    }
+  },
+  "diagnostics_time_s": 5.798,
+  "prep_time_s": 2.088
+}

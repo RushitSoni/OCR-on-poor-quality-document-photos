@@ -1,0 +1,178 @@
+{
+  "image_id": "04_database_systems",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Database Systems\n\n[Page number: 156]\n\n8.1Relational Model The relational model represents data in tables. Each table consists of rows and columns.\n\nTable 8.1: Example Employee Table 8.2SQL Basics SQL (Structured Query Language) is used to manage and query data.\n\nSELECT * FROM Employee;",
+  "text_raw": "Database Systems\n156\n8.1Relational Model\nThe relational model represents data in tables. Each table\nconsists of rows and columns.\nTable 8.1: Example Employee Table\n8.2SQL Basics\nSQL (Structured Query Language) is used to manage and\nquery data.\nSELECT * FROM Employee;",
+  "n_regions": 10,
+  "n_accepted": 10,
+  "n_rejected": 0,
+  "mean_conf": 97.33,
+  "ocr_time_s": 1.32,
+  "prep_time_s": 1.934,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        287,
+        32,
+        153,
+        17
+      ],
+      "original_width": 163,
+      "original_height": 23,
+      "enlarged_width": 489,
+      "enlarged_height": 69,
+      "text": "Database Systems",
+      "confidence": 98.1
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        30,
+        33,
+        49,
+        12
+      ],
+      "original_width": 59,
+      "original_height": 18,
+      "enlarged_width": 177,
+      "enlarged_height": 54,
+      "text": "156",
+      "confidence": 95.84
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        29,
+        79,
+        214,
+        15
+      ],
+      "original_width": 224,
+      "original_height": 21,
+      "enlarged_width": 672,
+      "enlarged_height": 63,
+      "text": "8.1Relational Model",
+      "confidence": 95.85
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        29,
+        111,
+        469,
+        20
+      ],
+      "original_width": 479,
+      "original_height": 26,
+      "enlarged_width": 1437,
+      "enlarged_height": 78,
+      "text": "The relational model represents data in tables. Each table",
+      "confidence": 97.87
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        29,
+        134,
+        259,
+        15
+      ],
+      "original_width": 269,
+      "original_height": 21,
+      "enlarged_width": 807,
+      "enlarged_height": 63,
+      "text": "consists of rows and columns.",
+      "confidence": 98.6
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        143,
+        284,
+        259,
+        16
+      ],
+      "original_width": 269,
+      "original_height": 22,
+      "enlarged_width": 807,
+      "enlarged_height": 66,
+      "text": "Table 8.1: Example Employee Table",
+      "confidence": 98.94
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        29,
+        314,
+        166,
+        18
+      ],
+      "original_width": 176,
+      "original_height": 24,
+      "enlarged_width": 528,
+      "enlarged_height": 72,
+      "text": "8.2SQL Basics",
+      "confidence": 96.75
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        30,
+        344,
+        477,
+        19
+      ],
+      "original_width": 487,
+      "original_height": 25,
+      "enlarged_width": 1461,
+      "enlarged_height": 75,
+      "text": "SQL (Structured Query Language) is used to manage and",
+      "confidence": 97.33
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        29,
+        366,
+        115,
+        19
+      ],
+      "original_width": 125,
+      "original_height": 25,
+      "enlarged_width": 375,
+      "enlarged_height": 75,
+      "text": "query data.",
+      "confidence": 97.46
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        45,
+        405,
+        233,
+        16
+      ],
+      "original_width": 243,
+      "original_height": 22,
+      "enlarged_width": 729,
+      "enlarged_height": 66,
+      "text": "SELECT * FROM Employee;",
+      "confidence": 96.55
+    }
+  ]
+}

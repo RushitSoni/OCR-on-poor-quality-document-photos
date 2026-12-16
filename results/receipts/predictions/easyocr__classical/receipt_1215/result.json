@@ -1,0 +1,1004 @@
+{
+  "image_id": "receipt_1215",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Restaurant Volkshaus dreiturmspr inger GmbH Kar I-Liebknecht-StraBe 32 0341/23105505 ~Tisch: 41 / 2 Gaste 3,50e 58,40e Bargeld\n\n58 , 40e\n\n~Vorgangsbeginn : 01,02.2023 18;34:05 ; 01,02.2023 20:53:57 ~Vorgangsende ~TSE Ser ienummer: IFB7683F84190ACE3IDA33 Kassenseriennr. : ~Transakt ionsnummer : 256671 ~Signaturzahler : 556535 Sigratur: ~Ihr Sanders T. (83) , ~Vielen Dank fur Ihren Besuch .",
+  "text_raw": "Restaurant Volkshaus\ndreiturmspr inger GmbH\nKar I-Liebknecht-StraBe 32\n~04107 Leipzig\n0341/23105505\n3R E C H N U n G\n~01.02, 2023\n3Nr . : 253595\n~Tisch: 41 / 2 Gaste\n~1 Birnensaft (heil)\ni5, 00ev\n~5,00e\n~2 Kostritzer Schwarzbier\n4,80e\n~9,60e\n~1 Konigsberger Klopse vom 16,50e   16,50e\n~1 Tagliate] Te Rosso( Veget 13,00e   13,00e\n~1 Kirschsaft (heib)\n~4,80e\n~4,80e\n~1 Wa Idfruchtcrumble (Vege   6,00e\n~6,00€\n~3,50e\n3,50e\n~1 Kuchen 3,50\n58,40e\n~Summe:\nBargeld\n58 , 40e\n~Steuer\n~Brutto\n~Wetto\n3,588\n~3y, 0dc\n~78 Must\n436,368\n~19,406\n~192 Hust\n~Steuernr. : DE 231 107 13525\n~Vorgangsbeginn : 01,02.2023 18;34:05\n; 01,02.2023 20:53:57\n~Vorgangsende\n~TSE Ser ienummer:\n~4520842F53417E6986ED6713EE9468397F998026C1\nIFB7683F84190ACE3IDA33\nKassenseriennr. :\n~Vo Ikshaus-Leipzig\n~Transakt ionsnummer : 256671\n~Signaturzahler : 556535\nSigratur:\n~OmyCbLp?FwxOw8CIEWB IFHyVSAOB9PDu09yc / F/aww\n~TRMR iLm/mufQiVV9q8EgfoDpo19Rgt /PkegvOGSODx\nAtEZ+BaB6At ] DVQNc 7ENPxOwk jcXRynrCjMhEMgVR1\n3V+\nRechnu6d52803766a595fb79f2609272a80e3\n~Es bedierte Sie\n~Ihr   Sanders T. (83) ,\n~Vielen Dank fur Ihren Besuch .",
+  "n_regions": 58,
+  "n_accepted": 20,
+  "n_rejected": 38,
+  "mean_conf": 67.5,
+  "ocr_time_s": 5.329,
+  "prep_time_s": 0.097,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        156,
+        334,
+        288,
+        23
+      ],
+      "original_width": 300,
+      "original_height": 31,
+      "enlarged_width": 600,
+      "enlarged_height": 62,
+      "text": "Restaurant Volkshaus",
+      "confidence": 98.23,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        149,
+        366,
+        301,
+        24
+      ],
+      "original_width": 313,
+      "original_height": 32,
+      "enlarged_width": 626,
+      "enlarged_height": 64,
+      "text": "dreiturmspr inger GmbH",
+      "confidence": 53.25,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        123,
+        397,
+        353,
+        22
+      ],
+      "original_width": 365,
+      "original_height": 30,
+      "enlarged_width": 730,
+      "enlarged_height": 60,
+      "text": "Kar I-Liebknecht-StraBe 32",
+      "confidence": 74.05,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        201,
+        428,
+        199,
+        24
+      ],
+      "original_width": 211,
+      "original_height": 32,
+      "enlarged_width": 422,
+      "enlarged_height": 64,
+      "text": "~04107 Leipzig",
+      "confidence": 38.57,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        201,
+        459,
+        199,
+        24
+      ],
+      "original_width": 211,
+      "original_height": 32,
+      "enlarged_width": 422,
+      "enlarged_height": 64,
+      "text": "0341/23105505",
+      "confidence": 62.38,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        16,
+        523,
+        225,
+        22
+      ],
+      "original_width": 237,
+      "original_height": 30,
+      "enlarged_width": 474,
+      "enlarged_height": 60,
+      "text": "3R E C H N U n G",
+      "confidence": 16.62,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        411,
+        554,
+        161,
+        21
+      ],
+      "original_width": 173,
+      "original_height": 29,
+      "enlarged_width": 346,
+      "enlarged_height": 58,
+      "text": "~01.02, 2023",
+      "confidence": 34.38,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        17,
+        555,
+        173,
+        22
+      ],
+      "original_width": 185,
+      "original_height": 30,
+      "enlarged_width": 370,
+      "enlarged_height": 60,
+      "text": "3Nr . : 253595",
+      "confidence": 20.4,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        16,
+        602,
+        275,
+        25
+      ],
+      "original_width": 287,
+      "original_height": 33,
+      "enlarged_width": 574,
+      "enlarged_height": 66,
+      "text": "~Tisch: 41 / 2 Gaste",
+      "confidence": 75.37,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        31,
+        647,
+        271,
+        25
+      ],
+      "original_width": 283,
+      "original_height": 33,
+      "enlarged_width": 566,
+      "enlarged_height": 66,
+      "text": "~1 Birnensaft (heil)",
+      "confidence": 39.76,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        475,
+        647,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "i5, 00ev",
+      "confidence": 10.09,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        373,
+        648,
+        97,
+        23
+      ],
+      "original_width": 109,
+      "original_height": 31,
+      "enlarged_width": 218,
+      "enlarged_height": 62,
+      "text": "~5,00e",
+      "confidence": 13.39,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        29,
+        673,
+        339,
+        22
+      ],
+      "original_width": 351,
+      "original_height": 30,
+      "enlarged_width": 702,
+      "enlarged_height": 60,
+      "text": "~2 Kostritzer Schwarzbier",
+      "confidence": 36.08,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        374,
+        673,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "4,80e",
+      "confidence": 47.38,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        475,
+        673,
+        97,
+        24
+      ],
+      "original_width": 109,
+      "original_height": 32,
+      "enlarged_width": 218,
+      "enlarged_height": 64,
+      "text": "~9,60e",
+      "confidence": 33.14,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        31,
+        699,
+        540,
+        25
+      ],
+      "original_width": 552,
+      "original_height": 33,
+      "enlarged_width": 1104,
+      "enlarged_height": 66,
+      "text": "~1 Konigsberger Klopse vom 16,50e   16,50e",
+      "confidence": 30.99,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        31,
+        725,
+        541,
+        25
+      ],
+      "original_width": 553,
+      "original_height": 33,
+      "enlarged_width": 1106,
+      "enlarged_height": 66,
+      "text": "~1 Tagliate] Te Rosso( Veget 13,00e   13,00e",
+      "confidence": 23.72,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        32,
+        751,
+        270,
+        25
+      ],
+      "original_width": 282,
+      "original_height": 33,
+      "enlarged_width": 564,
+      "enlarged_height": 66,
+      "text": "~1 Kirschsaft (heib)",
+      "confidence": 24.21,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        476,
+        751,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "~4,80e",
+      "confidence": 32.64,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        374,
+        752,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "~4,80e",
+      "confidence": 30.25,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        32,
+        777,
+        438,
+        25
+      ],
+      "original_width": 450,
+      "original_height": 33,
+      "enlarged_width": 900,
+      "enlarged_height": 66,
+      "text": "~1 Wa Idfruchtcrumble (Vege   6,00e",
+      "confidence": 36.65,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        476,
+        778,
+        95,
+        23
+      ],
+      "original_width": 107,
+      "original_height": 31,
+      "enlarged_width": 214,
+      "enlarged_height": 62,
+      "text": "~6,00€",
+      "confidence": 18.26,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        374,
+        804,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "~3,50e",
+      "confidence": 30.81,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        476,
+        804,
+        96,
+        24
+      ],
+      "original_width": 108,
+      "original_height": 32,
+      "enlarged_width": 216,
+      "enlarged_height": 64,
+      "text": "3,50e",
+      "confidence": 98.01,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        31,
+        805,
+        197,
+        22
+      ],
+      "original_width": 209,
+      "original_height": 30,
+      "enlarged_width": 418,
+      "enlarged_height": 60,
+      "text": "~1 Kuchen 3,50",
+      "confidence": 44.16,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        440,
+        856,
+        138,
+        35
+      ],
+      "original_width": 150,
+      "original_height": 43,
+      "enlarged_width": 300,
+      "enlarged_height": 86,
+      "text": "58,40e",
+      "confidence": 82.25,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        16,
+        858,
+        134,
+        33
+      ],
+      "original_width": 146,
+      "original_height": 41,
+      "enlarged_width": 292,
+      "enlarged_height": 82,
+      "text": "~Summe:",
+      "confidence": 47.27,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        42,
+        934,
+        122,
+        25
+      ],
+      "original_width": 134,
+      "original_height": 33,
+      "enlarged_width": 268,
+      "enlarged_height": 66,
+      "text": "Bargeld",
+      "confidence": 56.75,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        476,
+        935,
+        109,
+        23
+      ],
+      "original_width": 121,
+      "original_height": 31,
+      "enlarged_width": 242,
+      "enlarged_height": 62,
+      "text": "58 , 40e",
+      "confidence": 63.94,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        325,
+        980,
+        86,
+        17
+      ],
+      "original_width": 98,
+      "original_height": 25,
+      "enlarged_width": 196,
+      "enlarged_height": 50,
+      "text": "~Steuer",
+      "confidence": 40.78,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        449,
+        980,
+        87,
+        17
+      ],
+      "original_width": 99,
+      "original_height": 25,
+      "enlarged_width": 198,
+      "enlarged_height": 50,
+      "text": "~Brutto",
+      "confidence": 37.52,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        228,
+        981,
+        78,
+        17
+      ],
+      "original_width": 90,
+      "original_height": 25,
+      "enlarged_width": 180,
+      "enlarged_height": 50,
+      "text": "~Wetto",
+      "confidence": 27.93,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        334,
+        998,
+        78,
+        37
+      ],
+      "original_width": 90,
+      "original_height": 45,
+      "enlarged_width": 180,
+      "enlarged_height": 90,
+      "text": "3,588",
+      "confidence": 19.68,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        449,
+        998,
+        87,
+        18
+      ],
+      "original_width": 99,
+      "original_height": 26,
+      "enlarged_width": 198,
+      "enlarged_height": 52,
+      "text": "~3y, 0dc",
+      "confidence": 13.52,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        52,
+        999,
+        95,
+        17
+      ],
+      "original_width": 107,
+      "original_height": 25,
+      "enlarged_width": 214,
+      "enlarged_height": 50,
+      "text": "~78 Must",
+      "confidence": 24.87,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        220,
+        999,
+        86,
+        36
+      ],
+      "original_width": 98,
+      "original_height": 44,
+      "enlarged_width": 196,
+      "enlarged_height": 88,
+      "text": "436,368",
+      "confidence": 15.92,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        450,
+        1017,
+        86,
+        18
+      ],
+      "original_width": 98,
+      "original_height": 26,
+      "enlarged_width": 196,
+      "enlarged_height": 52,
+      "text": "~19,406",
+      "confidence": 18.52,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        36,
+        1018,
+        102,
+        17
+      ],
+      "original_width": 114,
+      "original_height": 25,
+      "enlarged_width": 228,
+      "enlarged_height": 50,
+      "text": "~192 Hust",
+      "confidence": 12.74,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        16,
+        1055,
+        378,
+        23
+      ],
+      "original_width": 390,
+      "original_height": 31,
+      "enlarged_width": 780,
+      "enlarged_height": 62,
+      "text": "~Steuernr. : DE 231 107 13525",
+      "confidence": 31.11,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        16,
+        1136,
+        492,
+        26
+      ],
+      "original_width": 504,
+      "original_height": 34,
+      "enlarged_width": 1008,
+      "enlarged_height": 68,
+      "text": "~Vorgangsbeginn : 01,02.2023 18;34:05",
+      "confidence": 52.74,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        211,
+        1190,
+        297,
+        22
+      ],
+      "original_width": 309,
+      "original_height": 30,
+      "enlarged_width": 618,
+      "enlarged_height": 60,
+      "text": "; 01,02.2023 20:53:57",
+      "confidence": 81.07,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        16,
+        1191,
+        186,
+        25
+      ],
+      "original_width": 198,
+      "original_height": 33,
+      "enlarged_width": 396,
+      "enlarged_height": 66,
+      "text": "~Vorgangsende",
+      "confidence": 58.72,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        17,
+        1246,
+        233,
+        22
+      ],
+      "original_width": 245,
+      "original_height": 30,
+      "enlarged_width": 490,
+      "enlarged_height": 60,
+      "text": "~TSE Ser ienummer:",
+      "confidence": 53.43,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        16,
+        1270,
+        566,
+        24
+      ],
+      "original_width": 578,
+      "original_height": 32,
+      "enlarged_width": 1156,
+      "enlarged_height": 64,
+      "text": "~4520842F53417E6986ED6713EE9468397F998026C1",
+      "confidence": 46.94,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        19,
+        1297,
+        311,
+        24
+      ],
+      "original_width": 323,
+      "original_height": 32,
+      "enlarged_width": 646,
+      "enlarged_height": 64,
+      "text": "IFB7683F84190ACE3IDA33",
+      "confidence": 50.75,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        17,
+        1352,
+        234,
+        21
+      ],
+      "original_width": 246,
+      "original_height": 29,
+      "enlarged_width": 492,
+      "enlarged_height": 58,
+      "text": "Kassenseriennr. :",
+      "confidence": 76.55,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        17,
+        1377,
+        250,
+        24
+      ],
+      "original_width": 262,
+      "original_height": 32,
+      "enlarged_width": 524,
+      "enlarged_height": 64,
+      "text": "~Vo Ikshaus-Leipzig",
+      "confidence": 48.49,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        18,
+        1428,
+        361,
+        24
+      ],
+      "original_width": 373,
+      "original_height": 32,
+      "enlarged_width": 746,
+      "enlarged_height": 64,
+      "text": "~Transakt ionsnummer : 256671",
+      "confidence": 63.0,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        18,
+        1482,
+        326,
+        27
+      ],
+      "original_width": 338,
+      "original_height": 35,
+      "enlarged_width": 676,
+      "enlarged_height": 70,
+      "text": "~Signaturzahler : 556535",
+      "confidence": 51.72,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        18,
+        1538,
+        145,
+        24
+      ],
+      "original_width": 157,
+      "original_height": 32,
+      "enlarged_width": 314,
+      "enlarged_height": 64,
+      "text": "Sigratur:",
+      "confidence": 84.2,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        18,
+        1561,
+        569,
+        28
+      ],
+      "original_width": 581,
+      "original_height": 36,
+      "enlarged_width": 1162,
+      "enlarged_height": 72,
+      "text": "~OmyCbLp?FwxOw8CIEWB IFHyVSAOB9PDu09yc / F/aww",
+      "confidence": 18.22,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        20,
+        1587,
+        567,
+        28
+      ],
+      "original_width": 579,
+      "original_height": 36,
+      "enlarged_width": 1158,
+      "enlarged_height": 72,
+      "text": "~TRMR iLm/mufQiVV9q8EgfoDpo19Rgt /PkegvOGSODx",
+      "confidence": 23.82,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        18,
+        1613,
+        566,
+        26
+      ],
+      "original_width": 578,
+      "original_height": 34,
+      "enlarged_width": 1156,
+      "enlarged_height": 68,
+      "text": "AtEZ+BaB6At ] DVQNc 7ENPxOwk jcXRynrCjMhEMgVR1",
+      "confidence": 32.33,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        18,
+        1644,
+        58,
+        20
+      ],
+      "original_width": 70,
+      "original_height": 28,
+      "enlarged_width": 140,
+      "enlarged_height": 56,
+      "text": "3V+",
+      "confidence": 10.58,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        19,
+        2118,
+        505,
+        48
+      ],
+      "original_width": 517,
+      "original_height": 56,
+      "enlarged_width": 1034,
+      "enlarged_height": 112,
+      "text": "Rechnu6d52803766a595fb79f2609272a80e3",
+      "confidence": 27.96,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        186,
+        2196,
+        223,
+        23
+      ],
+      "original_width": 235,
+      "original_height": 31,
+      "enlarged_width": 470,
+      "enlarged_height": 62,
+      "text": "~Es bedierte Sie",
+      "confidence": 45.01,
+      "column": 0
+    },
+    {
+      "region": 57,
+      "filename": "region_57.png",
+      "bbox": [
+        153,
+        2222,
+        297,
+        24
+      ],
+      "original_width": 309,
+      "original_height": 32,
+      "enlarged_width": 618,
+      "enlarged_height": 64,
+      "text": "~Ihr   Sanders T. (83) ,",
+      "confidence": 62.66,
+      "column": 0
+    },
+    {
+      "region": 58,
+      "filename": "region_58.png",
+      "bbox": [
+        101,
+        2248,
+        401,
+        23
+      ],
+      "original_width": 413,
+      "original_height": 31,
+      "enlarged_width": 826,
+      "enlarged_height": 62,
+      "text": "~Vielen Dank fur Ihren Besuch .",
+      "confidence": 51.01,
+      "column": 0
+    }
+  ]
+}

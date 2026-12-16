@@ -1,0 +1,426 @@
+{
+  "image_id": "receipt_0470",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "BURGER KING VIRU 23 RESTORANT NR 28841 Card EUR 2,50 Tagasi 0,00\n\n11 EST 20% 0,42 2,08 2,50\n\nBurger King Vanalinn Viru tn 23,10148 Tallinn EST 8512618 Viipemakse kyiitung MOGK Terminal NXY 31436 Kaupmees 14775213 146 Kviitung 039469 Kuupaev ja kell 26.05.2023 21:26:55 Autoriseer imine NUFOM3 731 Sumiia 2.50 EUR valjavétte kontrolliks Tallink Fast Food 00 Reg.Nr. 14775213 Sadama 5, fallin. ii11, Estonia HEAD ISU!\n\nOOTAME TEID ALATL TAGASI!\n\nwl / Toilet: 6718 21:27:01 26.05.2023 37236 4082 94082",
+  "text_raw": "BURGER KING\nVIRU 23\nRESTORANT NR 28841\na tanav 4 pe ae inn\nKoiekeu UR 250\nCard EUR 2,50\nTagasi 0,00\ntt K/M % K/M KK /M-ta Kokku\n11 EST 20% 0,42 2,08 2,50\nBurger King Vanalinn\nViru tn 23,10148 Tallinn EST\n8512618\nViipemakse kyiitung\nMOGK\nTerminal NXY 31436\nKaupmees 14775213 146\nKviitung 039469\nKuupaev ja kell 26.05.2023 21:26:55\nMasterCard eb eet 4 702\nA000000004 1010 Contactless\nAutoriseer imine NUFOM3 731\nSumiia 2.50 EUR\nFEHING TEOSTATUD\nSai litage kviitung\nvaljavétte kontrolliks\nTallink Fast Food 00\nReg.Nr. 14775213\nKMKR: EE }00220641\nSadama 5, fallin. ii11, Estonia\nww burgerck ing .ee\nHEAD ISU!\nOOTAME TEID ALATL TAGASI!\nwl / Toilet: 6718\n21:27:01 26.05.2023 37236 4082 94082",
+  "n_regions": 34,
+  "n_accepted": 25,
+  "n_rejected": 9,
+  "mean_conf": 80.19,
+  "ocr_time_s": 0.835,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "BURGER KING",
+      "confidence": 95.0,
+      "bbox": [
+        167,
+        114,
+        289,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "VIRU 23",
+      "confidence": 91.5,
+      "bbox": [
+        221,
+        147,
+        181,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "RESTORANT NR 28841",
+      "confidence": 92.67,
+      "bbox": [
+        87,
+        180,
+        468,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "a tanav 4 pe ae inn",
+      "confidence": 48.0,
+      "bbox": [
+        107,
+        212,
+        390,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Koiekeu UR 250",
+      "confidence": 32.33,
+      "bbox": [
+        33,
+        541,
+        555,
+        61
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Card EUR 2,50",
+      "confidence": 94.0,
+      "bbox": [
+        33,
+        602,
+        557,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Tagasi 0,00",
+      "confidence": 94.0,
+      "bbox": [
+        33,
+        635,
+        557,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "tt K/M % K/M KK /M-ta Kokku",
+      "confidence": 32.0,
+      "bbox": [
+        33,
+        702,
+        557,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "11 EST 20% 0,42 2,08 2,50",
+      "confidence": 87.0,
+      "bbox": [
+        36,
+        735,
+        554,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Burger King Vanalinn",
+      "confidence": 66.33,
+      "bbox": [
+        33,
+        800,
+        264,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Viru tn 23,10148 Tallinn EST",
+      "confidence": 89.2,
+      "bbox": [
+        33,
+        833,
+        368,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "8512618",
+      "confidence": 96.0,
+      "bbox": [
+        33,
+        867,
+        91,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Viipemakse kyiitung",
+      "confidence": 69.0,
+      "bbox": [
+        166,
+        932,
+        251,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "MOGK",
+      "confidence": 57.0,
+      "bbox": [
+        259,
+        965,
+        50,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Terminal NXY 31436",
+      "confidence": 53.33,
+      "bbox": [
+        35,
+        1032,
+        382,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Kaupmees 14775213 146",
+      "confidence": 54.0,
+      "bbox": [
+        33,
+        1066,
+        437,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Kviitung 039469",
+      "confidence": 92.0,
+      "bbox": [
+        33,
+        1132,
+        358,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Kuupaev ja kell 26.05.2023 21:26:55",
+      "confidence": 69.6,
+      "bbox": [
+        33,
+        1164,
+        531,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "MasterCard eb eet 4 702",
+      "confidence": 40.8,
+      "bbox": [
+        33,
+        1194,
+        492,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "A000000004 1010 Contactless",
+      "confidence": 36.33,
+      "bbox": [
+        33,
+        1230,
+        424,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Autoriseer imine NUFOM3 731",
+      "confidence": 76.25,
+      "bbox": [
+        33,
+        1264,
+        408,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Sumiia 2.50 EUR",
+      "confidence": 76.33,
+      "bbox": [
+        33,
+        1330,
+        531,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "FEHING TEOSTATUD",
+      "confidence": 42.0,
+      "bbox": [
+        184,
+        1396,
+        207,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Sai litage kviitung",
+      "confidence": 39.0,
+      "bbox": [
+        166,
+        1462,
+        238,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "valjavétte kontrolliks",
+      "confidence": 89.5,
+      "bbox": [
+        140,
+        1494,
+        291,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Tallink Fast Food 00",
+      "confidence": 84.5,
+      "bbox": [
+        184,
+        1591,
+        261,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Reg.Nr. 14775213",
+      "confidence": 82.0,
+      "bbox": [
+        207,
+        1625,
+        211,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "KMKR: EE }00220641",
+      "confidence": 39.0,
+      "bbox": [
+        193,
+        1658,
+        222,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Sadama 5, fallin. ii11, Estonia",
+      "confidence": 63.6,
+      "bbox": [
+        87,
+        1689,
+        437,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "ww burgerck ing .ee",
+      "confidence": 13.0,
+      "bbox": [
+        87,
+        1723,
+        449,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "HEAD ISU!",
+      "confidence": 87.5,
+      "bbox": [
+        247,
+        1789,
+        114,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "OOTAME TEID ALATL TAGASI!",
+      "confidence": 70.5,
+      "bbox": [
+        141,
+        1821,
+        327,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "wl / Toilet: 6718",
+      "confidence": 81.5,
+      "bbox": [
+        194,
+        1885,
+        224,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "21:27:01 26.05.2023 37236 4082 94082",
+      "confidence": 92.4,
+      "bbox": [
+        74,
+        1952,
+        478,
+        23
+      ],
+      "column": 0
+    }
+  ]
+}

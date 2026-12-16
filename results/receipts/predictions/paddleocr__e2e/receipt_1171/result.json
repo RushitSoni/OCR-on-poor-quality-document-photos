@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_1171",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "F.G.V.\n\nTRANSACCION ELECTRONICA LINEA:5ESTACION:182VEST1MAQ:4 NUM.SERIE:4282FECHA:16/05/2219:58 TAR************2961 OPERACION:000000017630 AUTORIZACION:383133323238 IMPORTE:5,80 TIPO BILLETE:Sencillo ABC NUM.SERIE BILLETE:2095095478 CANTIDAD:1 FUC285766010 TIPO TRANSACCION:Venta ARC:00 AID:A0000000041010 APP LABEL:Mastercard",
+  "text_raw": "F.G.V.\nTRANSACCION ELECTRONICA\n**********************************************\nLINEA:5ESTACION:182VEST1MAQ:4\nNUM.SERIE:4282FECHA:16/05/2219:58\nTAR************2961\nOPERACION:000000017630\nAUTORIZACION:383133323238\nIMPORTE:5,80\nTIPO BILLETE:Sencillo ABC\nNUM.SERIE BILLETE:2095095478\nCANTIDAD:1\nFUC285766010\nTIPO TRANSACCION:Venta\nARC:00\nAID:A0000000041010\nAPP LABEL:Mastercard\n**********************************************",
+  "n_regions": 18,
+  "n_accepted": 16,
+  "n_rejected": 2,
+  "mean_conf": 95.55,
+  "ocr_time_s": 2.239,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "F.G.V.",
+      "confidence": 98.34,
+      "bbox": [
+        135,
+        144,
+        157,
+        54
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "TRANSACCION ELECTRONICA",
+      "confidence": 97.47,
+      "bbox": [
+        31,
+        225,
+        400,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "**********************************************",
+      "confidence": 73.18,
+      "bbox": [
+        16,
+        289,
+        417,
+        13
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "LINEA:5ESTACION:182VEST1MAQ:4",
+      "confidence": 92.95,
+      "bbox": [
+        43,
+        315,
+        322,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "NUM.SERIE:4282FECHA:16/05/2219:58",
+      "confidence": 95.29,
+      "bbox": [
+        46,
+        340,
+        317,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TAR************2961",
+      "confidence": 95.84,
+      "bbox": [
+        45,
+        383,
+        176,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "OPERACION:000000017630",
+      "confidence": 97.01,
+      "bbox": [
+        44,
+        406,
+        197,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "AUTORIZACION:383133323238",
+      "confidence": 95.95,
+      "bbox": [
+        45,
+        428,
+        222,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "IMPORTE:5,80",
+      "confidence": 91.34,
+      "bbox": [
+        47,
+        477,
+        123,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "TIPO BILLETE:Sencillo ABC",
+      "confidence": 91.76,
+      "bbox": [
+        44,
+        497,
+        223,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "NUM.SERIE BILLETE:2095095478",
+      "confidence": 96.73,
+      "bbox": [
+        45,
+        521,
+        249,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "CANTIDAD:1",
+      "confidence": 96.39,
+      "bbox": [
+        45,
+        545,
+        91,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "FUC285766010",
+      "confidence": 99.56,
+      "bbox": [
+        45,
+        575,
+        118,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "TIPO TRANSACCION:Venta",
+      "confidence": 95.88,
+      "bbox": [
+        45,
+        598,
+        196,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "ARC:00",
+      "confidence": 90.78,
+      "bbox": [
+        45,
+        621,
+        55,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "AID:A0000000041010",
+      "confidence": 97.11,
+      "bbox": [
+        45,
+        643,
+        161,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "APP LABEL:Mastercard",
+      "confidence": 96.4,
+      "bbox": [
+        46,
+        667,
+        178,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "**********************************************",
+      "confidence": 81.95,
+      "bbox": [
+        16,
+        708,
+        418,
+        14
+      ],
+      "column": 0
+    }
+  ]
+}

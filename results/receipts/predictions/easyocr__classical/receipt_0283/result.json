@@ -1,0 +1,460 @@
+{
+  "image_id": "receipt_0283",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "BURGERS AND FRIES ~STORE # 5008 7/8/2019 8:29:50 PM FIVE GUYS ~Order Number: LETTUCE ~180. 00 ~Trans No# 30167",
+  "text_raw": "Q\n~FIVE GUYS\nBURGERS AND FRIES\n~STORE # 5008\n7/8/2019 8:29:50 PM\nFIVE GUYS\n~Order Number:\n~11\n'1 BC\n~95. 00\nLETTUCE\n~TOMATO\n~{{{{ BACON }}}}\n~1 Fry\n~50. 00\n~1 Soda\n~35. 00\n~Five Guys Total\n~180. 00\n~$180. 00\n~Credit\n~Register : 3\n~Trans No# 30167\n~Cashier: Janice H L.\n~Thank you,  come again!\n~#fiveguyshk",
+  "n_regions": 26,
+  "n_accepted": 8,
+  "n_rejected": 18,
+  "mean_conf": 74.37,
+  "ocr_time_s": 1.637,
+  "prep_time_s": 0.06,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        138,
+        15,
+        56,
+        17
+      ],
+      "original_width": 68,
+      "original_height": 25,
+      "enlarged_width": 136,
+      "enlarged_height": 50,
+      "text": "Q",
+      "confidence": 17.15,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        230,
+        191,
+        154,
+        24
+      ],
+      "original_width": 166,
+      "original_height": 32,
+      "enlarged_width": 332,
+      "enlarged_height": 64,
+      "text": "~FIVE GUYS",
+      "confidence": 40.62,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        177,
+        224,
+        260,
+        25
+      ],
+      "original_width": 272,
+      "original_height": 33,
+      "enlarged_width": 544,
+      "enlarged_height": 66,
+      "text": "BURGERS AND FRIES",
+      "confidence": 81.56,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        216,
+        257,
+        195,
+        25
+      ],
+      "original_width": 207,
+      "original_height": 33,
+      "enlarged_width": 414,
+      "enlarged_height": 66,
+      "text": "~STORE # 5008",
+      "confidence": 57.24,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        163,
+        389,
+        287,
+        27
+      ],
+      "original_width": 299,
+      "original_height": 35,
+      "enlarged_width": 598,
+      "enlarged_height": 70,
+      "text": "7/8/2019 8:29:50 PM",
+      "confidence": 96.15,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        177,
+        456,
+        272,
+        46
+      ],
+      "original_width": 284,
+      "original_height": 54,
+      "enlarged_width": 568,
+      "enlarged_height": 108,
+      "text": "FIVE GUYS",
+      "confidence": 85.87,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        18,
+        575,
+        368,
+        24
+      ],
+      "original_width": 380,
+      "original_height": 32,
+      "enlarged_width": 760,
+      "enlarged_height": 64,
+      "text": "~Order Number:",
+      "confidence": 58.61,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        393,
+        575,
+        76,
+        24
+      ],
+      "original_width": 88,
+      "original_height": 32,
+      "enlarged_width": 176,
+      "enlarged_height": 64,
+      "text": "~11",
+      "confidence": 33.59,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        18,
+        641,
+        86,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "'1 BC",
+      "confidence": 15.22,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        509,
+        641,
+        100,
+        24
+      ],
+      "original_width": 112,
+      "original_height": 32,
+      "enlarged_width": 224,
+      "enlarged_height": 64,
+      "text": "~95. 00",
+      "confidence": 29.72,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        70,
+        674,
+        127,
+        24
+      ],
+      "original_width": 139,
+      "original_height": 32,
+      "enlarged_width": 278,
+      "enlarged_height": 64,
+      "text": "LETTUCE",
+      "confidence": 99.97,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        70,
+        707,
+        114,
+        23
+      ],
+      "original_width": 126,
+      "original_height": 31,
+      "enlarged_width": 252,
+      "enlarged_height": 62,
+      "text": "~TOMATO",
+      "confidence": 42.95,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        71,
+        738,
+        230,
+        27
+      ],
+      "original_width": 242,
+      "original_height": 35,
+      "enlarged_width": 484,
+      "enlarged_height": 70,
+      "text": "~{{{{ BACON }}}}",
+      "confidence": 35.52,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        18,
+        772,
+        99,
+        25
+      ],
+      "original_width": 111,
+      "original_height": 33,
+      "enlarged_width": 222,
+      "enlarged_height": 66,
+      "text": "~1 Fry",
+      "confidence": 31.12,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        508,
+        772,
+        101,
+        23
+      ],
+      "original_width": 113,
+      "original_height": 31,
+      "enlarged_width": 226,
+      "enlarged_height": 62,
+      "text": "~50. 00",
+      "confidence": 27.05,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        18,
+        804,
+        112,
+        24
+      ],
+      "original_width": 124,
+      "original_height": 32,
+      "enlarged_width": 248,
+      "enlarged_height": 64,
+      "text": "~1 Soda",
+      "confidence": 28.78,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        508,
+        804,
+        101,
+        23
+      ],
+      "original_width": 113,
+      "original_height": 31,
+      "enlarged_width": 226,
+      "enlarged_height": 62,
+      "text": "~35. 00",
+      "confidence": 34.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        16,
+        869,
+        229,
+        27
+      ],
+      "original_width": 241,
+      "original_height": 35,
+      "enlarged_width": 482,
+      "enlarged_height": 70,
+      "text": "~Five Guys Total",
+      "confidence": 46.17,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        496,
+        870,
+        113,
+        23
+      ],
+      "original_width": 125,
+      "original_height": 31,
+      "enlarged_width": 250,
+      "enlarged_height": 62,
+      "text": "~180. 00",
+      "confidence": 56.67,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        481,
+        935,
+        128,
+        25
+      ],
+      "original_width": 140,
+      "original_height": 33,
+      "enlarged_width": 280,
+      "enlarged_height": 66,
+      "text": "~$180. 00",
+      "confidence": 23.68,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        16,
+        936,
+        113,
+        23
+      ],
+      "original_width": 125,
+      "original_height": 31,
+      "enlarged_width": 250,
+      "enlarged_height": 62,
+      "text": "~Credit",
+      "confidence": 36.1,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        16,
+        1002,
+        181,
+        25
+      ],
+      "original_width": 193,
+      "original_height": 33,
+      "enlarged_width": 386,
+      "enlarged_height": 66,
+      "text": "~Register : 3",
+      "confidence": 35.85,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        375,
+        1002,
+        234,
+        23
+      ],
+      "original_width": 246,
+      "original_height": 31,
+      "enlarged_width": 492,
+      "enlarged_height": 62,
+      "text": "~Trans No# 30167",
+      "confidence": 58.85,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        16,
+        1033,
+        294,
+        24
+      ],
+      "original_width": 306,
+      "original_height": 32,
+      "enlarged_width": 612,
+      "enlarged_height": 64,
+      "text": "~Cashier: Janice H L.",
+      "confidence": 32.93,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        149,
+        1165,
+        323,
+        26
+      ],
+      "original_width": 335,
+      "original_height": 34,
+      "enlarged_width": 670,
+      "enlarged_height": 68,
+      "text": "~Thank you,  come again!",
+      "confidence": 41.6,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        214,
+        1197,
+        182,
+        26
+      ],
+      "original_width": 194,
+      "original_height": 34,
+      "enlarged_width": 388,
+      "enlarged_height": 68,
+      "text": "~#fiveguyshk",
+      "confidence": 37.84,
+      "column": 0
+    }
+  ]
+}

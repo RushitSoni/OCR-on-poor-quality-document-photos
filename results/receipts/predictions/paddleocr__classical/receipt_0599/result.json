@@ -1,0 +1,817 @@
+{
+  "image_id": "receipt_0599",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "DEIChmAnN Deichmann SE sagt Danke fur Ihren Einkauf und Auf Wiedersehen Petersstrae 22 - 24\n\n04109 Leipzig\n\nUSt-IdNr.: DE119663402 |21|0]\n\n1 8416418 1 |44\n\n54,99 Adidas 54,99 EUR SUMME Mastercard 54,99 EUR 0,00 Ruckge1d EUR 46,21 8,78 MwSt 0=19,00 % Datum:10.06.2022 Zeit:15:46:27 Bon:\n\n[Page number: 183]\n\nFirma:0000 VkSt:0588 Kasse:01 Bed:221870 Trends rund um die Uhr online einkaufen oder uber 0800/5020500 bestellen www.deichmann.com Kassen-Seriennummer: Root.0000.00.0588.01 fXoHL0v61xLP1oM3FvQ0 TSE-Seriennummer: Transaktionsnummer: 127609 Signaturzahler: 257304 Beginn: 2022-06-10 15:46:10 Ende: 2022-06-10 15:46:26 Signatur: VXNtxzyLn1ZEPRfkVQu10FrpgZjPLxY+xbI2gnXwtzhQaXFQ3tekF3N9 wCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDFfaQ8zBjJs3V/h9hD xdroHJXqD88srsQp",
+  "text_raw": "DEIChmAnN\nDeichmann SE\nsagt Danke fur Ihren Einkauf\nund Auf Wiedersehen\nPetersstrae 22 - 24\n04109 Leipzig\n******************************\nUSt-IdNr.: DE119663402\n|21|0]\n1 8416418 1 |44\n54,99\nAdidas\n54,99\nEUR\nSUMME\nMastercard\n54,99\nEUR\n0,00\nRuckge1d\nEUR\n46,21\n8,78\nMwSt 0=19,00 %\nDatum:10.06.2022 Zeit:15:46:27 Bon:\n183\nFirma:0000 VkSt:0588 Kasse:01 Bed:221870\nTrends rund um die Uhr\nonline einkaufen\noder uber 0800/5020500\nbestellen\nwww.deichmann.com\nKassen-Seriennummer: Root.0000.00.0588.01\nfXoHL0v61xLP1oM3FvQ0\nTSE-Seriennummer:\nTransaktionsnummer:\n127609\nSignaturzahler:\n257304\nBeginn:\n2022-06-10 15:46:10\nEnde:\n2022-06-10 15:46:26\nSignatur:\nVXNtxzyLn1ZEPRfkVQu10FrpgZjPLxY+xbI2gnXwtzhQaXFQ3tekF3N9\nwCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDFfaQ8zBjJs3V/h9hD\nxdroHJXqD88srsQp",
+  "n_regions": 47,
+  "n_accepted": 46,
+  "n_rejected": 1,
+  "mean_conf": 97.66,
+  "ocr_time_s": 3.887,
+  "prep_time_s": 0.089,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        190,
+        276,
+        231,
+        24
+      ],
+      "original_width": 243,
+      "original_height": 32,
+      "enlarged_width": 486,
+      "enlarged_height": 64,
+      "text": "DEIChmAnN",
+      "confidence": 63.95,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        206,
+        384,
+        193,
+        26
+      ],
+      "original_width": 205,
+      "original_height": 34,
+      "enlarged_width": 410,
+      "enlarged_height": 68,
+      "text": "Deichmann SE",
+      "confidence": 99.61,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        100,
+        417,
+        405,
+        30
+      ],
+      "original_width": 417,
+      "original_height": 38,
+      "enlarged_width": 834,
+      "enlarged_height": 76,
+      "text": "sagt Danke fur Ihren Einkauf",
+      "confidence": 97.67,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        153,
+        450,
+        286,
+        26
+      ],
+      "original_width": 298,
+      "original_height": 34,
+      "enlarged_width": 596,
+      "enlarged_height": 68,
+      "text": "und Auf Wiedersehen",
+      "confidence": 99.82,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        153,
+        484,
+        300,
+        27
+      ],
+      "original_width": 312,
+      "original_height": 35,
+      "enlarged_width": 624,
+      "enlarged_height": 70,
+      "text": "Petersstrae 22 - 24",
+      "confidence": 99.87,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        193,
+        517,
+        207,
+        28
+      ],
+      "original_width": 219,
+      "original_height": 36,
+      "enlarged_width": 438,
+      "enlarged_height": 72,
+      "text": "04109 Leipzig",
+      "confidence": 99.88,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        87,
+        552,
+        432,
+        20
+      ],
+      "original_width": 444,
+      "original_height": 28,
+      "enlarged_width": 888,
+      "enlarged_height": 56,
+      "text": "******************************",
+      "confidence": 99.35,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        140,
+        582,
+        327,
+        26
+      ],
+      "original_width": 339,
+      "original_height": 34,
+      "enlarged_width": 678,
+      "enlarged_height": 68,
+      "text": "USt-IdNr.: DE119663402",
+      "confidence": 99.79,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        304,
+        647,
+        105,
+        29
+      ],
+      "original_width": 117,
+      "original_height": 37,
+      "enlarged_width": 234,
+      "enlarged_height": 74,
+      "text": "|21|0]",
+      "confidence": 88.11,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        24,
+        648,
+        243,
+        28
+      ],
+      "original_width": 255,
+      "original_height": 36,
+      "enlarged_width": 510,
+      "enlarged_height": 72,
+      "text": "1 8416418 1 |44",
+      "confidence": 92.11,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        446,
+        648,
+        100,
+        27
+      ],
+      "original_width": 112,
+      "original_height": 35,
+      "enlarged_width": 224,
+      "enlarged_height": 70,
+      "text": "54,99",
+      "confidence": 98.22,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        22,
+        681,
+        113,
+        25
+      ],
+      "original_width": 125,
+      "original_height": 33,
+      "enlarged_width": 250,
+      "enlarged_height": 66,
+      "text": "Adidas",
+      "confidence": 99.87,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        446,
+        779,
+        102,
+        28
+      ],
+      "original_width": 114,
+      "original_height": 36,
+      "enlarged_width": 228,
+      "enlarged_height": 72,
+      "text": "54,99",
+      "confidence": 99.8,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        301,
+        780,
+        74,
+        24
+      ],
+      "original_width": 86,
+      "original_height": 32,
+      "enlarged_width": 172,
+      "enlarged_height": 64,
+      "text": "EUR",
+      "confidence": 96.85,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        22,
+        781,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "SUMME",
+      "confidence": 99.77,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        22,
+        812,
+        166,
+        26
+      ],
+      "original_width": 178,
+      "original_height": 34,
+      "enlarged_width": 356,
+      "enlarged_height": 68,
+      "text": "Mastercard",
+      "confidence": 99.87,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        447,
+        812,
+        100,
+        28
+      ],
+      "original_width": 112,
+      "original_height": 36,
+      "enlarged_width": 224,
+      "enlarged_height": 72,
+      "text": "54,99",
+      "confidence": 92.28,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        301,
+        813,
+        73,
+        25
+      ],
+      "original_width": 85,
+      "original_height": 33,
+      "enlarged_width": 170,
+      "enlarged_height": 66,
+      "text": "EUR",
+      "confidence": 99.56,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        460,
+        845,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "0,00",
+      "confidence": 95.6,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        22,
+        846,
+        140,
+        28
+      ],
+      "original_width": 152,
+      "original_height": 36,
+      "enlarged_width": 304,
+      "enlarged_height": 72,
+      "text": "Ruckge1d",
+      "confidence": 99.63,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        302,
+        846,
+        72,
+        25
+      ],
+      "original_width": 84,
+      "original_height": 33,
+      "enlarged_width": 168,
+      "enlarged_height": 66,
+      "text": "EUR",
+      "confidence": 99.64,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        261,
+        911,
+        97,
+        27
+      ],
+      "original_width": 109,
+      "original_height": 35,
+      "enlarged_width": 218,
+      "enlarged_height": 70,
+      "text": "46,21",
+      "confidence": 99.29,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        460,
+        911,
+        87,
+        27
+      ],
+      "original_width": 99,
+      "original_height": 35,
+      "enlarged_width": 198,
+      "enlarged_height": 70,
+      "text": "8,78",
+      "confidence": 98.66,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        22,
+        912,
+        220,
+        27
+      ],
+      "original_width": 232,
+      "original_height": 35,
+      "enlarged_width": 464,
+      "enlarged_height": 70,
+      "text": "MwSt 0=19,00 %",
+      "confidence": 97.8,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        23,
+        1137,
+        495,
+        25
+      ],
+      "original_width": 507,
+      "original_height": 33,
+      "enlarged_width": 1014,
+      "enlarged_height": 66,
+      "text": "Datum:10.06.2022 Zeit:15:46:27 Bon:",
+      "confidence": 99.22,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        516,
+        1137,
+        71,
+        24
+      ],
+      "original_width": 83,
+      "original_height": 32,
+      "enlarged_width": 166,
+      "enlarged_height": 64,
+      "text": "183",
+      "confidence": 99.92,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        24,
+        1169,
+        564,
+        26
+      ],
+      "original_width": 576,
+      "original_height": 34,
+      "enlarged_width": 1152,
+      "enlarged_height": 68,
+      "text": "Firma:0000 VkSt:0588 Kasse:01 Bed:221870",
+      "confidence": 98.58,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        142,
+        1234,
+        326,
+        26
+      ],
+      "original_width": 338,
+      "original_height": 34,
+      "enlarged_width": 676,
+      "enlarged_height": 68,
+      "text": "Trends rund um die Uhr",
+      "confidence": 99.86,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        182,
+        1267,
+        247,
+        26
+      ],
+      "original_width": 259,
+      "original_height": 34,
+      "enlarged_width": 518,
+      "enlarged_height": 68,
+      "text": "online einkaufen",
+      "confidence": 99.73,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        142,
+        1300,
+        327,
+        29
+      ],
+      "original_width": 339,
+      "original_height": 37,
+      "enlarged_width": 678,
+      "enlarged_height": 74,
+      "text": "oder uber 0800/5020500",
+      "confidence": 99.97,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        222,
+        1333,
+        153,
+        26
+      ],
+      "original_width": 165,
+      "original_height": 34,
+      "enlarged_width": 330,
+      "enlarged_height": 68,
+      "text": "bestellen",
+      "confidence": 94.11,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        169,
+        1365,
+        260,
+        27
+      ],
+      "original_width": 272,
+      "original_height": 35,
+      "enlarged_width": 544,
+      "enlarged_height": 70,
+      "text": "www.deichmann.com",
+      "confidence": 99.73,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        10,
+        1465,
+        575,
+        26
+      ],
+      "original_width": 587,
+      "original_height": 34,
+      "enlarged_width": 1174,
+      "enlarged_height": 68,
+      "text": "Kassen-Seriennummer: Root.0000.00.0588.01",
+      "confidence": 99.65,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        289,
+        1497,
+        299,
+        27
+      ],
+      "original_width": 311,
+      "original_height": 35,
+      "enlarged_width": 622,
+      "enlarged_height": 70,
+      "text": "fXoHL0v61xLP1oM3FvQ0",
+      "confidence": 96.45,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        10,
+        1499,
+        256,
+        25
+      ],
+      "original_width": 268,
+      "original_height": 33,
+      "enlarged_width": 536,
+      "enlarged_height": 66,
+      "text": "TSE-Seriennummer:",
+      "confidence": 99.85,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        10,
+        1531,
+        283,
+        25
+      ],
+      "original_width": 295,
+      "original_height": 33,
+      "enlarged_width": 590,
+      "enlarged_height": 66,
+      "text": "Transaktionsnummer:",
+      "confidence": 99.84,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        291,
+        1532,
+        111,
+        24
+      ],
+      "original_width": 123,
+      "original_height": 32,
+      "enlarged_width": 246,
+      "enlarged_height": 64,
+      "text": "127609",
+      "confidence": 99.95,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        10,
+        1563,
+        230,
+        29
+      ],
+      "original_width": 242,
+      "original_height": 37,
+      "enlarged_width": 484,
+      "enlarged_height": 74,
+      "text": "Signaturzahler:",
+      "confidence": 99.93,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        289,
+        1564,
+        113,
+        25
+      ],
+      "original_width": 125,
+      "original_height": 33,
+      "enlarged_width": 250,
+      "enlarged_height": 66,
+      "text": "257304",
+      "confidence": 99.96,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        10,
+        1597,
+        124,
+        27
+      ],
+      "original_width": 136,
+      "original_height": 35,
+      "enlarged_width": 272,
+      "enlarged_height": 70,
+      "text": "Beginn:",
+      "confidence": 99.9,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        289,
+        1597,
+        286,
+        25
+      ],
+      "original_width": 298,
+      "original_height": 33,
+      "enlarged_width": 596,
+      "enlarged_height": 66,
+      "text": "2022-06-10 15:46:10",
+      "confidence": 99.22,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        11,
+        1628,
+        96,
+        26
+      ],
+      "original_width": 108,
+      "original_height": 34,
+      "enlarged_width": 216,
+      "enlarged_height": 68,
+      "text": "Ende:",
+      "confidence": 99.53,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        289,
+        1629,
+        286,
+        25
+      ],
+      "original_width": 298,
+      "original_height": 33,
+      "enlarged_width": 596,
+      "enlarged_height": 66,
+      "text": "2022-06-10 15:46:26",
+      "confidence": 99.52,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        10,
+        1662,
+        150,
+        27
+      ],
+      "original_width": 162,
+      "original_height": 35,
+      "enlarged_width": 324,
+      "enlarged_height": 70,
+      "text": "Signatur:",
+      "confidence": 99.89,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        10,
+        1693,
+        591,
+        21
+      ],
+      "original_width": 603,
+      "original_height": 29,
+      "enlarged_width": 1206,
+      "enlarged_height": 58,
+      "text": "VXNtxzyLn1ZEPRfkVQu10FrpgZjPLxY+xbI2gnXwtzhQaXFQ3tekF3N9",
+      "confidence": 98.86,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        10,
+        1725,
+        592,
+        21
+      ],
+      "original_width": 604,
+      "original_height": 29,
+      "enlarged_width": 1208,
+      "enlarged_height": 58,
+      "text": "wCBA5J1MUD5d44QCPb3GE40DSgg/X00tbVAwNRDFfaQ8zBjJs3V/h9hD",
+      "confidence": 95.52,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        10,
+        1758,
+        193,
+        21
+      ],
+      "original_width": 205,
+      "original_height": 29,
+      "enlarged_width": 410,
+      "enlarged_height": 58,
+      "text": "xdroHJXqD88srsQp",
+      "confidence": 95.69,
+      "column": 0
+    }
+  ]
+}

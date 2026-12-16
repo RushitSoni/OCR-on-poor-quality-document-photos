@@ -1,0 +1,606 @@
+{
+  "image_id": "receipt_0861",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "MARKTHALLE GALERIA Galer ia Marktha/ Ie GmbH & Co. KG Neumarkt leipzig@karstadt_lebensmittel . de UID Nr . DE814189328 EUR SUMHE EUR 9,98 Geg: Mastercard EUR 9,98 Kundenbeleg X * Datum: 17.,06.,2022 Uhrzeit: 17:34:24 Uhr Beleg-Nr 4573 Trace-Nr _ 172028 Bezahlung Contact less DEBIT MASTERCARD Nr ##44444448##4528 000Q 4556524486 Terminal-ID 56041033 Pos-Info 00 075 00 AS--Zeit 17. 06. 17:34 Uhr AS-Proc-Code 00 075 00 Betrag EUR 9,98 Zahlung erfolgt Steuer Netto Steuer Brutto B: 7,0% 9,33 0,65 9,98 Gesantbetrag 9,33 0,65 9,98 TSE-Signatur : SJKqaScw/ tbQAGwEfk78X92r KRB4oYZGr TSE-Signaturzahler : 496108 TSE- Transaktion: 230895 TSE-Start: 2022-06-17117:35:46. 000 TSE-Stop: 2022-06-17T17:36:02. 000 Ser iennnunner Kasse: REWE:b4:2e:99:70:a9:9f:00 17. 06. 2022 17:35 Bon-Nr 684 Markt:0217 Kasse:3 Bed. 131313 Auf Wiedersehen und vielen Dank fur Ihren Einkauf Mo. ~Sa_ 0g:30 bis 20:00 Uhr",
+  "text_raw": "MARKTHALLE\nGALERIA\nGaler ia Marktha/ Ie GmbH & Co. KG\nNeumarkt\n04109 Lej {73245140\nTelefon: 0341\nleipzig@karstadt_lebensmittel . de\nUID Nr . DE814189328\nEUR\nG?8BEEAsMBrEnfE 6,4 B\nSUMHE EUR 9,98\nGeg:  Mastercard EUR 9,98\nKundenbeleg X *\nDatum: 17.,06.,2022\nUhrzeit: 17:34:24 Uhr\nBeleg-Nr 4573\nTrace-Nr _ 172028\nBezahlung\nContact less\nDEBIT  MASTERCARD\nNr ##44444448##4528 000Q\nG8itig bis 1V/24\n4556524486\nTerminal-ID 56041033\nPos-Info 00 075 00\nAS--Zeit 17. 06. 17:34 Uhr\nAS-Proc-Code 00 075 00\nEaproveet ~Ref _ 0000\nBetrag EUR 9,98\nZahlung erfolgt\nSteuer Netto Steuer Brutto\nB: 7,0% 9,33 0,65 9,98\nGesantbetrag 9,33 0,65 9,98\nTSE-Signatur : SJKqaScw/ tbQAGwEfk78X92r KRB4oYZGr\nutNISdoUeJpOu RgxYZCHVYnAcfepgkIO\nIu6HP7g/E4QCatatvDOZpKHog3oj NUe8s\nfuIgOXDLJKUktI1w28judBuEVFSTO\nTSE-Signaturzahler : 496108\nTSE- Transaktion: 230895\nTSE-Start: 2022-06-17117:35:46. 000\nTSE-Stop: 2022-06-17T17:36:02. 000\nSer iennnunner   Kasse: REWE:b4:2e:99:70:a9:9f:00\n17. 06. 2022 17:35 Bon-Nr 684\nMarkt:0217 Kasse:3 Bed. 131313\nAuf Wiedersehen und\nvielen Dank fur  Ihren Einkauf\nWir sind fur Sie da\nMo. ~Sa_ 0g:30 bis 20:00 Uhr\nWWW: galer ia-marktha] le: de",
+  "n_regions": 49,
+  "n_accepted": 39,
+  "n_rejected": 10,
+  "mean_conf": 82.12,
+  "ocr_time_s": 11.645,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MARKTHALLE",
+      "confidence": 79.71,
+      "bbox": [
+        77,
+        439,
+        491,
+        90
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "GALERIA",
+      "confidence": 86.09,
+      "bbox": [
+        227,
+        541,
+        182,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Galer ia Marktha/ Ie GmbH & Co. KG",
+      "confidence": 75.58,
+      "bbox": [
+        69,
+        703,
+        433,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Neumarkt",
+      "confidence": 99.95,
+      "bbox": [
+        216,
+        732,
+        112,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "04109 Lej {73245140",
+      "confidence": 34.29,
+      "bbox": [
+        187,
+        753,
+        240,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Telefon: 0341",
+      "confidence": 29.63,
+      "bbox": [
+        135,
+        781,
+        182,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "leipzig@karstadt_lebensmittel . de",
+      "confidence": 76.26,
+      "bbox": [
+        69,
+        807,
+        434,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "UID Nr . DE814189328",
+      "confidence": 81.95,
+      "bbox": [
+        147,
+        833,
+        276,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "EUR",
+      "confidence": 99.93,
+      "bbox": [
+        480,
+        876,
+        48,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "G?8BEEAsMBrEnfE 6,4 B",
+      "confidence": 23.35,
+      "bbox": [
+        27,
+        897,
+        528,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "SUMHE EUR 9,98",
+      "confidence": 89.5,
+      "bbox": [
+        30,
+        980,
+        500,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Geg:  Mastercard EUR 9,98",
+      "confidence": 82.53,
+      "bbox": [
+        27,
+        1031,
+        503,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Kundenbeleg X *",
+      "confidence": 76.76,
+      "bbox": [
+        227,
+        1085,
+        220,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Datum: 17.,06.,2022",
+      "confidence": 53.8,
+      "bbox": [
+        29,
+        1109,
+        540,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Uhrzeit: 17:34:24 Uhr",
+      "confidence": 91.79,
+      "bbox": [
+        30,
+        1135,
+        537,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Beleg-Nr 4573",
+      "confidence": 91.48,
+      "bbox": [
+        29,
+        1164,
+        539,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Trace-Nr _ 172028",
+      "confidence": 91.89,
+      "bbox": [
+        30,
+        1187,
+        539,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Bezahlung",
+      "confidence": 99.98,
+      "bbox": [
+        240,
+        1213,
+        129,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Contact less",
+      "confidence": 64.96,
+      "bbox": [
+        228,
+        1244,
+        154,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "DEBIT  MASTERCARD",
+      "confidence": 96.07,
+      "bbox": [
+        201,
+        1267,
+        222,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Nr ##44444448##4528 000Q",
+      "confidence": 50.1,
+      "bbox": [
+        30,
+        1293,
+        539,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "G8itig bis 1V/24",
+      "confidence": 44.87,
+      "bbox": [
+        24,
+        1312,
+        543,
+        74
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "4556524486",
+      "confidence": 99.83,
+      "bbox": [
+        427,
+        1345,
+        142,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Terminal-ID 56041033",
+      "confidence": 82.48,
+      "bbox": [
+        29,
+        1369,
+        540,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Pos-Info 00 075 00",
+      "confidence": 73.78,
+      "bbox": [
+        29,
+        1398,
+        539,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "AS--Zeit 17. 06. 17:34 Uhr",
+      "confidence": 80.36,
+      "bbox": [
+        27,
+        1423,
+        540,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "AS-Proc-Code 00 075 00",
+      "confidence": 82.6,
+      "bbox": [
+        29,
+        1451,
+        327,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Eaproveet ~Ref _ 0000",
+      "confidence": 48.56,
+      "bbox": [
+        22,
+        1473,
+        228,
+        73
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Betrag EUR 9,98",
+      "confidence": 88.64,
+      "bbox": [
+        29,
+        1530,
+        539,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Zahlung erfolgt",
+      "confidence": 94.69,
+      "bbox": [
+        200,
+        1555,
+        209,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Steuer Netto Steuer Brutto",
+      "confidence": 94.39,
+      "bbox": [
+        28,
+        1608,
+        524,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "B: 7,0% 9,33 0,65 9,98",
+      "confidence": 74.43,
+      "bbox": [
+        28,
+        1636,
+        524,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Gesantbetrag 9,33 0,65 9,98",
+      "confidence": 83.26,
+      "bbox": [
+        28,
+        1662,
+        524,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "TSE-Signatur : SJKqaScw/ tbQAGwEfk78X92r KRB4oYZGr",
+      "confidence": 55.85,
+      "bbox": [
+        30,
+        1714,
+        544,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "utNISdoUeJpOu RgxYZCHVYnAcfepgkIO",
+      "confidence": 43.27,
+      "bbox": [
+        236,
+        1740,
+        338,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Iu6HP7g/E4QCatatvDOZpKHog3oj NUe8s",
+      "confidence": 37.55,
+      "bbox": [
+        238,
+        1768,
+        333,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "fuIgOXDLJKUktI1w28judBuEVFSTO",
+      "confidence": 48.2,
+      "bbox": [
+        236,
+        1794,
+        298,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "TSE-Signaturzahler : 496108",
+      "confidence": 81.03,
+      "bbox": [
+        28,
+        1822,
+        278,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "TSE- Transaktion: 230895",
+      "confidence": 99.01,
+      "bbox": [
+        28,
+        1850,
+        278,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "TSE-Start: 2022-06-17117:35:46. 000",
+      "confidence": 79.75,
+      "bbox": [
+        30,
+        1876,
+        442,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "TSE-Stop: 2022-06-17T17:36:02. 000",
+      "confidence": 79.23,
+      "bbox": [
+        28,
+        1904,
+        446,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "Ser iennnunner   Kasse: REWE:b4:2e:99:70:a9:9f:00",
+      "confidence": 52.58,
+      "bbox": [
+        28,
+        1930,
+        464,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "17. 06. 2022 17:35 Bon-Nr 684",
+      "confidence": 90.08,
+      "bbox": [
+        44,
+        1958,
+        484,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "Markt:0217 Kasse:3 Bed. 131313",
+      "confidence": 84.54,
+      "bbox": [
+        43,
+        1979,
+        486,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "Auf Wiedersehen und",
+      "confidence": 79.93,
+      "bbox": [
+        149,
+        2035,
+        262,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "vielen Dank fur  Ihren Einkauf",
+      "confidence": 84.63,
+      "bbox": [
+        81,
+        2059,
+        394,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "Wir sind fur Sie da",
+      "confidence": 38.24,
+      "bbox": [
+        147,
+        2112,
+        262,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "Mo. ~Sa_ 0g:30 bis 20:00 Uhr",
+      "confidence": 73.28,
+      "bbox": [
+        96,
+        2137,
+        365,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "WWW: galer ia-marktha] le: de",
+      "confidence": 40.76,
+      "bbox": [
+        109,
+        2165,
+        342,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

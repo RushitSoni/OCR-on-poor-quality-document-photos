@@ -1,0 +1,868 @@
+{
+  "image_id": "receipt_0602",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "Dine In Denny's Restaurant #6373\n\n316 Mission St\n\nSan Francisco, CA 94103 11:46:01 AM 318879 Server: LEONEL 0 Table:\n\n12 Guests:\n\n0.89 SFHI.\n\nDoubleberry Fnckes Bfs 18.79 Sig Diner Coffee 3,59 SubTotal 23.27 Tax 2.04 5.06 Gratuity Total 30.37 Master Card 30.37 AuthCoda : NLCXXF Suggested Gratuity THANKS FOR DINING WITH US, PLEASE VISTT US AGAIN SOON!\n\nPLEASE PAY CASHIER Go to dennys.com and join Denny's Rewards to receive exclusive offers and the latest news delivered right to your inbox Customer Copy",
+  "text_raw": "Dine In\nDenny's Restaurant #6373\n316 Mission St\nSan Francisco, CA 94103\n(415 )243-8800\n(\n)\nwww .dennys.com\n°/13/2019\n11:46:01 AM\nOrder:\n318879\nServer: LEONEL 0\nTable:\n12 Guests:\n|\n0.89\nSFHI.\nDoubleberry Fnckes Bfs\n18.79\nSig Diner Coffee\n3,59\nSubTotal\n23.27\nTax\n2.04\n5.06\nGratuity\nTotal\n30.37\nMaster Card\n30.37\nAcot :XXXXXXXX2825\nAuthCoda : NLCXXF\nKAKKPRA RAK AKC EK ERK REE EEK ERE R ER ES\n#AKKEAAGRATUITY NOT INCLUDED#&&KKX\nSuggested Gratuity\nBH\nny 40):\nRG\nTHANKS FOR DINING WITH US,\nPLEASE VISTT US AGAIN SOON!\nPLEASE PAY CASHIER\nKAKERARAKK EKER KARE AKA REAR ERLE KR ERE REE\nHXKAKKAARAAKE AAI K EAREKAKEKERE KER EEEE EEE\nGo to dennys.com and join Denny's Rewards\nto receive exclusive offers and the latest\nnews delivered right to your inbox\nMKKAKAK EKA EKER ERE RARER ERE REE EEE EERER EF\nCustomer Copy",
+  "n_regions": 50,
+  "n_accepted": 34,
+  "n_rejected": 16,
+  "mean_conf": 88.14,
+  "ocr_time_s": 8.717,
+  "prep_time_s": 0.093,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        248,
+        127,
+        127,
+        24
+      ],
+      "original_width": 139,
+      "original_height": 32,
+      "enlarged_width": 278,
+      "enlarged_height": 64,
+      "text": "Dine In",
+      "confidence": 95.5,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        135,
+        192,
+        353,
+        29
+      ],
+      "original_width": 365,
+      "original_height": 37,
+      "enlarged_width": 730,
+      "enlarged_height": 74,
+      "text": "Denny's Restaurant #6373",
+      "confidence": 93.67,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        201,
+        225,
+        220,
+        26
+      ],
+      "original_width": 232,
+      "original_height": 34,
+      "enlarged_width": 464,
+      "enlarged_height": 68,
+      "text": "316 Mission St",
+      "confidence": 95.67,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        142,
+        258,
+        339,
+        27
+      ],
+      "original_width": 351,
+      "original_height": 35,
+      "enlarged_width": 702,
+      "enlarged_height": 70,
+      "text": "San Francisco, CA 94103",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        210,
+        291,
+        205,
+        27
+      ],
+      "original_width": 217,
+      "original_height": 35,
+      "enlarged_width": 434,
+      "enlarged_height": 70,
+      "text": "(415 )243-8800",
+      "confidence": 26.0,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        211,
+        324,
+        42,
+        25
+      ],
+      "original_width": 54,
+      "original_height": 33,
+      "enlarged_width": 108,
+      "enlarged_height": 66,
+      "text": "(",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        266,
+        324,
+        41,
+        26
+      ],
+      "original_width": 53,
+      "original_height": 34,
+      "enlarged_width": 106,
+      "enlarged_height": 68,
+      "text": ")",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        202,
+        356,
+        219,
+        28
+      ],
+      "original_width": 231,
+      "original_height": 36,
+      "enlarged_width": 462,
+      "enlarged_height": 72,
+      "text": "www .dennys.com",
+      "confidence": 30.0,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        14,
+        389,
+        151,
+        28
+      ],
+      "original_width": 163,
+      "original_height": 36,
+      "enlarged_width": 326,
+      "enlarged_height": 72,
+      "text": "°/13/2019",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        399,
+        389,
+        178,
+        24
+      ],
+      "original_width": 190,
+      "original_height": 32,
+      "enlarged_width": 380,
+      "enlarged_height": 64,
+      "text": "11:46:01 AM",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        12,
+        422,
+        109,
+        24
+      ],
+      "original_width": 121,
+      "original_height": 32,
+      "enlarged_width": 242,
+      "enlarged_height": 64,
+      "text": "Order:",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        131,
+        422,
+        114,
+        25
+      ],
+      "original_width": 126,
+      "original_height": 33,
+      "enlarged_width": 252,
+      "enlarged_height": 66,
+      "text": "318879",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        331,
+        422,
+        246,
+        24
+      ],
+      "original_width": 258,
+      "original_height": 32,
+      "enlarged_width": 516,
+      "enlarged_height": 64,
+      "text": "Server: LEONEL 0",
+      "confidence": 86.33,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        13,
+        455,
+        108,
+        24
+      ],
+      "original_width": 120,
+      "original_height": 32,
+      "enlarged_width": 240,
+      "enlarged_height": 64,
+      "text": "Table:",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        121,
+        455,
+        174,
+        25
+      ],
+      "original_width": 186,
+      "original_height": 33,
+      "enlarged_width": 372,
+      "enlarged_height": 66,
+      "text": "12 Guests:",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        306,
+        455,
+        42,
+        23
+      ],
+      "original_width": 54,
+      "original_height": 31,
+      "enlarged_width": 108,
+      "enlarged_height": 62,
+      "text": "|",
+      "confidence": 77.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        489,
+        487,
+        88,
+        24
+      ],
+      "original_width": 100,
+      "original_height": 32,
+      "enlarged_width": 200,
+      "enlarged_height": 64,
+      "text": "0.89",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        118,
+        488,
+        86,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "SFHI.",
+      "confidence": 59.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        118,
+        519,
+        326,
+        27
+      ],
+      "original_width": 338,
+      "original_height": 35,
+      "enlarged_width": 676,
+      "enlarged_height": 70,
+      "text": "Doubleberry Fnckes Bfs",
+      "confidence": 76.67,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        479,
+        519,
+        98,
+        25
+      ],
+      "original_width": 110,
+      "original_height": 33,
+      "enlarged_width": 220,
+      "enlarged_height": 66,
+      "text": "18.79",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        118,
+        551,
+        246,
+        30
+      ],
+      "original_width": 258,
+      "original_height": 38,
+      "enlarged_width": 516,
+      "enlarged_height": 76,
+      "text": "Sig Diner Coffee",
+      "confidence": 95.33,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        490,
+        552,
+        87,
+        24
+      ],
+      "original_width": 99,
+      "original_height": 32,
+      "enlarged_width": 198,
+      "enlarged_height": 64,
+      "text": "3,59",
+      "confidence": 76.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        224,
+        617,
+        138,
+        26
+      ],
+      "original_width": 150,
+      "original_height": 34,
+      "enlarged_width": 300,
+      "enlarged_height": 68,
+      "text": "SubTotal",
+      "confidence": 76.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        477,
+        618,
+        100,
+        25
+      ],
+      "original_width": 112,
+      "original_height": 33,
+      "enlarged_width": 224,
+      "enlarged_height": 66,
+      "text": "23.27",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        225,
+        651,
+        73,
+        25
+      ],
+      "original_width": 85,
+      "original_height": 33,
+      "enlarged_width": 170,
+      "enlarged_height": 66,
+      "text": "Tax",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        490,
+        651,
+        88,
+        25
+      ],
+      "original_width": 100,
+      "original_height": 33,
+      "enlarged_width": 200,
+      "enlarged_height": 66,
+      "text": "2.04",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        490,
+        683,
+        87,
+        25
+      ],
+      "original_width": 99,
+      "original_height": 33,
+      "enlarged_width": 198,
+      "enlarged_height": 66,
+      "text": "5.06",
+      "confidence": 81.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        224,
+        684,
+        140,
+        28
+      ],
+      "original_width": 152,
+      "original_height": 36,
+      "enlarged_width": 304,
+      "enlarged_height": 72,
+      "text": "Gratuity",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        119,
+        715,
+        158,
+        50
+      ],
+      "original_width": 170,
+      "original_height": 58,
+      "enlarged_width": 340,
+      "enlarged_height": 116,
+      "text": "Total",
+      "confidence": 71.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        410,
+        717,
+        165,
+        47
+      ],
+      "original_width": 177,
+      "original_height": 55,
+      "enlarged_width": 354,
+      "enlarged_height": 110,
+      "text": "30.37",
+      "confidence": 78.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        225,
+        866,
+        180,
+        26
+      ],
+      "original_width": 192,
+      "original_height": 34,
+      "enlarged_width": 384,
+      "enlarged_height": 68,
+      "text": "Master Card",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        477,
+        866,
+        100,
+        25
+      ],
+      "original_width": 112,
+      "original_height": 33,
+      "enlarged_width": 224,
+      "enlarged_height": 66,
+      "text": "30.37",
+      "confidence": 78.0,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        225,
+        899,
+        260,
+        25
+      ],
+      "original_width": 272,
+      "original_height": 33,
+      "enlarged_width": 544,
+      "enlarged_height": 66,
+      "text": "Acot :XXXXXXXX2825",
+      "confidence": 33.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        172,
+        931,
+        233,
+        26
+      ],
+      "original_width": 245,
+      "original_height": 34,
+      "enlarged_width": 490,
+      "enlarged_height": 68,
+      "text": "AuthCoda : NLCXXF",
+      "confidence": 76.0,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        13,
+        1000,
+        591,
+        21
+      ],
+      "original_width": 603,
+      "original_height": 29,
+      "enlarged_width": 1206,
+      "enlarged_height": 58,
+      "text": "KAKKPRA RAK AKC EK ERK REE EEK ERE R ER ES",
+      "confidence": 8.55,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        13,
+        1063,
+        498,
+        25
+      ],
+      "original_width": 510,
+      "original_height": 33,
+      "enlarged_width": 1020,
+      "enlarged_height": 66,
+      "text": "#AKKEAAGRATUITY NOT INCLUDED#&&KKX",
+      "confidence": 30.67,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        13,
+        1129,
+        272,
+        28
+      ],
+      "original_width": 284,
+      "original_height": 36,
+      "enlarged_width": 568,
+      "enlarged_height": 72,
+      "text": "Suggested Gratuity",
+      "confidence": 95.5,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        14,
+        1194,
+        299,
+        28
+      ],
+      "original_width": 311,
+      "original_height": 36,
+      "enlarged_width": 622,
+      "enlarged_height": 72,
+      "text": "BH",
+      "confidence": 18.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        14,
+        1259,
+        299,
+        29
+      ],
+      "original_width": 311,
+      "original_height": 37,
+      "enlarged_width": 622,
+      "enlarged_height": 74,
+      "text": "ny 40):",
+      "confidence": 35.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        15,
+        1325,
+        298,
+        28
+      ],
+      "original_width": 310,
+      "original_height": 36,
+      "enlarged_width": 620,
+      "enlarged_height": 72,
+      "text": "RG",
+      "confidence": 18.0,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        106,
+        1390,
+        376,
+        27
+      ],
+      "original_width": 388,
+      "original_height": 35,
+      "enlarged_width": 776,
+      "enlarged_height": 70,
+      "text": "THANKS FOR DINING WITH US,",
+      "confidence": 95.6,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        106,
+        1422,
+        389,
+        27
+      ],
+      "original_width": 401,
+      "original_height": 35,
+      "enlarged_width": 802,
+      "enlarged_height": 70,
+      "text": "PLEASE VISTT US AGAIN SOON!",
+      "confidence": 86.4,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        106,
+        1487,
+        274,
+        26
+      ],
+      "original_width": 286,
+      "original_height": 34,
+      "enlarged_width": 572,
+      "enlarged_height": 68,
+      "text": "PLEASE PAY CASHIER",
+      "confidence": 95.33,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        14,
+        1586,
+        591,
+        21
+      ],
+      "original_width": 603,
+      "original_height": 29,
+      "enlarged_width": 1206,
+      "enlarged_height": 58,
+      "text": "KAKERARAKK EKER KARE AKA REAR ERLE KR ERE REE",
+      "confidence": 5.22,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        14,
+        1619,
+        591,
+        20
+      ],
+      "original_width": 603,
+      "original_height": 28,
+      "enlarged_width": 1206,
+      "enlarged_height": 56,
+      "text": "HXKAKKAARAAKE AAI K EAREKAKEKERE KER EEEE EEE",
+      "confidence": 4.57,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        25,
+        1648,
+        578,
+        29
+      ],
+      "original_width": 590,
+      "original_height": 37,
+      "enlarged_width": 1180,
+      "enlarged_height": 74,
+      "text": "Go to dennys.com and join Denny's Rewards",
+      "confidence": 91.71,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        18,
+        1680,
+        590,
+        27
+      ],
+      "original_width": 602,
+      "original_height": 35,
+      "enlarged_width": 1204,
+      "enlarged_height": 70,
+      "text": "to receive exclusive offers and the latest",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        71,
+        1712,
+        485,
+        29
+      ],
+      "original_width": 497,
+      "original_height": 37,
+      "enlarged_width": 994,
+      "enlarged_height": 74,
+      "text": "news delivered right to your inbox",
+      "confidence": 95.17,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        19,
+        1748,
+        590,
+        20
+      ],
+      "original_width": 602,
+      "original_height": 28,
+      "enlarged_width": 1204,
+      "enlarged_height": 56,
+      "text": "MKKAKAK EKA EKER ERE RARER ERE REE EEE EERER EF",
+      "confidence": 4.1,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        211,
+        1844,
+        206,
+        53
+      ],
+      "original_width": 218,
+      "original_height": 61,
+      "enlarged_width": 436,
+      "enlarged_height": 122,
+      "text": "Customer Copy",
+      "confidence": 73.0,
+      "column": 0
+    }
+  ]
+}

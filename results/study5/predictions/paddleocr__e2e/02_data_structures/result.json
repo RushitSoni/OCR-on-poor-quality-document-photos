@@ -1,0 +1,172 @@
+{
+  "image_id": "02_data_structures",
+  "dataset": "study5",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "78 Data Structures and Algorithms\n\n4.1 Arrays\n\nAn array is a collection of elements of the same type, stored in contiguous memory locations.\n\nint arr[5]={1,2,3,4,5}; Arrays allow efficient access to elements using an index.\n\n4.2Linked Lists A linked list is a linear data structure where each element points to the next element.\n\n10 20 30 >NULL\n\nFig.4.1:Singly Linked List 4.3Stacks and Queues A stack follows Last-In-First-Out LIFO) and a queue follows First-In-First-Out FIFO",
+  "text_raw": "78 Data Structures and Algorithms\n4.1 Arrays\nAn array is a collection of elements of the same type,\nstored in contiguous memory locations.\nint arr[5]={1,2,3,4,5};\nArrays allow efficient access to elements using an index.\n4.2Linked Lists\nA linked list is a linear data structure where each element\npoints to the next element.\n10 20 30 >NULL\nFig.4.1:Singly Linked List\n4.3Stacks and Queues\nA stack follows Last-In-First-Out LIFO) and a queue\nfollows First-In-First-Out FIFO",
+  "n_regions": 14,
+  "n_accepted": 14,
+  "n_rejected": 0,
+  "mean_conf": 96.76,
+  "ocr_time_s": 1.823,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "78 Data Structures and Algorithms",
+      "confidence": 99.27,
+      "bbox": [
+        43,
+        36,
+        408,
+        19
+      ]
+    },
+    {
+      "region": 2,
+      "text": "4.1 Arrays",
+      "confidence": 95.2,
+      "bbox": [
+        43,
+        82,
+        105,
+        22
+      ]
+    },
+    {
+      "region": 3,
+      "text": "An array is a collection of elements of the same type,",
+      "confidence": 99.13,
+      "bbox": [
+        44,
+        112,
+        406,
+        24
+      ]
+    },
+    {
+      "region": 4,
+      "text": "stored in contiguous memory locations.",
+      "confidence": 98.05,
+      "bbox": [
+        45,
+        138,
+        298,
+        18
+      ]
+    },
+    {
+      "region": 5,
+      "text": "int arr[5]={1,2,3,4,5};",
+      "confidence": 85.19,
+      "bbox": [
+        61,
+        181,
+        235,
+        17
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Arrays allow efficient access to elements using an index.",
+      "confidence": 98.25,
+      "bbox": [
+        48,
+        226,
+        411,
+        17
+      ]
+    },
+    {
+      "region": 7,
+      "text": "4.2Linked Lists",
+      "confidence": 99.86,
+      "bbox": [
+        46,
+        268,
+        150,
+        20
+      ]
+    },
+    {
+      "region": 8,
+      "text": "A linked list is a linear data structure where each element",
+      "confidence": 97.83,
+      "bbox": [
+        46,
+        298,
+        415,
+        19
+      ]
+    },
+    {
+      "region": 9,
+      "text": "points to the next element.",
+      "confidence": 96.49,
+      "bbox": [
+        46,
+        321,
+        203,
+        20
+      ]
+    },
+    {
+      "region": 10,
+      "text": "10 20 30 >NULL",
+      "confidence": 98.97,
+      "bbox": [
+        102,
+        371,
+        326,
+        19
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Fig.4.1:Singly Linked List",
+      "confidence": 96.26,
+      "bbox": [
+        170,
+        417,
+        177,
+        14
+      ]
+    },
+    {
+      "region": 12,
+      "text": "4.3Stacks and Queues",
+      "confidence": 97.58,
+      "bbox": [
+        49,
+        456,
+        199,
+        17
+      ]
+    },
+    {
+      "region": 13,
+      "text": "A stack follows Last-In-First-Out LIFO) and a queue",
+      "confidence": 95.35,
+      "bbox": [
+        50,
+        485,
+        402,
+        18
+      ]
+    },
+    {
+      "region": 14,
+      "text": "follows First-In-First-Out FIFO",
+      "confidence": 97.23,
+      "bbox": [
+        51,
+        510,
+        245,
+        14
+      ]
+    }
+  ]
+}

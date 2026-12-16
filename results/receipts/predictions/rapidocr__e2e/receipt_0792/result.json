@@ -1,0 +1,294 @@
+{
+  "image_id": "receipt_0792",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIM BLOCK DAS HAMBURGER ORIGINAL Jim Block Restaurant DammtorstraBe 29-321 20354 Hamburg Tel. 040 32 08 83 60 1 www.jim-block.de RECHNUNG\n\n06.02.2019 19:09 K.3\n\n* ploner Strae *\n\n1 JB Cheese Menu 9,70\n\nPommes Frites Cola 0,3 1\n\n1 JB Ketchup 0, 40\n\nEndbetrag: 10,10 Bar 10,10 Netto Steuer Brutto inc1. 19% Must: 8,496 1,616 10,10 Steuernr.: 50/719/01221 Rechnung Nr.: 424/ID 3-6097 Burgertarier s Paradise Der Online Fanshop von Jim Block.\n\nBekenne dich zu deinen Leidenschaften www.jb-fanshop.de",
+  "text_raw": "JB\nJIM BLOCK\nDAS HAMBURGER ORIGINAL\nJim Block Restaurant\nDammtorstraBe 29-321 20354 Hamburg\nTel. 040 32 08 83 60 1 www.jim-block.de\nRECHNUNG\n06.02.2019 19:09 K.3\n* ploner Strae *\n1 JB Cheese Menu 9,70\nPommes Frites\nCola 0,3 1\n1 JB Ketchup 0, 40\nEndbetrag: 10,10\nBar 10,10\nNetto Steuer Brutto\ninc1. 19% Must: 8,496 1,616 10,10\nSteuernr.: 50/719/01221\nRechnung Nr.: 424/ID 3-6097\nBurgertarier s Paradise\nDer Online Fanshop von Jim Block.\nBekenne dich zu deinen Leidenschaften\nwww.jb-fanshop.de",
+  "n_regions": 23,
+  "n_accepted": 23,
+  "n_rejected": 0,
+  "mean_conf": 84.57,
+  "ocr_time_s": 2.347,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 65.73,
+      "bbox": [
+        221,
+        159,
+        154,
+        121
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIM BLOCK",
+      "confidence": 88.12,
+      "bbox": [
+        26,
+        350,
+        532,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "DAS HAMBURGER ORIGINAL",
+      "confidence": 89.27,
+      "bbox": [
+        70,
+        427,
+        447,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jim Block Restaurant",
+      "confidence": 92.08,
+      "bbox": [
+        167,
+        537,
+        265,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "DammtorstraBe 29-321 20354 Hamburg",
+      "confidence": 91.85,
+      "bbox": [
+        72,
+        568,
+        453,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Tel. 040 32 08 83 60 1 www.jim-block.de",
+      "confidence": 89.48,
+      "bbox": [
+        40,
+        598,
+        518,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "RECHNUNG",
+      "confidence": 80.22,
+      "bbox": [
+        17,
+        692,
+        198,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "06.02.2019 19:09 K.3",
+      "confidence": 88.11,
+      "bbox": [
+        309,
+        753,
+        265,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "* ploner Strae *",
+      "confidence": 80.66,
+      "bbox": [
+        125,
+        843,
+        346,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 JB Cheese Menu 9,70",
+      "confidence": 76.49,
+      "bbox": [
+        56,
+        989,
+        496,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pommes Frites",
+      "confidence": 92.21,
+      "bbox": [
+        94,
+        1023,
+        175,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Cola 0,3 1",
+      "confidence": 81.46,
+      "bbox": [
+        94,
+        1053,
+        137,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1 JB Ketchup 0, 40",
+      "confidence": 75.53,
+      "bbox": [
+        54,
+        1112,
+        498,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Endbetrag: 10,10",
+      "confidence": 85.36,
+      "bbox": [
+        16,
+        1173,
+        500,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Bar 10,10",
+      "confidence": 74.85,
+      "bbox": [
+        38,
+        1303,
+        513,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Netto Steuer Brutto",
+      "confidence": 78.26,
+      "bbox": [
+        241,
+        1354,
+        314,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "inc1. 19% Must: 8,496 1,616 10,10",
+      "confidence": 78.86,
+      "bbox": [
+        24,
+        1375,
+        533,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuernr.: 50/719/01221",
+      "confidence": 89.82,
+      "bbox": [
+        15,
+        1420,
+        231,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Rechnung Nr.: 424/ID 3-6097",
+      "confidence": 90.21,
+      "bbox": [
+        15,
+        1463,
+        321,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Burgertarier s Paradise",
+      "confidence": 87.84,
+      "bbox": [
+        145,
+        1518,
+        306,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Der Online Fanshop von Jim Block.",
+      "confidence": 91.62,
+      "bbox": [
+        80,
+        1548,
+        433,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Bekenne dich zu deinen Leidenschaften",
+      "confidence": 92.71,
+      "bbox": [
+        48,
+        1579,
+        498,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "www.jb-fanshop.de",
+      "confidence": 84.35,
+      "bbox": [
+        183,
+        1606,
+        230,
+        32
+      ],
+      "column": 0
+    }
+  ]
+}

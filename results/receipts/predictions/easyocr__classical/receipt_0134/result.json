@@ -1,0 +1,953 @@
+{
+  "image_id": "receipt_0134",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Room No: APIMEISTER CONSULTING GMBH 28/04/2019 23.53.00 30/04/2019 Departure Date:\n\n10117 BERLIN\n\nGERMANY Room Rate: AL: VAT INVOICE24361 DE258996536 Confirmation Number: 87607597 HAMPTON BY HILTON HAMBURG 30/04/2019 08.25.00 GARO 28/04/2019 ADVANCED DEPOSIT DEBIT GARO 28/04/2019 ADVANCED DEPOSIT CREDIT GARO 28/04/2019 GUEST ROOM GARO 28/04/2019 BREAKFAST 29/04/2019 GUEST ROOM",
+  "text_raw": "{70434 [lonla]\n~Horaxatais bay #ilto20837harrgucity Centre\n119  INVR\n Room No:\n APIMEISTER CONSULTING GMBH\n 28/04/2019 23.53.00\n  Arrival Date:\n  FRIEDRICHSTR: 123\n 30/04/2019\n  Departure Date:\n 10117   BERLIN\n 1/0\n  Adultchild:\n GERMANY\n  102.00\n  Room Rate:\n 2G2\n  Rate Plan:\nAL:\n HH #\n VAT INVOICE24361\n DE258996536\n  VAT\n Confirmation Number: 87607597\n  107155 A\n  Folio No/Che\n  JENS WALTER\nHAMPTON BY HILTON HAMBURG 30/04/2019 08.25.00\nUE \"zoeoac ,To]\"ro ovowaoa]ormjoun\nS \" 6221.00\nF 331422\n GARO\n  331423\n  6221.00\n 28/04/2019   ADVANCED DEPOSIT DEBIT\n  ~6221.00\n GARO\n 331424\n 28/04/2019   ADVANCED DEPOSIT CREDIT\n GARO\n  331455\n  €97.05\n 28/04/2019   GUEST ROOM\n  64.95\n GARO\n  331455\n 28/04/2019   BREAKFAST\n  6114.05\n  FEBA\n  331959\n 29/04/2019   GUEST ROOM\n  Page:1\n~Amegaioh ChoeEEZ_ZZESZZSZZ6C\"Ct8r #Lo Tino Khnnt\n~FGr Ihre Reser ererraeonbpleahensSie Lat}haitptacorampton-com\n 0",
+  "n_regions": 55,
+  "n_accepted": 22,
+  "n_rejected": 33,
+  "mean_conf": 75.27,
+  "ocr_time_s": 4.585,
+  "prep_time_s": 0.142,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        1061,
+        107,
+        513,
+        102
+      ],
+      "original_width": 545,
+      "original_height": 122,
+      "enlarged_width": 1090,
+      "enlarged_height": 244,
+      "text": "{70434 [lonla]",
+      "confidence": 3.28,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        174,
+        132,
+        561,
+        55
+      ],
+      "original_width": 593,
+      "original_height": 75,
+      "enlarged_width": 1186,
+      "enlarged_height": 150,
+      "text": "~Horaxatais bay #ilto20837harrgucity Centre",
+      "confidence": 5.37,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        1188,
+        466,
+        191,
+        22
+      ],
+      "original_width": 223,
+      "original_height": 42,
+      "enlarged_width": 446,
+      "enlarged_height": 84,
+      "text": "119  INVR",
+      "confidence": 41.61,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        867,
+        467,
+        185,
+        22
+      ],
+      "original_width": 217,
+      "original_height": 42,
+      "enlarged_width": 434,
+      "enlarged_height": 84,
+      "text": " Room No:",
+      "confidence": 60.72,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        274,
+        468,
+        423,
+        23
+      ],
+      "original_width": 455,
+      "original_height": 43,
+      "enlarged_width": 910,
+      "enlarged_height": 86,
+      "text": " APIMEISTER CONSULTING GMBH",
+      "confidence": 89.29,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        1186,
+        498,
+        286,
+        22
+      ],
+      "original_width": 318,
+      "original_height": 42,
+      "enlarged_width": 636,
+      "enlarged_height": 84,
+      "text": " 28/04/2019 23.53.00",
+      "confidence": 63.34,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        866,
+        500,
+        207,
+        21
+      ],
+      "original_width": 239,
+      "original_height": 41,
+      "enlarged_width": 478,
+      "enlarged_height": 82,
+      "text": "  Arrival Date:",
+      "confidence": 35.29,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        275,
+        501,
+        291,
+        23
+      ],
+      "original_width": 323,
+      "original_height": 43,
+      "enlarged_width": 646,
+      "enlarged_height": 86,
+      "text": "  FRIEDRICHSTR: 123",
+      "confidence": 41.14,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        1187,
+        532,
+        196,
+        21
+      ],
+      "original_width": 228,
+      "original_height": 41,
+      "enlarged_width": 456,
+      "enlarged_height": 82,
+      "text": " 30/04/2019",
+      "confidence": 75.84,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        867,
+        533,
+        238,
+        25
+      ],
+      "original_width": 270,
+      "original_height": 45,
+      "enlarged_width": 540,
+      "enlarged_height": 90,
+      "text": "  Departure Date:",
+      "confidence": 58.65,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        276,
+        535,
+        255,
+        22
+      ],
+      "original_width": 287,
+      "original_height": 42,
+      "enlarged_width": 574,
+      "enlarged_height": 84,
+      "text": " 10117   BERLIN",
+      "confidence": 57.02,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        1188,
+        564,
+        122,
+        21
+      ],
+      "original_width": 154,
+      "original_height": 41,
+      "enlarged_width": 308,
+      "enlarged_height": 82,
+      "text": " 1/0",
+      "confidence": 31.91,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        866,
+        565,
+        200,
+        21
+      ],
+      "original_width": 232,
+      "original_height": 41,
+      "enlarged_width": 464,
+      "enlarged_height": 82,
+      "text": "  Adultchild:",
+      "confidence": 46.02,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        275,
+        567,
+        198,
+        22
+      ],
+      "original_width": 230,
+      "original_height": 42,
+      "enlarged_width": 460,
+      "enlarged_height": 84,
+      "text": " GERMANY",
+      "confidence": 71.91,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        1188,
+        597,
+        156,
+        21
+      ],
+      "original_width": 188,
+      "original_height": 41,
+      "enlarged_width": 376,
+      "enlarged_height": 82,
+      "text": "  102.00",
+      "confidence": 39.97,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        868,
+        598,
+        202,
+        22
+      ],
+      "original_width": 234,
+      "original_height": 42,
+      "enlarged_width": 468,
+      "enlarged_height": 84,
+      "text": "  Room Rate:",
+      "confidence": 56.57,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        1187,
+        630,
+        133,
+        22
+      ],
+      "original_width": 165,
+      "original_height": 42,
+      "enlarged_width": 330,
+      "enlarged_height": 84,
+      "text": " 2G2",
+      "confidence": 33.27,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        868,
+        631,
+        188,
+        22
+      ],
+      "original_width": 220,
+      "original_height": 42,
+      "enlarged_width": 440,
+      "enlarged_height": 84,
+      "text": "  Rate Plan:",
+      "confidence": 46.69,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        867,
+        664,
+        125,
+        22
+      ],
+      "original_width": 157,
+      "original_height": 42,
+      "enlarged_width": 314,
+      "enlarged_height": 84,
+      "text": "AL:",
+      "confidence": 96.18,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        868,
+        697,
+        141,
+        22
+      ],
+      "original_width": 173,
+      "original_height": 42,
+      "enlarged_width": 346,
+      "enlarged_height": 84,
+      "text": " HH #",
+      "confidence": 36.11,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        134,
+        700,
+        284,
+        22
+      ],
+      "original_width": 316,
+      "original_height": 42,
+      "enlarged_width": 632,
+      "enlarged_height": 84,
+      "text": " VAT INVOICE24361",
+      "confidence": 74.2,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        1188,
+        729,
+        224,
+        21
+      ],
+      "original_width": 256,
+      "original_height": 41,
+      "enlarged_width": 512,
+      "enlarged_height": 82,
+      "text": " DE258996536",
+      "confidence": 82.85,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        867,
+        730,
+        136,
+        22
+      ],
+      "original_width": 168,
+      "original_height": 42,
+      "enlarged_width": 336,
+      "enlarged_height": 84,
+      "text": "  VAT",
+      "confidence": 25.74,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        135,
+        732,
+        390,
+        23
+      ],
+      "original_width": 422,
+      "original_height": 43,
+      "enlarged_width": 844,
+      "enlarged_height": 86,
+      "text": " Confirmation Number: 87607597",
+      "confidence": 95.66,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        1189,
+        762,
+        181,
+        21
+      ],
+      "original_width": 213,
+      "original_height": 41,
+      "enlarged_width": 426,
+      "enlarged_height": 82,
+      "text": "  107155 A",
+      "confidence": 30.98,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        868,
+        763,
+        214,
+        21
+      ],
+      "original_width": 246,
+      "original_height": 41,
+      "enlarged_width": 492,
+      "enlarged_height": 82,
+      "text": "  Folio No/Che",
+      "confidence": 49.55,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        140,
+        766,
+        238,
+        22
+      ],
+      "original_width": 270,
+      "original_height": 42,
+      "enlarged_width": 540,
+      "enlarged_height": 84,
+      "text": "  JENS WALTER",
+      "confidence": 38.07,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        136,
+        796,
+        610,
+        24
+      ],
+      "original_width": 642,
+      "original_height": 44,
+      "enlarged_width": 1284,
+      "enlarged_height": 88,
+      "text": "HAMPTON BY HILTON HAMBURG 30/04/2019 08.25.00",
+      "confidence": 92.26,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        134,
+        815,
+        1418,
+        73
+      ],
+      "original_width": 1450,
+      "original_height": 93,
+      "enlarged_width": 2900,
+      "enlarged_height": 186,
+      "text": "UE \"zoeoac ,To]\"ro ovowaoa]ormjoun",
+      "confidence": 0.01,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        1243,
+        860,
+        175,
+        22
+      ],
+      "original_width": 207,
+      "original_height": 42,
+      "enlarged_width": 414,
+      "enlarged_height": 84,
+      "text": "S \" 6221.00",
+      "confidence": 3.68,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        891,
+        861,
+        162,
+        22
+      ],
+      "original_width": 194,
+      "original_height": 42,
+      "enlarged_width": 388,
+      "enlarged_height": 84,
+      "text": "F 331422",
+      "confidence": 23.1,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        716,
+        893,
+        154,
+        23
+      ],
+      "original_width": 186,
+      "original_height": 43,
+      "enlarged_width": 372,
+      "enlarged_height": 86,
+      "text": " GARO",
+      "confidence": 72.37,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        891,
+        893,
+        163,
+        22
+      ],
+      "original_width": 195,
+      "original_height": 42,
+      "enlarged_width": 390,
+      "enlarged_height": 84,
+      "text": "  331423",
+      "confidence": 18.06,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        1066,
+        893,
+        170,
+        21
+      ],
+      "original_width": 202,
+      "original_height": 41,
+      "enlarged_width": 404,
+      "enlarged_height": 82,
+      "text": "  6221.00",
+      "confidence": 26.33,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        141,
+        895,
+        506,
+        23
+      ],
+      "original_width": 538,
+      "original_height": 43,
+      "enlarged_width": 1076,
+      "enlarged_height": 86,
+      "text": " 28/04/2019   ADVANCED DEPOSIT DEBIT",
+      "confidence": 70.61,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        1244,
+        925,
+        175,
+        22
+      ],
+      "original_width": 207,
+      "original_height": 42,
+      "enlarged_width": 414,
+      "enlarged_height": 84,
+      "text": "  ~6221.00",
+      "confidence": 38.39,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        716,
+        926,
+        155,
+        23
+      ],
+      "original_width": 187,
+      "original_height": 43,
+      "enlarged_width": 374,
+      "enlarged_height": 86,
+      "text": " GARO",
+      "confidence": 76.94,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        891,
+        926,
+        163,
+        22
+      ],
+      "original_width": 195,
+      "original_height": 42,
+      "enlarged_width": 390,
+      "enlarged_height": 84,
+      "text": " 331424",
+      "confidence": 21.35,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        141,
+        928,
+        522,
+        23
+      ],
+      "original_width": 554,
+      "original_height": 43,
+      "enlarged_width": 1108,
+      "enlarged_height": 86,
+      "text": " 28/04/2019   ADVANCED DEPOSIT CREDIT",
+      "confidence": 62.8,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        716,
+        959,
+        155,
+        23
+      ],
+      "original_width": 187,
+      "original_height": 43,
+      "enlarged_width": 374,
+      "enlarged_height": 86,
+      "text": " GARO",
+      "confidence": 78.61,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        891,
+        959,
+        163,
+        22
+      ],
+      "original_width": 195,
+      "original_height": 42,
+      "enlarged_width": 390,
+      "enlarged_height": 84,
+      "text": "  331455",
+      "confidence": 27.62,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        1078,
+        959,
+        158,
+        21
+      ],
+      "original_width": 190,
+      "original_height": 41,
+      "enlarged_width": 380,
+      "enlarged_height": 82,
+      "text": "  €97.05",
+      "confidence": 15.96,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        141,
+        961,
+        371,
+        23
+      ],
+      "original_width": 403,
+      "original_height": 43,
+      "enlarged_width": 806,
+      "enlarged_height": 86,
+      "text": " 28/04/2019   GUEST ROOM",
+      "confidence": 79.14,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        1090,
+        991,
+        146,
+        22
+      ],
+      "original_width": 178,
+      "original_height": 42,
+      "enlarged_width": 356,
+      "enlarged_height": 84,
+      "text": "  64.95",
+      "confidence": 18.73,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        716,
+        992,
+        155,
+        23
+      ],
+      "original_width": 187,
+      "original_height": 43,
+      "enlarged_width": 374,
+      "enlarged_height": 86,
+      "text": " GARO",
+      "confidence": 74.61,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        891,
+        992,
+        163,
+        22
+      ],
+      "original_width": 195,
+      "original_height": 42,
+      "enlarged_width": 390,
+      "enlarged_height": 84,
+      "text": "  331455",
+      "confidence": 24.76,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        141,
+        994,
+        355,
+        23
+      ],
+      "original_width": 387,
+      "original_height": 43,
+      "enlarged_width": 774,
+      "enlarged_height": 86,
+      "text": " 28/04/2019   BREAKFAST",
+      "confidence": 75.98,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        1067,
+        1024,
+        169,
+        22
+      ],
+      "original_width": 201,
+      "original_height": 42,
+      "enlarged_width": 402,
+      "enlarged_height": 84,
+      "text": "  6114.05",
+      "confidence": 25.28,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        717,
+        1025,
+        148,
+        22
+      ],
+      "original_width": 180,
+      "original_height": 42,
+      "enlarged_width": 360,
+      "enlarged_height": 84,
+      "text": "  FEBA",
+      "confidence": 24.87,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        891,
+        1025,
+        163,
+        22
+      ],
+      "original_width": 195,
+      "original_height": 42,
+      "enlarged_width": 390,
+      "enlarged_height": 84,
+      "text": "  331959",
+      "confidence": 23.52,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        141,
+        1027,
+        371,
+        23
+      ],
+      "original_width": 403,
+      "original_height": 43,
+      "enlarged_width": 806,
+      "enlarged_height": 86,
+      "text": " 29/04/2019   GUEST ROOM",
+      "confidence": 90.38,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        770,
+        1654,
+        156,
+        26
+      ],
+      "original_width": 188,
+      "original_height": 46,
+      "enlarged_width": 376,
+      "enlarged_height": 92,
+      "text": "  Page:1",
+      "confidence": 29.75,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        115,
+        1990,
+        1426,
+        84
+      ],
+      "original_width": 1458,
+      "original_height": 104,
+      "enlarged_width": 2916,
+      "enlarged_height": 208,
+      "text": "~Amegaioh ChoeEEZ_ZZESZZSZZ6C\"Ct8r #Lo Tino Khnnt",
+      "confidence": 0.01,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        331,
+        2092,
+        994,
+        67
+      ],
+      "original_width": 1026,
+      "original_height": 87,
+      "enlarged_width": 2052,
+      "enlarged_height": 174,
+      "text": "~FGr Ihre Reser ererraeonbpleahensSie Lat}haitptacorampton-com",
+      "confidence": 5.33,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        1475,
+        2125,
+        118,
+        24
+      ],
+      "original_width": 150,
+      "original_height": 44,
+      "enlarged_width": 300,
+      "enlarged_height": 88,
+      "text": " 0",
+      "confidence": 23.8,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "image_id": "receipt_0116",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "dm-drogerle markt\n\n[Page number: 7]\n\nveh BIN Veh ' 0095 Hamburg\n\n28.02.2018 19:20 2147/3 264069/3 4574\n\nEUR Visiomax Kombi Hyal. 360m] 7,95 1 Summe 7,95 BAR EUR -8,00 Ruckgeld EUR 0,05 MwSt-Satz Brutto Netto MwSt 1=19, 00% 7,95 6,68 127 Fur diesen Einkauf hatten Sie\n\n7 PAYBACK Punkte erhalten\n\nMontag-Samstag 09:00-20:00 Uhr Geanderte Of fnungszei ten: Sonntag 25.03. 13:00-18:00 Uhr Steuer-Nr.; 35039/20203\n\n28.02.2018 19:20 2147/3 264069/3 4574",
+  "text_raw": "dm-drogerle markt\npanera\n7\nveh BIN Veh ' 0095 Hamburg\nMamacit ine 040/28059786\n28.02.2018 19:20 2147/3 264069/3 4574\nEUR\nVisiomax Kombi Hyal. 360m] 7,95 1\nSumme 7,95\nBAR EUR -8,00\nRuckgeld EUR 0,05\nMwSt-Satz Brutto Netto MwSt\n1=19, 00% 7,95 6,68 127\nFur diesen Einkauf hatten Sie\n7 PAYBACK Punkte erhalten\nMontag-Samstag 09:00-20:00 Uhr\nGeanderte Of fnungszei ten:\nSonntag 25.03. 13:00-18:00 Uhr\nSteuer-Nr.; 35039/20203\n28.02.2018 19:20 2147/3 264069/3 4574",
+  "n_regions": 20,
+  "n_accepted": 18,
+  "n_rejected": 2,
+  "mean_conf": 85.1,
+  "ocr_time_s": 1.152,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dm-drogerle markt",
+      "confidence": 81.0,
+      "bbox": [
+        891,
+        370,
+        287,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "panera",
+      "confidence": 12.0,
+      "bbox": [
+        915,
+        403,
+        213,
+        84
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "7",
+      "confidence": 90.0,
+      "bbox": [
+        1139,
+        414,
+        14,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "veh BIN Veh ' 0095 Hamburg",
+      "confidence": 61.67,
+      "bbox": [
+        477,
+        452,
+        673,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Mamacit ine 040/28059786",
+      "confidence": 46.0,
+      "bbox": [
+        629,
+        481,
+        507,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "28.02.2018 19:20 2147/3 264069/3 4574",
+      "confidence": 83.8,
+      "bbox": [
+        431,
+        616,
+        833,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "EUR",
+      "confidence": 96.0,
+      "bbox": [
+        1146,
+        722,
+        57,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Visiomax Kombi Hyal. 360m] 7,95 1",
+      "confidence": 84.17,
+      "bbox": [
+        432,
+        775,
+        828,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Summe 7,95",
+      "confidence": 92.0,
+      "bbox": [
+        434,
+        881,
+        771,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "BAR EUR -8,00",
+      "confidence": 75.33,
+      "bbox": [
+        433,
+        984,
+        770,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Ruckgeld EUR 0,05",
+      "confidence": 89.67,
+      "bbox": [
+        432,
+        1034,
+        771,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "MwSt-Satz Brutto Netto MwSt",
+      "confidence": 90.75,
+      "bbox": [
+        432,
+        1134,
+        829,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1=19, 00% 7,95 6,68 127",
+      "confidence": 85.2,
+      "bbox": [
+        435,
+        1184,
+        828,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 93.6,
+      "bbox": [
+        551,
+        1339,
+        573,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "7 PAYBACK Punkte erhalten",
+      "confidence": 93.75,
+      "bbox": [
+        592,
+        1389,
+        493,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Montag-Samstag 09:00-20:00 Uhr",
+      "confidence": 81.33,
+      "bbox": [
+        549,
+        1493,
+        596,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Geanderte Of fnungszei ten:",
+      "confidence": 77.25,
+      "bbox": [
+        590,
+        1590,
+        494,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Sonntag 25.03. 13:00-18:00 Uhr",
+      "confidence": 91.25,
+      "bbox": [
+        550,
+        1647,
+        595,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Steuer-Nr.; 35039/20203",
+      "confidence": 73.0,
+      "bbox": [
+        610,
+        1752,
+        456,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "28.02.2018 19:20 2147/3 264069/3 4574",
+      "confidence": 92.0,
+      "bbox": [
+        431,
+        1858,
+        836,
+        32
+      ],
+      "column": 0
+    }
+  ]
+}

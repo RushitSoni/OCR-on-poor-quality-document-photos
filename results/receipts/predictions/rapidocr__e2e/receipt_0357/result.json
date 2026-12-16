@@ -1,0 +1,318 @@
+{
+  "image_id": "receipt_0357",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TicketCoupon Riders TAMTRAK Baggage PORCHASER CRECEIPT 01 01 PURCHASE RECEIPT of Iacknowledgd REV.7-10 accept billing Date of Issue Place @e Res.# Name of Passenger 800-USA-RAIL WASHINGTON,DC Nameof Passenger 21Sep221106AM Riders EENS/WALTER Carrier Train TKT# 2649472026758 From PRINTED IN U.S.A. BY MAGNETIC TICKET & LABEL CORP, DALLAS, TX To. 21 CHI-STL 22Sep22 $53.00 Space/Car NotValidBefore/After Accom Endorsement/Restrictions Carrier Train Date Accom Space/Car LEASE REFER TO YOUR ETICKET TRAVEL DOCUMENT FOR ADDITIONAL FARE RESTRICTION INFORMATIGN of Payment FormofPaymen MC -2961-$53.00 Rail Fare Accom Charge Rail Fare FarePTans Tkt. Ptr.\n\nMERCH ID AUTH CODE Fare Plans Total Ac09472 NOT VALID FOR TRAVEL REFUND/EXCHNGEPENALTIESMAYAPPLY OTHERuERMS AND CONDITIONS APPLY.\n\n!Total Charge 098195809865 Date of Issue Reservation# $53.00 NRPT 96 SSEENTREVERSE SIDEKTFORNCONDIAONSLQF CONTRACT. PASSENGER RECEIPT",
+  "text_raw": "TicketCoupon Riders TAMTRAK Baggage\nPORCHASER CRECEIPT 01 01 PURCHASE RECEIPT\nof\nIacknowledgd\nREV.7-10\naccept billing Date of Issue Place @e Res.# Name of Passenger\n800-USA-RAIL WASHINGTON,DC\nNameof Passenger 21Sep221106AM Riders\nEENS/WALTER Carrier Train TKT# 2649472026758\nFrom\nPRINTED IN U.S.A. BY MAGNETIC TICKET & LABEL CORP, DALLAS, TX\nTo. 21 CHI-STL 22Sep22 $53.00 Space/Car\nNotValidBefore/After Accom\nEndorsement/Restrictions\nCarrier Train Date\nAccom Space/Car\nLEASE REFER TO YOUR ETICKET TRAVEL DOCUMENT FOR ADDITIONAL FARE RESTRICTION INFORMATIGN of Payment\nFormofPaymen\nMC -2961-$53.00 Rail Fare Accom Charge\nRail Fare FarePTans Tkt. Ptr.\nMERCH ID AUTH CODE Fare Plans Total\nAc09472 NOT VALID FOR TRAVEL REFUND/EXCHNGEPENALTIESMAYAPPLY\nOTHERuERMS AND CONDITIONS APPLY.\n!Total Charge 098195809865 Date of Issue Reservation#\n$53.00 NRPT 96 SSEENTREVERSE SIDEKTFORNCONDIAONSLQF CONTRACT. PASSENGER RECEIPT",
+  "n_regions": 25,
+  "n_accepted": 25,
+  "n_rejected": 0,
+  "mean_conf": 83.36,
+  "ocr_time_s": 4.134,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TicketCoupon Riders TAMTRAK Baggage",
+      "confidence": 83.53,
+      "bbox": [
+        588,
+        1,
+        980,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "PORCHASER CRECEIPT 01 01 PURCHASE RECEIPT",
+      "confidence": 81.1,
+      "bbox": [
+        244,
+        21,
+        1105,
+        83
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "of",
+      "confidence": 66.23,
+      "bbox": [
+        639,
+        23,
+        22,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Iacknowledgd",
+      "confidence": 86.81,
+      "bbox": [
+        164,
+        62,
+        87,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "REV.7-10",
+      "confidence": 88.02,
+      "bbox": [
+        99,
+        69,
+        18,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "accept billing Date of Issue Place @e Res.# Name of Passenger",
+      "confidence": 83.39,
+      "bbox": [
+        164,
+        70,
+        1126,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "800-USA-RAIL WASHINGTON,DC",
+      "confidence": 87.04,
+      "bbox": [
+        762,
+        105,
+        641,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Nameof Passenger 21Sep221106AM Riders",
+      "confidence": 83.78,
+      "bbox": [
+        123,
+        142,
+        595,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "EENS/WALTER Carrier Train TKT# 2649472026758",
+      "confidence": 81.64,
+      "bbox": [
+        127,
+        157,
+        986,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "From",
+      "confidence": 66.27,
+      "bbox": [
+        1207,
+        158,
+        37,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "PRINTED IN U.S.A. BY MAGNETIC TICKET & LABEL CORP, DALLAS, TX",
+      "confidence": 93.39,
+      "bbox": [
+        100,
+        189,
+        17,
+        374
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "To. 21 CHI-STL 22Sep22 $53.00 Space/Car",
+      "confidence": 77.5,
+      "bbox": [
+        129,
+        206,
+        825,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "NotValidBefore/After Accom",
+      "confidence": 81.65,
+      "bbox": [
+        555,
+        245,
+        304,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Endorsement/Restrictions",
+      "confidence": 90.29,
+      "bbox": [
+        131,
+        264,
+        202,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Carrier Train Date",
+      "confidence": 78.26,
+      "bbox": [
+        1208,
+        276,
+        259,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Accom Space/Car",
+      "confidence": 86.18,
+      "bbox": [
+        1206,
+        340,
+        151,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "LEASE REFER TO YOUR ETICKET TRAVEL DOCUMENT FOR ADDITIONAL FARE RESTRICTION INFORMATIGN of Payment",
+      "confidence": 91.19,
+      "bbox": [
+        180,
+        402,
+        1102,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "FormofPaymen",
+      "confidence": 89.11,
+      "bbox": [
+        129,
+        422,
+        129,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "MC -2961-$53.00 Rail Fare Accom Charge",
+      "confidence": 83.15,
+      "bbox": [
+        266,
+        438,
+        1256,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Rail Fare FarePTans Tkt. Ptr.",
+      "confidence": 85.76,
+      "bbox": [
+        129,
+        453,
+        592,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "MERCH ID AUTH CODE Fare Plans Total",
+      "confidence": 77.48,
+      "bbox": [
+        127,
+        471,
+        1342,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Ac09472 NOT VALID FOR TRAVEL REFUND/EXCHNGEPENALTIESMAYAPPLY",
+      "confidence": 85.52,
+      "bbox": [
+        130,
+        502,
+        1433,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "OTHERuERMS AND CONDITIONS APPLY.",
+      "confidence": 90.13,
+      "bbox": [
+        1160,
+        534,
+        390,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "!Total Charge 098195809865 Date of Issue Reservation#",
+      "confidence": 84.81,
+      "bbox": [
+        117,
+        557,
+        1441,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "$53.00 NRPT 96 SSEENTREVERSE SIDEKTFORNCONDIAONSLQF CONTRACT. PASSENGER RECEIPT",
+      "confidence": 81.83,
+      "bbox": [
+        134,
+        595,
+        1329,
+        38
+      ],
+      "column": 0
+    }
+  ]
+}

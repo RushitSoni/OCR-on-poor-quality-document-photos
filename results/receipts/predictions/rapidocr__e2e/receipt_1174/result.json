@@ -1,0 +1,438 @@
+{
+  "image_id": "receipt_1174",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Kvitto Tekniska museet Kundens kopia, spara kvittot Telefon: 08-450 56 00 Adress: Museivagen 7\n\n115 27 STOCKHOLM\n\nOrg.nr.: 802005-9187 Sal jare: Maria Kassa: 1 Entré Info 1x Entré Vuxen 150,00 Total: 150,00 SEK (752) Moms % Netto Moms Brutto 150,00 0,00 150,00 Betalsatt Kort 150,00 Vaxel 0,00 Kvitto:1030366 Kortinlosen BUTIKSNR:76026541 TERM:16553808-712421 2019-05-02 11:06 Debit MasterCard Contactless ************2825-2 AID:A0000000041010 TVR:0000000001 REF:283640NJRME5KC1 RESP: 00 PERI0D:653 KoP SEK 150,00 GODKANT 2019-05-0211:06:42 Tack till var huvudpartner Ericsson!",
+  "text_raw": "Kvitto\nTekniska museet\nKundens kopia, spara kvittot\nTelefon: 08-450 56 00\nAdress: Museivagen 7\n115 27 STOCKHOLM\nOrg.nr.: 802005-9187\nSal jare: Maria\nKassa: 1 Entré Info\n1x Entré Vuxen 150,00\nTotal: 150,00\nSEK (752)\nMoms % Netto Moms Brutto\n150,00 0,00 150,00\nBetalsatt\nKort 150,00\nVaxel 0,00\nKvitto:1030366\nKortinlosen\nBUTIKSNR:76026541\nTERM:16553808-712421\n2019-05-02 11:06\nDebit MasterCard\nContactless\n************2825-2\nAID:A0000000041010\nTVR:0000000001\nREF:283640NJRME5KC1\nRESP: 00\nPERI0D:653\nKoP\nSEK 150,00\nGODKANT\n2019-05-0211:06:42\nTack till var huvudpartner Ericsson!",
+  "n_regions": 35,
+  "n_accepted": 35,
+  "n_rejected": 0,
+  "mean_conf": 84.75,
+  "ocr_time_s": 3.078,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Kvitto",
+      "confidence": 81.8,
+      "bbox": [
+        242,
+        217,
+        149,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Tekniska museet",
+      "confidence": 87.04,
+      "bbox": [
+        142,
+        282,
+        353,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Kundens kopia, spara kvittot",
+      "confidence": 90.82,
+      "bbox": [
+        156,
+        342,
+        334,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Telefon: 08-450 56 00",
+      "confidence": 87.99,
+      "bbox": [
+        34,
+        403,
+        262,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Adress: Museivagen 7",
+      "confidence": 82.79,
+      "bbox": [
+        34,
+        434,
+        264,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "115 27 STOCKHOLM",
+      "confidence": 88.96,
+      "bbox": [
+        152,
+        466,
+        192,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Org.nr.: 802005-9187",
+      "confidence": 87.78,
+      "bbox": [
+        34,
+        498,
+        250,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Sal jare: Maria",
+      "confidence": 82.42,
+      "bbox": [
+        33,
+        528,
+        183,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Kassa: 1 Entré Info",
+      "confidence": 85.36,
+      "bbox": [
+        33,
+        560,
+        263,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1x Entré Vuxen 150,00",
+      "confidence": 82.91,
+      "bbox": [
+        37,
+        621,
+        496,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Total: 150,00",
+      "confidence": 78.18,
+      "bbox": [
+        34,
+        683,
+        500,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "SEK (752)",
+      "confidence": 79.95,
+      "bbox": [
+        32,
+        713,
+        110,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Moms % Netto Moms Brutto",
+      "confidence": 81.64,
+      "bbox": [
+        43,
+        775,
+        468,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "150,00 0,00 150,00",
+      "confidence": 81.15,
+      "bbox": [
+        177,
+        806,
+        334,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Betalsatt",
+      "confidence": 83.32,
+      "bbox": [
+        34,
+        871,
+        110,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Kort 150,00",
+      "confidence": 81.31,
+      "bbox": [
+        32,
+        900,
+        501,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Vaxel 0,00",
+      "confidence": 75.42,
+      "bbox": [
+        34,
+        931,
+        501,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Kvitto:1030366",
+      "confidence": 89.22,
+      "bbox": [
+        35,
+        1028,
+        178,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Kortinlosen",
+      "confidence": 85.4,
+      "bbox": [
+        33,
+        1119,
+        136,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "BUTIKSNR:76026541",
+      "confidence": 85.55,
+      "bbox": [
+        35,
+        1153,
+        211,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "TERM:16553808-712421",
+      "confidence": 89.79,
+      "bbox": [
+        38,
+        1183,
+        244,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "2019-05-02 11:06",
+      "confidence": 90.57,
+      "bbox": [
+        36,
+        1213,
+        190,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Debit MasterCard",
+      "confidence": 81.88,
+      "bbox": [
+        35,
+        1276,
+        191,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Contactless",
+      "confidence": 89.51,
+      "bbox": [
+        33,
+        1305,
+        135,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "************2825-2",
+      "confidence": 92.92,
+      "bbox": [
+        35,
+        1339,
+        213,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "AID:A0000000041010",
+      "confidence": 87.57,
+      "bbox": [
+        36,
+        1369,
+        224,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "TVR:0000000001",
+      "confidence": 87.46,
+      "bbox": [
+        36,
+        1401,
+        176,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "REF:283640NJRME5KC1",
+      "confidence": 89.23,
+      "bbox": [
+        34,
+        1430,
+        260,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "RESP: 00",
+      "confidence": 87.66,
+      "bbox": [
+        34,
+        1461,
+        98,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "PERI0D:653",
+      "confidence": 86.48,
+      "bbox": [
+        35,
+        1492,
+        132,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "KoP",
+      "confidence": 56.03,
+      "bbox": [
+        31,
+        1549,
+        45,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "SEK 150,00",
+      "confidence": 79.53,
+      "bbox": [
+        33,
+        1581,
+        289,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "GODKANT",
+      "confidence": 87.05,
+      "bbox": [
+        33,
+        1611,
+        87,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "2019-05-0211:06:42",
+      "confidence": 87.52,
+      "bbox": [
+        35,
+        1646,
+        224,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Tack till var huvudpartner Ericsson!",
+      "confidence": 93.97,
+      "bbox": [
+        106,
+        1737,
+        424,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

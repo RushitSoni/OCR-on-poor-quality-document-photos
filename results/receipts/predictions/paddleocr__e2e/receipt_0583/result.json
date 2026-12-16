@@ -1,0 +1,366 @@
+{
+  "image_id": "receipt_0583",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dean and david HH Jungfernstieg Gmbh Ba11indamm 40\n\n20095 Hamburg\n\nUst.-Id. :DE 282311424 **** RECHNUNG **** Rechnungsnummer: 159323 Rechnungsdatum: 05.02.2019 18:37:38 Ausrufnummer: 278 Pagernummer : 11 Es lediente Sie Andrea # 14\n\n1 x Veggie Buddha Bowl 8,45\n\nRechnungsbetrag EUR 8,45 Zwischensumme 8,45 Master 8,45 Steuersatz Netto MwSt Brutto 19% Mwst 7,10 1,35 8,45 Wir danken fur Ihren Besuch!\n\nSTART YOURE 25% RABATT YEAR RIGHT! Dein Rabaltcode\n\n[Page number: 166]\n\nEtrmaiiger Kennenlern-Rabalt auf Deine Saftkur bei uns im Webshap deananddavid.de/snop Cllg bis 30.03.19 tur die arsta Besteilung.nr im neshop einlosbar,sa lange der Vorrat reicht 11a72ceefd0f64381265218e0b10c5bd",
+  "text_raw": "dean and david HH Jungfernstieg Gmbh\nBa11indamm 40\n20095 Hamburg\n************************************\nUst.-Id. :DE 282311424\n**** RECHNUNG ****\nRechnungsnummer: 159323\nRechnungsdatum: 05.02.2019 18:37:38\nAusrufnummer: 278\nPagernummer : 11\nEs lediente Sie Andrea # 14\n1 x Veggie Buddha Bowl 8,45\nRechnungsbetrag EUR 8,45\nZwischensumme 8,45\nMaster 8,45\nSteuersatz Netto MwSt Brutto\n19% Mwst 7,10 1,35 8,45\nWir danken fur Ihren Besuch!\nSTART YOURE 25%\nRABATT\nYEAR RIGHT! Dein\nRabaltcode\n166\nEtrmaiiger Kennenlern-Rabalt\nauf Deine Saftkur bei uns im Webshap\ndeananddavid.de/snop\nCllg bis 30.03.19 tur die arsta Besteilung.nr im\nneshop einlosbar,sa lange der Vorrat reicht\n11a72ceefd0f64381265218e0b10c5bd",
+  "n_regions": 29,
+  "n_accepted": 28,
+  "n_rejected": 1,
+  "mean_conf": 96.49,
+  "ocr_time_s": 3.418,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg Gmbh",
+      "confidence": 97.39,
+      "bbox": [
+        74,
+        119,
+        475,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Ba11indamm 40",
+      "confidence": 92.8,
+      "bbox": [
+        216,
+        201,
+        177,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 98.86,
+      "bbox": [
+        229,
+        233,
+        177,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 99.98,
+      "bbox": [
+        70,
+        267,
+        481,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id. :DE 282311424",
+      "confidence": 98.3,
+      "bbox": [
+        162,
+        299,
+        284,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "**** RECHNUNG ****",
+      "confidence": 90.25,
+      "bbox": [
+        186,
+        332,
+        251,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 159323",
+      "confidence": 98.29,
+      "bbox": [
+        30,
+        398,
+        311,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 05.02.2019 18:37:38",
+      "confidence": 98.8,
+      "bbox": [
+        30,
+        430,
+        468,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 278",
+      "confidence": 99.93,
+      "bbox": [
+        31,
+        496,
+        325,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer : 11",
+      "confidence": 98.05,
+      "bbox": [
+        27,
+        528,
+        316,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Es lediente Sie Andrea # 14",
+      "confidence": 98.28,
+      "bbox": [
+        33,
+        581,
+        551,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 x Veggie Buddha Bowl 8,45",
+      "confidence": 97.99,
+      "bbox": [
+        55,
+        647,
+        540,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 8,45",
+      "confidence": 99.63,
+      "bbox": [
+        30,
+        714,
+        562,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Zwischensumme 8,45",
+      "confidence": 99.19,
+      "bbox": [
+        31,
+        747,
+        561,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Master 8,45",
+      "confidence": 99.93,
+      "bbox": [
+        27,
+        778,
+        568,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.76,
+      "bbox": [
+        31,
+        843,
+        562,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "19% Mwst 7,10 1,35 8,45",
+      "confidence": 99.8,
+      "bbox": [
+        45,
+        877,
+        550,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Wir danken fur Ihren Besuch!",
+      "confidence": 98.81,
+      "bbox": [
+        124,
+        945,
+        371,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "START YOURE 25%",
+      "confidence": 97.02,
+      "bbox": [
+        77,
+        1034,
+        444,
+        67
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "RABATT",
+      "confidence": 96.29,
+      "bbox": [
+        397,
+        1073,
+        139,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "YEAR RIGHT! Dein",
+      "confidence": 99.75,
+      "bbox": [
+        79,
+        1107,
+        405,
+        70
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Rabaltcode",
+      "confidence": 92.98,
+      "bbox": [
+        401,
+        1133,
+        104,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "166",
+      "confidence": 99.53,
+      "bbox": [
+        434,
+        1160,
+        39,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Etrmaiiger Kennenlern-Rabalt",
+      "confidence": 92.56,
+      "bbox": [
+        73,
+        1186,
+        276,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "auf Deine Saftkur bei uns im Webshap",
+      "confidence": 91.03,
+      "bbox": [
+        79,
+        1212,
+        325,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "deananddavid.de/snop",
+      "confidence": 95.02,
+      "bbox": [
+        76,
+        1229,
+        201,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Cllg bis 30.03.19 tur die arsta Besteilung.nr im",
+      "confidence": 80.44,
+      "bbox": [
+        52,
+        1267,
+        429,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "neshop einlosbar,sa lange der Vorrat reicht",
+      "confidence": 91.77,
+      "bbox": [
+        43,
+        1289,
+        404,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "11a72ceefd0f64381265218e0b10c5bd",
+      "confidence": 99.33,
+      "bbox": [
+        154,
+        1415,
+        317,
+        22
+      ],
+      "column": 0
+    }
+  ]
+}

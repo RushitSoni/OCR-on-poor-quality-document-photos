@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0601",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "UAB\"DELANO\" 0zo g.18,Vilnius lm0nes.k00as:iz554z554 PUMkodas:LT255425515 Data:2019.03.21 Sveciu,sk. 1\n\n0.51 ###########书\n\nPradetas13:15 Atspausdintas13:49 Padavejas:Viktorija S Stalas #5.2 Patiekalas Kiekis Suna Pepsi,7UPMirinda 1,00 1,99 Pepsi0,51 Supreme (Maxi) 1,00 6,95 Is viso moketi: 8,94 Mokek su MoQ: Saskaita faktura israsoma.ta_pacia_diena NEFISKALINISKUITAS 2019-03-21.13:49 @HH0000106401 08595",
+  "text_raw": "UAB\"DELANO\"\n0zo g.18,Vilnius\nlm0nes.k00as:iz554z554\nPUMkodas:LT255425515\nData:2019.03.21 Sveciu,sk. 1\n0.51 ###########书\nPradetas13:15 Atspausdintas13:49\nPadavejas:Viktorija S Stalas #5.2\nPatiekalas Kiekis Suna\nPepsi,7UPMirinda 1,00 1,99\nPepsi0,51\nSupreme (Maxi) 1,00 6,95\nIs viso moketi: 8,94\nMokek su MoQ:\nSaskaita faktura israsoma.ta_pacia_diena\nNEFISKALINISKUITAS\n2019-03-21.13:49\n@HH0000106401 08595",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 83.31,
+  "ocr_time_s": 2.21,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "UAB\"DELANO\"",
+      "confidence": 89.07,
+      "bbox": [
+        245,
+        75,
+        120,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "0zo g.18,Vilnius",
+      "confidence": 83.61,
+      "bbox": [
+        213,
+        94,
+        184,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "lm0nes.k00as:iz554z554",
+      "confidence": 64.35,
+      "bbox": [
+        195,
+        115,
+        230,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "PUMkodas:LT255425515",
+      "confidence": 90.07,
+      "bbox": [
+        201,
+        131,
+        225,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Data:2019.03.21 Sveciu,sk. 1",
+      "confidence": 85.27,
+      "bbox": [
+        15,
+        167,
+        402,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "0.51 ###########书",
+      "confidence": 72.46,
+      "bbox": [
+        13,
+        169,
+        565,
+        272
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Pradetas13:15 Atspausdintas13:49",
+      "confidence": 87.31,
+      "bbox": [
+        14,
+        187,
+        393,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Padavejas:Viktorija S Stalas #5.2",
+      "confidence": 85.08,
+      "bbox": [
+        15,
+        208,
+        402,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Patiekalas Kiekis Suna",
+      "confidence": 78.8,
+      "bbox": [
+        13,
+        227,
+        406,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Pepsi,7UPMirinda 1,00 1,99",
+      "confidence": 74.2,
+      "bbox": [
+        14,
+        262,
+        405,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pepsi0,51",
+      "confidence": 86.96,
+      "bbox": [
+        41,
+        305,
+        105,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Supreme (Maxi) 1,00 6,95",
+      "confidence": 76.98,
+      "bbox": [
+        14,
+        322,
+        404,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Is viso moketi: 8,94",
+      "confidence": 82.39,
+      "bbox": [
+        14,
+        364,
+        403,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Mokek su MoQ:",
+      "confidence": 87.11,
+      "bbox": [
+        143,
+        404,
+        133,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Saskaita faktura israsoma.ta_pacia_diena",
+      "confidence": 87.66,
+      "bbox": [
+        17,
+        616,
+        400,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "NEFISKALINISKUITAS",
+      "confidence": 89.59,
+      "bbox": [
+        194,
+        634,
+        192,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "2019-03-21.13:49",
+      "confidence": 91.98,
+      "bbox": [
+        15,
+        655,
+        164,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "@HH0000106401 08595",
+      "confidence": 86.76,
+      "bbox": [
+        14,
+        672,
+        564,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

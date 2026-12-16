@@ -1,0 +1,630 @@
+{
+  "image_id": "receipt_0983",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "xx PURCHASE xx Panda Express #2458 Las Vegas,NV 702836-9388 11/30/2023 1:55:04PM -HERE Order:564744 Server: Maria G 1Plate 11.80 CHOW MEIN-1/2 CHOW MEIN-1/2 ORANGE CKN BROCCOLI BEEF 1SMALLDRINK 2.80 Self Serve\n\n1 XTRA ENTREE 1.50\n\nCKN EGG ROLL\n\n1 XTRA ENTREE 1.50\n\nCKN EGG ROLL SubTotal 17.60 TAX 1.47 Total 19.07 Master Card 19.07 AcctXXXXXXXX0908 AuthCode:N8JF5G *Card details below EMV:Contactless APL:DEBIT MASTERCARD AID:A0000000041010 Panda Rewards has arrived Sign Up at PandaRewards.com.\n\n*Enter Unique Rewards Code to earn PANDA PoINTS on this order!\n\n*Code valid for 7 days from purchase* Unique Rewards Code:\n\n599278694578 *\n\nWE'D LOVE TO HEAR FROM YOU! X Share your thoughts and receive a Free Small A La Carte Entree w/purchase of a 2-entree Plate.\n\nWithin 2 days,go to pandaexpress.com/feedback. * Survey Code: 2033-6474-5584-0241-1311-09 * X * Email required to receive coupon * Join the Panda team!\n\n*General Manager with $100k potential* PandaCareers.com",
+  "text_raw": "xx PURCHASE xx\nPanda Express #2458\nLas Vegas,NV\n702836-9388\n11/30/2023 1:55:04PM -HERE\nOrder:564744 Server: Maria G\n1Plate 11.80\nCHOW MEIN-1/2\nCHOW MEIN-1/2\nORANGE CKN\nBROCCOLI BEEF\n1SMALLDRINK 2.80\nSelf Serve\n1 XTRA ENTREE 1.50\nCKN EGG ROLL\n1 XTRA ENTREE 1.50\nCKN EGG ROLL\nSubTotal 17.60\nTAX 1.47\nTotal 19.07\nMaster Card 19.07\nAcctXXXXXXXX0908\nAuthCode:N8JF5G\n*Card details below\nEMV:Contactless\nAPL:DEBIT MASTERCARD\nAID:A0000000041010\nPanda Rewards has arrived\nSign Up at PandaRewards.com.\n*Enter Unique Rewards Code to earn\nPANDA PoINTS on this order!\n*Code valid for 7 days from purchase*\nUnique Rewards Code:\n599278694578 *\nWE'D LOVE TO HEAR FROM YOU! X\nShare your thoughts and receive\na Free Small A La Carte Entree\nw/purchase of a 2-entree Plate.\nWithin 2 days,go to\npandaexpress.com/feedback. *\n*\nSurvey Code:\n2033-6474-5584-0241-1311-09 *\nX\n* Email required to receive coupon\n*************************\n*****\n* Join the Panda team!\n*General Manager with $100k potential*\nPandaCareers.com\n*******************************",
+  "n_regions": 51,
+  "n_accepted": 47,
+  "n_rejected": 4,
+  "mean_conf": 92.98,
+  "ocr_time_s": 5.208,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "xx PURCHASE xx",
+      "confidence": 98.59,
+      "bbox": [
+        206,
+        142,
+        182,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #2458",
+      "confidence": 96.85,
+      "bbox": [
+        161,
+        214,
+        251,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Las Vegas,NV",
+      "confidence": 94.12,
+      "bbox": [
+        206,
+        258,
+        172,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "702836-9388",
+      "confidence": 98.95,
+      "bbox": [
+        212,
+        287,
+        166,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "11/30/2023 1:55:04PM -HERE",
+      "confidence": 94.37,
+      "bbox": [
+        17,
+        334,
+        513,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Order:564744 Server: Maria G",
+      "confidence": 95.51,
+      "bbox": [
+        13,
+        356,
+        521,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1Plate 11.80",
+      "confidence": 98.77,
+      "bbox": [
+        56,
+        410,
+        478,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "CHOW MEIN-1/2",
+      "confidence": 95.73,
+      "bbox": [
+        116,
+        434,
+        174,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "CHOW MEIN-1/2",
+      "confidence": 95.98,
+      "bbox": [
+        114,
+        456,
+        176,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "ORANGE CKN",
+      "confidence": 95.48,
+      "bbox": [
+        118,
+        488,
+        135,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "BROCCOLI BEEF",
+      "confidence": 97.4,
+      "bbox": [
+        114,
+        510,
+        174,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1SMALLDRINK 2.80",
+      "confidence": 99.29,
+      "bbox": [
+        54,
+        534,
+        480,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Self Serve",
+      "confidence": 95.09,
+      "bbox": [
+        118,
+        563,
+        131,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 XTRA ENTREE 1.50",
+      "confidence": 96.83,
+      "bbox": [
+        54,
+        583,
+        478,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "CKN EGG ROLL",
+      "confidence": 91.63,
+      "bbox": [
+        118,
+        612,
+        152,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "1 XTRA ENTREE 1.50",
+      "confidence": 95.63,
+      "bbox": [
+        52,
+        634,
+        482,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "CKN EGG ROLL",
+      "confidence": 93.12,
+      "bbox": [
+        118,
+        663,
+        152,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "SubTotal 17.60",
+      "confidence": 99.16,
+      "bbox": [
+        219,
+        703,
+        316,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "TAX 1.47",
+      "confidence": 99.73,
+      "bbox": [
+        213,
+        729,
+        319,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Total 19.07",
+      "confidence": 94.9,
+      "bbox": [
+        211,
+        756,
+        323,
+        60
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Master Card 19.07",
+      "confidence": 98.14,
+      "bbox": [
+        219,
+        833,
+        315,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "AcctXXXXXXXX0908",
+      "confidence": 81.86,
+      "bbox": [
+        219,
+        882,
+        223,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "AuthCode:N8JF5G",
+      "confidence": 96.58,
+      "bbox": [
+        219,
+        908,
+        199,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "*Card details below",
+      "confidence": 94.26,
+      "bbox": [
+        219,
+        933,
+        247,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "EMV:Contactless",
+      "confidence": 96.77,
+      "bbox": [
+        13,
+        982,
+        214,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "APL:DEBIT MASTERCARD",
+      "confidence": 95.52,
+      "bbox": [
+        13,
+        1006,
+        275,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "AID:A0000000041010",
+      "confidence": 97.75,
+      "bbox": [
+        13,
+        1033,
+        251,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Panda Rewards has arrived",
+      "confidence": 97.06,
+      "bbox": [
+        112,
+        1135,
+        334,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Sign Up at PandaRewards.com.",
+      "confidence": 97.08,
+      "bbox": [
+        103,
+        1182,
+        361,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "*Enter Unique Rewards Code to earn",
+      "confidence": 95.12,
+      "bbox": [
+        51,
+        1229,
+        470,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "PANDA PoINTS on this order!",
+      "confidence": 91.61,
+      "bbox": [
+        112,
+        1253,
+        356,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "*Code valid for 7 days from purchase*",
+      "confidence": 89.62,
+      "bbox": [
+        54,
+        1282,
+        476,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Unique Rewards Code:",
+      "confidence": 97.13,
+      "bbox": [
+        150,
+        1329,
+        264,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "599278694578 *",
+      "confidence": 86.6,
+      "bbox": [
+        206,
+        1360,
+        324,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "WE'D LOVE TO HEAR FROM YOU! X",
+      "confidence": 82.3,
+      "bbox": [
+        118,
+        1467,
+        412,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Share your thoughts and receive",
+      "confidence": 98.25,
+      "bbox": [
+        90,
+        1505,
+        401,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "a Free Small A La Carte Entree",
+      "confidence": 92.18,
+      "bbox": [
+        90,
+        1532,
+        391,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "w/purchase of a 2-entree Plate.",
+      "confidence": 94.42,
+      "bbox": [
+        92,
+        1556,
+        395,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Within 2 days,go to",
+      "confidence": 92.55,
+      "bbox": [
+        152,
+        1578,
+        267,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "pandaexpress.com/feedback. *",
+      "confidence": 75.99,
+      "bbox": [
+        127,
+        1603,
+        405,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "*",
+      "confidence": 81.23,
+      "bbox": [
+        511,
+        1632,
+        19,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "Survey Code:",
+      "confidence": 95.32,
+      "bbox": [
+        204,
+        1654,
+        169,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "2033-6474-5584-0241-1311-09 *",
+      "confidence": 80.85,
+      "bbox": [
+        116,
+        1678,
+        414,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "X",
+      "confidence": 55.96,
+      "bbox": [
+        58,
+        1712,
+        11,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "* Email required to receive coupon",
+      "confidence": 94.41,
+      "bbox": [
+        52,
+        1730,
+        444,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "*************************",
+      "confidence": 60.4,
+      "bbox": [
+        56,
+        1761,
+        470,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "*****",
+      "confidence": 60.07,
+      "bbox": [
+        58,
+        1810,
+        142,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "* Join the Panda team!",
+      "confidence": 77.1,
+      "bbox": [
+        58,
+        1825,
+        367,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "*General Manager with $100k potential*",
+      "confidence": 90.62,
+      "bbox": [
+        52,
+        1854,
+        491,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "PandaCareers.com",
+      "confidence": 97.77,
+      "bbox": [
+        193,
+        1879,
+        215,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "*******************************",
+      "confidence": 68.54,
+      "bbox": [
+        58,
+        1910,
+        478,
+        16
+      ],
+      "column": 0
+    }
+  ]
+}

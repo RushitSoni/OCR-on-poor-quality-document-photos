@@ -1,0 +1,354 @@
+{
+  "image_id": "receipt_0463",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Big Boy Welcome to Our Restaurant!\n\n4211WRiversideDr.\n\nBurbank,CA91505 (818)843-9334 11/27/21,6:56M Ticket: K13 Server: Virginia M Station-5,6,7,8,13 Table 43 Invoice:211127-14-13\n\n1 Bob's Famous Onion Rings 5.29\n\nRegular Ranch\n\n1 Super Big Boy Combo 13.49\n\nDinner Salad Italian\n\n1 Coca-Cola 3.29\n\nSubtotal 22.07 Sales Tax 2.26 Total 24.33 Suggested Tips 15%=3.3218%=3.9820%=4.42 Thank you for visiting us!\n\nScan to Pay DownloadOurGuestApp Dowodon the GETITON AppStore Google Play 2021HeartlandPaymentSystems",
+  "text_raw": "Big\nBoy\nWelcome to Our Restaurant!\n4211WRiversideDr.\nBurbank,CA91505\n(818)843-9334\n11/27/21,6:56M Ticket: K13\nServer: Virginia M\nStation-5,6,7,8,13 Table 43\nInvoice:211127-14-13\n1 Bob's Famous Onion Rings 5.29\nRegular\nRanch\n1 Super Big Boy Combo 13.49\nDinner Salad\nItalian\n1 Coca-Cola 3.29\nSubtotal 22.07\nSales Tax 2.26\nTotal 24.33\nSuggested Tips\n15%=3.3218%=3.9820%=4.42\nThank you for visiting us!\nScan to Pay\nDownloadOurGuestApp\nDowodon the GETITON\nAppStore Google Play\n2021HeartlandPaymentSystems",
+  "n_regions": 28,
+  "n_accepted": 28,
+  "n_rejected": 0,
+  "mean_conf": 83.25,
+  "ocr_time_s": 2.957,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Big",
+      "confidence": 62.12,
+      "bbox": [
+        300,
+        167,
+        116,
+        79
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Boy",
+      "confidence": 73.16,
+      "bbox": [
+        305,
+        227,
+        133,
+        73
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Welcome to Our Restaurant!",
+      "confidence": 87.96,
+      "bbox": [
+        70,
+        301,
+        477,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "4211WRiversideDr.",
+      "confidence": 88.93,
+      "bbox": [
+        136,
+        343,
+        344,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Burbank,CA91505",
+      "confidence": 90.67,
+      "bbox": [
+        147,
+        382,
+        323,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "(818)843-9334",
+      "confidence": 83.01,
+      "bbox": [
+        187,
+        424,
+        246,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "11/27/21,6:56M Ticket: K13",
+      "confidence": 85.08,
+      "bbox": [
+        27,
+        514,
+        555,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Server: Virginia M",
+      "confidence": 88.48,
+      "bbox": [
+        26,
+        542,
+        259,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Station-5,6,7,8,13 Table 43",
+      "confidence": 85.15,
+      "bbox": [
+        26,
+        568,
+        443,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Invoice:211127-14-13",
+      "confidence": 87.19,
+      "bbox": [
+        26,
+        598,
+        299,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Bob's Famous Onion Rings 5.29",
+      "confidence": 77.99,
+      "bbox": [
+        38,
+        677,
+        545,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Regular",
+      "confidence": 78.82,
+      "bbox": [
+        79,
+        706,
+        105,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Ranch",
+      "confidence": 83.01,
+      "bbox": [
+        80,
+        734,
+        77,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 Super Big Boy Combo 13.49",
+      "confidence": 83.98,
+      "bbox": [
+        38,
+        757,
+        545,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Dinner Salad",
+      "confidence": 88.66,
+      "bbox": [
+        68,
+        788,
+        176,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Italian",
+      "confidence": 84.11,
+      "bbox": [
+        81,
+        815,
+        106,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "1 Coca-Cola 3.29",
+      "confidence": 80.54,
+      "bbox": [
+        40,
+        839,
+        543,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Subtotal 22.07",
+      "confidence": 78.22,
+      "bbox": [
+        28,
+        893,
+        555,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Sales Tax 2.26",
+      "confidence": 78.96,
+      "bbox": [
+        26,
+        921,
+        558,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Total 24.33",
+      "confidence": 75.72,
+      "bbox": [
+        25,
+        976,
+        559,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Suggested Tips",
+      "confidence": 88.82,
+      "bbox": [
+        210,
+        1085,
+        199,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "15%=3.3218%=3.9820%=4.42",
+      "confidence": 86.69,
+      "bbox": [
+        127,
+        1112,
+        369,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Thank you for visiting us!",
+      "confidence": 91.39,
+      "bbox": [
+        97,
+        1222,
+        434,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Scan to Pay",
+      "confidence": 78.47,
+      "bbox": [
+        157,
+        1282,
+        309,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "DownloadOurGuestApp",
+      "confidence": 89.43,
+      "bbox": [
+        165,
+        1702,
+        299,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Dowodon the GETITON",
+      "confidence": 77.41,
+      "bbox": [
+        209,
+        1738,
+        198,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "AppStore Google Play",
+      "confidence": 86.96,
+      "bbox": [
+        209,
+        1751,
+        248,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "2021HeartlandPaymentSystems",
+      "confidence": 90.17,
+      "bbox": [
+        180,
+        1820,
+        269,
+        19
+      ],
+      "column": 0
+    }
+  ]
+}

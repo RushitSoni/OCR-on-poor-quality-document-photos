@@ -1,0 +1,282 @@
+{
+  "image_id": "receipt_0803",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIMBLOCK DAS HAMBURGERORIGINAL Jim Block Restaurant DammtorstraBe 29-3220354 Hamburg Te1.040 3208 83 601 www.jim-b1ock.de RECHNUNG 30.01.202020:23K.1 *Klosterallee *\n\n1 JB Cheese Menu 9,90\n\nPommes Frites Cola0,31\n\n1 JB Mayonnaise 0,50\n\nEndbetrag: 10,40 Bar 10,40 Netto Steuer Brutto incl.19% Must: 8,74 1,66 10,40 Steuernr.: 50/719/01221 Rechnung Nr.:541/ID 1-0535 Fur kurze Zeit!Unser JBChakalaka' suBliches Maisgemuse & WeiBkohl exotisch & leicht scharf!",
+  "text_raw": "JB\nJIMBLOCK\nDAS HAMBURGERORIGINAL\nJim Block Restaurant\nDammtorstraBe 29-3220354 Hamburg\nTe1.040 3208 83 601 www.jim-b1ock.de\nRECHNUNG\n30.01.202020:23K.1\n*Klosterallee *\n1 JB Cheese Menu 9,90\nPommes Frites\nCola0,31\n1 JB Mayonnaise 0,50\nEndbetrag: 10,40\nBar 10,40\nNetto Steuer Brutto\nincl.19% Must: 8,74 1,66 10,40\nSteuernr.: 50/719/01221\nRechnung Nr.:541/ID 1-0535\nFur kurze Zeit!Unser JBChakalaka'\nsuBliches Maisgemuse & WeiBkohl\nexotisch & leicht scharf!",
+  "n_regions": 22,
+  "n_accepted": 22,
+  "n_rejected": 0,
+  "mean_conf": 95.16,
+  "ocr_time_s": 2.448,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 99.67,
+      "bbox": [
+        221,
+        255,
+        160,
+        121
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIMBLOCK",
+      "confidence": 98.91,
+      "bbox": [
+        36,
+        443,
+        525,
+        69
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "DAS HAMBURGERORIGINAL",
+      "confidence": 95.44,
+      "bbox": [
+        77,
+        519,
+        449,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jim Block Restaurant",
+      "confidence": 96.05,
+      "bbox": [
+        177,
+        635,
+        264,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "DammtorstraBe 29-3220354 Hamburg",
+      "confidence": 96.46,
+      "bbox": [
+        77,
+        660,
+        462,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Te1.040 3208 83 601 www.jim-b1ock.de",
+      "confidence": 88.54,
+      "bbox": [
+        50,
+        693,
+        518,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "RECHNUNG",
+      "confidence": 99.39,
+      "bbox": [
+        23,
+        788,
+        205,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "30.01.202020:23K.1",
+      "confidence": 97.23,
+      "bbox": [
+        317,
+        844,
+        266,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "*Klosterallee *",
+      "confidence": 94.92,
+      "bbox": [
+        149,
+        933,
+        321,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 JB Cheese Menu 9,90",
+      "confidence": 93.85,
+      "bbox": [
+        69,
+        1081,
+        497,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pommes Frites",
+      "confidence": 97.54,
+      "bbox": [
+        106,
+        1117,
+        176,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Cola0,31",
+      "confidence": 93.15,
+      "bbox": [
+        103,
+        1142,
+        143,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1 JB Mayonnaise 0,50",
+      "confidence": 93.47,
+      "bbox": [
+        67,
+        1203,
+        499,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Endbetrag: 10,40",
+      "confidence": 95.08,
+      "bbox": [
+        29,
+        1265,
+        501,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Bar 10,40",
+      "confidence": 95.59,
+      "bbox": [
+        50,
+        1392,
+        516,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Netto Steuer Brutto",
+      "confidence": 99.67,
+      "bbox": [
+        257,
+        1436,
+        317,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "incl.19% Must: 8,74 1,66 10,40",
+      "confidence": 87.99,
+      "bbox": [
+        38,
+        1464,
+        534,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuernr.: 50/719/01221",
+      "confidence": 97.01,
+      "bbox": [
+        27,
+        1505,
+        234,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Rechnung Nr.:541/ID 1-0535",
+      "confidence": 93.34,
+      "bbox": [
+        27,
+        1547,
+        324,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Fur kurze Zeit!Unser JBChakalaka'",
+      "confidence": 94.62,
+      "bbox": [
+        86,
+        1603,
+        449,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "suBliches Maisgemuse & WeiBkohl",
+      "confidence": 92.03,
+      "bbox": [
+        105,
+        1634,
+        415,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "exotisch & leicht scharf!",
+      "confidence": 93.51,
+      "bbox": [
+        146,
+        1665,
+        334,
+        29
+      ],
+      "column": 0
+    }
+  ]
+}

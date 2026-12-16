@@ -1,0 +1,273 @@
+{
+  "image_id": "receipt_0335",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Enjoy your 18 min 4 Adult One-way ticket Valid 90 days SEK TVM20 TS10000 TVRO0ODOGBOCO 111WLN 903NLWY6V SEK00320.00 AID.A0000000041010 Term.8161003005992722 Shop:30059927 Arlanda express",
+  "text_raw": "Enjoy your 18 min 4\nAdult\nOne-way ticket\nValid 90 days\nSEK\nC.\nTVM20\nTS10000\nTVRO0ODOGBOCO\n111WLN 903NLWY6V SEK00320.00\nAID.A0000000041010\nTerm.8161003005992722\nShop:30059927\nArlanda\nexpress",
+  "n_regions": 15,
+  "n_accepted": 14,
+  "n_rejected": 1,
+  "mean_conf": 93.07,
+  "ocr_time_s": 1.212,
+  "prep_time_s": 0.038,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        104,
+        26,
+        219,
+        24
+      ],
+      "original_width": 227,
+      "original_height": 28,
+      "enlarged_width": 454,
+      "enlarged_height": 56,
+      "text": "Enjoy your 18 min 4",
+      "confidence": 95.08,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        17,
+        59,
+        124,
+        33
+      ],
+      "original_width": 132,
+      "original_height": 37,
+      "enlarged_width": 264,
+      "enlarged_height": 74,
+      "text": "Adult",
+      "confidence": 99.09,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        19,
+        96,
+        315,
+        41
+      ],
+      "original_width": 323,
+      "original_height": 45,
+      "enlarged_width": 646,
+      "enlarged_height": 90,
+      "text": "One-way ticket",
+      "confidence": 99.15,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        13,
+        141,
+        162,
+        23
+      ],
+      "original_width": 170,
+      "original_height": 27,
+      "enlarged_width": 340,
+      "enlarged_height": 54,
+      "text": "Valid 90 days",
+      "confidence": 95.4,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        19,
+        223,
+        109,
+        34
+      ],
+      "original_width": 117,
+      "original_height": 38,
+      "enlarged_width": 234,
+      "enlarged_height": 76,
+      "text": "SEK",
+      "confidence": 99.37,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        323,
+        228,
+        26,
+        5
+      ],
+      "original_width": 34,
+      "original_height": 9,
+      "enlarged_width": 68,
+      "enlarged_height": 18,
+      "text": "C.",
+      "confidence": 16.66,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        13,
+        374,
+        74,
+        14
+      ],
+      "original_width": 82,
+      "original_height": 18,
+      "enlarged_width": 164,
+      "enlarged_height": 36,
+      "text": "TVM20",
+      "confidence": 91.14,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        183,
+        448,
+        78,
+        12
+      ],
+      "original_width": 86,
+      "original_height": 16,
+      "enlarged_width": 172,
+      "enlarged_height": 32,
+      "text": "TS10000",
+      "confidence": 78.5,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        14,
+        449,
+        131,
+        11
+      ],
+      "original_width": 139,
+      "original_height": 15,
+      "enlarged_width": 278,
+      "enlarged_height": 30,
+      "text": "TVRO0ODOGBOCO",
+      "confidence": 66.45,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        13,
+        466,
+        277,
+        12
+      ],
+      "original_width": 285,
+      "original_height": 16,
+      "enlarged_width": 570,
+      "enlarged_height": 32,
+      "text": "111WLN 903NLWY6V SEK00320.00",
+      "confidence": 91.76,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        181,
+        482,
+        160,
+        12
+      ],
+      "original_width": 168,
+      "original_height": 16,
+      "enlarged_width": 336,
+      "enlarged_height": 32,
+      "text": "AID.A0000000041010",
+      "confidence": 95.63,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        182,
+        499,
+        184,
+        12
+      ],
+      "original_width": 192,
+      "original_height": 16,
+      "enlarged_width": 384,
+      "enlarged_height": 32,
+      "text": "Term.8161003005992722",
+      "confidence": 97.72,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        13,
+        500,
+        121,
+        12
+      ],
+      "original_width": 129,
+      "original_height": 16,
+      "enlarged_width": 258,
+      "enlarged_height": 32,
+      "text": "Shop:30059927",
+      "confidence": 94.97,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        136,
+        523,
+        144,
+        28
+      ],
+      "original_width": 152,
+      "original_height": 32,
+      "enlarged_width": 304,
+      "enlarged_height": 64,
+      "text": "Arlanda",
+      "confidence": 99.31,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        143,
+        552,
+        140,
+        23
+      ],
+      "original_width": 148,
+      "original_height": 27,
+      "enlarged_width": 296,
+      "enlarged_height": 54,
+      "text": "express",
+      "confidence": 99.39,
+      "column": 0
+    }
+  ]
+}

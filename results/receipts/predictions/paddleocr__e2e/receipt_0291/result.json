@@ -1,0 +1,162 @@
+{
+  "image_id": "receipt_0291",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "#: 21011907100054 9: ABP9: 10/7/2019 14:35:42 5$39 10x Ays: 154 39.00 39.00 39.00 39.00",
+  "text_raw": "#: 21011907100054\n9:\nABP9:\n10/7/2019 14:35:42\n5$39\n10x\n:\nAys: 154\n39.00\n39.00\n39.00\n39.00",
+  "n_regions": 12,
+  "n_accepted": 11,
+  "n_rejected": 1,
+  "mean_conf": 88.81,
+  "ocr_time_s": 1.913,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "#: 21011907100054",
+      "confidence": 96.72,
+      "bbox": [
+        72,
+        212,
+        352,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "9:",
+      "confidence": 56.11,
+      "bbox": [
+        69,
+        251,
+        67,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "ABP9:",
+      "confidence": 62.37,
+      "bbox": [
+        70,
+        291,
+        66,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "10/7/2019 14:35:42",
+      "confidence": 98.34,
+      "bbox": [
+        202,
+        335,
+        249,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "5$39",
+      "confidence": 95.55,
+      "bbox": [
+        74,
+        428,
+        352,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "10x",
+      "confidence": 90.03,
+      "bbox": [
+        120,
+        464,
+        229,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": ":",
+      "confidence": 83.34,
+      "bbox": [
+        69,
+        665,
+        86,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Ays: 154",
+      "confidence": 77.76,
+      "bbox": [
+        72,
+        874,
+        385,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "39.00",
+      "confidence": 100.0,
+      "bbox": [
+        527,
+        420,
+        73,
+        29
+      ],
+      "column": 1
+    },
+    {
+      "region": 10,
+      "text": "39.00",
+      "confidence": 100.0,
+      "bbox": [
+        526,
+        540,
+        74,
+        29
+      ],
+      "column": 1
+    },
+    {
+      "region": 11,
+      "text": "39.00",
+      "confidence": 100.0,
+      "bbox": [
+        504,
+        600,
+        96,
+        36
+      ],
+      "column": 1
+    },
+    {
+      "region": 12,
+      "text": "39.00",
+      "confidence": 100.0,
+      "bbox": [
+        505,
+        665,
+        93,
+        33
+      ],
+      "column": 1
+    }
+  ]
+}

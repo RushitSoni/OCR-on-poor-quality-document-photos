@@ -1,0 +1,402 @@
+{
+  "image_id": "receipt_1042",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "cafe puschki in karliebknechtstraz\n\n04275 leipzig\n\ntel08413710105 st nr 23115725009 rechnung nr 73548 tiech ts8\n\n3 x 3390 euro\n\nschwarzbier 04 114 70 euro\n\n3 x 3150 euro\n\nfassbrause 014 10450 euro bauernf ruhstuck 1290 euro tagesessen z 1190 euro total 4l00 euro nettoumsatz 4184 euro verkaufe 194 inkl 22 20 euro mwst 197 3754 euro verkaufe 72 inkl 2480 euro mwst tz 162 euro ec 47 3 00 euro seq enrai 20288 sinh 2236271 beginnfender 382022 1929 3 82021 21151 transakt ioni 202587 signaturzahlers 435134 biagaloniziz hdmes dnodnintanigtioai tfs6t tiags tjheqmisaurbf idarol nrbaxayox acrdre gmqv64 akmtv nsyhcbkunyidif\n\n21151 382022 t kelth t 73548\n\nkasse d vie len dank fur ihren besuch",
+  "text_raw": "cafe puschki in\nkarliebknechtstraz\n04275 leipzig\ntel08413710105\nst nr 23115725009\nrechnung nr 73548\ntiech ts8\n3 x 3390 euro\nschwarzbier 04 114 70 euro\n3 x 3150 euro\nfassbrause 014 10450 euro\nbauernf ruhstuck 1290 euro\ntagesessen z 1190 euro\ntotal 4l00 euro\nnettoumsatz 4184 euro\nverkaufe 194 inkl 22 20 euro\nmwst 197 3754 euro\nverkaufe 72 inkl 2480 euro\nmwst tz 162 euro\nec 47 3 00 euro\nseq enrai 20288 sinh 2236271\nbeginnfender 382022 1929 3 82021\n21151\ntransakt ioni 202587 signaturzahlers\n435134\nbiagaloniziz hdmes\ndnodnintanigtioai tfs6t\ntiags tjheqmisaurbf idarol nrbaxayox acrdre\ngmqv64 akmtv nsyhcbkunyidif\n21151 382022 t kelth t 73548\nkasse d\nvie len dank fur ihren besuch",
+  "n_regions": 32,
+  "n_accepted": 32,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 15.868,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "cafe puschki in",
+      "confidence": null,
+      "bbox": [
+        214,
+        180,
+        178,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "karliebknechtstraz",
+      "confidence": null,
+      "bbox": [
+        160,
+        248,
+        284,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "04275 leipzig",
+      "confidence": null,
+      "bbox": [
+        214,
+        281,
+        176,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "tel08413710105",
+      "confidence": null,
+      "bbox": [
+        202,
+        311,
+        216,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "st nr 23115725009",
+      "confidence": null,
+      "bbox": [
+        174,
+        346,
+        270,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "rechnung nr 73548",
+      "confidence": null,
+      "bbox": [
+        187,
+        413,
+        244,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "tiech ts8",
+      "confidence": null,
+      "bbox": [
+        31,
+        478,
+        237,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "3 x 3390 euro",
+      "confidence": null,
+      "bbox": [
+        31,
+        580,
+        187,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "schwarzbier 04 114 70 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        609,
+        562,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "3 x 3150 euro",
+      "confidence": null,
+      "bbox": [
+        31,
+        644,
+        187,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "fassbrause 014 10450 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        676,
+        560,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "bauernf ruhstuck 1290 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        707,
+        559,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "tagesessen z 1190 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        740,
+        559,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "total 4l00 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        806,
+        559,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "nettoumsatz 4184 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        840,
+        480,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "verkaufe 194 inkl 22 20 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        873,
+        481,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "mwst 197 3754 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        906,
+        481,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "verkaufe 72 inkl 2480 euro",
+      "confidence": null,
+      "bbox": [
+        29,
+        938,
+        480,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "mwst tz 162 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        969,
+        481,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "ec 47 3 00 euro",
+      "confidence": null,
+      "bbox": [
+        31,
+        1005,
+        557,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "seq enrai 20288 sinh 2236271",
+      "confidence": null,
+      "bbox": [
+        25,
+        1087,
+        415,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "beginnfender 382022 1929 3 82021",
+      "confidence": null,
+      "bbox": [
+        28,
+        1119,
+        510,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "21151",
+      "confidence": null,
+      "bbox": [
+        28,
+        1155,
+        68,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "transakt ioni 202587 signaturzahlers",
+      "confidence": null,
+      "bbox": [
+        29,
+        1185,
+        492,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "435134",
+      "confidence": null,
+      "bbox": [
+        29,
+        1219,
+        81,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "biagaloniziz hdmes",
+      "confidence": null,
+      "bbox": [
+        28,
+        1248,
+        559,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "dnodnintanigtioai tfs6t",
+      "confidence": null,
+      "bbox": [
+        29,
+        1281,
+        557,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "tiags tjheqmisaurbf idarol nrbaxayox acrdre",
+      "confidence": null,
+      "bbox": [
+        28,
+        1314,
+        559,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "gmqv64 akmtv nsyhcbkunyidif",
+      "confidence": null,
+      "bbox": [
+        26,
+        1344,
+        363,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "21151 382022 t kelth t 73548",
+      "confidence": null,
+      "bbox": [
+        29,
+        1412,
+        560,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "kasse d",
+      "confidence": null,
+      "bbox": [
+        28,
+        1447,
+        93,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "vie len dank fur ihren besuch",
+      "confidence": null,
+      "bbox": [
+        121,
+        1476,
+        376,
+        29
+      ],
+      "column": 0
+    }
+  ]
+}

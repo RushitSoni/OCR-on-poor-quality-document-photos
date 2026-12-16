@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0980",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Pacific Park\n\n380 Santa Monica Pier\n\nSanta Monica, CA 90401 310-260-8744\n\n20677 188\n\nDevice Id; CoffeeBean POS R 25 Nov 2021 Ceshier: Ariana 12:08 PH Large Ice Tea 3.50 Black 0.00 n Subtota]: 3.50 Sales Tax 2: 0.36 Tote] ; 3.86 Paid Haster Card: 3.86 Change Due USs: 0.00 Thark Kou!",
+  "text_raw": "Pacific Park\n380 Santa Monica Pier\nSanta Monica, CA\n90401\n310-260-8744\n20677 188\nDevice Id; CoffeeBean POS R 25 Nov 2021\nCeshier: Ariana 12:08 PH\nLarge Ice Tea 3.50\nBlack 0.00 n\nSubtota]: 3.50\nSales Tax 2: 0.36\nTote] ; 3.86\nPaid Haster Card: 3.86\nChange Due USs: 0.00\nThark Kou!\nHWW . PacPark . com\n300 236  735 JOu",
+  "n_regions": 18,
+  "n_accepted": 16,
+  "n_rejected": 2,
+  "mean_conf": 80.28,
+  "ocr_time_s": 5.053,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pacific Park",
+      "confidence": 99.86,
+      "bbox": [
+        220,
+        149,
+        168,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "380 Santa Monica Pier",
+      "confidence": 59.16,
+      "bbox": [
+        161,
+        181,
+        288,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Santa Monica, CA",
+      "confidence": 69.47,
+      "bbox": [
+        193,
+        212,
+        222,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "90401",
+      "confidence": 99.31,
+      "bbox": [
+        267,
+        247,
+        74,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "310-260-8744",
+      "confidence": 99.89,
+      "bbox": [
+        219,
+        281,
+        170,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "20677 188",
+      "confidence": 99.99,
+      "bbox": [
+        85,
+        345,
+        172,
+        62
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Device Id; CoffeeBean POS R 25 Nov 2021",
+      "confidence": 79.0,
+      "bbox": [
+        92,
+        398,
+        424,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Ceshier: Ariana 12:08 PH",
+      "confidence": 84.38,
+      "bbox": [
+        92,
+        432,
+        426,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Large Ice Tea 3.50",
+      "confidence": 98.33,
+      "bbox": [
+        150,
+        498,
+        346,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Black 0.00 n",
+      "confidence": 69.94,
+      "bbox": [
+        152,
+        532,
+        364,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Subtota]: 3.50",
+      "confidence": 90.61,
+      "bbox": [
+        152,
+        598,
+        344,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Sales Tax 2: 0.36",
+      "confidence": 75.99,
+      "bbox": [
+        150,
+        630,
+        346,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Tote] ; 3.86",
+      "confidence": 50.55,
+      "bbox": [
+        152,
+        662,
+        344,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Paid Haster Card: 3.86",
+      "confidence": 73.03,
+      "bbox": [
+        152,
+        695,
+        344,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Change Due USs: 0.00",
+      "confidence": 81.39,
+      "bbox": [
+        150,
+        727,
+        348,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Thark Kou!",
+      "confidence": 53.56,
+      "bbox": [
+        250,
+        892,
+        106,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "HWW . PacPark . com",
+      "confidence": 46.84,
+      "bbox": [
+        224,
+        926,
+        158,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "300 236  735 JOu",
+      "confidence": 28.89,
+      "bbox": [
+        201,
+        989,
+        208,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

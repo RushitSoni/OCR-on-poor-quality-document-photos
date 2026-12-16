@@ -1,0 +1,534 @@
+{
+  "image_id": "receipt_1089",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "SAFEWAY Store 2948 Dir Enisa Sehic Main:(650) 948-4533\n\n645 San Antonio Road\n\nMOUNTAIN VIEW CA 94040 GROCERY\n\n[Page number: 1]\n\nSAHALE TANGERINE 1.25 S BAKED GOODS COOKIES OATMEAL RAAC 4.99 S PRODUCE KIWI PINEAPPLE 4.99 S TAX 0.00 **** BALANCE 11.23 Credit Purchase 05/06/1917:56 CARD # ************2825 REF:40001555198 AUTH: OONUJPTZ PAYMENT AMOUNT 11.23 AL Debit MasterCard AIDA0000000041010 TVR 0000048000 TSI E800 Mastercard 11.23 CHANGE 0.00 IOTAL NUMBER OF ITEMS SOLD : (05/06/1917:56294823031863 MONOPOLY 2019 Monopoly Tickets Earned Collect & win through 5/07 TOTAL SAVINGSCOULD BE APPROX $1.OO Join the Safeway Club today.\n\nMembership .is Free and Instant YOUR CASHIER TODAY WAS KENAN HOW WAS YOUR SHOPPING EXPERIENCE?\n\nWE VALUE YOUR FEEDBACK!\n\nENTER TO WIN A $100.00 GIFT CARD Go TO: www.safeway.com/survay ENTER THE SURVEY CODE BIELOW: 294805/0617:562/303 00294800203031905061756 Thank you for shopping Safeway For just for U or Rewards auestions call 877-276-9637 or Safeway.com",
+  "text_raw": "SAFEWAY\nStore 2948 Dir Enisa Sehic\nMain:(650) 948-4533\n645 San Antonio Road\nMOUNTAIN VIEW CA 94040\nGROCERY\n1\nSAHALE TANGERINE 1.25 S\nBAKED GOODS\nCOOKIES OATMEAL RAAC 4.99 S\nPRODUCE\nKIWI PINEAPPLE 4.99 S\nTAX 0.00\n**** BALANCE 11.23\nCredit Purchase 05/06/1917:56\nCARD # ************2825\nREF:40001555198 AUTH: OONUJPTZ\nPAYMENT AMOUNT 11.23\nAL Debit MasterCard\nAIDA0000000041010\nTVR 0000048000\nTSI E800\nMastercard 11.23\nCHANGE 0.00\nIOTAL NUMBER OF ITEMS SOLD :\n(05/06/1917:56294823031863\nMONOPOLY 2019\nMonopoly Tickets Earned\nCollect & win through 5/07\nTOTAL SAVINGSCOULD BE APPROX $1.OO\nJoin the Safeway Club today.\nMembership .is Free and Instant\nYOUR CASHIER TODAY WAS KENAN\nHOW WAS YOUR SHOPPING EXPERIENCE?\nWE VALUE YOUR FEEDBACK!\nENTER TO WIN A $100.00 GIFT CARD\nGo TO: www.safeway.com/survay\nENTER THE SURVEY CODE BIELOW:\n294805/0617:562/303\n00294800203031905061756\nThank you for shopping Safeway\nFor just for U or Rewards auestions\ncall 877-276-9637 or Safeway.com",
+  "n_regions": 43,
+  "n_accepted": 43,
+  "n_rejected": 0,
+  "mean_conf": 84.38,
+  "ocr_time_s": 5.425,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "SAFEWAY",
+      "confidence": 77.73,
+      "bbox": [
+        61,
+        105,
+        350,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Store 2948 Dir Enisa Sehic",
+      "confidence": 83.84,
+      "bbox": [
+        131,
+        225,
+        332,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Main:(650) 948-4533",
+      "confidence": 91.18,
+      "bbox": [
+        165,
+        247,
+        249,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "645 San Antonio Road",
+      "confidence": 88.05,
+      "bbox": [
+        168,
+        275,
+        258,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "MOUNTAIN VIEW CA 94040",
+      "confidence": 89.49,
+      "bbox": [
+        153,
+        296,
+        286,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "GROCERY",
+      "confidence": 79.41,
+      "bbox": [
+        244,
+        376,
+        94,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1",
+      "confidence": 51.98,
+      "bbox": [
+        65,
+        430,
+        19,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "SAHALE TANGERINE 1.25 S",
+      "confidence": 83.36,
+      "bbox": [
+        156,
+        450,
+        387,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "BAKED GOODS",
+      "confidence": 81.13,
+      "bbox": [
+        218,
+        503,
+        144,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "COOKIES OATMEAL RAAC 4.99 S",
+      "confidence": 82.36,
+      "bbox": [
+        156,
+        552,
+        387,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "PRODUCE",
+      "confidence": 86.62,
+      "bbox": [
+        242,
+        603,
+        95,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "KIWI PINEAPPLE 4.99 S",
+      "confidence": 83.28,
+      "bbox": [
+        155,
+        652,
+        389,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "TAX 0.00",
+      "confidence": 66.78,
+      "bbox": [
+        151,
+        704,
+        364,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "**** BALANCE 11.23",
+      "confidence": 83.21,
+      "bbox": [
+        88,
+        730,
+        428,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Credit Purchase 05/06/1917:56",
+      "confidence": 88.59,
+      "bbox": [
+        52,
+        781,
+        411,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "CARD # ************2825",
+      "confidence": 89.61,
+      "bbox": [
+        52,
+        806,
+        298,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "REF:40001555198 AUTH: OONUJPTZ",
+      "confidence": 85.47,
+      "bbox": [
+        51,
+        830,
+        426,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "PAYMENT AMOUNT 11.23",
+      "confidence": 82.56,
+      "bbox": [
+        51,
+        907,
+        415,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "AL Debit MasterCard",
+      "confidence": 81.65,
+      "bbox": [
+        51,
+        959,
+        244,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "AIDA0000000041010",
+      "confidence": 88.82,
+      "bbox": [
+        51,
+        984,
+        232,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "TVR 0000048000",
+      "confidence": 80.68,
+      "bbox": [
+        52,
+        1009,
+        179,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "TSI E800",
+      "confidence": 77.58,
+      "bbox": [
+        50,
+        1032,
+        107,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Mastercard 11.23",
+      "confidence": 82.87,
+      "bbox": [
+        152,
+        1082,
+        363,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "CHANGE 0.00",
+      "confidence": 78.91,
+      "bbox": [
+        153,
+        1133,
+        362,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "IOTAL NUMBER OF ITEMS SOLD :",
+      "confidence": 86.69,
+      "bbox": [
+        54,
+        1160,
+        357,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "(05/06/1917:56294823031863",
+      "confidence": 85.91,
+      "bbox": [
+        51,
+        1186,
+        386,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "MONOPOLY 2019",
+      "confidence": 84.18,
+      "bbox": [
+        51,
+        1317,
+        168,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Monopoly Tickets Earned",
+      "confidence": 87.86,
+      "bbox": [
+        50,
+        1392,
+        297,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Collect & win through 5/07",
+      "confidence": 88.84,
+      "bbox": [
+        50,
+        1442,
+        335,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "TOTAL SAVINGSCOULD BE APPROX $1.OO",
+      "confidence": 87.88,
+      "bbox": [
+        51,
+        1570,
+        449,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Join the Safeway Club today.",
+      "confidence": 92.5,
+      "bbox": [
+        50,
+        1593,
+        357,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Membership .is Free and Instant",
+      "confidence": 88.23,
+      "bbox": [
+        49,
+        1619,
+        386,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "YOUR CASHIER TODAY WAS KENAN",
+      "confidence": 86.91,
+      "bbox": [
+        50,
+        1695,
+        361,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 89.96,
+      "bbox": [
+        87,
+        1768,
+        426,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "WE VALUE YOUR FEEDBACK!",
+      "confidence": 88.7,
+      "bbox": [
+        150,
+        1793,
+        295,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "ENTER TO WIN A $100.00 GIFT CARD",
+      "confidence": 84.12,
+      "bbox": [
+        88,
+        1818,
+        413,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Go TO: www.safeway.com/survay",
+      "confidence": 84.0,
+      "bbox": [
+        50,
+        1843,
+        375,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "ENTER THE SURVEY CODE BIELOW:",
+      "confidence": 93.4,
+      "bbox": [
+        99,
+        1865,
+        360,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "294805/0617:562/303",
+      "confidence": 88.65,
+      "bbox": [
+        152,
+        1892,
+        246,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "00294800203031905061756",
+      "confidence": 82.81,
+      "bbox": [
+        143,
+        1950,
+        297,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Thank you for shopping Safeway",
+      "confidence": 88.76,
+      "bbox": [
+        101,
+        1976,
+        386,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "For just for U or Rewards auestions",
+      "confidence": 87.04,
+      "bbox": [
+        61,
+        2000,
+        450,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "call 877-276-9637 or Safeway.com",
+      "confidence": 86.78,
+      "bbox": [
+        87,
+        2023,
+        413,
+        25
+      ],
+      "column": 0
+    }
+  ]
+}

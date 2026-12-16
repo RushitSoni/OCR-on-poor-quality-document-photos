@@ -1,0 +1,342 @@
+{
+  "image_id": "receipt_0134",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "HamptonbyHiltonHamburgCityCentre t.+49(0)40-302372-0 Hampton Nordkanalstrasse 18,20097 Hamburg f. +49(0)40-302372-100 byHilfon APIMEISTERCONSULTINGGMBH Room No: 119 /NVR FRIEDRICHSTR.123 Arrival Date: 28/04/201923:53:00\n\n10117 BERLIN DepartureDate: 30/04/2019\n\nGERMANY Adult/Child: 1/0 Room Rate: 102.00 Rate Plan: 2G2 AL: VATINVOICE:24361 HH# ConfirmationNumber:87607597 VAT DE258996536 JENSWALTER Folio No/Che 107155A HAMPTONBYHILTONHAMBURG30/04/201908:25:00 DATE DESCRIPTION Cashier ID: REF NO Guest Charges CREDIT BALANCE 28/04/2019 AdvanceDepositMC*2825 GARO 331422 -221.00 28/04/2019 ADVANCEDDEPOSITDEBIT GARO 331423 221.00 28/04/2019 ADVANCEDDEPOSITCREDIT GARO 331424 -221.00 28/04/2019 GUESTROOM GARO 331455 97.05 28/04/2019 BREAKFAST GARO 331455 4.95 29/04/2019 GUESTROOM FEBA 331959 114.05 Page:1 Amtsgericht Charlottenburg,Berlin HRB 112538 B I Umsatzsteuer ID Nr: DE258996536 I Geschaftsfuhrer: Hubert van de Loo, Timo Klaner Bankverbindung: Commerzbank 1IBAN:DE191004000002307098 03/BIC/SWIFT: COBADEFFXXX FurIhreReservierungenbesuchenSieunsbitteauf hampton.com For reservationspleasevisit us at hampton.com Hilton HONORS",
+  "text_raw": "HamptonbyHiltonHamburgCityCentre t.+49(0)40-302372-0 Hampton\nNordkanalstrasse 18,20097 Hamburg f. +49(0)40-302372-100 byHilfon\nAPIMEISTERCONSULTINGGMBH Room No: 119 /NVR\nFRIEDRICHSTR.123 Arrival Date: 28/04/201923:53:00\n10117 BERLIN DepartureDate: 30/04/2019\nGERMANY Adult/Child: 1/0\nRoom Rate: 102.00\nRate Plan: 2G2\nAL:\nVATINVOICE:24361 HH#\nConfirmationNumber:87607597 VAT DE258996536\nJENSWALTER Folio No/Che 107155A\nHAMPTONBYHILTONHAMBURG30/04/201908:25:00\nDATE DESCRIPTION Cashier ID: REF NO Guest Charges CREDIT BALANCE\n28/04/2019 AdvanceDepositMC*2825 GARO 331422 -221.00\n28/04/2019 ADVANCEDDEPOSITDEBIT GARO 331423 221.00\n28/04/2019 ADVANCEDDEPOSITCREDIT GARO 331424 -221.00\n28/04/2019 GUESTROOM GARO 331455 97.05\n28/04/2019 BREAKFAST GARO 331455 4.95\n29/04/2019 GUESTROOM FEBA 331959 114.05\nPage:1\nAmtsgericht Charlottenburg,Berlin HRB 112538 B I Umsatzsteuer ID Nr: DE258996536 I Geschaftsfuhrer: Hubert van de Loo, Timo Klaner\nBankverbindung: Commerzbank 1IBAN:DE191004000002307098 03/BIC/SWIFT: COBADEFFXXX\nFurIhreReservierungenbesuchenSieunsbitteauf hampton.com\nFor reservationspleasevisit us at hampton.com\nHilton\nHONORS",
+  "n_regions": 27,
+  "n_accepted": 27,
+  "n_rejected": 0,
+  "mean_conf": 82.72,
+  "ocr_time_s": 6.075,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "HamptonbyHiltonHamburgCityCentre t.+49(0)40-302372-0 Hampton",
+      "confidence": 89.65,
+      "bbox": [
+        221,
+        134,
+        1294,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Nordkanalstrasse 18,20097 Hamburg f. +49(0)40-302372-100 byHilfon",
+      "confidence": 87.69,
+      "bbox": [
+        217,
+        159,
+        1264,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "APIMEISTERCONSULTINGGMBH Room No: 119 /NVR",
+      "confidence": 81.51,
+      "bbox": [
+        319,
+        465,
+        1016,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "FRIEDRICHSTR.123 Arrival Date: 28/04/201923:53:00",
+      "confidence": 89.1,
+      "bbox": [
+        318,
+        498,
+        1108,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "10117 BERLIN DepartureDate: 30/04/2019",
+      "confidence": 85.16,
+      "bbox": [
+        319,
+        530,
+        1018,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "GERMANY Adult/Child: 1/0",
+      "confidence": 81.62,
+      "bbox": [
+        318,
+        563,
+        947,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Room Rate: 102.00",
+      "confidence": 82.0,
+      "bbox": [
+        912,
+        595,
+        387,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Rate Plan: 2G2",
+      "confidence": 71.97,
+      "bbox": [
+        911,
+        628,
+        365,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "AL:",
+      "confidence": 74.86,
+      "bbox": [
+        910,
+        662,
+        39,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "VATINVOICE:24361 HH#",
+      "confidence": 78.46,
+      "bbox": [
+        179,
+        696,
+        787,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "ConfirmationNumber:87607597 VAT DE258996536",
+      "confidence": 82.36,
+      "bbox": [
+        180,
+        727,
+        1185,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "JENSWALTER Folio No/Che 107155A",
+      "confidence": 83.54,
+      "bbox": [
+        185,
+        760,
+        1140,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "HAMPTONBYHILTONHAMBURG30/04/201908:25:00",
+      "confidence": 90.95,
+      "bbox": [
+        180,
+        795,
+        519,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "DATE DESCRIPTION Cashier ID: REF NO Guest Charges CREDIT BALANCE",
+      "confidence": 80.29,
+      "bbox": [
+        182,
+        824,
+        1307,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "28/04/2019 AdvanceDepositMC*2825 GARO 331422 -221.00",
+      "confidence": 82.03,
+      "bbox": [
+        184,
+        859,
+        1189,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "28/04/2019 ADVANCEDDEPOSITDEBIT GARO 331423 221.00",
+      "confidence": 82.74,
+      "bbox": [
+        185,
+        890,
+        1006,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "28/04/2019 ADVANCEDDEPOSITCREDIT GARO 331424 -221.00",
+      "confidence": 78.93,
+      "bbox": [
+        186,
+        924,
+        1187,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "28/04/2019 GUESTROOM GARO 331455 97.05",
+      "confidence": 77.21,
+      "bbox": [
+        186,
+        958,
+        1006,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "28/04/2019 BREAKFAST GARO 331455 4.95",
+      "confidence": 76.99,
+      "bbox": [
+        186,
+        988,
+        1006,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "29/04/2019 GUESTROOM FEBA 331959 114.05",
+      "confidence": 78.32,
+      "bbox": [
+        186,
+        1020,
+        1005,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Page:1",
+      "confidence": 79.08,
+      "bbox": [
+        814,
+        1654,
+        68,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Amtsgericht Charlottenburg,Berlin HRB 112538 B I Umsatzsteuer ID Nr: DE258996536 I Geschaftsfuhrer: Hubert van de Loo, Timo Klaner",
+      "confidence": 90.55,
+      "bbox": [
+        161,
+        2017,
+        1333,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Bankverbindung: Commerzbank 1IBAN:DE191004000002307098 03/BIC/SWIFT: COBADEFFXXX",
+      "confidence": 91.13,
+      "bbox": [
+        335,
+        2044,
+        985,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "FurIhreReservierungenbesuchenSieunsbitteauf hampton.com",
+      "confidence": 91.64,
+      "bbox": [
+        376,
+        2094,
+        904,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "For reservationspleasevisit us at hampton.com",
+      "confidence": 90.7,
+      "bbox": [
+        529,
+        2127,
+        595,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Hilton",
+      "confidence": 73.71,
+      "bbox": [
+        1323,
+        2212,
+        155,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "HONORS",
+      "confidence": 81.35,
+      "bbox": [
+        1343,
+        2260,
+        115,
+        20
+      ],
+      "column": 0
+    }
+  ]
+}

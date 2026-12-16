@@ -1,0 +1,258 @@
+{
+  "image_id": "receipt_0283",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "FIVE GUYS BURGERS AND FRIES STORE # 5008 7/8/2019 8:29:50 PM FIVE GUYS Order Number: 11\n\n1 BC 95. 00\n\nLETTUCE TOMATO {{{{ BACON }}}}\n\n1 Fry 50. 00\n\n1 Soda 35. 00\n\nFive Guys Total 180. 00 Credit $180. 00 Register: 3 Trans No# 30167 Cashier: Janice H L.\n\nThank you, come again!\n\n#f i veguyshk",
+  "text_raw": "FIVE GUYS\nBURGERS AND FRIES\nSTORE # 5008\n7/8/2019 8:29:50 PM\nFIVE GUYS\nOrder Number: 11\n1 BC 95. 00\nLETTUCE\nTOMATO\n{{{{ BACON }}}}\n1 Fry 50. 00\n1 Soda 35. 00\nFive Guys Total 180. 00\nCredit $180. 00\nRegister: 3 Trans No# 30167\nCashier: Janice H L.\nSOOO OOOROOO A OROOKK\nThank you, come again!\n#f i veguyshk\nSEEK OOOO OOOO OOOO OIRO III",
+  "n_regions": 20,
+  "n_accepted": 18,
+  "n_rejected": 2,
+  "mean_conf": 92.86,
+  "ocr_time_s": 0.478,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "FIVE GUYS",
+      "confidence": 96.0,
+      "bbox": [
+        248,
+        191,
+        118,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "BURGERS AND FRIES",
+      "confidence": 96.0,
+      "bbox": [
+        195,
+        224,
+        224,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "STORE # 5008",
+      "confidence": 94.0,
+      "bbox": [
+        234,
+        257,
+        159,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "7/8/2019 8:29:50 PM",
+      "confidence": 91.67,
+      "bbox": [
+        181,
+        389,
+        251,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "FIVE GUYS",
+      "confidence": 96.0,
+      "bbox": [
+        195,
+        456,
+        236,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Order Number: 11",
+      "confidence": 95.67,
+      "bbox": [
+        36,
+        575,
+        415,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1 BC 95. 00",
+      "confidence": 86.25,
+      "bbox": [
+        36,
+        641,
+        555,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "LETTUCE",
+      "confidence": 96.0,
+      "bbox": [
+        88,
+        674,
+        91,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "TOMATO",
+      "confidence": 94.0,
+      "bbox": [
+        88,
+        707,
+        78,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "{{{{ BACON }}}}",
+      "confidence": 80.67,
+      "bbox": [
+        89,
+        738,
+        194,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Fry 50. 00",
+      "confidence": 91.5,
+      "bbox": [
+        36,
+        772,
+        555,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 Soda 35. 00",
+      "confidence": 93.0,
+      "bbox": [
+        36,
+        804,
+        555,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Five Guys Total 180. 00",
+      "confidence": 95.8,
+      "bbox": [
+        34,
+        869,
+        557,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Credit $180. 00",
+      "confidence": 92.0,
+      "bbox": [
+        34,
+        935,
+        557,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Register: 3 Trans No# 30167",
+      "confidence": 94.2,
+      "bbox": [
+        34,
+        1002,
+        557,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Cashier: Janice H L.",
+      "confidence": 92.75,
+      "bbox": [
+        34,
+        1033,
+        258,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "SOOO OOOROOO A OROOKK",
+      "confidence": 1.0,
+      "bbox": [
+        34,
+        1135,
+        557,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Thank you, come again!",
+      "confidence": 96.0,
+      "bbox": [
+        167,
+        1165,
+        287,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "#f i veguyshk",
+      "confidence": 90.0,
+      "bbox": [
+        232,
+        1197,
+        146,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "SEEK OOOO OOOO OOOO OIRO III",
+      "confidence": 1.5,
+      "bbox": [
+        34,
+        1221,
+        556,
+        37
+      ],
+      "column": 0
+    }
+  ]
+}

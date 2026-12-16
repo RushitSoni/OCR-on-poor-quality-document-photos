@@ -1,0 +1,498 @@
+{
+  "image_id": "receipt_0528",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Kassenbon Chito Gvrito Lali Bittner Grassistr. 20\n\n04107 Leipzig\n\nTelefon: 0177 2890426 Stevernummer:119/205/40122 Bon: 7418 Datum: 20.04.2022 20:08:49 Es bediente Sie: neuer Bediener Tisch: 22 Euro 2x Dushe 0,4 6,00 12,00A Tarchun 0,4 6,00 A Doppelter Espresso 4,20B Chinkali Rind 5 Stuck 14,50A\n\n02 Megruli 15,00A\n\nSumme Euro 61,70 Euro netthuro MwSt 7,00% MwSt (A) 53,74 3,76A 19,00% MwsSt (B) 3,53\n\n067 B\n\ngesamt Euro 57,27 4,43 Zahlungsweg EC 61,70 Vielen Dank fur Inren Besuch!\n\nEs betreute Sie néuer Bedierier Steuer-Mr 119/205/40122 Signatur TSE-Transaktion/Signaturzahler i Transaktion Start Transaktion Ende TSE-SerienNr.\n\n1267B3962379600A572 Zeit erste TSE-Bestellung 2022-04-20T18:08:30.967Z",
+  "text_raw": "Kassenbon\nChito Gvrito\nLali Bittner\nGrassistr. 20\n04107 Leipzig\nTelefon: 0177 2890426\nStevernummer:119/205/40122\nBon: 7418 Datum: 20.04.2022 20:08:49\nEs bediente Sie: neuer Bediener\nTisch: 22\nEuro\n2x Dushe 0,4 6,00\n12,00A\nTarchun 0,4 6,00 A\nDoppelter Espresso 4,20B\nChinkali Rind 5 Stuck\n14,50A\nkveriebi 10,00 A\n02 Megruli 15,00A\nSumme Euro 61,70\nEuro netthuro MwSt\n7,00% MwSt (A) 53,74\n3,76A\n19,00% MwsSt (B) 3,53\n067 B\noe _\ngesamt Euro 57,27 4,43\nZahlungsweg\nEC 61,70\nVielen Dank fur Inren Besuch!\nEs betreute Sie néuer Bedierier\nSteuer-Mr 119/205/40122\nSignatur\nTSE-Transaktion/Signaturzahler i\nTransaktion Start\nTransaktion Ende\nTSE-SerienNr.\n€315C539F 28BC 2453F5/D2CA2A40B7DA9B 1110092F6CF\n1267B3962379600A572\nZeit erste TSE-Bestellung 2022-04-20T18:08:30.967Z",
+  "n_regions": 40,
+  "n_accepted": 37,
+  "n_rejected": 3,
+  "mean_conf": 86.1,
+  "ocr_time_s": 0.752,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Kassenbon",
+      "confidence": 90.0,
+      "bbox": [
+        213,
+        133,
+        176,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Chito Gvrito",
+      "confidence": 92.0,
+      "bbox": [
+        191,
+        213,
+        220,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Lali Bittner",
+      "confidence": 96.0,
+      "bbox": [
+        237,
+        258,
+        127,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Grassistr. 20",
+      "confidence": 93.0,
+      "bbox": [
+        219,
+        289,
+        163,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "04107 Leipzig",
+      "confidence": 96.0,
+      "bbox": [
+        211,
+        321,
+        179,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Telefon: 0177 2890426",
+      "confidence": 92.67,
+      "bbox": [
+        154,
+        352,
+        293,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Stevernummer:119/205/40122",
+      "confidence": 68.0,
+      "bbox": [
+        104,
+        383,
+        392,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Bon: 7418 Datum: 20.04.2022 20:08:49",
+      "confidence": 95.8,
+      "bbox": [
+        19,
+        446,
+        505,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie: neuer Bediener",
+      "confidence": 90.2,
+      "bbox": [
+        19,
+        477,
+        421,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Tisch: 22",
+      "confidence": 96.0,
+      "bbox": [
+        18,
+        509,
+        119,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Euro",
+      "confidence": 95.0,
+      "bbox": [
+        485,
+        558,
+        66,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "2x Dushe 0,4 6,00",
+      "confidence": 94.0,
+      "bbox": [
+        47,
+        596,
+        363,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "12,00A",
+      "confidence": 85.0,
+      "bbox": [
+        471,
+        635,
+        111,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Tarchun 0,4 6,00 A",
+      "confidence": 86.25,
+      "bbox": [
+        18,
+        673,
+        564,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Doppelter Espresso 4,20B",
+      "confidence": 93.0,
+      "bbox": [
+        20,
+        712,
+        561,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Chinkali Rind 5 Stuck",
+      "confidence": 89.25,
+      "bbox": [
+        19,
+        751,
+        310,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "14,50A",
+      "confidence": 82.0,
+      "bbox": [
+        471,
+        792,
+        111,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "kveriebi 10,00 A",
+      "confidence": 30.67,
+      "bbox": [
+        19,
+        825,
+        563,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "02 Megruli 15,00A",
+      "confidence": 84.67,
+      "bbox": [
+        18,
+        868,
+        564,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Summe Euro 61,70",
+      "confidence": 93.0,
+      "bbox": [
+        19,
+        924,
+        531,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Euro netthuro MwSt",
+      "confidence": 87.33,
+      "bbox": [
+        262,
+        971,
+        288,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "7,00% MwSt (A) 53,74",
+      "confidence": 79.25,
+      "bbox": [
+        36,
+        1009,
+        373,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "3,76A",
+      "confidence": 92.0,
+      "bbox": [
+        488,
+        1049,
+        95,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "19,00% MwsSt (B) 3,53",
+      "confidence": 79.5,
+      "bbox": [
+        30,
+        1088,
+        379,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "067 B",
+      "confidence": 52.0,
+      "bbox": [
+        487,
+        1124,
+        97,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "oe _",
+      "confidence": 31.0,
+      "bbox": [
+        26,
+        1166,
+        407,
+        2
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "gesamt Euro 57,27 4,43",
+      "confidence": 86.25,
+      "bbox": [
+        18,
+        1180,
+        532,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Zahlungsweg",
+      "confidence": 91.0,
+      "bbox": [
+        18,
+        1247,
+        190,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "EC 61,70",
+      "confidence": 95.5,
+      "bbox": [
+        20,
+        1286,
+        530,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Vielen Dank fur Inren Besuch!",
+      "confidence": 78.4,
+      "bbox": [
+        118,
+        1351,
+        360,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Es betreute Sie néuer Bedierier",
+      "confidence": 90.8,
+      "bbox": [
+        110,
+        1381,
+        376,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Steuer-Mr 119/205/40122",
+      "confidence": 51.0,
+      "bbox": [
+        141,
+        1412,
+        315,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Signatur",
+      "confidence": 96.0,
+      "bbox": [
+        18,
+        1518,
+        68,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "TSE-Transaktion/Signaturzahler i",
+      "confidence": 50.0,
+      "bbox": [
+        17,
+        1537,
+        348,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Transaktion Start",
+      "confidence": 93.0,
+      "bbox": [
+        16,
+        1564,
+        145,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Transaktion Ende",
+      "confidence": 93.0,
+      "bbox": [
+        16,
+        1588,
+        148,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "TSE-SerienNr.",
+      "confidence": 90.0,
+      "bbox": [
+        16,
+        1611,
+        118,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "€315C539F 28BC 2453F5/D2CA2A40B7DA9B 1110092F6CF",
+      "confidence": 46.25,
+      "bbox": [
+        16,
+        1634,
+        514,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "1267B3962379600A572",
+      "confidence": 84.0,
+      "bbox": [
+        17,
+        1656,
+        206,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Zeit erste TSE-Bestellung 2022-04-20T18:08:30.967Z",
+      "confidence": 85.0,
+      "bbox": [
+        15,
+        1679,
+        496,
+        20
+      ],
+      "column": 0
+    }
+  ]
+}

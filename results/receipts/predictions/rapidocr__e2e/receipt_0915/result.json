@@ -1,0 +1,438 @@
+{
+  "image_id": "receipt_0915",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Room No. 17003 Jens Walter Conf No. 895557014 Apimeister Consulting GmbH Arrival 11/28/21 Freidrichstr. 123 Departure 12/02/21 10117, Berlin DATE DESCRIPTION Room Charges Payments 11/28/21 Deposit Applied 209.75 11/28/21 Deposit Applied 1,222.32 11/28/21 Room Rate 185.00 11/28/21 Room Tax 24.75 11/28/21 Resort Fee 39.00 11/28/21 Resort Fee Tax 5.22 11/28/21 Guest Overnight Parking Fee 15.00 11/29/21 Room Rate 225.00 11/29/21 Room Tax 30.11 11/29/21 Resort Fee 39.00 11/29/21 Resort Fee Tax 5.22 11/29/21 Guest Overnight Parking Fee 15.00 11/30/21 Room Rate 138.75 11/30/21 Room Tax 18.56 11/30/21 Resort Fee 39.00 11/30/21 Resort Fee Tax 5.22 11/30/21 Guest Overnight Parking Fee 15.00 12/01/21 Room Rate 329.00 12/01/21 Room Tax 44.02 12/01/21 Resort Fee 39.00 12/01/21 Resort Fee Tax 5.22 12/01/21 Guest Overnight Parking Fee 15.00 12/02/21 Mastercard -200.00 XXXXXXXXXXXX5052 XX/XX MASTERCARD XXXXXXXXXXXX5052 TOTAL USD 200.00 AID: TVR: TSI: IAD: ARC:",
+  "text_raw": "Room No. 17003\nJens Walter Conf No. 895557014\nApimeister Consulting GmbH Arrival 11/28/21\nFreidrichstr. 123 Departure 12/02/21\n10117, Berlin\nDATE DESCRIPTION Room Charges Payments\n11/28/21 Deposit Applied 209.75\n11/28/21 Deposit Applied 1,222.32\n11/28/21 Room Rate 185.00\n11/28/21 Room Tax 24.75\n11/28/21 Resort Fee 39.00\n11/28/21 Resort Fee Tax 5.22\n11/28/21 Guest Overnight Parking Fee 15.00\n11/29/21 Room Rate 225.00\n11/29/21 Room Tax 30.11\n11/29/21 Resort Fee 39.00\n11/29/21 Resort Fee Tax 5.22\n11/29/21 Guest Overnight Parking Fee 15.00\n11/30/21 Room Rate 138.75\n11/30/21 Room Tax 18.56\n11/30/21 Resort Fee 39.00\n11/30/21 Resort Fee Tax 5.22\n11/30/21 Guest Overnight Parking Fee 15.00\n12/01/21 Room Rate 329.00\n12/01/21 Room Tax 44.02\n12/01/21 Resort Fee 39.00\n12/01/21 Resort Fee Tax 5.22\n12/01/21 Guest Overnight Parking Fee 15.00\n12/02/21 Mastercard -200.00\nXXXXXXXXXXXX5052 XX/XX\nMASTERCARD XXXXXXXXXXXX5052\nTOTAL USD 200.00\nAID:\nTVR: TSI:\nIAD: ARC:",
+  "n_regions": 35,
+  "n_accepted": 35,
+  "n_rejected": 0,
+  "mean_conf": 83.68,
+  "ocr_time_s": 4.556,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Room No. 17003",
+      "confidence": 81.79,
+      "bbox": [
+        1172,
+        260,
+        248,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Jens Walter Conf No. 895557014",
+      "confidence": 85.08,
+      "bbox": [
+        159,
+        282,
+        1321,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Apimeister Consulting GmbH Arrival 11/28/21",
+      "confidence": 86.26,
+      "bbox": [
+        160,
+        322,
+        1290,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Freidrichstr. 123 Departure 12/02/21",
+      "confidence": 89.56,
+      "bbox": [
+        160,
+        358,
+        1287,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "10117, Berlin",
+      "confidence": 84.62,
+      "bbox": [
+        159,
+        395,
+        203,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "DATE DESCRIPTION Room Charges Payments",
+      "confidence": 84.33,
+      "bbox": [
+        225,
+        509,
+        1269,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "11/28/21 Deposit Applied 209.75",
+      "confidence": 82.05,
+      "bbox": [
+        229,
+        580,
+        1266,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "11/28/21 Deposit Applied 1,222.32",
+      "confidence": 84.97,
+      "bbox": [
+        229,
+        622,
+        1265,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "11/28/21 Room Rate 185.00",
+      "confidence": 83.08,
+      "bbox": [
+        227,
+        664,
+        1017,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "11/28/21 Room Tax 24.75",
+      "confidence": 83.53,
+      "bbox": [
+        227,
+        707,
+        1015,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "11/28/21 Resort Fee 39.00",
+      "confidence": 81.39,
+      "bbox": [
+        227,
+        749,
+        1015,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "11/28/21 Resort Fee Tax 5.22",
+      "confidence": 78.66,
+      "bbox": [
+        227,
+        793,
+        1016,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "11/28/21 Guest Overnight Parking Fee 15.00",
+      "confidence": 82.65,
+      "bbox": [
+        227,
+        835,
+        1015,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "11/29/21 Room Rate 225.00",
+      "confidence": 79.5,
+      "bbox": [
+        227,
+        877,
+        1015,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "11/29/21 Room Tax 30.11",
+      "confidence": 82.05,
+      "bbox": [
+        227,
+        919,
+        1015,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "11/29/21 Resort Fee 39.00",
+      "confidence": 85.43,
+      "bbox": [
+        226,
+        961,
+        1016,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "11/29/21 Resort Fee Tax 5.22",
+      "confidence": 82.14,
+      "bbox": [
+        226,
+        1004,
+        1018,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "11/29/21 Guest Overnight Parking Fee 15.00",
+      "confidence": 85.93,
+      "bbox": [
+        226,
+        1046,
+        1016,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "11/30/21 Room Rate 138.75",
+      "confidence": 82.42,
+      "bbox": [
+        227,
+        1087,
+        1016,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "11/30/21 Room Tax 18.56",
+      "confidence": 77.67,
+      "bbox": [
+        226,
+        1132,
+        1015,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "11/30/21 Resort Fee 39.00",
+      "confidence": 84.84,
+      "bbox": [
+        226,
+        1174,
+        1015,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "11/30/21 Resort Fee Tax 5.22",
+      "confidence": 80.56,
+      "bbox": [
+        226,
+        1216,
+        1016,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "11/30/21 Guest Overnight Parking Fee 15.00",
+      "confidence": 81.97,
+      "bbox": [
+        226,
+        1258,
+        1015,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "12/01/21 Room Rate 329.00",
+      "confidence": 83.81,
+      "bbox": [
+        226,
+        1302,
+        1015,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "12/01/21 Room Tax 44.02",
+      "confidence": 84.64,
+      "bbox": [
+        226,
+        1344,
+        1015,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "12/01/21 Resort Fee 39.00",
+      "confidence": 84.87,
+      "bbox": [
+        225,
+        1381,
+        1016,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "12/01/21 Resort Fee Tax 5.22",
+      "confidence": 84.73,
+      "bbox": [
+        226,
+        1428,
+        1015,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "12/01/21 Guest Overnight Parking Fee 15.00",
+      "confidence": 82.32,
+      "bbox": [
+        226,
+        1471,
+        1015,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "12/02/21 Mastercard -200.00",
+      "confidence": 86.74,
+      "bbox": [
+        225,
+        1513,
+        1267,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "XXXXXXXXXXXX5052 XX/XX",
+      "confidence": 71.39,
+      "bbox": [
+        490,
+        1552,
+        472,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "MASTERCARD XXXXXXXXXXXX5052",
+      "confidence": 89.95,
+      "bbox": [
+        498,
+        1602,
+        482,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "TOTAL USD 200.00",
+      "confidence": 92.22,
+      "bbox": [
+        497,
+        1629,
+        245,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "AID:",
+      "confidence": 79.77,
+      "bbox": [
+        496,
+        1659,
+        59,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "TVR: TSI:",
+      "confidence": 88.73,
+      "bbox": [
+        495,
+        1687,
+        126,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "IAD: ARC:",
+      "confidence": 89.1,
+      "bbox": [
+        498,
+        1718,
+        126,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

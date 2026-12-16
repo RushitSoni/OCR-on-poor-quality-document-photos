@@ -1,0 +1,1293 @@
+{
+  "image_id": "receipt_0620",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "classical",
+  "error": null,
+  "text": "dm dm-drogerie! markt GrimmaischeStraBe14\n\n04109 Leipzig\n\nBIN ICH MENSCH HIER 0341/ 1/2247541 HIER KAUF ICH EIN 19.08.202217:281384/3237980/1 9962 Cupper Weisser Tee u.Himb.34g\n\n[Page number: 95]\n\ndmBio Gruner Tee Chun Mee\n\n[Page number: 65]\n\nBad Heilbr. Mate Pur Tee 27g\n\n[Page number: 95]\n\n[Page number: 55]\n\nUMME\n\n[Page number: 55]\n\nMasterCard EUR MwSt- -Satz Ne to MwSt\n\n[Page number: 55]\n\nFur diesen Einkauf hatten Sie\n\n3 PAYBACK Punkte erhalten\n\noffnungszeiten auf dm.de steuer-Nr. :34092/30007 ******* FISKALINFORMATIONEN (TSE）******* 2022-08-19 17:28:08 2022-08-19 17:28:23 SN-Kasse: FD138413 TA-Nummer: 318709 Signaturzahler: 637520 Signatur: i6y/Xw8t hQEHwOHtLjc96Uk0vL4nIj61SapbQx/tuw9BwrnM/T z26DJRp5I2yB8WB1VPXRtM1oou+CxWu5JbFw==\n\n653 479\n\nna er Nr 42356 Kartenzahl ung conta ess DEBIT MASTERCARD ###########################4528 gul bi ti EN Genehmi g gungs Nr Datum 19.08.22 *** Zahlung erfolgt *** AS-Proc-Code = 00 075 00 Capt. -Ref 0000 BITTE BELEG AUFBEWAHREN dm App Jetzt bei jedem Einkauf an der Kasse scannen.\n\nBis",
+  "text_raw": "dm\ndm-drogerie! markt\nGrimmaischeStraBe14\n04109 Leipzig\nBIN ICH MENSCH HIER\n0341/ 1/2247541\nHIER KAUF ICH EIN\n19.08.202217:281384/3237980/1\n9962\nCupper Weisser Tee u.Himb.34g\n95\ndmBio Gruner Tee Chun Mee\n65\nBad Heilbr. Mate Pur Tee 27g\n95\n55\nUMME\n55\nMasterCard EUR\nMwSt- -Satz\nNe to\nMwSt\n55\nFur diesen Einkauf hatten Sie\n3 PAYBACK Punkte erhalten\noffnungszeiten auf dm.de\nsteuer-Nr. :34092/30007\n******* FISKALINFORMATIONEN (TSE）*******\n2022-08-19 17:28:08\n2022-08-19 17:28:23\nSN-Kasse: FD138413\nTA-Nummer: 318709\nSignaturzahler: 637520 Signatur: i6y/Xw8t\nhQEHwOHtLjc96Uk0vL4nIj61SapbQx/tuw9BwrnM/T\nz26DJRp5I2yB8WB1VPXRtM1oou+CxWu5JbFw==\n-----------\n653 479\nna er\nNr 42356\nKartenzahl ung\nconta ess\nDEBIT MASTERCARD\n###########################4528\ngul bi ti\n##/\nEN\nGenehmi g gungs Nr\nDatum 19.08.22\n*** Zahlung erfolgt ***\nAS-Proc-Code = 00 075 00\nCapt. -Ref 0000\nBITTE BELEG AUFBEWAHREN\ndm App\nJetzt bei jedem Einkauf an der Kasse scannen.\nBis",
+  "n_regions": 75,
+  "n_accepted": 53,
+  "n_rejected": 22,
+  "mean_conf": 79.24,
+  "ocr_time_s": 40.113,
+  "prep_time_s": 0.158,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        107,
+        52,
+        145,
+        72
+      ],
+      "original_width": 157,
+      "original_height": 80,
+      "enlarged_width": 314,
+      "enlarged_height": 160,
+      "text": "dm",
+      "confidence": 66.63,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        324,
+        67,
+        218,
+        24
+      ],
+      "original_width": 230,
+      "original_height": 32,
+      "enlarged_width": 460,
+      "enlarged_height": 64,
+      "text": "dm-drogerie! markt",
+      "confidence": 79.71,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        305,
+        92,
+        256,
+        19
+      ],
+      "original_width": 268,
+      "original_height": 27,
+      "enlarged_width": 536,
+      "enlarged_height": 54,
+      "text": "GrimmaischeStraBe14",
+      "confidence": 86.95,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        350,
+        115,
+        164,
+        25
+      ],
+      "original_width": 176,
+      "original_height": 33,
+      "enlarged_width": 352,
+      "enlarged_height": 66,
+      "text": "04109 Leipzig",
+      "confidence": 82.69,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        57,
+        132,
+        186,
+        19
+      ],
+      "original_width": 198,
+      "original_height": 27,
+      "enlarged_width": 396,
+      "enlarged_height": 54,
+      "text": "BIN ICH MENSCH HIER",
+      "confidence": 76.73,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        353,
+        141,
+        158,
+        22
+      ],
+      "original_width": 170,
+      "original_height": 30,
+      "enlarged_width": 340,
+      "enlarged_height": 60,
+      "text": "0341/ 1/2247541",
+      "confidence": 80.55,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        142,
+        144,
+        162,
+        20
+      ],
+      "original_width": 174,
+      "original_height": 28,
+      "enlarged_width": 348,
+      "enlarged_height": 56,
+      "text": "HIER KAUF ICH EIN",
+      "confidence": 74.95,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        29,
+        220,
+        478,
+        20
+      ],
+      "original_width": 490,
+      "original_height": 28,
+      "enlarged_width": 980,
+      "enlarged_height": 56,
+      "text": "19.08.202217:281384/3237980/1",
+      "confidence": 92.31,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        512,
+        220,
+        85,
+        20
+      ],
+      "original_width": 97,
+      "original_height": 28,
+      "enlarged_width": 194,
+      "enlarged_height": 56,
+      "text": "9962",
+      "confidence": 77.09,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        26,
+        283,
+        405,
+        25
+      ],
+      "original_width": 417,
+      "original_height": 33,
+      "enlarged_width": 834,
+      "enlarged_height": 66,
+      "text": "Cupper Weisser Tee u.Himb.34g",
+      "confidence": 90.97,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        474,
+        283,
+        123,
+        23
+      ],
+      "original_width": 135,
+      "original_height": 31,
+      "enlarged_width": 270,
+      "enlarged_height": 62,
+      "text": "95",
+      "confidence": 65.93,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        26,
+        315,
+        354,
+        21
+      ],
+      "original_width": 366,
+      "original_height": 29,
+      "enlarged_width": 732,
+      "enlarged_height": 58,
+      "text": "dmBio Gruner Tee Chun Mee",
+      "confidence": 86.56,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        474,
+        315,
+        123,
+        22
+      ],
+      "original_width": 135,
+      "original_height": 30,
+      "enlarged_width": 270,
+      "enlarged_height": 60,
+      "text": "65",
+      "confidence": 59.37,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        26,
+        346,
+        392,
+        24
+      ],
+      "original_width": 404,
+      "original_height": 32,
+      "enlarged_width": 808,
+      "enlarged_height": 64,
+      "text": "Bad Heilbr. Mate Pur Tee 27g",
+      "confidence": 89.1,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        475,
+        347,
+        122,
+        22
+      ],
+      "original_width": 134,
+      "original_height": 30,
+      "enlarged_width": 268,
+      "enlarged_height": 60,
+      "text": "95",
+      "confidence": 64.91,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        474,
+        378,
+        86,
+        23
+      ],
+      "original_width": 98,
+      "original_height": 31,
+      "enlarged_width": 196,
+      "enlarged_height": 62,
+      "text": "55",
+      "confidence": 58.53,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        27,
+        379,
+        149,
+        21
+      ],
+      "original_width": 161,
+      "original_height": 29,
+      "enlarged_width": 322,
+      "enlarged_height": 58,
+      "text": "UMME",
+      "confidence": 79.9,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        462,
+        410,
+        97,
+        23
+      ],
+      "original_width": 109,
+      "original_height": 31,
+      "enlarged_width": 218,
+      "enlarged_height": 62,
+      "text": "55",
+      "confidence": 62.66,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        26,
+        411,
+        213,
+        20
+      ],
+      "original_width": 225,
+      "original_height": 28,
+      "enlarged_width": 450,
+      "enlarged_height": 56,
+      "text": "MasterCard EUR",
+      "confidence": 89.07,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        26,
+        474,
+        149,
+        21
+      ],
+      "original_width": 161,
+      "original_height": 29,
+      "enlarged_width": 322,
+      "enlarged_height": 58,
+      "text": "MwSt- -Satz",
+      "confidence": 71.82,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        231,
+        474,
+        111,
+        20
+      ],
+      "original_width": 123,
+      "original_height": 28,
+      "enlarged_width": 246,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        371,
+        474,
+        98,
+        20
+      ],
+      "original_width": 110,
+      "original_height": 28,
+      "enlarged_width": 220,
+      "enlarged_height": 56,
+      "text": "Ne to",
+      "confidence": 62.43,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        512,
+        474,
+        84,
+        20
+      ],
+      "original_width": 96,
+      "original_height": 28,
+      "enlarged_width": 192,
+      "enlarged_height": 56,
+      "text": "MwSt",
+      "confidence": 72.47,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        256,
+        506,
+        86,
+        22
+      ],
+      "original_width": 98,
+      "original_height": 30,
+      "enlarged_width": 196,
+      "enlarged_height": 60,
+      "text": "55",
+      "confidence": 66.61,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        384,
+        506,
+        85,
+        23
+      ],
+      "original_width": 97,
+      "original_height": 31,
+      "enlarged_width": 194,
+      "enlarged_height": 62,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        512,
+        506,
+        85,
+        22
+      ],
+      "original_width": 97,
+      "original_height": 30,
+      "enlarged_width": 194,
+      "enlarged_height": 60,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        26,
+        507,
+        124,
+        22
+      ],
+      "original_width": 136,
+      "original_height": 30,
+      "enlarged_width": 272,
+      "enlarged_height": 60,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        103,
+        538,
+        405,
+        21
+      ],
+      "original_width": 417,
+      "original_height": 29,
+      "enlarged_width": 834,
+      "enlarged_height": 58,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 89.51,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        128,
+        570,
+        354,
+        21
+      ],
+      "original_width": 366,
+      "original_height": 29,
+      "enlarged_width": 732,
+      "enlarged_height": 58,
+      "text": "3 PAYBACK Punkte erhalten",
+      "confidence": 89.95,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        141,
+        602,
+        341,
+        25
+      ],
+      "original_width": 353,
+      "original_height": 33,
+      "enlarged_width": 706,
+      "enlarged_height": 66,
+      "text": "offnungszeiten auf dm.de",
+      "confidence": 93.66,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        154,
+        634,
+        315,
+        21
+      ],
+      "original_width": 327,
+      "original_height": 29,
+      "enlarged_width": 654,
+      "enlarged_height": 58,
+      "text": "steuer-Nr. :34092/30007",
+      "confidence": 86.62,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        26,
+        698,
+        570,
+        21
+      ],
+      "original_width": 582,
+      "original_height": 29,
+      "enlarged_width": 1164,
+      "enlarged_height": 58,
+      "text": "******* FISKALINFORMATIONEN (TSE）*******",
+      "confidence": 87.99,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        26,
+        731,
+        106,
+        20
+      ],
+      "original_width": 118,
+      "original_height": 28,
+      "enlarged_width": 236,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        320,
+        731,
+        277,
+        20
+      ],
+      "original_width": 289,
+      "original_height": 28,
+      "enlarged_width": 578,
+      "enlarged_height": 56,
+      "text": "2022-08-19 17:28:08",
+      "confidence": 89.91,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        320,
+        762,
+        277,
+        20
+      ],
+      "original_width": 289,
+      "original_height": 28,
+      "enlarged_width": 578,
+      "enlarged_height": 56,
+      "text": "2022-08-19 17:28:23",
+      "confidence": 89.5,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        26,
+        763,
+        94,
+        20
+      ],
+      "original_width": 106,
+      "original_height": 28,
+      "enlarged_width": 212,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        26,
+        794,
+        264,
+        21
+      ],
+      "original_width": 276,
+      "original_height": 29,
+      "enlarged_width": 552,
+      "enlarged_height": 58,
+      "text": "SN-Kasse: FD138413",
+      "confidence": 87.97,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        346,
+        794,
+        251,
+        21
+      ],
+      "original_width": 263,
+      "original_height": 29,
+      "enlarged_width": 526,
+      "enlarged_height": 58,
+      "text": "TA-Nummer: 318709",
+      "confidence": 86.72,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        26,
+        826,
+        570,
+        25
+      ],
+      "original_width": 582,
+      "original_height": 33,
+      "enlarged_width": 1164,
+      "enlarged_height": 66,
+      "text": "Signaturzahler: 637520 Signatur: i6y/Xw8t",
+      "confidence": 93.06,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        26,
+        858,
+        570,
+        24
+      ],
+      "original_width": 582,
+      "original_height": 32,
+      "enlarged_width": 1164,
+      "enlarged_height": 64,
+      "text": "hQEHwOHtLjc96Uk0vL4nIj61SapbQx/tuw9BwrnM/T",
+      "confidence": 91.87,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        26,
+        890,
+        519,
+        24
+      ],
+      "original_width": 531,
+      "original_height": 32,
+      "enlarged_width": 1062,
+      "enlarged_height": 64,
+      "text": "z26DJRp5I2yB8WB1VPXRtM1oou+CxWu5JbFw==",
+      "confidence": 87.53,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        129,
+        1032,
+        325,
+        21
+      ],
+      "original_width": 337,
+      "original_height": 29,
+      "enlarged_width": 674,
+      "enlarged_height": 58,
+      "text": "-----------",
+      "confidence": 51.79,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        435,
+        1095,
+        136,
+        20
+      ],
+      "original_width": 148,
+      "original_height": 28,
+      "enlarged_width": 296,
+      "enlarged_height": 56,
+      "text": "653 479",
+      "confidence": 60.22,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        26,
+        1096,
+        196,
+        20
+      ],
+      "original_width": 208,
+      "original_height": 28,
+      "enlarged_width": 416,
+      "enlarged_height": 56,
+      "text": "na er",
+      "confidence": 59.83,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        435,
+        1127,
+        136,
+        20
+      ],
+      "original_width": 148,
+      "original_height": 28,
+      "enlarged_width": 296,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        26,
+        1128,
+        187,
+        20
+      ],
+      "original_width": 199,
+      "original_height": 28,
+      "enlarged_width": 398,
+      "enlarged_height": 56,
+      "text": "Nr 42356",
+      "confidence": 68.99,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        192,
+        1160,
+        200,
+        24
+      ],
+      "original_width": 212,
+      "original_height": 32,
+      "enlarged_width": 424,
+      "enlarged_height": 64,
+      "text": "Kartenzahl ung",
+      "confidence": 81.67,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        205,
+        1193,
+        174,
+        20
+      ],
+      "original_width": 186,
+      "original_height": 28,
+      "enlarged_width": 372,
+      "enlarged_height": 56,
+      "text": "conta ess",
+      "confidence": 79.02,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        179,
+        1224,
+        239,
+        21
+      ],
+      "original_width": 251,
+      "original_height": 29,
+      "enlarged_width": 502,
+      "enlarged_height": 58,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 88.36,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        180,
+        1257,
+        237,
+        44
+      ],
+      "original_width": 249,
+      "original_height": 52,
+      "enlarged_width": 498,
+      "enlarged_height": 104,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        128,
+        1334,
+        443,
+        21
+      ],
+      "original_width": 455,
+      "original_height": 29,
+      "enlarged_width": 910,
+      "enlarged_height": 58,
+      "text": "###########################4528",
+      "confidence": 80.72,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        26,
+        1335,
+        72,
+        20
+      ],
+      "original_width": 84,
+      "original_height": 28,
+      "enlarged_width": 168,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        282,
+        1366,
+        162,
+        24
+      ],
+      "original_width": 174,
+      "original_height": 32,
+      "enlarged_width": 348,
+      "enlarged_height": 64,
+      "text": "gul bi ti",
+      "confidence": 68.3,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        474,
+        1366,
+        97,
+        20
+      ],
+      "original_width": 109,
+      "original_height": 28,
+      "enlarged_width": 218,
+      "enlarged_height": 56,
+      "text": "##/",
+      "confidence": 68.89,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        26,
+        1367,
+        123,
+        20
+      ],
+      "original_width": 135,
+      "original_height": 28,
+      "enlarged_width": 270,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        358,
+        1397,
+        214,
+        21
+      ],
+      "original_width": 226,
+      "original_height": 29,
+      "enlarged_width": 452,
+      "enlarged_height": 58,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 57,
+      "filename": "region_57.png",
+      "bbox": [
+        26,
+        1399,
+        123,
+        20
+      ],
+      "original_width": 135,
+      "original_height": 28,
+      "enlarged_width": 270,
+      "enlarged_height": 56,
+      "text": "EN",
+      "confidence": 59.54,
+      "column": 0
+    },
+    {
+      "region": 58,
+      "filename": "region_58.png",
+      "bbox": [
+        410,
+        1429,
+        162,
+        20
+      ],
+      "original_width": 174,
+      "original_height": 28,
+      "enlarged_width": 348,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 59,
+      "filename": "region_59.png",
+      "bbox": [
+        27,
+        1430,
+        96,
+        20
+      ],
+      "original_width": 108,
+      "original_height": 28,
+      "enlarged_width": 216,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 60,
+      "filename": "region_60.png",
+      "bbox": [
+        461,
+        1460,
+        109,
+        20
+      ],
+      "original_width": 121,
+      "original_height": 28,
+      "enlarged_width": 242,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 61,
+      "filename": "region_61.png",
+      "bbox": [
+        26,
+        1462,
+        225,
+        23
+      ],
+      "original_width": 237,
+      "original_height": 31,
+      "enlarged_width": 474,
+      "enlarged_height": 62,
+      "text": "Genehmi g gungs Nr",
+      "confidence": 77.68,
+      "column": 0
+    },
+    {
+      "region": 62,
+      "filename": "region_62.png",
+      "bbox": [
+        424,
+        1492,
+        148,
+        21
+      ],
+      "original_width": 160,
+      "original_height": 29,
+      "enlarged_width": 320,
+      "enlarged_height": 58,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 63,
+      "filename": "region_63.png",
+      "bbox": [
+        26,
+        1494,
+        213,
+        20
+      ],
+      "original_width": 225,
+      "original_height": 28,
+      "enlarged_width": 450,
+      "enlarged_height": 56,
+      "text": "Datum 19.08.22",
+      "confidence": 89.23,
+      "column": 0
+    },
+    {
+      "region": 64,
+      "filename": "region_64.png",
+      "bbox": [
+        128,
+        1525,
+        327,
+        24
+      ],
+      "original_width": 339,
+      "original_height": 32,
+      "enlarged_width": 678,
+      "enlarged_height": 64,
+      "text": "*** Zahlung erfolgt ***",
+      "confidence": 92.85,
+      "column": 0
+    },
+    {
+      "region": 65,
+      "filename": "region_65.png",
+      "bbox": [
+        26,
+        1589,
+        341,
+        21
+      ],
+      "original_width": 353,
+      "original_height": 29,
+      "enlarged_width": 706,
+      "enlarged_height": 58,
+      "text": "AS-Proc-Code = 00 075 00",
+      "confidence": 90.73,
+      "column": 0
+    },
+    {
+      "region": 66,
+      "filename": "region_66.png",
+      "bbox": [
+        26,
+        1621,
+        239,
+        25
+      ],
+      "original_width": 251,
+      "original_height": 33,
+      "enlarged_width": 502,
+      "enlarged_height": 66,
+      "text": "Capt. -Ref 0000",
+      "confidence": 76.19,
+      "column": 0
+    },
+    {
+      "region": 67,
+      "filename": "region_67.png",
+      "bbox": [
+        26,
+        1654,
+        136,
+        20
+      ],
+      "original_width": 148,
+      "original_height": 28,
+      "enlarged_width": 296,
+      "enlarged_height": 56,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 68,
+      "filename": "region_68.png",
+      "bbox": [
+        128,
+        1717,
+        329,
+        21
+      ],
+      "original_width": 341,
+      "original_height": 29,
+      "enlarged_width": 682,
+      "enlarged_height": 58,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 90.54,
+      "column": 0
+    },
+    {
+      "region": 69,
+      "filename": "region_69.png",
+      "bbox": [
+        485,
+        1834,
+        84,
+        32
+      ],
+      "original_width": 96,
+      "original_height": 40,
+      "enlarged_width": 192,
+      "enlarged_height": 80,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 70,
+      "filename": "region_70.png",
+      "bbox": [
+        124,
+        1856,
+        407,
+        55
+      ],
+      "original_width": 419,
+      "original_height": 63,
+      "enlarged_width": 838,
+      "enlarged_height": 126,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 71,
+      "filename": "region_71.png",
+      "bbox": [
+        129,
+        1926,
+        391,
+        56
+      ],
+      "original_width": 403,
+      "original_height": 64,
+      "enlarged_width": 806,
+      "enlarged_height": 128,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 72,
+      "filename": "region_72.png",
+      "bbox": [
+        123,
+        1993,
+        408,
+        50
+      ],
+      "original_width": 420,
+      "original_height": 58,
+      "enlarged_width": 840,
+      "enlarged_height": 116,
+      "text": "dm App",
+      "confidence": 58.4,
+      "column": 0
+    },
+    {
+      "region": 73,
+      "filename": "region_73.png",
+      "bbox": [
+        125,
+        2051,
+        403,
+        20
+      ],
+      "original_width": 415,
+      "original_height": 28,
+      "enlarged_width": 830,
+      "enlarged_height": 56,
+      "text": "Jetzt bei jedem Einkauf an der Kasse scannen.",
+      "confidence": 91.54,
+      "column": 0
+    },
+    {
+      "region": 74,
+      "filename": "region_74.png",
+      "bbox": [
+        286,
+        2085,
+        84,
+        15
+      ],
+      "original_width": 96,
+      "original_height": 23,
+      "enlarged_width": 192,
+      "enlarged_height": 46,
+      "text": "Bis",
+      "confidence": 73.78,
+      "column": 0
+    },
+    {
+      "region": 75,
+      "filename": "region_75.png",
+      "bbox": [
+        239,
+        2115,
+        172,
+        71
+      ],
+      "original_width": 184,
+      "original_height": 79,
+      "enlarged_width": 368,
+      "enlarged_height": 158,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    }
+  ]
+}

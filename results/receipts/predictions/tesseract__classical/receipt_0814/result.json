@@ -1,0 +1,698 @@
+{
+  "image_id": "receipt_0814",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "—- BACKSTUBE — FRI Deutschland GnbH Kamps Backstube Leipzig Haupthahnhof Willy-Brand-Platz 7\n\n04109 Leipzig\n\nTel.Nr. +49 341 14909889 Fax +49 341 26186430 Str.-Nr.: DE 815724510 Rechnungs-Nr.: 12911\n\n15.10.2020 08:33\n\nKasse: 101502 Mi lchkaffee L 3,20 EUR Steinofen Baguettini GoudKoch 3,70 EUR Total in EUR 6,90 EUR 6,90 EUR Bar Riickgeld: 13,10 gegeben: 20,00 Netto MwSt % Brutto 6,57 6,90 0,33\n\n[Page number: 3]\n\n5.00 3% Rabatt* bei bargeldloser Zahlung auf alle Backwaren, Snacks und Getranke * in allen teilnehmenden Standorten Vielen Dank fiir Ihren Besuch!",
+  "text_raw": "—- BACKSTUBE —\nFRI Deutschland GnbH\nKamps Backstube\nLeipzig Haupthahnhof\nWilly-Brand-Platz 7\n04109 Leipzig\nTel.Nr. +49 341 14909889\nFax +49 341 26186430\nStr.-Nr.: DE 815724510\nRechnungs-Nr.: 12911\n15.10.2020 08:33\nKasse: 101502\nMi lchkaffee L\n3,20 EUR\nSteinofen Baguettini GoudKoch\n3,70 EUR\nTotal in EUR\n6,90 EUR\n6,90 EUR\nBar\nRiickgeld: 13,10\ngegeben: 20,00\nNetto\nMwSt\nMwSt %\nBrutto\n6,57\n6,90\n0,33\n3\n5.00\nERAKAAAKEAKEKAKAE KAKA RERERAKA RA EKE KEE A ER\n¥\n3% Rabatt* bei bargeldloser Zahlung\nauf alle Backwaren, Snacks und Getranke\n(ausgenomnen sind Pfand/Leergut) .\n* in allen teilnehmenden Standorten\nKEKAAKKALAKAKARAEAEKEKAAR ERE KRRAKFKERAKEK SE\n*\nVielen Dank fiir Ihren Besuch!",
+  "n_regions": 40,
+  "n_accepted": 34,
+  "n_rejected": 6,
+  "mean_conf": 87.61,
+  "ocr_time_s": 6.638,
+  "prep_time_s": 0.066,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        53,
+        228,
+        513,
+        34
+      ],
+      "original_width": 525,
+      "original_height": 42,
+      "enlarged_width": 1050,
+      "enlarged_height": 84,
+      "text": "—- BACKSTUBE —",
+      "confidence": 51.67,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        159,
+        266,
+        299,
+        48
+      ],
+      "original_width": 311,
+      "original_height": 56,
+      "enlarged_width": 622,
+      "enlarged_height": 112,
+      "text": "FRI Deutschland GnbH",
+      "confidence": 58.33,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        191,
+        317,
+        234,
+        31
+      ],
+      "original_width": 246,
+      "original_height": 39,
+      "enlarged_width": 492,
+      "enlarged_height": 78,
+      "text": "Kamps Backstube",
+      "confidence": 92.5,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        159,
+        352,
+        298,
+        28
+      ],
+      "original_width": 310,
+      "original_height": 36,
+      "enlarged_width": 620,
+      "enlarged_height": 72,
+      "text": "Leipzig Haupthahnhof",
+      "confidence": 84.0,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        164,
+        383,
+        288,
+        30
+      ],
+      "original_width": 300,
+      "original_height": 38,
+      "enlarged_width": 600,
+      "enlarged_height": 76,
+      "text": "Willy-Brand-Platz 7",
+      "confidence": 93.5,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        204,
+        417,
+        208,
+        28
+      ],
+      "original_width": 220,
+      "original_height": 36,
+      "enlarged_width": 440,
+      "enlarged_height": 72,
+      "text": "04109 Leipzig",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        132,
+        450,
+        353,
+        25
+      ],
+      "original_width": 365,
+      "original_height": 33,
+      "enlarged_width": 730,
+      "enlarged_height": 66,
+      "text": "Tel.Nr. +49 341 14909889",
+      "confidence": 91.75,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        159,
+        482,
+        300,
+        25
+      ],
+      "original_width": 312,
+      "original_height": 33,
+      "enlarged_width": 624,
+      "enlarged_height": 66,
+      "text": "Fax +49 341 26186430",
+      "confidence": 95.75,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        145,
+        515,
+        327,
+        25
+      ],
+      "original_width": 339,
+      "original_height": 33,
+      "enlarged_width": 678,
+      "enlarged_height": 66,
+      "text": "Str.-Nr.: DE 815724510",
+      "confidence": 93.67,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        12,
+        612,
+        296,
+        29
+      ],
+      "original_width": 308,
+      "original_height": 37,
+      "enlarged_width": 616,
+      "enlarged_height": 74,
+      "text": "Rechnungs-Nr.: 12911",
+      "confidence": 89.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        359,
+        613,
+        244,
+        24
+      ],
+      "original_width": 256,
+      "original_height": 32,
+      "enlarged_width": 512,
+      "enlarged_height": 64,
+      "text": "15.10.2020 08:33",
+      "confidence": 87.5,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        12,
+        646,
+        207,
+        24
+      ],
+      "original_width": 219,
+      "original_height": 32,
+      "enlarged_width": 438,
+      "enlarged_height": 64,
+      "text": "Kasse: 101502",
+      "confidence": 95.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        25,
+        710,
+        206,
+        26
+      ],
+      "original_width": 218,
+      "original_height": 34,
+      "enlarged_width": 436,
+      "enlarged_height": 68,
+      "text": "Mi lchkaffee L",
+      "confidence": 57.67,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        463,
+        711,
+        140,
+        27
+      ],
+      "original_width": 152,
+      "original_height": 35,
+      "enlarged_width": 304,
+      "enlarged_height": 70,
+      "text": "3,20 EUR",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        25,
+        743,
+        419,
+        28
+      ],
+      "original_width": 431,
+      "original_height": 36,
+      "enlarged_width": 862,
+      "enlarged_height": 72,
+      "text": "Steinofen Baguettini GoudKoch",
+      "confidence": 86.33,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        463,
+        744,
+        140,
+        26
+      ],
+      "original_width": 152,
+      "original_height": 34,
+      "enlarged_width": 304,
+      "enlarged_height": 68,
+      "text": "3,70 EUR",
+      "confidence": 90.5,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        12,
+        808,
+        194,
+        25
+      ],
+      "original_width": 206,
+      "original_height": 33,
+      "enlarged_width": 412,
+      "enlarged_height": 66,
+      "text": "Total in EUR",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        463,
+        808,
+        141,
+        27
+      ],
+      "original_width": 153,
+      "original_height": 35,
+      "enlarged_width": 306,
+      "enlarged_height": 70,
+      "text": "6,90 EUR",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        463,
+        873,
+        140,
+        25
+      ],
+      "original_width": 152,
+      "original_height": 33,
+      "enlarged_width": 304,
+      "enlarged_height": 66,
+      "text": "6,90 EUR",
+      "confidence": 82.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        12,
+        874,
+        73,
+        24
+      ],
+      "original_width": 85,
+      "original_height": 32,
+      "enlarged_width": 170,
+      "enlarged_height": 64,
+      "text": "Bar",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        370,
+        905,
+        233,
+        28
+      ],
+      "original_width": 245,
+      "original_height": 36,
+      "enlarged_width": 490,
+      "enlarged_height": 72,
+      "text": "Riickgeld: 13,10",
+      "confidence": 84.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        12,
+        906,
+        219,
+        27
+      ],
+      "original_width": 231,
+      "original_height": 35,
+      "enlarged_width": 462,
+      "enlarged_height": 70,
+      "text": "gegeben: 20,00",
+      "confidence": 93.5,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        212,
+        970,
+        99,
+        25
+      ],
+      "original_width": 111,
+      "original_height": 33,
+      "enlarged_width": 222,
+      "enlarged_height": 66,
+      "text": "Netto",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        463,
+        970,
+        86,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "MwSt",
+      "confidence": 29.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        12,
+        971,
+        113,
+        24
+      ],
+      "original_width": 125,
+      "original_height": 32,
+      "enlarged_width": 250,
+      "enlarged_height": 64,
+      "text": "MwSt %",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        330,
+        971,
+        114,
+        23
+      ],
+      "original_width": 126,
+      "original_height": 31,
+      "enlarged_width": 252,
+      "enlarged_height": 62,
+      "text": "Brutto",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        224,
+        1003,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "6,57",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        357,
+        1003,
+        87,
+        26
+      ],
+      "original_width": 99,
+      "original_height": 34,
+      "enlarged_width": 198,
+      "enlarged_height": 68,
+      "text": "6,90",
+      "confidence": 87.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        463,
+        1003,
+        87,
+        24
+      ],
+      "original_width": 99,
+      "original_height": 32,
+      "enlarged_width": 198,
+      "enlarged_height": 64,
+      "text": "0,33",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        12,
+        1004,
+        47,
+        23
+      ],
+      "original_width": 59,
+      "original_height": 31,
+      "enlarged_width": 118,
+      "enlarged_height": 62,
+      "text": "3",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        118,
+        1004,
+        88,
+        23
+      ],
+      "original_width": 100,
+      "original_height": 31,
+      "enlarged_width": 200,
+      "enlarged_height": 62,
+      "text": "5.00",
+      "confidence": 90.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        26,
+        1102,
+        577,
+        20
+      ],
+      "original_width": 589,
+      "original_height": 28,
+      "enlarged_width": 1178,
+      "enlarged_height": 56,
+      "text": "ERAKAAAKEAKEKAKAE KAKA RERERAKA RA EKE KEE A ER",
+      "confidence": 10.12,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        12,
+        1136,
+        48,
+        17
+      ],
+      "original_width": 60,
+      "original_height": 25,
+      "enlarged_width": 120,
+      "enlarged_height": 50,
+      "text": "¥",
+      "confidence": 35.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        52,
+        1163,
+        500,
+        28
+      ],
+      "original_width": 512,
+      "original_height": 36,
+      "enlarged_width": 1024,
+      "enlarged_height": 72,
+      "text": "3% Rabatt* bei bargeldloser Zahlung",
+      "confidence": 66.6,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        52,
+        1195,
+        552,
+        28
+      ],
+      "original_width": 564,
+      "original_height": 36,
+      "enlarged_width": 1128,
+      "enlarged_height": 72,
+      "text": "auf alle Backwaren, Snacks und Getranke",
+      "confidence": 93.17,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        54,
+        1227,
+        467,
+        29
+      ],
+      "original_width": 479,
+      "original_height": 37,
+      "enlarged_width": 958,
+      "enlarged_height": 74,
+      "text": "(ausgenomnen sind Pfand/Leergut) .",
+      "confidence": 49.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        52,
+        1292,
+        499,
+        25
+      ],
+      "original_width": 511,
+      "original_height": 33,
+      "enlarged_width": 1022,
+      "enlarged_height": 66,
+      "text": "* in allen teilnehmenden Standorten",
+      "confidence": 91.2,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        25,
+        1327,
+        578,
+        20
+      ],
+      "original_width": 590,
+      "original_height": 28,
+      "enlarged_width": 1180,
+      "enlarged_height": 56,
+      "text": "KEKAAKKALAKAKARAEAEKEKAAR ERE KRRAKFKERAKEK SE",
+      "confidence": 9.0,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        13,
+        1361,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "*",
+      "confidence": 92.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        13,
+        1421,
+        415,
+        25
+      ],
+      "original_width": 427,
+      "original_height": 33,
+      "enlarged_width": 854,
+      "enlarged_height": 66,
+      "text": "Vielen Dank fiir Ihren Besuch!",
+      "confidence": 91.2,
+      "column": 0
+    }
+  ]
+}

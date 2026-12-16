@@ -1,0 +1,1055 @@
+{
+  "image_id": "receipt_0526",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "China White\n\n04107 Leipzig\n\n~Steuernr . 231-244-09136 ~Steuersumme\n\n[Page number: 1]\n\n[Page number: 2]\n\n64,30 Mastercard ~Transaktion: 9936 | Signaturzahler: 31877 Bewirtungsaufwand-Angaben (Par.4 Abs.5 Ziff,2 EstG) Hohe der Aufwendungen: ~Sie wurden bedient von:",
+  "text_raw": "China White\n~Petersteinweg 17\n04107 Leipzig\n~Steuernr . 231-244-09136\n'803\n'Rechnung Nr .\n~7,80 1\n'2 X Gr, Apfelschorle\n~7,80 1\n~2 X Kann,Gruner Tee\n~4,90 1\n~1 x Mango Lassi\n~5,50   2\n~1 X Entenhaut  Spieb\n~6,90   2\n'1 X Let s Wrap Ro]1\n~15,50   2\n~1 X Hong Kong Ente\n~15,90   2\n'1 X Mango Curry Ente\n~Nettoumsatz\n~6,14\n~Steuersumme\n41\n~20,50\n~Verkaufe 19% ink] .\n1\n~3,27\n~Mwst 197\n2\n~43,80\n~Verkaufe 7% ink] .\n42\n~2,87\n~Mwst 7%\n64,30\nMastercard\nSeq ,~Nr . : 9937 | S/N: 2717953\nBeginn/Ende: 2.2.2022 20:47 | 2,2,2022\n~20:52\n~Transaktion: 9936 | Signaturzahler: 31877\nWfHgo-gESrA-F/zfe-XIQpt-RhFNK- 19IMF-9iDFD-\n'CORSr-6YBEK-IEF4k-vsa/P-FOZmW-RZyhP-Lm/ta-\nKjoov-IaOnz-9ga+S-khbpa-Lk4DS-wWPj4-PiGpA-\n~NwHDI-PLMdH-RSryX-gukhT-qvs\n~20:52 2,2,2022 2 Bediener 2\n~##rrrrrrrttttrtttttttttttttrtrtt*\nBewirtungsaufwand-Angaben\n(Par.4 Abs.5 Ziff,2 EstG)\n'##rttrrrrrrrtrrttrttrttttttrt**\n~Bewirtete Person(en) ;\n~AnlaB der Bewirtung:\nHohe der Aufwendungen:\n~bei Bewirtung im Restaurant\n~in anderen FaI Ien:\n~Datum\n~Ort\n~Unterschrift\n~Bediener 2\n~Sie wurden bedient von:\n~Vielen Dank fur Ihren Besuch ,",
+  "n_regions": 61,
+  "n_accepted": 13,
+  "n_rejected": 48,
+  "mean_conf": 82.37,
+  "ocr_time_s": 5.275,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        199,
+        151,
+        180,
+        27
+      ],
+      "original_width": 192,
+      "original_height": 35,
+      "enlarged_width": 384,
+      "enlarged_height": 70,
+      "text": "China White",
+      "confidence": 99.95,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        173,
+        185,
+        246,
+        27
+      ],
+      "original_width": 258,
+      "original_height": 35,
+      "enlarged_width": 516,
+      "enlarged_height": 70,
+      "text": "~Petersteinweg 17",
+      "confidence": 43.24,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        187,
+        213,
+        206,
+        32
+      ],
+      "original_width": 218,
+      "original_height": 40,
+      "enlarged_width": 436,
+      "enlarged_height": 80,
+      "text": "04107 Leipzig",
+      "confidence": 88.77,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        120,
+        250,
+        339,
+        26
+      ],
+      "original_width": 351,
+      "original_height": 34,
+      "enlarged_width": 702,
+      "enlarged_height": 68,
+      "text": "~Steuernr . 231-244-09136",
+      "confidence": 50.56,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        400,
+        314,
+        110,
+        25
+      ],
+      "original_width": 122,
+      "original_height": 33,
+      "enlarged_width": 244,
+      "enlarged_height": 66,
+      "text": "'803",
+      "confidence": 23.71,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        54,
+        315,
+        344,
+        28
+      ],
+      "original_width": 356,
+      "original_height": 36,
+      "enlarged_width": 712,
+      "enlarged_height": 72,
+      "text": "'Rechnung Nr .",
+      "confidence": 30.7,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        467,
+        477,
+        123,
+        28
+      ],
+      "original_width": 135,
+      "original_height": 36,
+      "enlarged_width": 270,
+      "enlarged_height": 72,
+      "text": "~7,80 1",
+      "confidence": 29.33,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        29,
+        479,
+        285,
+        29
+      ],
+      "original_width": 297,
+      "original_height": 37,
+      "enlarged_width": 594,
+      "enlarged_height": 74,
+      "text": "'2 X Gr, Apfelschorle",
+      "confidence": 19.9,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        468,
+        510,
+        122,
+        27
+      ],
+      "original_width": 134,
+      "original_height": 35,
+      "enlarged_width": 268,
+      "enlarged_height": 70,
+      "text": "~7,80 1",
+      "confidence": 33.15,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        29,
+        513,
+        285,
+        25
+      ],
+      "original_width": 297,
+      "original_height": 33,
+      "enlarged_width": 594,
+      "enlarged_height": 66,
+      "text": "~2 X Kann,Gruner Tee",
+      "confidence": 34.13,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        468,
+        542,
+        122,
+        28
+      ],
+      "original_width": 134,
+      "original_height": 36,
+      "enlarged_width": 268,
+      "enlarged_height": 72,
+      "text": "~4,90 1",
+      "confidence": 20.44,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        32,
+        545,
+        227,
+        28
+      ],
+      "original_width": 239,
+      "original_height": 36,
+      "enlarged_width": 478,
+      "enlarged_height": 72,
+      "text": "~1 x Mango Lassi",
+      "confidence": 30.05,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        468,
+        575,
+        126,
+        28
+      ],
+      "original_width": 138,
+      "original_height": 36,
+      "enlarged_width": 276,
+      "enlarged_height": 72,
+      "text": "~5,50   2",
+      "confidence": 16.42,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        32,
+        578,
+        283,
+        27
+      ],
+      "original_width": 295,
+      "original_height": 35,
+      "enlarged_width": 590,
+      "enlarged_height": 70,
+      "text": "~1 X Entenhaut  Spieb",
+      "confidence": 19.03,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        468,
+        608,
+        126,
+        27
+      ],
+      "original_width": 138,
+      "original_height": 35,
+      "enlarged_width": 276,
+      "enlarged_height": 70,
+      "text": "~6,90   2",
+      "confidence": 27.1,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        32,
+        609,
+        280,
+        29
+      ],
+      "original_width": 292,
+      "original_height": 37,
+      "enlarged_width": 584,
+      "enlarged_height": 74,
+      "text": "'1 X Let s Wrap Ro]1",
+      "confidence": 24.03,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        457,
+        640,
+        137,
+        27
+      ],
+      "original_width": 149,
+      "original_height": 35,
+      "enlarged_width": 298,
+      "enlarged_height": 70,
+      "text": "~15,50   2",
+      "confidence": 37.83,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        32,
+        643,
+        270,
+        28
+      ],
+      "original_width": 282,
+      "original_height": 36,
+      "enlarged_width": 564,
+      "enlarged_height": 72,
+      "text": "~1 X Hong Kong Ente",
+      "confidence": 37.5,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        458,
+        672,
+        137,
+        28
+      ],
+      "original_width": 149,
+      "original_height": 36,
+      "enlarged_width": 298,
+      "enlarged_height": 72,
+      "text": "~15,90   2",
+      "confidence": 28.44,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        33,
+        675,
+        296,
+        29
+      ],
+      "original_width": 308,
+      "original_height": 37,
+      "enlarged_width": 616,
+      "enlarged_height": 74,
+      "text": "'1 X Mango Curry Ente",
+      "confidence": 36.63,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        6,
+        794,
+        177,
+        26
+      ],
+      "original_width": 189,
+      "original_height": 34,
+      "enlarged_width": 378,
+      "enlarged_height": 68,
+      "text": "~Nettoumsatz",
+      "confidence": 43.97,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        390,
+        825,
+        86,
+        27
+      ],
+      "original_width": 98,
+      "original_height": 35,
+      "enlarged_width": 196,
+      "enlarged_height": 70,
+      "text": "~6,14",
+      "confidence": 17.29,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        5,
+        829,
+        179,
+        24
+      ],
+      "original_width": 190,
+      "original_height": 32,
+      "enlarged_width": 380,
+      "enlarged_height": 64,
+      "text": "~Steuersumme",
+      "confidence": 61.36,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        551,
+        856,
+        42,
+        24
+      ],
+      "original_width": 54,
+      "original_height": 32,
+      "enlarged_width": 108,
+      "enlarged_height": 64,
+      "text": "41",
+      "confidence": 17.27,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        377,
+        857,
+        100,
+        28
+      ],
+      "original_width": 112,
+      "original_height": 36,
+      "enlarged_width": 224,
+      "enlarged_height": 72,
+      "text": "~20,50",
+      "confidence": 23.9,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        5,
+        858,
+        269,
+        27
+      ],
+      "original_width": 280,
+      "original_height": 35,
+      "enlarged_width": 560,
+      "enlarged_height": 70,
+      "text": "~Verkaufe 19% ink] .",
+      "confidence": 20.61,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        552,
+        889,
+        41,
+        24
+      ],
+      "original_width": 53,
+      "original_height": 32,
+      "enlarged_width": 106,
+      "enlarged_height": 64,
+      "text": "1",
+      "confidence": 99.9,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        391,
+        890,
+        86,
+        27
+      ],
+      "original_width": 98,
+      "original_height": 35,
+      "enlarged_width": 196,
+      "enlarged_height": 70,
+      "text": "~3,27",
+      "confidence": 16.14,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        5,
+        892,
+        140,
+        25
+      ],
+      "original_width": 151,
+      "original_height": 33,
+      "enlarged_width": 302,
+      "enlarged_height": 66,
+      "text": "~Mwst 197",
+      "confidence": 14.06,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        550,
+        921,
+        46,
+        24
+      ],
+      "original_width": 58,
+      "original_height": 32,
+      "enlarged_width": 116,
+      "enlarged_height": 64,
+      "text": "2",
+      "confidence": 100.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        378,
+        922,
+        99,
+        28
+      ],
+      "original_width": 111,
+      "original_height": 36,
+      "enlarged_width": 222,
+      "enlarged_height": 72,
+      "text": "~43,80",
+      "confidence": 26.73,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        5,
+        923,
+        256,
+        27
+      ],
+      "original_width": 267,
+      "original_height": 35,
+      "enlarged_width": 534,
+      "enlarged_height": 70,
+      "text": "~Verkaufe 7% ink] .",
+      "confidence": 31.37,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        550,
+        954,
+        47,
+        24
+      ],
+      "original_width": 59,
+      "original_height": 32,
+      "enlarged_width": 118,
+      "enlarged_height": 64,
+      "text": "42",
+      "confidence": 9.85,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        391,
+        955,
+        86,
+        27
+      ],
+      "original_width": 98,
+      "original_height": 35,
+      "enlarged_width": 196,
+      "enlarged_height": 70,
+      "text": "~2,87",
+      "confidence": 10.81,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        6,
+        958,
+        126,
+        25
+      ],
+      "original_width": 138,
+      "original_height": 33,
+      "enlarged_width": 276,
+      "enlarged_height": 66,
+      "text": "~Mwst 7%",
+      "confidence": 23.62,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        378,
+        987,
+        164,
+        28
+      ],
+      "original_width": 176,
+      "original_height": 36,
+      "enlarged_width": 352,
+      "enlarged_height": 72,
+      "text": "64,30",
+      "confidence": 100.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        6,
+        988,
+        296,
+        27
+      ],
+      "original_width": 308,
+      "original_height": 35,
+      "enlarged_width": 616,
+      "enlarged_height": 70,
+      "text": "Mastercard",
+      "confidence": 99.99,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        6,
+        1053,
+        419,
+        31
+      ],
+      "original_width": 431,
+      "original_height": 39,
+      "enlarged_width": 862,
+      "enlarged_height": 78,
+      "text": "Seq ,~Nr . : 9937 | S/N: 2717953",
+      "confidence": 25.1,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        7,
+        1085,
+        538,
+        32
+      ],
+      "original_width": 550,
+      "original_height": 40,
+      "enlarged_width": 1100,
+      "enlarged_height": 80,
+      "text": "Beginn/Ende: 2.2.2022 20:47 | 2,2,2022",
+      "confidence": 33.62,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        7,
+        1122,
+        100,
+        25
+      ],
+      "original_width": 112,
+      "original_height": 33,
+      "enlarged_width": 224,
+      "enlarged_height": 66,
+      "text": "~20:52",
+      "confidence": 16.68,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        7,
+        1151,
+        578,
+        30
+      ],
+      "original_width": 590,
+      "original_height": 38,
+      "enlarged_width": 1180,
+      "enlarged_height": 76,
+      "text": "~Transaktion: 9936 | Signaturzahler: 31877",
+      "confidence": 64.16,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        7,
+        1183,
+        590,
+        32
+      ],
+      "original_width": 602,
+      "original_height": 40,
+      "enlarged_width": 1204,
+      "enlarged_height": 80,
+      "text": "WfHgo-gESrA-F/zfe-XIQpt-RhFNK- 19IMF-9iDFD-",
+      "confidence": 35.73,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        8,
+        1215,
+        589,
+        30
+      ],
+      "original_width": 601,
+      "original_height": 38,
+      "enlarged_width": 1202,
+      "enlarged_height": 76,
+      "text": "'CORSr-6YBEK-IEF4k-vsa/P-FOZmW-RZyhP-Lm/ta-",
+      "confidence": 38.29,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        8,
+        1248,
+        590,
+        32
+      ],
+      "original_width": 602,
+      "original_height": 40,
+      "enlarged_width": 1204,
+      "enlarged_height": 80,
+      "text": "Kjoov-IaOnz-9ga+S-khbpa-Lk4DS-wWPj4-PiGpA-",
+      "confidence": 49.68,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        9,
+        1282,
+        391,
+        29
+      ],
+      "original_width": 403,
+      "original_height": 37,
+      "enlarged_width": 806,
+      "enlarged_height": 74,
+      "text": "~NwHDI-PLMdH-RSryX-gukhT-qvs",
+      "confidence": 43.32,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        9,
+        1348,
+        392,
+        28
+      ],
+      "original_width": 404,
+      "original_height": 36,
+      "enlarged_width": 808,
+      "enlarged_height": 72,
+      "text": "~20:52 2,2,2022 2 Bediener 2",
+      "confidence": 29.57,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        9,
+        1382,
+        591,
+        23
+      ],
+      "original_width": 603,
+      "original_height": 31,
+      "enlarged_width": 1206,
+      "enlarged_height": 62,
+      "text": "~##rrrrrrrttttrtttttttttttttrtrtt*",
+      "confidence": 0.04,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        115,
+        1412,
+        366,
+        31
+      ],
+      "original_width": 378,
+      "original_height": 39,
+      "enlarged_width": 756,
+      "enlarged_height": 78,
+      "text": "Bewirtungsaufwand-Angaben",
+      "confidence": 96.58,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        118,
+        1445,
+        361,
+        31
+      ],
+      "original_width": 373,
+      "original_height": 39,
+      "enlarged_width": 746,
+      "enlarged_height": 78,
+      "text": "(Par.4 Abs.5 Ziff,2 EstG)",
+      "confidence": 80.81,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        10,
+        1480,
+        590,
+        23
+      ],
+      "original_width": 602,
+      "original_height": 31,
+      "enlarged_width": 1204,
+      "enlarged_height": 62,
+      "text": "'##rttrrrrrrrtrrttrttrttttttrt**",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        10,
+        1544,
+        308,
+        29
+      ],
+      "original_width": 320,
+      "original_height": 37,
+      "enlarged_width": 640,
+      "enlarged_height": 74,
+      "text": "~Bewirtete Person(en) ;",
+      "confidence": 47.0,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        12,
+        1873,
+        296,
+        28
+      ],
+      "original_width": 308,
+      "original_height": 36,
+      "enlarged_width": 616,
+      "enlarged_height": 72,
+      "text": "~AnlaB der Bewirtung:",
+      "confidence": 33.88,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        13,
+        2100,
+        322,
+        29
+      ],
+      "original_width": 334,
+      "original_height": 37,
+      "enlarged_width": 668,
+      "enlarged_height": 74,
+      "text": "Hohe der Aufwendungen:",
+      "confidence": 65.42,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        14,
+        2198,
+        390,
+        29
+      ],
+      "original_width": 402,
+      "original_height": 37,
+      "enlarged_width": 804,
+      "enlarged_height": 74,
+      "text": "~bei Bewirtung im Restaurant",
+      "confidence": 43.39,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        17,
+        2296,
+        266,
+        26
+      ],
+      "original_width": 278,
+      "original_height": 34,
+      "enlarged_width": 556,
+      "enlarged_height": 68,
+      "text": "~in anderen FaI Ien:",
+      "confidence": 27.17,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        133,
+        2491,
+        100,
+        24
+      ],
+      "original_width": 112,
+      "original_height": 32,
+      "enlarged_width": 224,
+      "enlarged_height": 64,
+      "text": "~Datum",
+      "confidence": 42.84,
+      "column": 0
+    },
+    {
+      "region": 57,
+      "filename": "region_57.png",
+      "bbox": [
+        14,
+        2492,
+        72,
+        24
+      ],
+      "original_width": 84,
+      "original_height": 32,
+      "enlarged_width": 168,
+      "enlarged_height": 64,
+      "text": "~Ort",
+      "confidence": 23.62,
+      "column": 0
+    },
+    {
+      "region": 58,
+      "filename": "region_58.png",
+      "bbox": [
+        14,
+        2619,
+        191,
+        25
+      ],
+      "original_width": 203,
+      "original_height": 33,
+      "enlarged_width": 406,
+      "enlarged_height": 66,
+      "text": "~Unterschrift",
+      "confidence": 44.21,
+      "column": 0
+    },
+    {
+      "region": 59,
+      "filename": "region_59.png",
+      "bbox": [
+        399,
+        2682,
+        166,
+        25
+      ],
+      "original_width": 178,
+      "original_height": 33,
+      "enlarged_width": 356,
+      "enlarged_height": 66,
+      "text": "~Bediener 2",
+      "confidence": 39.8,
+      "column": 0
+    },
+    {
+      "region": 60,
+      "filename": "region_60.png",
+      "bbox": [
+        53,
+        2683,
+        335,
+        25
+      ],
+      "original_width": 347,
+      "original_height": 33,
+      "enlarged_width": 694,
+      "enlarged_height": 66,
+      "text": "~Sie wurden bedient von:",
+      "confidence": 63.35,
+      "column": 0
+    },
+    {
+      "region": 61,
+      "filename": "region_61.png",
+      "bbox": [
+        93,
+        2714,
+        414,
+        26
+      ],
+      "original_width": 426,
+      "original_height": 34,
+      "enlarged_width": 852,
+      "enlarged_height": 68,
+      "text": "~Vielen Dank fur Ihren Besuch ,",
+      "confidence": 46.41,
+      "column": 0
+    }
+  ]
+}

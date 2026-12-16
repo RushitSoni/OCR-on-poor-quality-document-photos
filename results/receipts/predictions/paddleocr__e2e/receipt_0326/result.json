@@ -1,0 +1,378 @@
+{
+  "image_id": "receipt_0326",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "MAPINONOYAO ETAIPEIA KADE MON. A.E.\n\nE EKM\\H KATATHMATON KADE Y\\MA MIXAJIAKONOYAIOY 27-ACHNA EAPA: AF.AHMHTPIOY 63, AAIMO AQM 999861680 AOY DAE NEIPAIA ANOAEIEH SIANIKH NOSHSH A\\A 1419734 6:41:01 9/9/2022 MICROS CHECK: 8201 YNAASHSIOE: VLACHOS IOANNA ORDER TYPE: To Go\n\n1 Cafe Latte Venti 4,75(% 13.0\n\n1 CheesePieFresh 1,95% 13.0\n\nYNONO 6,70 nEPIBAAIONTIKO TEAIOS O,10 Master Card 6,80 KAO.AE1A AEIA DNA YNOAO WA% 0,08 1 0,02 1 0,10 1 24 5,93 1 0,77 1 6,70 1 13 MAHPOMH 6,80 YNONO 6,80 PEETA 0,00 TEMAXIA 2 ** ive Facebook Fan twv Starbucks** www.facebook.con/StarbucksGreece D9D3B6921BDD5A0861C06A99DC8949 71FCFAAD95 0341 00460400 22090\n\n91838 FFX17002305",
+  "text_raw": "MAPINONOYAO ETAIPEIA KADE MON. A.E.\nE\nEKM\\H KATATHMATON KADE\nY\\MA MIXAJIAKONOYAIOY 27-ACHNA\nEAPA: AF.AHMHTPIOY 63, AAIMO\nAQM 999861680\nAOY DAE NEIPAIA\nANOAEIEH SIANIKH NOSHSH\nA\\A 1419734\n6:41:01  9/9/2022\nMICROS CHECK: 8201\nYNAASHSIOE: VLACHOS IOANNA\nORDER TYPE: To Go\n1 Cafe Latte Venti 4,75(% 13.0\n1 CheesePieFresh 1,95% 13.0\nYNONO 6,70\nnEPIBAAIONTIKO TEAIOS O,10\nMaster Card 6,80\nKAO.AE1A AEIA DNA YNOAO WA%\n0,08 1 0,02 1 0,10 1 24\n5,93 1 0,77 1 6,70 1 13\nMAHPOMH 6,80\nYNONO 6,80\nPEETA 0,00\nTEMAXIA 2\n** ive Facebook Fan twv Starbucks**\nwww.facebook.con/StarbucksGreece\nD9D3B6921BDD5A0861C06A99DC8949\n71FCFAAD95 0341 00460400 22090\n91838 FFX17002305",
+  "n_regions": 30,
+  "n_accepted": 30,
+  "n_rejected": 0,
+  "mean_conf": 94.54,
+  "ocr_time_s": 4.008,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MAPINONOYAO ETAIPEIA KADE MON. A.E.",
+      "confidence": 97.03,
+      "bbox": [
+        92,
+        110,
+        475,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "E",
+      "confidence": 98.27,
+      "bbox": [
+        2,
+        137,
+        31,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "EKM\\H KATATHMATON KADE",
+      "confidence": 97.21,
+      "bbox": [
+        92,
+        176,
+        320,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Y\\MA MIXAJIAKONOYAIOY 27-ACHNA",
+      "confidence": 93.05,
+      "bbox": [
+        92,
+        208,
+        386,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "EAPA: AF.AHMHTPIOY 63, AAIMO",
+      "confidence": 90.43,
+      "bbox": [
+        92,
+        242,
+        388,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "AQM 999861680",
+      "confidence": 98.55,
+      "bbox": [
+        90,
+        273,
+        178,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "AOY DAE NEIPAIA",
+      "confidence": 92.38,
+      "bbox": [
+        90,
+        306,
+        202,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "ANOAEIEH SIANIKH NOSHSH",
+      "confidence": 90.35,
+      "bbox": [
+        92,
+        371,
+        334,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "A\\A 1419734",
+      "confidence": 98.98,
+      "bbox": [
+        90,
+        404,
+        151,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "6:41:01  9/9/2022",
+      "confidence": 98.96,
+      "bbox": [
+        89,
+        437,
+        271,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MICROS CHECK: 8201",
+      "confidence": 97.35,
+      "bbox": [
+        92,
+        472,
+        239,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "YNAASHSIOE: VLACHOS IOANNA",
+      "confidence": 90.87,
+      "bbox": [
+        90,
+        503,
+        335,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "ORDER TYPE: To Go",
+      "confidence": 99.02,
+      "bbox": [
+        90,
+        533,
+        230,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 Cafe Latte Venti 4,75(% 13.0",
+      "confidence": 89.03,
+      "bbox": [
+        95,
+        601,
+        465,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "1 CheesePieFresh 1,95% 13.0",
+      "confidence": 98.42,
+      "bbox": [
+        90,
+        634,
+        470,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "YNONO 6,70",
+      "confidence": 92.5,
+      "bbox": [
+        89,
+        698,
+        382,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "nEPIBAAIONTIKO TEAIOS O,10",
+      "confidence": 85.29,
+      "bbox": [
+        89,
+        763,
+        324,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Master Card 6,80",
+      "confidence": 98.91,
+      "bbox": [
+        90,
+        799,
+        380,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "KAO.AE1A AEIA DNA YNOAO WA%",
+      "confidence": 81.9,
+      "bbox": [
+        87,
+        861,
+        405,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "0,08 1 0,02 1 0,10 1 24",
+      "confidence": 87.1,
+      "bbox": [
+        89,
+        926,
+        403,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "5,93 1 0,77 1 6,70 1 13",
+      "confidence": 89.27,
+      "bbox": [
+        89,
+        959,
+        405,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "MAHPOMH 6,80",
+      "confidence": 93.92,
+      "bbox": [
+        87,
+        1023,
+        330,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "YNONO 6,80",
+      "confidence": 91.44,
+      "bbox": [
+        89,
+        1055,
+        326,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "PEETA 0,00",
+      "confidence": 95.92,
+      "bbox": [
+        85,
+        1083,
+        330,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "TEMAXIA 2",
+      "confidence": 99.93,
+      "bbox": [
+        92,
+        1153,
+        121,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "** ive Facebook Fan twv Starbucks**",
+      "confidence": 96.43,
+      "bbox": [
+        90,
+        1218,
+        466,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "www.facebook.con/StarbucksGreece",
+      "confidence": 98.26,
+      "bbox": [
+        115,
+        1253,
+        429,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "D9D3B6921BDD5A0861C06A99DC8949",
+      "confidence": 98.56,
+      "bbox": [
+        90,
+        1315,
+        401,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "71FCFAAD95 0341 00460400 22090",
+      "confidence": 98.94,
+      "bbox": [
+        90,
+        1347,
+        401,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "91838 FFX17002305",
+      "confidence": 97.84,
+      "bbox": [
+        92,
+        1382,
+        224,
+        26
+      ],
+      "column": 0
+    }
+  ]
+}

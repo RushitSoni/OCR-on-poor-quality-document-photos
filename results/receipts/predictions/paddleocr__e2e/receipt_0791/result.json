@@ -1,0 +1,462 @@
+{
+  "image_id": "receipt_0791",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIM BLOCK DAS HAMBURGER ORIGINAL Jim Block Restaurant DammtorstraBe 29-32120354 Hamburg Te1.0403208 83 60www.jim-block.c RECHNUNG 19.08.202322:04 K.2 *OdenvaldstraBe *\n\n1 JB Cheese Menu 13,10\n\nPommes Frites Cola031 Ketchup Summe: 13,10 Eurocard/ Mastercard 1,00e Eurocard / Mastercard 12,10 Netto Steuer incl.19%Mwst 3,398 045 inc1.7% Mwst 067 Steuernr.:50/719/01221 Belegstart:19.08.2023 22:04:22 TrNr:341540 Beg.:2023-08-19 22:04:22 Ende:2023-08-19 22:04:52 TSE:e69b67eee7432e1109aff973b583e2fb7f c6ecd892b91a84f3063a831a6994e9 SigZ: 728463 Sign:HkZGi5+0ZNktvN4PVAdyKkia22ogwJQWQ1 egf2zHu8GCfkK/rQihgFwAFmXpS4AuYfxD Fg820DkMER0PLoiyy/o5okt7qaj rd07oDu V841wq0R3beXLFfLBFyQKDiAno KSNr:V205360063 Rechnung Nr.237/ID2-7342 Jet2t! JB hat eine neue Website mit eigenem Online Take Away!\n\nTag und Uhrzeit bestimmst du Check dafur:www.jim-block.de",
+  "text_raw": "JB\nJIM BLOCK\nDAS HAMBURGER ORIGINAL\nJim Block Restaurant\nDammtorstraBe 29-32120354 Hamburg\nTe1.0403208 83 60www.jim-block.c\nRECHNUNG\n19.08.202322:04 K.2\n*OdenvaldstraBe *\n1 JB Cheese Menu 13,10\nPommes Frites\nCola031\nKetchup\nSumme: 13,10\nEurocard/ Mastercard 1,00e\nEurocard / Mastercard 12,10\nNetto Steuer\nincl.19%Mwst 3,398 045\ninc1.7% Mwst 067\nSteuernr.:50/719/01221\nBelegstart:19.08.2023 22:04:22\nTrNr:341540\nBeg.:2023-08-19 22:04:22\nEnde:2023-08-19 22:04:52\nTSE:e69b67eee7432e1109aff973b583e2fb7f\nc6ecd892b91a84f3063a831a6994e9\nSigZ: 728463\nSign:HkZGi5+0ZNktvN4PVAdyKkia22ogwJQWQ1\negf2zHu8GCfkK/rQihgFwAFmXpS4AuYfxD\nFg820DkMER0PLoiyy/o5okt7qaj rd07oDu\nV841wq0R3beXLFfLBFyQKDiAno\nKSNr:V205360063\nRechnung Nr.237/ID2-7342\nJet2t! JB hat eine neue Website\nmit eigenem Online Take Away!\nTag und Uhrzeit bestimmst du\nCheck dafur:www.jim-block.de",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": 94.82,
+  "ocr_time_s": 3.533,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 99.6,
+      "bbox": [
+        242,
+        168,
+        138,
+        97
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIM BLOCK",
+      "confidence": 94.29,
+      "bbox": [
+        39,
+        351,
+        529,
+        65
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "DAS HAMBURGER ORIGINAL",
+      "confidence": 94.85,
+      "bbox": [
+        82,
+        426,
+        450,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jim Block Restaurant",
+      "confidence": 96.36,
+      "bbox": [
+        179,
+        485,
+        271,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "DammtorstraBe 29-32120354 Hamburg",
+      "confidence": 95.85,
+      "bbox": [
+        80,
+        509,
+        464,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Te1.0403208 83 60www.jim-block.c",
+      "confidence": 90.8,
+      "bbox": [
+        53,
+        533,
+        520,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "RECHNUNG",
+      "confidence": 99.29,
+      "bbox": [
+        29,
+        616,
+        157,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "19.08.202322:04 K.2",
+      "confidence": 95.59,
+      "bbox": [
+        31,
+        648,
+        201,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "*OdenvaldstraBe *",
+      "confidence": 91.46,
+      "bbox": [
+        29,
+        799,
+        360,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 JB Cheese Menu 13,10",
+      "confidence": 94.67,
+      "bbox": [
+        68,
+        935,
+        500,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pommes Frites",
+      "confidence": 93.23,
+      "bbox": [
+        109,
+        962,
+        179,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Cola031",
+      "confidence": 97.2,
+      "bbox": [
+        114,
+        991,
+        130,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Ketchup",
+      "confidence": 97.25,
+      "bbox": [
+        106,
+        1010,
+        107,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Summe: 13,10",
+      "confidence": 92.31,
+      "bbox": [
+        23,
+        1061,
+        552,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Eurocard/ Mastercard 1,00e",
+      "confidence": 89.91,
+      "bbox": [
+        58,
+        1213,
+        510,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Eurocard / Mastercard 12,10",
+      "confidence": 93.44,
+      "bbox": [
+        56,
+        1240,
+        512,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Netto Steuer",
+      "confidence": 99.68,
+      "bbox": [
+        334,
+        1314,
+        233,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "incl.19%Mwst 3,398 045",
+      "confidence": 90.23,
+      "bbox": [
+        41,
+        1337,
+        527,
+        71
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "inc1.7% Mwst 067",
+      "confidence": 92.83,
+      "bbox": [
+        46,
+        1365,
+        523,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Steuernr.:50/719/01221",
+      "confidence": 98.42,
+      "bbox": [
+        29,
+        1425,
+        310,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Belegstart:19.08.2023 22:04:22",
+      "confidence": 94.44,
+      "bbox": [
+        29,
+        1476,
+        416,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "TrNr:341540",
+      "confidence": 96.93,
+      "bbox": [
+        29,
+        1497,
+        172,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Beg.:2023-08-19 22:04:22",
+      "confidence": 92.02,
+      "bbox": [
+        29,
+        1522,
+        339,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Ende:2023-08-19 22:04:52",
+      "confidence": 93.91,
+      "bbox": [
+        29,
+        1549,
+        341,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "TSE:e69b67eee7432e1109aff973b583e2fb7f",
+      "confidence": 98.13,
+      "bbox": [
+        34,
+        1581,
+        529,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "c6ecd892b91a84f3063a831a6994e9",
+      "confidence": 99.44,
+      "bbox": [
+        109,
+        1605,
+        404,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "SigZ: 728463",
+      "confidence": 91.81,
+      "bbox": [
+        29,
+        1626,
+        168,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Sign:HkZGi5+0ZNktvN4PVAdyKkia22ogwJQWQ1",
+      "confidence": 93.58,
+      "bbox": [
+        27,
+        1656,
+        536,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "egf2zHu8GCfkK/rQihgFwAFmXpS4AuYfxD",
+      "confidence": 95.79,
+      "bbox": [
+        109,
+        1683,
+        454,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Fg820DkMER0PLoiyy/o5okt7qaj rd07oDu",
+      "confidence": 95.44,
+      "bbox": [
+        114,
+        1712,
+        452,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "V841wq0R3beXLFfLBFyQKDiAno",
+      "confidence": 92.45,
+      "bbox": [
+        111,
+        1731,
+        351,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "KSNr:V205360063",
+      "confidence": 96.75,
+      "bbox": [
+        29,
+        1763,
+        220,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Rechnung Nr.237/ID2-7342",
+      "confidence": 95.44,
+      "bbox": [
+        29,
+        2168,
+        428,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Jet2t! JB hat eine neue Website",
+      "confidence": 92.58,
+      "bbox": [
+        102,
+        2219,
+        413,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "mit eigenem Online Take Away!",
+      "confidence": 92.06,
+      "bbox": [
+        114,
+        2245,
+        389,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Tag und Uhrzeit bestimmst du",
+      "confidence": 94.23,
+      "bbox": [
+        121,
+        2272,
+        380,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Check dafur:www.jim-block.de",
+      "confidence": 95.91,
+      "bbox": [
+        121,
+        2297,
+        389,
+        31
+      ],
+      "column": 0
+    }
+  ]
+}

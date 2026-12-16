@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_1171",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRANSACCION ELECTRONICA LINEA:5 ESTACION:182 VEST:1 HAQ:4 TAR 30K: 144296 1 OPERACION: 000000017630 AUTORIZACION: 383133323238 THPORTE:5,80 € TIPO BILLETE:Sencillo ABC NUM. SERIE BILLETE: 2095095478 CANTIDAD: 1 FUC: 285766010 TIPO TRANSACCION: Venta ARC:00",
+  "text_raw": "F.G.V.\nTRANSACCION ELECTRONICA\nSEO OOOO TIA TIO AR OA RI ARTI AA ROH A ARIF\nLINEA:5 ESTACION:182 VEST:1 HAQ:4\nNUM. SERIE:4282 FECHA: 16/05/22 19:58\nTAR 30K: 144296 1\nOPERACION: 000000017630\nAUTORIZACION: 383133323238\nTHPORTE:5,80 €\nTIPO BILLETE:Sencillo ABC\nNUM. SERIE BILLETE: 2095095478\nCANTIDAD: 1\nFUC: 285766010\nTIPO TRANSACCION: Venta\nARC:00\nA1D:A0000000041010\nAPP LABEL :Hastercard\nJAE GOO A dOI A I A IO II I IA IATA IA RAIA KA",
+  "n_regions": 18,
+  "n_accepted": 12,
+  "n_rejected": 6,
+  "mean_conf": 78.11,
+  "ocr_time_s": 0.403,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "F.G.V.",
+      "confidence": 0.0,
+      "bbox": [
+        141,
+        148,
+        147,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "TRANSACCION ELECTRONICA",
+      "confidence": 91.5,
+      "bbox": [
+        31,
+        225,
+        402,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "SEO OOOO TIA TIO AR OA RI ARTI AA ROH A ARIF",
+      "confidence": 34.5,
+      "bbox": [
+        12,
+        283,
+        424,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "LINEA:5 ESTACION:182 VEST:1 HAQ:4",
+      "confidence": 79.75,
+      "bbox": [
+        47,
+        317,
+        316,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "NUM. SERIE:4282 FECHA: 16/05/22 19:58",
+      "confidence": 48.8,
+      "bbox": [
+        47,
+        340,
+        316,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TAR 30K: 144296 1",
+      "confidence": 54.75,
+      "bbox": [
+        47,
+        382,
+        176,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "OPERACION: 000000017630",
+      "confidence": 67.0,
+      "bbox": [
+        47,
+        409,
+        193,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "AUTORIZACION: 383133323238",
+      "confidence": 87.0,
+      "bbox": [
+        47,
+        431,
+        219,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "THPORTE:5,80 €",
+      "confidence": 81.5,
+      "bbox": [
+        48,
+        478,
+        121,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "TIPO BILLETE:Sencillo ABC",
+      "confidence": 83.33,
+      "bbox": [
+        47,
+        500,
+        219,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "NUM. SERIE BILLETE: 2095095478",
+      "confidence": 74.0,
+      "bbox": [
+        47,
+        523,
+        246,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "CANTIDAD: 1",
+      "confidence": 76.0,
+      "bbox": [
+        47,
+        543,
+        90,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "FUC: 285766010",
+      "confidence": 84.5,
+      "bbox": [
+        47,
+        578,
+        113,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "TIPO TRANSACCION: Venta",
+      "confidence": 78.0,
+      "bbox": [
+        47,
+        600,
+        193,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "ARC:00",
+      "confidence": 80.0,
+      "bbox": [
+        47,
+        624,
+        52,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "A1D:A0000000041010",
+      "confidence": 33.0,
+      "bbox": [
+        47,
+        646,
+        157,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "APP LABEL :Hastercard",
+      "confidence": 39.67,
+      "bbox": [
+        47,
+        668,
+        175,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "JAE GOO A dOI A I A IO II I IA IATA IA RAIA KA",
+      "confidence": 15.93,
+      "bbox": [
+        16,
+        701,
+        420,
+        28
+      ],
+      "column": 0
+    }
+  ]
+}

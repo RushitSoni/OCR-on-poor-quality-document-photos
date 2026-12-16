@@ -1,0 +1,222 @@
+{
+  "image_id": "receipt_0335",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Enjoy your 18 min4 Adult One-way ticket Valid 90 days SEK/320 Receipt Incl6%VAT8/11 Valid 90 daysfrom 2024-02-0907:34 TVM20 TIC#:Q101-0000663944 WORLDLINE Ret:59927228029 MASTERCARD TVR D0ODDGE00O TSIO000 /1 11WLN 903NLWY6VSEK00320.00 AID.A0000000041010 Shop:30059927 Term.8161003005992722 Arlanda express",
+  "text_raw": "Enjoy your 18 min4\nAdult\nOne-way ticket\nValid 90 days\nSEK/320 Receipt\nIncl6%VAT8/11\nValid 90 daysfrom\n2024-02-0907:34\nTVM20 TIC#:Q101-0000663944\nWORLDLINE Ret:59927228029\nMASTERCARD\nTVR D0ODDGE00O TSIO000\n/1 11WLN 903NLWY6VSEK00320.00\nAID.A0000000041010\nShop:30059927 Term.8161003005992722\nArlanda\nexpress",
+  "n_regions": 17,
+  "n_accepted": 17,
+  "n_rejected": 0,
+  "mean_conf": 93.79,
+  "ocr_time_s": 1.884,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Enjoy your 18 min4",
+      "confidence": 95.74,
+      "bbox": [
+        115,
+        26,
+        195,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Adult",
+      "confidence": 93.66,
+      "bbox": [
+        27,
+        56,
+        105,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "One-way ticket",
+      "confidence": 99.58,
+      "bbox": [
+        29,
+        96,
+        297,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Valid 90 days",
+      "confidence": 93.38,
+      "bbox": [
+        25,
+        138,
+        139,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "SEK/320 Receipt",
+      "confidence": 98.82,
+      "bbox": [
+        27,
+        217,
+        344,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Incl6%VAT8/11",
+      "confidence": 85.65,
+      "bbox": [
+        27,
+        261,
+        186,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Valid 90 daysfrom",
+      "confidence": 92.92,
+      "bbox": [
+        25,
+        284,
+        191,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "2024-02-0907:34",
+      "confidence": 96.99,
+      "bbox": [
+        25,
+        330,
+        188,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "TVM20 TIC#:Q101-0000663944",
+      "confidence": 95.72,
+      "bbox": [
+        22,
+        370,
+        342,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "WORLDLINE Ret:59927228029",
+      "confidence": 96.13,
+      "bbox": [
+        22,
+        389,
+        301,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MASTERCARD",
+      "confidence": 98.22,
+      "bbox": [
+        194,
+        409,
+        115,
+        17
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TVR D0ODDGE00O TSIO000",
+      "confidence": 63.96,
+      "bbox": [
+        25,
+        446,
+        225,
+        14
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "/1 11WLN 903NLWY6VSEK00320.00",
+      "confidence": 89.31,
+      "bbox": [
+        24,
+        464,
+        256,
+        14
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "AID.A0000000041010",
+      "confidence": 98.34,
+      "bbox": [
+        192,
+        481,
+        139,
+        14
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Shop:30059927 Term.8161003005992722",
+      "confidence": 96.22,
+      "bbox": [
+        24,
+        497,
+        331,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Arlanda",
+      "confidence": 99.87,
+      "bbox": [
+        146,
+        522,
+        125,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "express",
+      "confidence": 99.85,
+      "bbox": [
+        155,
+        551,
+        117,
+        23
+      ],
+      "column": 0
+    }
+  ]
+}

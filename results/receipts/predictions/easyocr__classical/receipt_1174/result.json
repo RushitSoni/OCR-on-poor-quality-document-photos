@@ -1,0 +1,1055 @@
+{
+  "image_id": "receipt_1174",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Kvitto Tekniska museet ~Kundens kopia, spara kvittot ~Telefon: 08-450 56 00 Sal jare: Maria Ix Entre Vuxen ~Total: ~Brutto ~Netto Betalsatt Kort ~Kortinlosen ~2019-05-02 11:06 ~Debit MasterCard ~Contactless ~REF : 283640 NJRMES KCI ~RESP: 00 ~PERIOD: 653 ~150,00 ~2019-05-02 11:06:42 ~Tack till var huvudpar tner Ericsson!",
+  "text_raw": "0  0 0 \"\n30 \" 4 2 ? \"\nd\nd\n~u0bo\n3D  0 0   90   4\n3ebb0 58\nd\n3a ] 0 \" 4\n3o \" \" \" 4\n4o\nd\nd\nKvitto\nTekniska museet\n~Kundens kopia, spara kvittot\n~Telefon:   08-450 56 00\n~Museivageri 7\n~Adress;:\n~115 27 STOCKHOLM\n~Org.nr.:  802005-9187\nSal jare:   Maria\n~1 Entre Irifo\n~Kassa:\n~150,00\nIx Entre Vuxen\n~Total:\n~150 , 00\n~SEK (752)\n~Mos\n~Brutto\n~Moms %\n~Netto\n~0,00\n~150 ,00\n30\n~150,00\nBetalsatt\n~150,00\nKort\n~Vaxel\n~0,00\n~Kvitto; 1030366\n~Kortinlosen\n~BuT IKSNR :   76026541\n~TERM:   16553808-712421\n~2019-05-02 11:06\n~Debit MasterCard\n~Contactless\n~*xxxtt****t*2825-2\n~AiD: 40000000041010\n~TVR: 0000000001\n~REF : 283640 NJRMES KCI\n~RESP: 00\n~PERIOD: 653\n~KoP\n~SEK\n~150,00\n~GODKANT\n~2019-05-02 11:06:42\n~Tack till var huvudpar tner Ericsson!",
+  "n_regions": 61,
+  "n_accepted": 21,
+  "n_rejected": 40,
+  "mean_conf": 67.08,
+  "ocr_time_s": 5.066,
+  "prep_time_s": 0.13,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        440,
+        102,
+        164,
+        12
+      ],
+      "original_width": 176,
+      "original_height": 20,
+      "enlarged_width": 352,
+      "enlarged_height": 40,
+      "text": "0  0 0 \"",
+      "confidence": 9.75,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        190,
+        103,
+        222,
+        13
+      ],
+      "original_width": 234,
+      "original_height": 21,
+      "enlarged_width": 468,
+      "enlarged_height": 42,
+      "text": "30 \" 4 2 ? \"",
+      "confidence": 2.25,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        57,
+        104,
+        47,
+        12
+      ],
+      "original_width": 59,
+      "original_height": 20,
+      "enlarged_width": 118,
+      "enlarged_height": 40,
+      "text": "d",
+      "confidence": 3.05,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        116,
+        104,
+        47,
+        12
+      ],
+      "original_width": 59,
+      "original_height": 20,
+      "enlarged_width": 118,
+      "enlarged_height": 40,
+      "text": "d",
+      "confidence": 1.24,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        513,
+        117,
+        91,
+        12
+      ],
+      "original_width": 103,
+      "original_height": 20,
+      "enlarged_width": 206,
+      "enlarged_height": 40,
+      "text": "~u0bo",
+      "confidence": 0.36,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        263,
+        118,
+        238,
+        12
+      ],
+      "original_width": 250,
+      "original_height": 20,
+      "enlarged_width": 500,
+      "enlarged_height": 40,
+      "text": "3D  0 0   90   4",
+      "confidence": 5.79,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        116,
+        119,
+        134,
+        12
+      ],
+      "original_width": 146,
+      "original_height": 20,
+      "enlarged_width": 292,
+      "enlarged_height": 40,
+      "text": "3ebb0 58",
+      "confidence": 0.35,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        57,
+        120,
+        47,
+        11
+      ],
+      "original_width": 59,
+      "original_height": 19,
+      "enlarged_width": 118,
+      "enlarged_height": 38,
+      "text": "d",
+      "confidence": 2.36,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        410,
+        132,
+        194,
+        12
+      ],
+      "original_width": 206,
+      "original_height": 20,
+      "enlarged_width": 412,
+      "enlarged_height": 40,
+      "text": "3a ] 0 \" 4",
+      "confidence": 3.48,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        190,
+        133,
+        193,
+        13
+      ],
+      "original_width": 205,
+      "original_height": 21,
+      "enlarged_width": 410,
+      "enlarged_height": 42,
+      "text": "3o \" \" \" 4",
+      "confidence": 2.13,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        116,
+        134,
+        47,
+        12
+      ],
+      "original_width": 59,
+      "original_height": 20,
+      "enlarged_width": 118,
+      "enlarged_height": 40,
+      "text": "4o",
+      "confidence": 0.95,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        58,
+        135,
+        46,
+        11
+      ],
+      "original_width": 58,
+      "original_height": 19,
+      "enlarged_width": 116,
+      "enlarged_height": 38,
+      "text": "d",
+      "confidence": 7.69,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        58,
+        149,
+        46,
+        12
+      ],
+      "original_width": 58,
+      "original_height": 20,
+      "enlarged_width": 116,
+      "enlarged_height": 40,
+      "text": "d",
+      "confidence": 3.38,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        230,
+        221,
+        174,
+        40
+      ],
+      "original_width": 186,
+      "original_height": 48,
+      "enlarged_width": 372,
+      "enlarged_height": 96,
+      "text": "Kvitto",
+      "confidence": 99.99,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        125,
+        281,
+        386,
+        42
+      ],
+      "original_width": 398,
+      "original_height": 50,
+      "enlarged_width": 796,
+      "enlarged_height": 100,
+      "text": "Tekniska museet",
+      "confidence": 99.99,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        141,
+        344,
+        365,
+        26
+      ],
+      "original_width": 377,
+      "original_height": 34,
+      "enlarged_width": 754,
+      "enlarged_height": 68,
+      "text": "~Kundens kopia, spara kvittot",
+      "confidence": 54.24,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        18,
+        407,
+        293,
+        22
+      ],
+      "original_width": 305,
+      "original_height": 30,
+      "enlarged_width": 610,
+      "enlarged_height": 60,
+      "text": "~Telefon:   08-450 56 00",
+      "confidence": 53.92,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        136,
+        438,
+        176,
+        25
+      ],
+      "original_width": 188,
+      "original_height": 33,
+      "enlarged_width": 376,
+      "enlarged_height": 66,
+      "text": "~Museivageri 7",
+      "confidence": 30.05,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        18,
+        439,
+        114,
+        21
+      ],
+      "original_width": 126,
+      "original_height": 29,
+      "enlarged_width": 252,
+      "enlarged_height": 58,
+      "text": "~Adress;:",
+      "confidence": 38.36,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        138,
+        469,
+        221,
+        22
+      ],
+      "original_width": 233,
+      "original_height": 30,
+      "enlarged_width": 466,
+      "enlarged_height": 60,
+      "text": "~115 27 STOCKHOLM",
+      "confidence": 37.55,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        18,
+        500,
+        282,
+        25
+      ],
+      "original_width": 294,
+      "original_height": 33,
+      "enlarged_width": 588,
+      "enlarged_height": 66,
+      "text": "~Org.nr.:  802005-9187",
+      "confidence": 27.09,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        18,
+        532,
+        212,
+        25
+      ],
+      "original_width": 224,
+      "original_height": 33,
+      "enlarged_width": 448,
+      "enlarged_height": 66,
+      "text": "Sal jare:   Maria",
+      "confidence": 69.77,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        138,
+        562,
+        174,
+        22
+      ],
+      "original_width": 186,
+      "original_height": 30,
+      "enlarged_width": 372,
+      "enlarged_height": 60,
+      "text": "~1 Entre Irifo",
+      "confidence": 49.94,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        18,
+        564,
+        102,
+        20
+      ],
+      "original_width": 114,
+      "original_height": 28,
+      "enlarged_width": 228,
+      "enlarged_height": 56,
+      "text": "~Kassa:",
+      "confidence": 38.41,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        445,
+        624,
+        102,
+        22
+      ],
+      "original_width": 114,
+      "original_height": 30,
+      "enlarged_width": 228,
+      "enlarged_height": 60,
+      "text": "~150,00",
+      "confidence": 46.43,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        21,
+        626,
+        197,
+        21
+      ],
+      "original_width": 209,
+      "original_height": 29,
+      "enlarged_width": 418,
+      "enlarged_height": 58,
+      "text": "Ix Entre Vuxen",
+      "confidence": 94.01,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        19,
+        687,
+        102,
+        22
+      ],
+      "original_width": 114,
+      "original_height": 30,
+      "enlarged_width": 228,
+      "enlarged_height": 60,
+      "text": "~Total:",
+      "confidence": 56.83,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        445,
+        687,
+        104,
+        22
+      ],
+      "original_width": 116,
+      "original_height": 30,
+      "enlarged_width": 232,
+      "enlarged_height": 60,
+      "text": "~150 , 00",
+      "confidence": 27.37,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        19,
+        719,
+        137,
+        23
+      ],
+      "original_width": 149,
+      "original_height": 31,
+      "enlarged_width": 298,
+      "enlarged_height": 62,
+      "text": "~SEK (752)",
+      "confidence": 26.13,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        313,
+        780,
+        82,
+        21
+      ],
+      "original_width": 94,
+      "original_height": 29,
+      "enlarged_width": 188,
+      "enlarged_height": 58,
+      "text": "~Mos",
+      "confidence": 27.24,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        419,
+        780,
+        106,
+        21
+      ],
+      "original_width": 118,
+      "original_height": 29,
+      "enlarged_width": 236,
+      "enlarged_height": 58,
+      "text": "~Brutto",
+      "confidence": 53.58,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        31,
+        781,
+        104,
+        21
+      ],
+      "original_width": 116,
+      "original_height": 29,
+      "enlarged_width": 232,
+      "enlarged_height": 58,
+      "text": "~Moms %",
+      "confidence": 39.16,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        172,
+        781,
+        93,
+        20
+      ],
+      "original_width": 105,
+      "original_height": 28,
+      "enlarged_width": 210,
+      "enlarged_height": 56,
+      "text": "~Netto",
+      "confidence": 54.92,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        313,
+        811,
+        82,
+        22
+      ],
+      "original_width": 94,
+      "original_height": 30,
+      "enlarged_width": 188,
+      "enlarged_height": 60,
+      "text": "~0,00",
+      "confidence": 33.56,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        422,
+        811,
+        103,
+        22
+      ],
+      "original_width": 115,
+      "original_height": 30,
+      "enlarged_width": 230,
+      "enlarged_height": 60,
+      "text": "~150 ,00",
+      "confidence": 30.83,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        89,
+        812,
+        47,
+        21
+      ],
+      "original_width": 59,
+      "original_height": 29,
+      "enlarged_width": 118,
+      "enlarged_height": 58,
+      "text": "30",
+      "confidence": 8.81,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        162,
+        812,
+        103,
+        22
+      ],
+      "original_width": 115,
+      "original_height": 30,
+      "enlarged_width": 230,
+      "enlarged_height": 60,
+      "text": "~150,00",
+      "confidence": 30.81,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        19,
+        874,
+        141,
+        21
+      ],
+      "original_width": 153,
+      "original_height": 29,
+      "enlarged_width": 306,
+      "enlarged_height": 58,
+      "text": "Betalsatt",
+      "confidence": 91.23,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        445,
+        904,
+        103,
+        22
+      ],
+      "original_width": 115,
+      "original_height": 30,
+      "enlarged_width": 230,
+      "enlarged_height": 60,
+      "text": "~150,00",
+      "confidence": 44.17,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        19,
+        905,
+        82,
+        21
+      ],
+      "original_width": 94,
+      "original_height": 29,
+      "enlarged_width": 188,
+      "enlarged_height": 58,
+      "text": "Kort",
+      "confidence": 99.98,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        19,
+        935,
+        91,
+        21
+      ],
+      "original_width": 103,
+      "original_height": 29,
+      "enlarged_width": 206,
+      "enlarged_height": 58,
+      "text": "~Vaxel",
+      "confidence": 42.13,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        467,
+        935,
+        81,
+        22
+      ],
+      "original_width": 93,
+      "original_height": 30,
+      "enlarged_width": 186,
+      "enlarged_height": 60,
+      "text": "~0,00",
+      "confidence": 35.18,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        19,
+        1029,
+        211,
+        21
+      ],
+      "original_width": 223,
+      "original_height": 29,
+      "enlarged_width": 446,
+      "enlarged_height": 58,
+      "text": "~Kvitto; 1030366",
+      "confidence": 39.16,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        19,
+        1123,
+        164,
+        21
+      ],
+      "original_width": 176,
+      "original_height": 29,
+      "enlarged_width": 352,
+      "enlarged_height": 58,
+      "text": "~Kortinlosen",
+      "confidence": 63.89,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        19,
+        1154,
+        243,
+        20
+      ],
+      "original_width": 255,
+      "original_height": 28,
+      "enlarged_width": 510,
+      "enlarged_height": 56,
+      "text": "~BuT IKSNR :   76026541",
+      "confidence": 25.55,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        19,
+        1184,
+        279,
+        21
+      ],
+      "original_width": 291,
+      "original_height": 29,
+      "enlarged_width": 582,
+      "enlarged_height": 58,
+      "text": "~TERM:   16553808-712421",
+      "confidence": 36.6,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        19,
+        1215,
+        223,
+        21
+      ],
+      "original_width": 235,
+      "original_height": 29,
+      "enlarged_width": 470,
+      "enlarged_height": 58,
+      "text": "~2019-05-02 11:06",
+      "confidence": 61.81,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        19,
+        1277,
+        223,
+        21
+      ],
+      "original_width": 235,
+      "original_height": 29,
+      "enlarged_width": 470,
+      "enlarged_height": 58,
+      "text": "~Debit MasterCard",
+      "confidence": 65.31,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        19,
+        1308,
+        164,
+        22
+      ],
+      "original_width": 176,
+      "original_height": 30,
+      "enlarged_width": 352,
+      "enlarged_height": 60,
+      "text": "~Contactless",
+      "confidence": 67.94,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        19,
+        1340,
+        246,
+        21
+      ],
+      "original_width": 258,
+      "original_height": 29,
+      "enlarged_width": 516,
+      "enlarged_height": 58,
+      "text": "~*xxxtt****t*2825-2",
+      "confidence": 7.88,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        19,
+        1371,
+        258,
+        21
+      ],
+      "original_width": 270,
+      "original_height": 29,
+      "enlarged_width": 540,
+      "enlarged_height": 58,
+      "text": "~AiD: 40000000041010",
+      "confidence": 24.42,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        19,
+        1402,
+        208,
+        21
+      ],
+      "original_width": 220,
+      "original_height": 29,
+      "enlarged_width": 440,
+      "enlarged_height": 58,
+      "text": "~TVR: 0000000001",
+      "confidence": 31.08,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        19,
+        1432,
+        291,
+        21
+      ],
+      "original_width": 303,
+      "original_height": 29,
+      "enlarged_width": 606,
+      "enlarged_height": 58,
+      "text": "~REF : 283640 NJRMES KCI",
+      "confidence": 52.97,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        19,
+        1464,
+        129,
+        20
+      ],
+      "original_width": 141,
+      "original_height": 28,
+      "enlarged_width": 282,
+      "enlarged_height": 56,
+      "text": "~RESP: 00",
+      "confidence": 50.6,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        19,
+        1494,
+        164,
+        21
+      ],
+      "original_width": 176,
+      "original_height": 29,
+      "enlarged_width": 352,
+      "enlarged_height": 58,
+      "text": "~PERIOD: 653",
+      "confidence": 60.46,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        19,
+        1555,
+        70,
+        21
+      ],
+      "original_width": 82,
+      "original_height": 29,
+      "enlarged_width": 164,
+      "enlarged_height": 58,
+      "text": "~KoP",
+      "confidence": 13.63,
+      "column": 0
+    },
+    {
+      "region": 57,
+      "filename": "region_57.png",
+      "bbox": [
+        19,
+        1586,
+        69,
+        21
+      ],
+      "original_width": 81,
+      "original_height": 29,
+      "enlarged_width": 162,
+      "enlarged_height": 58,
+      "text": "~SEK",
+      "confidence": 18.75,
+      "column": 0
+    },
+    {
+      "region": 58,
+      "filename": "region_58.png",
+      "bbox": [
+        233,
+        1586,
+        103,
+        21
+      ],
+      "original_width": 115,
+      "original_height": 29,
+      "enlarged_width": 230,
+      "enlarged_height": 58,
+      "text": "~150,00",
+      "confidence": 52.3,
+      "column": 0
+    },
+    {
+      "region": 59,
+      "filename": "region_59.png",
+      "bbox": [
+        19,
+        1616,
+        116,
+        21
+      ],
+      "original_width": 128,
+      "original_height": 29,
+      "enlarged_width": 256,
+      "enlarged_height": 58,
+      "text": "~GODKANT",
+      "confidence": 37.42,
+      "column": 0
+    },
+    {
+      "region": 60,
+      "filename": "region_60.png",
+      "bbox": [
+        19,
+        1647,
+        258,
+        21
+      ],
+      "original_width": 270,
+      "original_height": 29,
+      "enlarged_width": 540,
+      "enlarged_height": 58,
+      "text": "~2019-05-02 11:06:42",
+      "confidence": 52.42,
+      "column": 0
+    },
+    {
+      "region": 61,
+      "filename": "region_61.png",
+      "bbox": [
+        90,
+        1738,
+        455,
+        25
+      ],
+      "original_width": 467,
+      "original_height": 33,
+      "enlarged_width": 934,
+      "enlarged_height": 66,
+      "text": "~Tack till var huvudpar tner Ericsson!",
+      "confidence": 52.53,
+      "column": 0
+    }
+  ]
+}

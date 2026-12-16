@@ -1,0 +1,510 @@
+{
+  "image_id": "receipt_0967",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "OLYMP Restaurant 0lymp Dammstrasse 2\n\n04229 Leipzig\n\nTel:0341-4807833 RECHNUNG Nr.:10038230 05.01.202219:44 Seite:1 Tisch: 20\n\n2 0,41Bitburger 3,60 7,20\n\n20,41Schwarzbier 3,70 7,40\n\n1 0,41 Apfelschorl 3,80 3,80\n\n2 Metaxa Platte 17,30 34,60\n\n1OdysseusPlatte 15,90 15,90\n\n1 0,2 A,Schorle 2,30 2,30\n\nSumme: 71,206 Eurocard/Mastercard 71,20 Netto Steuer Brutto 7%Must 47.206 3.306 50.506 19%Must 17,396 3.316 20,70 Steuernr.:DE237/115/03374 Vorgangsbeginn :05.01.202219:44:49 Vorgangsende:05.01.202219:44:49 TSE Serienunner: 69FF752BCC47F5383AC6AB0F59A0FE33BAB87ADFC4 265604B05228F33BE1DE79 Kassenseriennr.: OLYMP-GASTRO-LEIPZIG Transaktionsnunner:35461 Signaturzahler :78574 Signatur: gcsuH+SHT10JZbquw2yILjo8+yeot374U/xPfuje6 GTXCT04ufsDrnoBjeIur5FUFIEu1Jy/IvFDSTftujN 5SnC2ZJUgoTqbM+jRER9zMPAoRuFYIPQMz/t0rPqg9 rE Rechnungssignatur: 1039cbd5cf69b70ac7c30d5be415e960 Es bediente Sie IhrBediener 2 (2).\n\nVielen Dank fur Ihren Besuch.\n\nVielen Dank fur Ihren Besuch",
+  "text_raw": "OLYMP\nRestaurant 0lymp\nDammstrasse 2\n04229 Leipzig\nTel:0341-4807833\n********************************\nRECHNUNG\nNr.:10038230 05.01.202219:44\nSeite:1\nTisch: 20\n2 0,41Bitburger 3,60 7,20\n20,41Schwarzbier 3,70 7,40\n1 0,41 Apfelschorl 3,80 3,80\n2 Metaxa Platte 17,30 34,60\n1OdysseusPlatte 15,90 15,90\n1 0,2 A,Schorle 2,30 2,30\nSumme: 71,206\nEurocard/Mastercard 71,20\nNetto Steuer Brutto\n7%Must 47.206 3.306 50.506\n19%Must 17,396 3.316 20,70\nSteuernr.:DE237/115/03374\nVorgangsbeginn :05.01.202219:44:49\nVorgangsende:05.01.202219:44:49\nTSE Serienunner:\n69FF752BCC47F5383AC6AB0F59A0FE33BAB87ADFC4\n265604B05228F33BE1DE79\nKassenseriennr.:\nOLYMP-GASTRO-LEIPZIG\nTransaktionsnunner:35461\nSignaturzahler :78574\nSignatur:\ngcsuH+SHT10JZbquw2yILjo8+yeot374U/xPfuje6\nGTXCT04ufsDrnoBjeIur5FUFIEu1Jy/IvFDSTftujN\n5SnC2ZJUgoTqbM+jRER9zMPAoRuFYIPQMz/t0rPqg9\nrE\nRechnungssignatur:\n1039cbd5cf69b70ac7c30d5be415e960\nEs bediente Sie IhrBediener 2 (2).\nVielen Dank fur Ihren Besuch.\nVielen Dank fur Ihren Besuch",
+  "n_regions": 41,
+  "n_accepted": 40,
+  "n_rejected": 1,
+  "mean_conf": 84.26,
+  "ocr_time_s": 3.956,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OLYMP",
+      "confidence": 66.09,
+      "bbox": [
+        32,
+        163,
+        348,
+        110
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Restaurant 0lymp",
+      "confidence": 90.23,
+      "bbox": [
+        195,
+        355,
+        191,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Dammstrasse 2",
+      "confidence": 86.74,
+      "bbox": [
+        212,
+        389,
+        159,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "04229 Leipzig",
+      "confidence": 88.84,
+      "bbox": [
+        212,
+        419,
+        158,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Tel:0341-4807833",
+      "confidence": 91.49,
+      "bbox": [
+        178,
+        453,
+        227,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "********************************",
+      "confidence": 85.39,
+      "bbox": [
+        103,
+        487,
+        378,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "RECHNUNG",
+      "confidence": 76.9,
+      "bbox": [
+        7,
+        578,
+        180,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Nr.:10038230 05.01.202219:44",
+      "confidence": 83.53,
+      "bbox": [
+        9,
+        612,
+        472,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Seite:1",
+      "confidence": 83.18,
+      "bbox": [
+        372,
+        638,
+        110,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Tisch: 20",
+      "confidence": 84.33,
+      "bbox": [
+        8,
+        656,
+        109,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "2 0,41Bitburger 3,60 7,20",
+      "confidence": 76.7,
+      "bbox": [
+        42,
+        701,
+        442,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "20,41Schwarzbier 3,70 7,40",
+      "confidence": 76.42,
+      "bbox": [
+        42,
+        730,
+        443,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "1 0,41 Apfelschorl 3,80 3,80",
+      "confidence": 80.8,
+      "bbox": [
+        44,
+        757,
+        441,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "2 Metaxa Platte 17,30 34,60",
+      "confidence": 81.49,
+      "bbox": [
+        43,
+        784,
+        441,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "1OdysseusPlatte 15,90 15,90",
+      "confidence": 80.03,
+      "bbox": [
+        46,
+        812,
+        438,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "1 0,2 A,Schorle 2,30 2,30",
+      "confidence": 81.22,
+      "bbox": [
+        44,
+        837,
+        441,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Summe: 71,206",
+      "confidence": 78.43,
+      "bbox": [
+        5,
+        889,
+        482,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Eurocard/Mastercard 71,20",
+      "confidence": 86.69,
+      "bbox": [
+        33,
+        969,
+        451,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Netto Steuer Brutto",
+      "confidence": 79.7,
+      "bbox": [
+        208,
+        1014,
+        281,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "7%Must 47.206 3.306 50.506",
+      "confidence": 74.15,
+      "bbox": [
+        30,
+        1031,
+        459,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "19%Must 17,396 3.316 20,70",
+      "confidence": 73.78,
+      "bbox": [
+        17,
+        1052,
+        473,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Steuernr.:DE237/115/03374",
+      "confidence": 92.43,
+      "bbox": [
+        8,
+        1091,
+        232,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Vorgangsbeginn :05.01.202219:44:49",
+      "confidence": 92.58,
+      "bbox": [
+        8,
+        1149,
+        321,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Vorgangsende:05.01.202219:44:49",
+      "confidence": 86.84,
+      "bbox": [
+        8,
+        1187,
+        321,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "TSE Serienunner:",
+      "confidence": 88.11,
+      "bbox": [
+        10,
+        1226,
+        142,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "69FF752BCC47F5383AC6AB0F59A0FE33BAB87ADFC4",
+      "confidence": 92.26,
+      "bbox": [
+        9,
+        1246,
+        373,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "265604B05228F33BE1DE79",
+      "confidence": 88.76,
+      "bbox": [
+        9,
+        1264,
+        197,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Kassenseriennr.:",
+      "confidence": 90.4,
+      "bbox": [
+        9,
+        1304,
+        144,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "OLYMP-GASTRO-LEIPZIG",
+      "confidence": 91.47,
+      "bbox": [
+        8,
+        1323,
+        180,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Transaktionsnunner:35461",
+      "confidence": 92.2,
+      "bbox": [
+        8,
+        1361,
+        223,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Signaturzahler :78574",
+      "confidence": 88.8,
+      "bbox": [
+        8,
+        1399,
+        197,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Signatur:",
+      "confidence": 84.57,
+      "bbox": [
+        9,
+        1440,
+        79,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "gcsuH+SHT10JZbquw2yILjo8+yeot374U/xPfuje6",
+      "confidence": 80.35,
+      "bbox": [
+        9,
+        1457,
+        373,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "GTXCT04ufsDrnoBjeIur5FUFIEu1Jy/IvFDSTftujN",
+      "confidence": 86.33,
+      "bbox": [
+        10,
+        1476,
+        372,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "5SnC2ZJUgoTqbM+jRER9zMPAoRuFYIPQMz/t0rPqg9",
+      "confidence": 89.34,
+      "bbox": [
+        9,
+        1496,
+        373,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "rE",
+      "confidence": 59.53,
+      "bbox": [
+        8,
+        1516,
+        24,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Rechnungssignatur:",
+      "confidence": 89.73,
+      "bbox": [
+        11,
+        1972,
+        210,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "1039cbd5cf69b70ac7c30d5be415e960",
+      "confidence": 93.94,
+      "bbox": [
+        71,
+        1999,
+        377,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Es bediente Sie IhrBediener 2 (2).",
+      "confidence": 86.99,
+      "bbox": [
+        81,
+        2052,
+        422,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Vielen Dank fur Ihren Besuch.",
+      "confidence": 86.87,
+      "bbox": [
+        121,
+        2078,
+        342,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Vielen Dank fur Ihren Besuch",
+      "confidence": 88.19,
+      "bbox": [
+        128,
+        2132,
+        332,
+        29
+      ],
+      "column": 0
+    }
+  ]
+}

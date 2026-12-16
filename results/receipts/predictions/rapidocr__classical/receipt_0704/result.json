@@ -1,0 +1,579 @@
+{
+  "image_id": "receipt_0704",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "classical",
+  "error": null,
+  "text": "DANO'\n\n740 Rush reet\n\nChicago 6061 -95 ********** TRANSACTION RECORD ********** Iran. 31080 Workstation #: 49\n\n2336091 Check\n\nab B3 Emp Cece DRV loyee Emp loyee Terminal MID: 720000647099 RRN: 144500000000 Devi ice 02 xxxxxxxxxxxx5562 Entry Method: Manual Maste Card $59.\n\nTip $ $ 101 09, /29/ /2022\n\n48 PM\n\nNXZCB3 Response : 000000049/GIORSHCC02 APPROVED NXZCB3 I agree to pay the above total amount according to the card issuer .agreement Customer Copy",
+  "text_raw": "DANO'\n740 Rush reet\n Chicago 6061\n-95\n********** TRANSACTION RECORD **********\nIran. 31080\nWorkstation #: 49\n2336091 Check\nab B3\nEmp Cece DRV loyee \nEmp loyee\nTerminal\nMID: 720000647099\nRRN: 144500000000\nDevi ice 02\nxxxxxxxxxxxx5562\nEntry Method: Manual\nMaste Card\n$59.\nTip $\n$ 101\n09, /29/ /2022\n48 PM\nNXZCB3\nResponse :\n000000049/GIORSHCC02\nAPPROVED NXZCB3\nI agree to pay the above total amount\naccording to the card issuer .agreement\nCustomer Copy",
+  "n_regions": 33,
+  "n_accepted": 30,
+  "n_rejected": 3,
+  "mean_conf": 78.09,
+  "ocr_time_s": 25.896,
+  "prep_time_s": 0.073,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        216,
+        115,
+        168,
+        25
+      ],
+      "original_width": 180,
+      "original_height": 33,
+      "enlarged_width": 360,
+      "enlarged_height": 66,
+      "text": "DANO'",
+      "confidence": 65.9,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        163,
+        148,
+        259,
+        26
+      ],
+      "original_width": 271,
+      "original_height": 34,
+      "enlarged_width": 542,
+      "enlarged_height": 68,
+      "text": "740 Rush reet",
+      "confidence": 72.92,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        176,
+        182,
+        244,
+        28
+      ],
+      "original_width": 256,
+      "original_height": 36,
+      "enlarged_width": 512,
+      "enlarged_height": 72,
+      "text": " Chicago 6061",
+      "confidence": 77.97,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        203,
+        214,
+        194,
+        27
+      ],
+      "original_width": 206,
+      "original_height": 35,
+      "enlarged_width": 412,
+      "enlarged_height": 70,
+      "text": "-95",
+      "confidence": 62.74,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        30,
+        281,
+        566,
+        26
+      ],
+      "original_width": 578,
+      "original_height": 34,
+      "enlarged_width": 1156,
+      "enlarged_height": 68,
+      "text": "********** TRANSACTION RECORD **********",
+      "confidence": 91.47,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        30,
+        314,
+        220,
+        26
+      ],
+      "original_width": 232,
+      "original_height": 34,
+      "enlarged_width": 464,
+      "enlarged_height": 68,
+      "text": "Iran. 31080",
+      "confidence": 70.63,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        322,
+        314,
+        261,
+        25
+      ],
+      "original_width": 273,
+      "original_height": 33,
+      "enlarged_width": 546,
+      "enlarged_height": 66,
+      "text": "Workstation #: 49",
+      "confidence": 81.13,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        322,
+        345,
+        244,
+        27
+      ],
+      "original_width": 256,
+      "original_height": 35,
+      "enlarged_width": 512,
+      "enlarged_height": 70,
+      "text": "2336091 Check",
+      "confidence": 79.27,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        30,
+        346,
+        180,
+        26
+      ],
+      "original_width": 192,
+      "original_height": 34,
+      "enlarged_width": 384,
+      "enlarged_height": 68,
+      "text": "ab B3",
+      "confidence": 65.39,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        323,
+        378,
+        273,
+        31
+      ],
+      "original_width": 285,
+      "original_height": 39,
+      "enlarged_width": 570,
+      "enlarged_height": 78,
+      "text": "Emp Cece DRV loyee ",
+      "confidence": 72.13,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        30,
+        379,
+        230,
+        29
+      ],
+      "original_width": 242,
+      "original_height": 37,
+      "enlarged_width": 484,
+      "enlarged_height": 74,
+      "text": "Emp loyee",
+      "confidence": 73.31,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        323,
+        411,
+        233,
+        27
+      ],
+      "original_width": 245,
+      "original_height": 35,
+      "enlarged_width": 490,
+      "enlarged_height": 70,
+      "text": "Terminal",
+      "confidence": 76.29,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        29,
+        412,
+        261,
+        26
+      ],
+      "original_width": 273,
+      "original_height": 34,
+      "enlarged_width": 546,
+      "enlarged_height": 68,
+      "text": "MID: 720000647099",
+      "confidence": 88.74,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        322,
+        445,
+        261,
+        26
+      ],
+      "original_width": 273,
+      "original_height": 34,
+      "enlarged_width": 546,
+      "enlarged_height": 68,
+      "text": "RRN: 144500000000",
+      "confidence": 88.43,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        29,
+        446,
+        208,
+        26
+      ],
+      "original_width": 220,
+      "original_height": 34,
+      "enlarged_width": 440,
+      "enlarged_height": 68,
+      "text": "Devi ice 02",
+      "confidence": 65.92,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        163,
+        511,
+        260,
+        27
+      ],
+      "original_width": 272,
+      "original_height": 35,
+      "enlarged_width": 544,
+      "enlarged_height": 70,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        29,
+        578,
+        248,
+        26
+      ],
+      "original_width": 260,
+      "original_height": 34,
+      "enlarged_width": 520,
+      "enlarged_height": 68,
+      "text": "xxxxxxxxxxxx5562",
+      "confidence": 78.51,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        297,
+        609,
+        296,
+        29
+      ],
+      "original_width": 308,
+      "original_height": 37,
+      "enlarged_width": 616,
+      "enlarged_height": 74,
+      "text": "Entry Method: Manual",
+      "confidence": 89.06,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        29,
+        611,
+        168,
+        25
+      ],
+      "original_width": 180,
+      "original_height": 33,
+      "enlarged_width": 360,
+      "enlarged_height": 66,
+      "text": "Maste Card",
+      "confidence": 79.64,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        469,
+        675,
+        111,
+        27
+      ],
+      "original_width": 123,
+      "original_height": 35,
+      "enlarged_width": 246,
+      "enlarged_height": 70,
+      "text": "$59.",
+      "confidence": 76.5,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        229,
+        676,
+        146,
+        24
+      ],
+      "original_width": 158,
+      "original_height": 32,
+      "enlarged_width": 316,
+      "enlarged_height": 64,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        269,
+        742,
+        316,
+        27
+      ],
+      "original_width": 328,
+      "original_height": 35,
+      "enlarged_width": 656,
+      "enlarged_height": 70,
+      "text": "Tip $",
+      "confidence": 78.79,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        243,
+        807,
+        342,
+        29
+      ],
+      "original_width": 354,
+      "original_height": 37,
+      "enlarged_width": 708,
+      "enlarged_height": 74,
+      "text": "$ 101",
+      "confidence": 63.07,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        29,
+        874,
+        168,
+        28
+      ],
+      "original_width": 180,
+      "original_height": 36,
+      "enlarged_width": 360,
+      "enlarged_height": 72,
+      "text": "09, /29/ /2022",
+      "confidence": 69.96,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        429,
+        874,
+        168,
+        24
+      ],
+      "original_width": 180,
+      "original_height": 32,
+      "enlarged_width": 360,
+      "enlarged_height": 64,
+      "text": "48 PM",
+      "confidence": 65.92,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        29,
+        907,
+        208,
+        25
+      ],
+      "original_width": 220,
+      "original_height": 33,
+      "enlarged_width": 440,
+      "enlarged_height": 66,
+      "text": "NXZCB3",
+      "confidence": 82.74,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        29,
+        940,
+        235,
+        29
+      ],
+      "original_width": 247,
+      "original_height": 37,
+      "enlarged_width": 494,
+      "enlarged_height": 74,
+      "text": "Response :",
+      "confidence": 85.3,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        29,
+        973,
+        301,
+        28
+      ],
+      "original_width": 313,
+      "original_height": 36,
+      "enlarged_width": 626,
+      "enlarged_height": 72,
+      "text": "000000049/GIORSHCC02",
+      "confidence": 93.26,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        176,
+        1038,
+        234,
+        26
+      ],
+      "original_width": 246,
+      "original_height": 34,
+      "enlarged_width": 492,
+      "enlarged_height": 68,
+      "text": "APPROVED NXZCB3",
+      "confidence": 83.16,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        31,
+        1102,
+        525,
+        29
+      ],
+      "original_width": 537,
+      "original_height": 37,
+      "enlarged_width": 1074,
+      "enlarged_height": 74,
+      "text": "I agree to pay the above total amount",
+      "confidence": 92.43,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        29,
+        1135,
+        540,
+        29
+      ],
+      "original_width": 552,
+      "original_height": 37,
+      "enlarged_width": 1104,
+      "enlarged_height": 74,
+      "text": "according to the card issuer .agreement",
+      "confidence": 89.6,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        30,
+        1235,
+        569,
+        27
+      ],
+      "original_width": 581,
+      "original_height": 35,
+      "enlarged_width": 1162,
+      "enlarged_height": 70,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        189,
+        1299,
+        208,
+        28
+      ],
+      "original_width": 220,
+      "original_height": 36,
+      "enlarged_width": 440,
+      "enlarged_height": 72,
+      "text": "Customer Copy",
+      "confidence": 82.47,
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "image_id": "receipt_0915",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Jens Walter Apimeister Consulting GmbH Freidrichstr. 123 10117, Berlin DATE DESCRIPTION 11/28/21 Deposit Applied 11/28/21 Deposit Applied 11/28/21 Room Rate 11/28/21 Room Tax 11/28/21 Resort Fee 11/28/21 Resort Fee Tax 11/28/21 Guest Overnight Parking Fee 11/29/21 Room Rate 11/29/21 Room Tax 11/29/21 Resort Fee 11/29/21 Resort Fee Tax 11/29/21 Guest Overnight Parking Fee 11/30/21 Room Rate 41/30/21 Room Tax 41/30/21 Resort Fee 11/30/21 Resort Fee Tax 11/30/21 Guest Overnight Parking Fee 12/01/21 Room Rate 12/01/21 Room Tax 42/01/21 Resort Fee 12/01/21 Resort Fee Tax 12/01/21 Guest Overnight Parking Fee 12/02/21 Mastercard XXXXXXXXXXXX5052 MASTERCARD XXXXXXXXXXXX5052 TOTAL USD 200.00 AID: TVR: TSI: IAD: ARC: ConfNo. 895557014 Arrival 41/28/24 Departure 12/02/21 Room Charges Payments 209.75 1,222.32 185.00 24.75 39.00 5.22 15.00 225.00 30.11 39.00 15.00 138.75 18.56 39.00 5.22 15.00 329.00 44.02 39.00 §.22 15.00 -200.00",
+  "text_raw": "Jens Walter\nApimeister Consulting GmbH\nFreidrichstr. 123\n10117, Berlin\nDATE DESCRIPTION\n11/28/21 Deposit Applied\n11/28/21 Deposit Applied\n11/28/21 Room Rate\n11/28/21 Room Tax\n11/28/21 Resort Fee\n11/28/21 Resort Fee Tax\n11/28/21 Guest Overnight Parking Fee\n11/29/21 Room Rate\n11/29/21 Room Tax\n11/29/21 Resort Fee\n11/29/21 Resort Fee Tax\n11/29/21 Guest Overnight Parking Fee\n11/30/21 Room Rate\n41/30/21 Room Tax\n41/30/21 Resort Fee\n11/30/21 Resort Fee Tax\n11/30/21 Guest Overnight Parking Fee\n12/01/21 Room Rate\n12/01/21 Room Tax\n42/01/21 Resort Fee\n12/01/21 Resort Fee Tax\n12/01/21 Guest Overnight Parking Fee\n12/02/21 Mastercard\nXXXXXXXXXXXX5052\nMASTERCARD XXXXXXXXXXXX5052\nTOTAL USD 200.00\nAID:\nTVR: TSI:\nIAD: ARC:\nRoom No. 17003\nConfNo. 895557014\nArrival 41/28/24\nDeparture 12/02/21\nRoom Charges Payments\n209.75\n1,222.32\n185.00\n24.75\n39.00\n5.22\n15.00\n225.00\n30.11\n39.00\n5.22\n15.00\n138.75\n18.56\n39.00\n5.22\n15.00\n329.00\n44.02\n39.00\n§.22\n15.00\n-200.00",
+  "n_regions": 62,
+  "n_accepted": 60,
+  "n_rejected": 2,
+  "mean_conf": 94.03,
+  "ocr_time_s": 1.071,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Jens Walter",
+      "confidence": 96.0,
+      "bbox": [
+        161,
+        285,
+        181,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Apimeister Consulting GmbH",
+      "confidence": 94.0,
+      "bbox": [
+        161,
+        323,
+        447,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Freidrichstr. 123",
+      "confidence": 94.0,
+      "bbox": [
+        163,
+        361,
+        247,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "10117, Berlin",
+      "confidence": 96.0,
+      "bbox": [
+        163,
+        399,
+        195,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "DATE DESCRIPTION",
+      "confidence": 96.0,
+      "bbox": [
+        231,
+        514,
+        392,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "11/28/21 Deposit Applied",
+      "confidence": 93.0,
+      "bbox": [
+        232,
+        583,
+        394,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "11/28/21 Deposit Applied",
+      "confidence": 95.33,
+      "bbox": [
+        232,
+        626,
+        394,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "11/28/21 Room Rate",
+      "confidence": 95.67,
+      "bbox": [
+        232,
+        668,
+        343,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "11/28/21 Room Tax",
+      "confidence": 95.67,
+      "bbox": [
+        231,
+        711,
+        333,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "11/28/21 Resort Fee",
+      "confidence": 96.0,
+      "bbox": [
+        231,
+        753,
+        341,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "11/28/21 Resort Fee Tax",
+      "confidence": 95.0,
+      "bbox": [
+        231,
+        796,
+        393,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "11/28/21 Guest Overnight Parking Fee",
+      "confidence": 95.6,
+      "bbox": [
+        231,
+        838,
+        556,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "11/29/21 Room Rate",
+      "confidence": 92.0,
+      "bbox": [
+        231,
+        880,
+        344,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "11/29/21 Room Tax",
+      "confidence": 96.0,
+      "bbox": [
+        231,
+        923,
+        333,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "11/29/21 Resort Fee",
+      "confidence": 96.0,
+      "bbox": [
+        231,
+        966,
+        340,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "11/29/21 Resort Fee Tax",
+      "confidence": 95.75,
+      "bbox": [
+        231,
+        1008,
+        393,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "11/29/21 Guest Overnight Parking Fee",
+      "confidence": 95.8,
+      "bbox": [
+        231,
+        1050,
+        555,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "11/30/21 Room Rate",
+      "confidence": 96.0,
+      "bbox": [
+        231,
+        1093,
+        344,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "41/30/21 Room Tax",
+      "confidence": 94.0,
+      "bbox": [
+        230,
+        1135,
+        333,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "41/30/21 Resort Fee",
+      "confidence": 94.0,
+      "bbox": [
+        230,
+        1178,
+        341,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "11/30/21 Resort Fee Tax",
+      "confidence": 90.0,
+      "bbox": [
+        230,
+        1220,
+        394,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "11/30/21 Guest Overnight Parking Fee",
+      "confidence": 93.6,
+      "bbox": [
+        230,
+        1262,
+        555,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "12/01/21 Room Rate",
+      "confidence": 96.0,
+      "bbox": [
+        230,
+        1305,
+        344,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "12/01/21 Room Tax",
+      "confidence": 95.67,
+      "bbox": [
+        230,
+        1347,
+        333,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "42/01/21 Resort Fee",
+      "confidence": 90.33,
+      "bbox": [
+        230,
+        1382,
+        341,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "12/01/21 Resort Fee Tax",
+      "confidence": 95.5,
+      "bbox": [
+        230,
+        1432,
+        393,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "12/01/21 Guest Overnight Parking Fee",
+      "confidence": 96.0,
+      "bbox": [
+        230,
+        1471,
+        555,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "12/02/21 Mastercard",
+      "confidence": 95.5,
+      "bbox": [
+        229,
+        1513,
+        342,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "XXXXXXXXXXXX5052",
+      "confidence": 86.0,
+      "bbox": [
+        493,
+        1556,
+        276,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "MASTERCARD XXXXXXXXXXXX5052",
+      "confidence": 91.0,
+      "bbox": [
+        500,
+        1604,
+        478,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "TOTAL USD 200.00",
+      "confidence": 95.33,
+      "bbox": [
+        499,
+        1632,
+        240,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "AID:",
+      "confidence": 95.0,
+      "bbox": [
+        499,
+        1662,
+        49,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "TVR: TSI:",
+      "confidence": 96.0,
+      "bbox": [
+        499,
+        1692,
+        116,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "IAD: ARC:",
+      "confidence": 95.0,
+      "bbox": [
+        501,
+        1721,
+        119,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Room No. 17003",
+      "confidence": 39.67,
+      "bbox": [
+        1176,
+        264,
+        239,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 36,
+      "text": "ConfNo. 895557014",
+      "confidence": 73.5,
+      "bbox": [
+        1175,
+        300,
+        301,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 37,
+      "text": "Arrival 41/28/24",
+      "confidence": 86.0,
+      "bbox": [
+        1170,
+        322,
+        273,
+        40
+      ],
+      "column": 1
+    },
+    {
+      "region": 38,
+      "text": "Departure 12/02/21",
+      "confidence": 87.5,
+      "bbox": [
+        1176,
+        373,
+        267,
+        29
+      ],
+      "column": 1
+    },
+    {
+      "region": 39,
+      "text": "Room Charges Payments",
+      "confidence": 94.33,
+      "bbox": [
+        1050,
+        518,
+        441,
+        26
+      ],
+      "column": 1
+    },
+    {
+      "region": 40,
+      "text": "209.75",
+      "confidence": 96.0,
+      "bbox": [
+        1411,
+        587,
+        80,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 41,
+      "text": "1,222.32",
+      "confidence": 96.0,
+      "bbox": [
+        1391,
+        629,
+        100,
+        24
+      ],
+      "column": 1
+    },
+    {
+      "region": 42,
+      "text": "185.00",
+      "confidence": 96.0,
+      "bbox": [
+        1161,
+        671,
+        77,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 43,
+      "text": "24.75",
+      "confidence": 96.0,
+      "bbox": [
+        1173,
+        714,
+        65,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 44,
+      "text": "39.00",
+      "confidence": 94.0,
+      "bbox": [
+        1173,
+        756,
+        65,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 45,
+      "text": "5.22",
+      "confidence": 96.0,
+      "bbox": [
+        1189,
+        799,
+        49,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 46,
+      "text": "15.00",
+      "confidence": 96.0,
+      "bbox": [
+        1175,
+        841,
+        63,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 47,
+      "text": "225.00",
+      "confidence": 96.0,
+      "bbox": [
+        1158,
+        883,
+        80,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 48,
+      "text": "30.11",
+      "confidence": 96.0,
+      "bbox": [
+        1173,
+        926,
+        61,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 49,
+      "text": "39.00",
+      "confidence": 95.0,
+      "bbox": [
+        1173,
+        968,
+        64,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 50,
+      "text": "5.22",
+      "confidence": 14.0,
+      "bbox": [
+        1188,
+        1010,
+        50,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 51,
+      "text": "15.00",
+      "confidence": 95.0,
+      "bbox": [
+        1174,
+        1053,
+        63,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 52,
+      "text": "138.75",
+      "confidence": 94.0,
+      "bbox": [
+        1159,
+        1095,
+        79,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 53,
+      "text": "18.56",
+      "confidence": 96.0,
+      "bbox": [
+        1174,
+        1138,
+        63,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 54,
+      "text": "39.00",
+      "confidence": 96.0,
+      "bbox": [
+        1173,
+        1180,
+        64,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 55,
+      "text": "5.22",
+      "confidence": 91.0,
+      "bbox": [
+        1187,
+        1222,
+        50,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 56,
+      "text": "15.00",
+      "confidence": 95.0,
+      "bbox": [
+        1174,
+        1265,
+        63,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 57,
+      "text": "329.00",
+      "confidence": 96.0,
+      "bbox": [
+        1157,
+        1307,
+        80,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 58,
+      "text": "44.02",
+      "confidence": 96.0,
+      "bbox": [
+        1171,
+        1349,
+        66,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 59,
+      "text": "39.00",
+      "confidence": 96.0,
+      "bbox": [
+        1172,
+        1392,
+        64,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 60,
+      "text": "§.22",
+      "confidence": 88.0,
+      "bbox": [
+        1187,
+        1434,
+        50,
+        21
+      ],
+      "column": 1
+    },
+    {
+      "region": 61,
+      "text": "15.00",
+      "confidence": 96.0,
+      "bbox": [
+        1173,
+        1477,
+        63,
+        20
+      ],
+      "column": 1
+    },
+    {
+      "region": 62,
+      "text": "-200.00",
+      "confidence": 92.0,
+      "bbox": [
+        1399,
+        1518,
+        89,
+        20
+      ],
+      "column": 1
+    }
+  ]
+}

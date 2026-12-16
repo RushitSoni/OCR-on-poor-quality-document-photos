@@ -1,0 +1,282 @@
+{
+  "image_id": "receipt_0195",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "MONOPRIX *HOHOPRIX LES HALLES: Code acces sanitaires RDC: C2246 BOULANGERIE/RESTAURATION Pain 1 5 0 € PA IH 0 30 € Paninis 4 70 € Tutal hors avantaGe 6 ,5 0 € HOHB RE D ' A RTICLES 3 Total A PAYER 6 , 50 € PAIEHENT Carte Banca ir e 6 , 5 0 € Taux Tot . hT Tot.Tva Tota | Ttc\n\n5 , 5 0 8 1,7l6 0 , 09 € ,8 0 €\n\n10 / 0 2 / 1 8 14: 44 2394 14 0 0 8 6 2 8\n\n8 6\n\n0 800 08 4ooo Service & appel gratuits\n\n108 sur alinentaire 8 entretien de Ia\n\nnarque Honoprix credite sur LA carte",
+  "text_raw": "MONOPRIX\n*HOHOPRIX LES HALLES:\nCode acces sanitaires RDC: C2246\nBOULANGERIE/RESTAURATION\nPain 1 5 0 €\nPA IH 0 30 €\nPaninis 4 70 €\nTutal hors avantaGe 6 ,5 0 €\nHOHB RE D ' A RTICLES 3\n:83:38\nTotal A PAYER 6 , 50 €\nPAIEHENT\nCarte Banca ir e 6 , 5 0 €\nTaux Tot . hT Tot.Tva Tota | Ttc\n10 , 00 } 4 ,276 0 , 43 € 1,888\n5 , 5 0 8 1,7l6 0 , 09 € ,8 0 €\n10 / 0 2 / 1 8 14: 44 2394 14 0 0 8 6 2 8\n8 6\nSERVICE CLIENTS Mon_pRIX WwW manouuix Ir\n0 800 08 4ooo Service & appel gratuits\n108 sur alinentaire 8 entretien de Ia\nnarque Honoprix credite sur LA carte",
+  "n_regions": 22,
+  "n_accepted": 19,
+  "n_rejected": 3,
+  "mean_conf": 72.72,
+  "ocr_time_s": 22.916,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MONOPRIX",
+      "confidence": 99.99,
+      "bbox": [
+        682,
+        247,
+        427,
+        113
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "*HOHOPRIX LES HALLES:",
+      "confidence": 54.92,
+      "bbox": [
+        710,
+        407,
+        388,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Code acces sanitaires RDC: C2246",
+      "confidence": 98.19,
+      "bbox": [
+        549,
+        447,
+        582,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "BOULANGERIE/RESTAURATION",
+      "confidence": 54.75,
+      "bbox": [
+        548,
+        572,
+        515,
+        62
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Pain 1 5 0 €",
+      "confidence": 78.48,
+      "bbox": [
+        549,
+        613,
+        694,
+        54
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "PA IH 0 30 €",
+      "confidence": 61.38,
+      "bbox": [
+        548,
+        653,
+        693,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Paninis 4 70 €",
+      "confidence": 72.79,
+      "bbox": [
+        549,
+        691,
+        694,
+        62
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Tutal hors avantaGe 6 ,5 0 €",
+      "confidence": 52.28,
+      "bbox": [
+        550,
+        768,
+        698,
+        67
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "HOHB RE D ' A RTICLES 3",
+      "confidence": 66.28,
+      "bbox": [
+        550,
+        818,
+        539,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": ":83:38",
+      "confidence": 4.22,
+      "bbox": [
+        1085,
+        855,
+        153,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Total A PAYER 6 , 50 €",
+      "confidence": 54.05,
+      "bbox": [
+        551,
+        888,
+        694,
+        60
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "PAIEHENT",
+      "confidence": 87.23,
+      "bbox": [
+        753,
+        1020,
+        175,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Carte Banca ir e 6 , 5 0 €",
+      "confidence": 67.46,
+      "bbox": [
+        442,
+        1081,
+        802,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Taux Tot . hT Tot.Tva Tota | Ttc",
+      "confidence": 54.57,
+      "bbox": [
+        421,
+        1200,
+        820,
+        62
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "10 , 00 } 4 ,276 0 , 43 € 1,888",
+      "confidence": 48.31,
+      "bbox": [
+        424,
+        1243,
+        823,
+        88
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "5 , 5 0 8 1,7l6 0 , 09 € ,8 0 €",
+      "confidence": 63.35,
+      "bbox": [
+        445,
+        1279,
+        800,
+        61
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "10 / 0 2 / 1 8 14: 44 2394 14 0 0 8 6 2 8",
+      "confidence": 79.41,
+      "bbox": [
+        423,
+        1374,
+        634,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "8 6",
+      "confidence": 97.5,
+      "bbox": [
+        1000,
+        1604,
+        61,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "SERVICE CLIENTS Mon_pRIX WwW manouuix Ir",
+      "confidence": 22.73,
+      "bbox": [
+        469,
+        1695,
+        789,
+        73
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "0 800 08 4ooo Service & appel gratuits",
+      "confidence": 81.75,
+      "bbox": [
+        491,
+        1757,
+        735,
+        76
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "108 sur alinentaire 8 entretien de Ia",
+      "confidence": 82.31,
+      "bbox": [
+        495,
+        1863,
+        664,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "narque Honoprix credite sur LA carte",
+      "confidence": 75.02,
+      "bbox": [
+        493,
+        1906,
+        651,
+        50
+      ],
+      "column": 0
+    }
+  ]
+}

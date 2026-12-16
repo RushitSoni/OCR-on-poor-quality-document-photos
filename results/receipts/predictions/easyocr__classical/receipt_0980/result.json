@@ -1,0 +1,511 @@
+{
+  "image_id": "receipt_0980",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "classical",
+  "error": null,
+  "text": "~Pacific Park\n\n20677 188\n\n~Device Id: CoffeeBean POS R ~25 Nov 2021 ~Large Ice Tea ~3.50 T\n\n[Page number: 1]\n\n~Subtotal:",
+  "text_raw": "~Pacific Park\n~380  Santa Monica Pier\n~Santa Monica, CA\n~90401\n~310-260-8744\n20677 188\n~Device Id: CoffeeBean POS R\n~25 Nov 2021\n~Cashier: Ariana\n~12:08 PH\n41\n~Large Ice Tea\n~3.50 T\n1\n~Black\n30.00 n\n~Subtotal:\n~3.50\n~Sales Tax 2:\n~0.36\n~Total:\n~3.86\n~Paid Hester Card:\n~3.86\n~Change Due USS;\n~0.00\n~Tharik You!\n~HwW. PacPark . com\n~300 236 735 Juu",
+  "n_regions": 29,
+  "n_accepted": 8,
+  "n_rejected": 21,
+  "mean_conf": 63.12,
+  "ocr_time_s": 1.764,
+  "prep_time_s": 0.075,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        207,
+        153,
+        192,
+        25
+      ],
+      "original_width": 204,
+      "original_height": 33,
+      "enlarged_width": 408,
+      "enlarged_height": 66,
+      "text": "~Pacific Park",
+      "confidence": 54.41,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        147,
+        186,
+        313,
+        26
+      ],
+      "original_width": 325,
+      "original_height": 34,
+      "enlarged_width": 650,
+      "enlarged_height": 68,
+      "text": "~380  Santa Monica Pier",
+      "confidence": 29.42,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        181,
+        219,
+        246,
+        28
+      ],
+      "original_width": 258,
+      "original_height": 36,
+      "enlarged_width": 516,
+      "enlarged_height": 72,
+      "text": "~Santa Monica, CA",
+      "confidence": 49.84,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        254,
+        253,
+        97,
+        25
+      ],
+      "original_width": 109,
+      "original_height": 33,
+      "enlarged_width": 218,
+      "enlarged_height": 66,
+      "text": "~90401",
+      "confidence": 30.76,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        207,
+        286,
+        194,
+        24
+      ],
+      "original_width": 206,
+      "original_height": 32,
+      "enlarged_width": 412,
+      "enlarged_height": 64,
+      "text": "~310-260-8744",
+      "confidence": 31.14,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        73,
+        353,
+        190,
+        46
+      ],
+      "original_width": 202,
+      "original_height": 54,
+      "enlarged_width": 404,
+      "enlarged_height": 108,
+      "text": "20677 188",
+      "confidence": 74.59,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        78,
+        403,
+        303,
+        21
+      ],
+      "original_width": 315,
+      "original_height": 29,
+      "enlarged_width": 630,
+      "enlarged_height": 58,
+      "text": "~Device Id: CoffeeBean POS R",
+      "confidence": 54.93,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        386,
+        404,
+        142,
+        20
+      ],
+      "original_width": 154,
+      "original_height": 28,
+      "enlarged_width": 308,
+      "enlarged_height": 56,
+      "text": "~25 Nov 2021",
+      "confidence": 54.39,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        78,
+        437,
+        183,
+        20
+      ],
+      "original_width": 195,
+      "original_height": 28,
+      "enlarged_width": 390,
+      "enlarged_height": 56,
+      "text": "~Cashier: Ariana",
+      "confidence": 38.1,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        417,
+        437,
+        113,
+        20
+      ],
+      "original_width": 125,
+      "original_height": 28,
+      "enlarged_width": 250,
+      "enlarged_height": 56,
+      "text": "~12:08 PH",
+      "confidence": 28.27,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        79,
+        503,
+        41,
+        19
+      ],
+      "original_width": 53,
+      "original_height": 27,
+      "enlarged_width": 106,
+      "enlarged_height": 54,
+      "text": "41",
+      "confidence": 8.26,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        138,
+        504,
+        163,
+        20
+      ],
+      "original_width": 175,
+      "original_height": 28,
+      "enlarged_width": 350,
+      "enlarged_height": 56,
+      "text": "~Large Ice Tea",
+      "confidence": 59.44,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        436,
+        504,
+        94,
+        19
+      ],
+      "original_width": 106,
+      "original_height": 27,
+      "enlarged_width": 212,
+      "enlarged_height": 54,
+      "text": "~3.50 T",
+      "confidence": 51.31,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        79,
+        536,
+        41,
+        20
+      ],
+      "original_width": 53,
+      "original_height": 28,
+      "enlarged_width": 106,
+      "enlarged_height": 56,
+      "text": "1",
+      "confidence": 99.95,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        138,
+        536,
+        84,
+        20
+      ],
+      "original_width": 96,
+      "original_height": 28,
+      "enlarged_width": 192,
+      "enlarged_height": 56,
+      "text": "~Black",
+      "confidence": 33.12,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        436,
+        536,
+        94,
+        20
+      ],
+      "original_width": 106,
+      "original_height": 28,
+      "enlarged_width": 212,
+      "enlarged_height": 56,
+      "text": "30.00 n",
+      "confidence": 15.05,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        138,
+        603,
+        121,
+        19
+      ],
+      "original_width": 133,
+      "original_height": 27,
+      "enlarged_width": 266,
+      "enlarged_height": 54,
+      "text": "~Subtotal:",
+      "confidence": 55.96,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        436,
+        603,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~3.50",
+      "confidence": 43.98,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        138,
+        635,
+        151,
+        19
+      ],
+      "original_width": 163,
+      "original_height": 27,
+      "enlarged_width": 326,
+      "enlarged_height": 54,
+      "text": "~Sales Tax 2:",
+      "confidence": 40.55,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        436,
+        636,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~0.36",
+      "confidence": 18.2,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        138,
+        668,
+        91,
+        19
+      ],
+      "original_width": 103,
+      "original_height": 27,
+      "enlarged_width": 206,
+      "enlarged_height": 54,
+      "text": "~Total:",
+      "confidence": 32.33,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        436,
+        668,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~3.86",
+      "confidence": 25.01,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        138,
+        700,
+        201,
+        20
+      ],
+      "original_width": 213,
+      "original_height": 28,
+      "enlarged_width": 426,
+      "enlarged_height": 56,
+      "text": "~Paid Hester Card:",
+      "confidence": 48.12,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        436,
+        701,
+        74,
+        19
+      ],
+      "original_width": 86,
+      "original_height": 27,
+      "enlarged_width": 172,
+      "enlarged_height": 54,
+      "text": "~3.86",
+      "confidence": 30.97,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        138,
+        733,
+        181,
+        21
+      ],
+      "original_width": 193,
+      "original_height": 29,
+      "enlarged_width": 386,
+      "enlarged_height": 58,
+      "text": "~Change Due USS;",
+      "confidence": 45.39,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        436,
+        733,
+        74,
+        20
+      ],
+      "original_width": 86,
+      "original_height": 28,
+      "enlarged_width": 172,
+      "enlarged_height": 56,
+      "text": "~0.00",
+      "confidence": 18.64,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        237,
+        897,
+        132,
+        20
+      ],
+      "original_width": 144,
+      "original_height": 28,
+      "enlarged_width": 288,
+      "enlarged_height": 56,
+      "text": "~Tharik You!",
+      "confidence": 36.68,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        212,
+        929,
+        183,
+        20
+      ],
+      "original_width": 195,
+      "original_height": 28,
+      "enlarged_width": 390,
+      "enlarged_height": 56,
+      "text": "~HwW. PacPark . com",
+      "confidence": 26.07,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        188,
+        995,
+        233,
+        25
+      ],
+      "original_width": 245,
+      "original_height": 33,
+      "enlarged_width": 490,
+      "enlarged_height": 66,
+      "text": "~300 236 735 Juu",
+      "confidence": 20.8,
+      "column": 0
+    }
+  ]
+}

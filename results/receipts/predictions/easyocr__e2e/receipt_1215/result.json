@@ -1,0 +1,606 @@
+{
+  "image_id": "receipt_1215",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Vh Restaurant Volkshaus dreiturmsprirger GmbH Kar )-Liebknecht-StraBe 32 0341/23105505 Nr _ 253595 01.02, 2023 Tisch: 41 2 Gaste ' < '\n\n2 Kistritzer Schwarzbier 4,80€ 9,608\n\nKonigsberger Klopse vom 16,50€ 16,50e Kirschsaft (heib) 4,80€ 4 ,80e Wa IdfruchtcrumbTe ( Vege 6 , 00e 6,00€ Kuchen 3,50 3,50€ 3,50€ Summe: 58 , 40e BargeId 58 , 4Oe Hetto Steuer Brutto\n\n192 Must 16, 30e 3 , 10e 19,40e\n\nSteternr . DE 231 10713525 Vorgangsbeginn 01,02.2023 18;34:05 4520842F53417E6986ED6 713EE9468397F998026C1 1FB7683F84190ACE31DA33 Kassenseriennr Vo Ikshaus-Leipzig Transaktionsnummer 250671 Signaturzahler 556535 ;.on V+ Rechnungss ignatur 06d72e037b6a595fb79f2609272a80e3 Es bedierte Sie Ihr Sanders T, (83) Vielen Dank fir Ihren Besuch.",
+  "text_raw": "\"`(. .a{n.\n. .'. |\nVh\n' . [ .\nRestaurant Volkshaus\ndreiturmsprirger  GmbH\nKar )-Liebknecht-StraBe 32\n04107 Leipzig\n0341/23105505\nR E C H N U N G '.7\nNr _ 253595 01.02, 2023\nTisch: 41 2 Gaste ' < '\nBirnensaft (heib_ rub  5,00e 5,00e\n2 Kistritzer Schwarzbier 4,80€ 9,608\nKonigsberger Klopse vom   16,50€ 16,50e\nTagliate] le Rosso( Veget 13,00€ 13,0e\nKirschsaft (heib) 4,80€ 4 ,80e\nWa IdfruchtcrumbTe ( Vege 6 , 00e 6,00€\nKuchen 3,50 3,50€ 3,50€\nSumme: 58 , 40e\n' ..n\nBargeId 58 , 4Oe\nHetto Steuer Brutto\n78 Nust 36, 45€ 2,55e 39, 0jc\n192   Must 16, 30e 3 , 10e 19,40e\nSteternr . DE 231 10713525\n1\nVorgangsbeginn 01,02.2023 18;34:05\nVorgangsende ' 01,02.2023 20:53:57 ^ )\nTSE Ser ienummer : . . .\n4520842F53417E6986ED6 713EE9468397F998026C1\n1FB7683F84190ACE31DA33\nKassenseriennr\nVo Ikshaus-Leipzig\nTransaktionsnummer 250671\nSignaturzahler 556535 ;.on\nSigratur=\nOmyCbLp FwxOwBCIEWB FHyVSAOBGPDu09yc / F /aww\nTRMR i Lm/muf@iVVIqBEgfODpo19Rgt /PkegvOGSODx\nA+EZ+BaB6At HDVQNc 7ENPxOwk jcXRynrCjMhEMgVR1\nV+\n^ J .\n.\n. W\nRechnungss ignatur\n06d72e037b6a595fb79f2609272a80e3\nEs bedierte Sie\nIhr Sanders T, (83)\nVielen Dank fir Ihren Besuch.",
+  "n_regions": 49,
+  "n_accepted": 30,
+  "n_rejected": 19,
+  "mean_conf": 72.64,
+  "ocr_time_s": 14.489,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "\"`(. .a{n.",
+      "confidence": 0.03,
+      "bbox": [
+        7,
+        21,
+        569,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": ". .'. |",
+      "confidence": 0.94,
+      "bbox": [
+        104,
+        56,
+        472,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Vh",
+      "confidence": 50.86,
+      "bbox": [
+        222,
+        140,
+        181,
+        145
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "' . [ .",
+      "confidence": 1.09,
+      "bbox": [
+        414,
+        312,
+        160,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Restaurant Volkshaus",
+      "confidence": 81.93,
+      "bbox": [
+        170,
+        330,
+        262,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "dreiturmsprirger  GmbH",
+      "confidence": 71.07,
+      "bbox": [
+        159,
+        360,
+        280,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Kar )-Liebknecht-StraBe 32",
+      "confidence": 74.39,
+      "bbox": [
+        135,
+        392,
+        329,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "04107 Leipzig",
+      "confidence": 47.06,
+      "bbox": [
+        214,
+        424,
+        174,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "0341/23105505",
+      "confidence": 100.0,
+      "bbox": [
+        214,
+        454,
+        174,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "R E C H N U N G '.7",
+      "confidence": 18.82,
+      "bbox": [
+        28,
+        508,
+        546,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Nr _ 253595 01.02, 2023",
+      "confidence": 81.42,
+      "bbox": [
+        30,
+        550,
+        530,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Tisch: 41 2 Gaste ' < '",
+      "confidence": 75.95,
+      "bbox": [
+        28,
+        598,
+        544,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Birnensaft (heib_ rub  5,00e 5,00e",
+      "confidence": 42.59,
+      "bbox": [
+        67,
+        641,
+        493,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "2 Kistritzer Schwarzbier 4,80€ 9,608",
+      "confidence": 55.27,
+      "bbox": [
+        44,
+        668,
+        516,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Konigsberger Klopse vom   16,50€ 16,50e",
+      "confidence": 63.4,
+      "bbox": [
+        68,
+        694,
+        492,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Tagliate] le Rosso( Veget 13,00€ 13,0e",
+      "confidence": 37.76,
+      "bbox": [
+        68,
+        720,
+        492,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Kirschsaft (heib) 4,80€ 4 ,80e",
+      "confidence": 60.29,
+      "bbox": [
+        68,
+        746,
+        492,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Wa IdfruchtcrumbTe ( Vege 6 , 00e 6,00€",
+      "confidence": 53.38,
+      "bbox": [
+        67,
+        769,
+        493,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Kuchen 3,50 3,50€ 3,50€",
+      "confidence": 60.38,
+      "bbox": [
+        68,
+        800,
+        492,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Summe: 58 , 40e",
+      "confidence": 94.83,
+      "bbox": [
+        27,
+        848,
+        541,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "' ..n",
+      "confidence": 0.27,
+      "bbox": [
+        359,
+        902,
+        215,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "BargeId 58 , 4Oe",
+      "confidence": 69.92,
+      "bbox": [
+        55,
+        930,
+        519,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Hetto Steuer Brutto",
+      "confidence": 85.86,
+      "bbox": [
+        240,
+        974,
+        282,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "78 Nust 36, 45€ 2,55e 39, 0jc",
+      "confidence": 49.23,
+      "bbox": [
+        64,
+        994,
+        458,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "192   Must 16, 30e 3 , 10e 19,40e",
+      "confidence": 60.2,
+      "bbox": [
+        48,
+        1012,
+        474,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Steternr . DE 231 10713525",
+      "confidence": 60.93,
+      "bbox": [
+        30,
+        1050,
+        352,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "1",
+      "confidence": 15.97,
+      "bbox": [
+        98,
+        1096,
+        134,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Vorgangsbeginn 01,02.2023 18;34:05",
+      "confidence": 80.83,
+      "bbox": [
+        30,
+        1132,
+        466,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Vorgangsende ' 01,02.2023 20:53:57 ^ )",
+      "confidence": 46.77,
+      "bbox": [
+        30,
+        1186,
+        544,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "TSE Ser ienummer : . . .",
+      "confidence": 35.18,
+      "bbox": [
+        30,
+        1240,
+        546,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "4520842F53417E6986ED6 713EE9468397F998026C1",
+      "confidence": 70.94,
+      "bbox": [
+        29,
+        1263,
+        544,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "1FB7683F84190ACE31DA33",
+      "confidence": 73.03,
+      "bbox": [
+        31,
+        1291,
+        288,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Kassenseriennr",
+      "confidence": 98.5,
+      "bbox": [
+        30,
+        1348,
+        186,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Vo Ikshaus-Leipzig",
+      "confidence": 87.77,
+      "bbox": [
+        30,
+        1372,
+        222,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Transaktionsnummer 250671",
+      "confidence": 84.49,
+      "bbox": [
+        32,
+        1424,
+        336,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Signaturzahler 556535 ;.on",
+      "confidence": 66.67,
+      "bbox": [
+        30,
+        1478,
+        544,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Sigratur=",
+      "confidence": 49.85,
+      "bbox": [
+        32,
+        1534,
+        110,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "OmyCbLp FwxOwBCIEWB FHyVSAOBGPDu09yc / F /aww",
+      "confidence": 17.07,
+      "bbox": [
+        31,
+        1554,
+        546,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "TRMR i Lm/muf@iVVIqBEgfODpo19Rgt /PkegvOGSODx",
+      "confidence": 27.97,
+      "bbox": [
+        33,
+        1583,
+        542,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "A+EZ+BaB6At HDVQNc 7ENPxOwk jcXRynrCjMhEMgVR1",
+      "confidence": 33.96,
+      "bbox": [
+        31,
+        1609,
+        544,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "V+",
+      "confidence": 56.0,
+      "bbox": [
+        32,
+        1640,
+        30,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "^ J .",
+      "confidence": 12.85,
+      "bbox": [
+        15,
+        1794,
+        559,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": ".",
+      "confidence": 11.88,
+      "bbox": [
+        482,
+        1828,
+        94,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": ". W",
+      "confidence": 10.75,
+      "bbox": [
+        479,
+        2081,
+        92,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "Rechnungss ignatur",
+      "confidence": 70.97,
+      "bbox": [
+        29,
+        2110,
+        228,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "06d72e037b6a595fb79f2609272a80e3",
+      "confidence": 56.11,
+      "bbox": [
+        96,
+        2138,
+        416,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "Es bedierte Sie",
+      "confidence": 77.58,
+      "bbox": [
+        198,
+        2192,
+        198,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "Ihr Sanders T, (83)",
+      "confidence": 79.7,
+      "bbox": [
+        166,
+        2218,
+        264,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "Vielen Dank fir Ihren Besuch.",
+      "confidence": 76.51,
+      "bbox": [
+        114,
+        2244,
+        374,
+        32
+      ],
+      "column": 0
+    }
+  ]
+}

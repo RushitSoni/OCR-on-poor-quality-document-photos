@@ -1,0 +1,306 @@
+{
+  "image_id": "receipt_0103",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "CAFP CREPE Cafe Crepe 1032RobsonAve 604-488-0045 Order# 2428569 To Go Order Server: PM T Date: 2018-08-31, 6:14 PM Strawberry and Banana $10.00 Add ons $2.50 Add Nutella Subtotal: $12.50 Total Tax: $0.63 Total: $13.13 Order Balance due: $13.13 Currencies Dollars $13.13 USD $11.82 We now have Gift Cards and Reusable Tumblers!\n\nPurchasea ReusableTumblerandreceivea $10 Gift Card!\n\nGST#866012420RT0001",
+  "text_raw": "CAFP\nCREPE\nCafe Crepe\n1032RobsonAve\n604-488-0045\nOrder# 2428569\nTo Go Order\nServer: PM T\nDate: 2018-08-31, 6:14 PM\nStrawberry and Banana $10.00\nAdd ons $2.50\nAdd Nutella\nSubtotal: $12.50\nTotal Tax: $0.63\nTotal: $13.13\nOrder Balance due: $13.13\nCurrencies\nDollars $13.13\nUSD $11.82\nWe now have Gift Cards and Reusable\nTumblers!\nPurchasea ReusableTumblerandreceivea\n$10 Gift Card!\nGST#866012420RT0001",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 83.71,
+  "ocr_time_s": 1.437,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "CAFP",
+      "confidence": 64.05,
+      "bbox": [
+        210,
+        118,
+        56,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CREPE",
+      "confidence": 77.66,
+      "bbox": [
+        194,
+        137,
+        137,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Cafe Crepe",
+      "confidence": 89.61,
+      "bbox": [
+        191,
+        269,
+        129,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "1032RobsonAve",
+      "confidence": 88.3,
+      "bbox": [
+        163,
+        323,
+        183,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "604-488-0045",
+      "confidence": 84.31,
+      "bbox": [
+        184,
+        371,
+        146,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Order# 2428569",
+      "confidence": 86.56,
+      "bbox": [
+        335,
+        444,
+        169,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "To Go Order",
+      "confidence": 85.34,
+      "bbox": [
+        370,
+        492,
+        136,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Server: PM T",
+      "confidence": 90.7,
+      "bbox": [
+        359,
+        536,
+        148,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Date: 2018-08-31, 6:14 PM",
+      "confidence": 90.63,
+      "bbox": [
+        208,
+        584,
+        299,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Strawberry and Banana $10.00",
+      "confidence": 84.61,
+      "bbox": [
+        10,
+        675,
+        499,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Add ons $2.50",
+      "confidence": 75.29,
+      "bbox": [
+        6,
+        723,
+        502,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Add Nutella",
+      "confidence": 85.97,
+      "bbox": [
+        42,
+        771,
+        135,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Subtotal: $12.50",
+      "confidence": 82.12,
+      "bbox": [
+        5,
+        859,
+        505,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Total Tax: $0.63",
+      "confidence": 73.82,
+      "bbox": [
+        10,
+        909,
+        499,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Total: $13.13",
+      "confidence": 73.92,
+      "bbox": [
+        9,
+        1001,
+        501,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Order Balance due: $13.13",
+      "confidence": 81.09,
+      "bbox": [
+        11,
+        1106,
+        499,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Currencies",
+      "confidence": 86.11,
+      "bbox": [
+        194,
+        1210,
+        126,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Dollars $13.13",
+      "confidence": 81.4,
+      "bbox": [
+        3,
+        1253,
+        507,
+        54
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "USD $11.82",
+      "confidence": 79.59,
+      "bbox": [
+        8,
+        1301,
+        503,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "We now have Gift Cards and Reusable",
+      "confidence": 88.24,
+      "bbox": [
+        52,
+        1406,
+        419,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Tumblers!",
+      "confidence": 88.37,
+      "bbox": [
+        207,
+        1454,
+        113,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Purchasea ReusableTumblerandreceivea",
+      "confidence": 93.5,
+      "bbox": [
+        22,
+        1501,
+        485,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "$10 Gift Card!",
+      "confidence": 85.42,
+      "bbox": [
+        172,
+        1542,
+        171,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "GST#866012420RT0001",
+      "confidence": 92.44,
+      "bbox": [
+        128,
+        1592,
+        269,
+        41
+      ],
+      "column": 0
+    }
+  ]
+}

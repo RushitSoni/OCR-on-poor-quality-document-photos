@@ -1,0 +1,294 @@
+{
+  "image_id": "receipt_0251",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "SSP Premium Gastronomie GmbH USt-ID-Nr. DE 811 362 273\n\n878319 Lazaro\n\nCHK 2486 Im Haus ] Latte_v 4,79 Fettarm_1.5%\n\n1 Blaubeer Muffin 2,99\n\nMaster Card 7,78 Zahlung EUR 7,78 1,24 19 % MwSt Food 7,78 NETTO TOTAL 6,54 --878319 GESCHLOS JUL14 07:12--- Starbucks Squaire Airport Frankfurt a.M.\n\nPostfach 52 Frankfurt a.M. 60549 CC 31010313 Waren Sie zufrieden?\n\nHow did we do?\n\nEtiez-vous satisfaits?\n\nScan this QR Code with your smartphone.",
+  "text_raw": "SSP Premium Gastronomie GmbH\nUSt-ID-Nr. DE 811 362 273\n878319 Lazaro\nCHK 2486\n14JUL'19) 7:11\nIm Haus\n] Latte_v 4,79\nFettarm_1.5%\n1 Blaubeer Muffin 2,99\nMaster Card 7,78\nZahlung EUR 7,78\n1,24 19 % MwSt Food 7,78\nNETTO TOTAL 6,54\n--878319 GESCHLOS JUL14 07:12---\nStarbucks Squaire\nAirport Frankfurt a.M.\nPostfach 52 Frankfurt a.M. 60549\nCC 31010313\nWaren Sie zufrieden?\nHow did we do?\nEtiez-vous satisfaits?\nScan this QR Code\nwith your smartphone.",
+  "n_regions": 23,
+  "n_accepted": 22,
+  "n_rejected": 1,
+  "mean_conf": 91.48,
+  "ocr_time_s": 0.573,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "SSP Premium Gastronomie GmbH",
+      "confidence": 93.75,
+      "bbox": [
+        51,
+        154,
+        490,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "USt-ID-Nr. DE 811 362 273",
+      "confidence": 93.2,
+      "bbox": [
+        69,
+        187,
+        436,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "878319 Lazaro",
+      "confidence": 95.5,
+      "bbox": [
+        16,
+        221,
+        223,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "CHK 2486",
+      "confidence": 96.0,
+      "bbox": [
+        16,
+        287,
+        135,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "14JUL'19) 7:11",
+      "confidence": 17.5,
+      "bbox": [
+        177,
+        321,
+        237,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Im Haus",
+      "confidence": 94.5,
+      "bbox": [
+        87,
+        389,
+        117,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "] Latte_v 4,79",
+      "confidence": 57.33,
+      "bbox": [
+        54,
+        422,
+        469,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Fettarm_1.5%",
+      "confidence": 90.0,
+      "bbox": [
+        123,
+        454,
+        206,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "1 Blaubeer Muffin 2,99",
+      "confidence": 92.0,
+      "bbox": [
+        54,
+        487,
+        469,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Master Card 7,78",
+      "confidence": 95.67,
+      "bbox": [
+        86,
+        520,
+        437,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Zahlung EUR 7,78",
+      "confidence": 92.33,
+      "bbox": [
+        86,
+        553,
+        430,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1,24 19 % MwSt Food 7,78",
+      "confidence": 91.67,
+      "bbox": [
+        71,
+        586,
+        487,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "NETTO TOTAL 6,54",
+      "confidence": 93.33,
+      "bbox": [
+        176,
+        620,
+        383,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "--878319 GESCHLOS JUL14 07:12---",
+      "confidence": 88.0,
+      "bbox": [
+        17,
+        653,
+        558,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Starbucks Squaire",
+      "confidence": 92.0,
+      "bbox": [
+        139,
+        685,
+        295,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Airport Frankfurt a.M.",
+      "confidence": 89.67,
+      "bbox": [
+        104,
+        718,
+        380,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Postfach 52 Frankfurt a.M. 60549",
+      "confidence": 94.2,
+      "bbox": [
+        16,
+        750,
+        560,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "CC 31010313",
+      "confidence": 93.5,
+      "bbox": [
+        193,
+        784,
+        188,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Waren Sie zufrieden?",
+      "confidence": 92.67,
+      "bbox": [
+        122,
+        881,
+        348,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "How did we do?",
+      "confidence": 95.75,
+      "bbox": [
+        175,
+        914,
+        242,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Etiez-vous satisfaits?",
+      "confidence": 91.0,
+      "bbox": [
+        105,
+        947,
+        382,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Scan this QR Code",
+      "confidence": 95.75,
+      "bbox": [
+        139,
+        980,
+        295,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "with your smartphone.",
+      "confidence": 94.67,
+      "bbox": [
+        104,
+        1013,
+        362,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

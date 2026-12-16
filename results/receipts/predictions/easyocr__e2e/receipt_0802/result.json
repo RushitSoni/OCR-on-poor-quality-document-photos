@@ -1,0 +1,294 @@
+{
+  "image_id": "receipt_0802",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JB JIM BLOCK DAS hambuager Original Jim Block Restaurant Tel , 040 32 08 63 60 WWW , j im-block . de 19,06.2019 20:11 k.3 Wandalenweg JB Cheese Meni 10,10 Pommes Frites Ketchup Cola 0,3 Endbetrag: 10,10e Bar 10,10e Netto Steuer Brutto inc] 192 Must: 8,496 1,61€ 10,10e Steuernr 50/719/01221 Rechnung Nr . 461 Id 3-4493 Burgertarier s Paradise Der Online Fanshop von Jim Block .\n\nBekenne dich zu deinen Leidenschaften WWW . jb-fanshop.de",
+  "text_raw": "JB\nJIM BLOCK\nDAS hambuager Original\nJim Block Restaurant\nDammtorstrale 29-32|   20354 Hamburg\nTel , 040 32 08 63 60 WWW , j im-block . de\nR E C H N U n G\n19,06.2019 20:11 k.3\nWandalenweg\nJB Cheese Meni 10,10\nPommes Frites\nKetchup\nCola 0,3\nEndbetrag: 10,10e\nBar 10,10e\nNetto Steuer Brutto\ninc] 192 Must: 8,496 1,61€ 10,10e\nSteuernr 50/719/01221\nRechnung Nr . 461 Id 3-4493\nBurgertarier s Paradise\nDer Online Fanshop von Jim Block .\nBekenne dich zu deinen Leidenschaften\nWWW . jb-fanshop.de",
+  "n_regions": 23,
+  "n_accepted": 21,
+  "n_rejected": 2,
+  "mean_conf": 80.81,
+  "ocr_time_s": 7.56,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JB",
+      "confidence": 99.97,
+      "bbox": [
+        210,
+        152,
+        159,
+        122
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "JIM BLOCK",
+      "confidence": 99.9,
+      "bbox": [
+        13,
+        333,
+        554,
+        86
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "DAS hambuager Original",
+      "confidence": 62.44,
+      "bbox": [
+        68,
+        420,
+        450,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jim Block Restaurant",
+      "confidence": 98.99,
+      "bbox": [
+        162,
+        530,
+        272,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Dammtorstrale 29-32|   20354 Hamburg",
+      "confidence": 38.44,
+      "bbox": [
+        69,
+        559,
+        460,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Tel , 040 32 08 63 60 WWW , j im-block . de",
+      "confidence": 56.36,
+      "bbox": [
+        37,
+        589,
+        526,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "R E C H N U n G",
+      "confidence": 43.26,
+      "bbox": [
+        11,
+        680,
+        209,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "19,06.2019 20:11 k.3",
+      "confidence": 62.74,
+      "bbox": [
+        304,
+        744,
+        274,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Wandalenweg",
+      "confidence": 77.59,
+      "bbox": [
+        180,
+        832,
+        232,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "JB Cheese Meni 10,10",
+      "confidence": 99.66,
+      "bbox": [
+        80,
+        983,
+        471,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Pommes Frites",
+      "confidence": 81.39,
+      "bbox": [
+        92,
+        1014,
+        180,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Ketchup",
+      "confidence": 99.97,
+      "bbox": [
+        91,
+        1043,
+        104,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Cola 0,3",
+      "confidence": 69.12,
+      "bbox": [
+        91,
+        1075,
+        118,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Endbetrag: 10,10e",
+      "confidence": 95.05,
+      "bbox": [
+        9,
+        1130,
+        509,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Bar 10,10e",
+      "confidence": 71.25,
+      "bbox": [
+        40,
+        1266,
+        510,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Netto Steuer Brutto",
+      "confidence": 96.15,
+      "bbox": [
+        240,
+        1315,
+        316,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "inc] 192 Must: 8,496 1,61€ 10,10e",
+      "confidence": 69.55,
+      "bbox": [
+        24,
+        1337,
+        532,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuernr 50/719/01221",
+      "confidence": 98.34,
+      "bbox": [
+        12,
+        1382,
+        236,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Rechnung Nr . 461 Id 3-4493",
+      "confidence": 71.31,
+      "bbox": [
+        11,
+        1424,
+        325,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Burgertarier s Paradise",
+      "confidence": 51.8,
+      "bbox": [
+        140,
+        1476,
+        317,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Der Online Fanshop von Jim Block .",
+      "confidence": 72.3,
+      "bbox": [
+        75,
+        1507,
+        438,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Bekenne dich zu deinen Leidenschaften",
+      "confidence": 79.92,
+      "bbox": [
+        43,
+        1537,
+        504,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "WWW . jb-fanshop.de",
+      "confidence": 83.11,
+      "bbox": [
+        181,
+        1567,
+        236,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

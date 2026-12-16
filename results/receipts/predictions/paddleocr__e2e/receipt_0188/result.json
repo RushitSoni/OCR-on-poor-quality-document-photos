@@ -1,0 +1,450 @@
+{
+  "image_id": "receipt_0188",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "ich liebe es\n\n[Page number: 176]\n\nAusgabe 1 Stefan Time Familiengastronomie e.K.\n\nHoefe am Brueh1 1\n\n04109 Leipzig\n\nIhr Kontakt zu uns unter:.\n\nwww.mcdonalds-tinme.de QUITIUNG #ORD 76-KS4- 16/03/2018 23:04:39 ANZ ARTIKEL GESAMT\n\n2 My McF1urry 5.38\n\n2 Mi1ka\n\n2 Erdbeersauce\n\n2 0hne Zutat\n\n1 My McF1urry 2.69\n\n1 Schokolinsen\n\n1 Daim\n\n1 Erdbeersauce 0.30\n\nAUSSENTOTAL 8.37 EUR 10.00 Rueckge1d 1.63 St.Nr./UStIDNr. 231/281/16613 SATZ BRUTTO MWST INCL. MwSt 7.00% 8.37 0.55 Hat Ihnen Ihr Besuch gefallen?.\n\nFeedback geben und 1x kleinen Softdrink oder 1x kleinen Kaffee gratis erhalten!\n\nwww.mcdonalds.de/deinfeedback c619-3fpa-bxbf Mit dem neuen McDonald's Lieferservice.\n\nbringen wir Ihre Lieblingsburger.\n\njetzt auch zu Ihnen.\n\nInformationen erhalten Sie unter www.mcdelivery.de Vielen Dank fuer Ihren Besuch",
+  "text_raw": "ich liebe es\n176\nAusgabe 1\nStefan Time Familiengastronomie e.K.\nHoefe am Brueh1 1\n04109 Leipzig\nIhr Kontakt zu uns unter:.\nwww.mcdonalds-tinme.de\nQUITIUNG\n#ORD 76-KS4- 16/03/2018 23:04:39\nANZ ARTIKEL GESAMT\n2 My McF1urry 5.38\n2 Mi1ka\n2 Erdbeersauce\n2 0hne Zutat\n1 My McF1urry 2.69\n1 Schokolinsen\n1 Daim\n1 Erdbeersauce 0.30\nAUSSENTOTAL 8.37\nEUR 10.00\nRueckge1d 1.63\nSt.Nr./UStIDNr. 231/281/16613\nSATZ BRUTTO MWST\nINCL. MwSt 7.00% 8.37 0.55\nHat Ihnen Ihr Besuch gefallen?.\nFeedback geben und 1x kleinen Softdrink\noder 1x kleinen Kaffee gratis erhalten!\nwww.mcdonalds.de/deinfeedback\nc619-3fpa-bxbf\nMit dem neuen McDonald's Lieferservice.\nbringen wir Ihre Lieblingsburger.\njetzt auch zu Ihnen.\nInformationen erhalten Sie unter\nwww.mcdelivery.de\nVielen Dank fuer Ihren Besuch",
+  "n_regions": 36,
+  "n_accepted": 36,
+  "n_rejected": 0,
+  "mean_conf": 98.04,
+  "ocr_time_s": 3.802,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ich liebe es",
+      "confidence": 97.83,
+      "bbox": [
+        792,
+        224,
+        312,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "176",
+      "confidence": 99.99,
+      "bbox": [
+        776,
+        319,
+        187,
+        130
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Ausgabe 1",
+      "confidence": 99.36,
+      "bbox": [
+        739,
+        469,
+        218,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Stefan Time Familiengastronomie e.K.",
+      "confidence": 98.37,
+      "bbox": [
+        614,
+        545,
+        428,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Hoefe am Brueh1 1",
+      "confidence": 93.72,
+      "bbox": [
+        730,
+        587,
+        203,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "04109 Leipzig",
+      "confidence": 99.92,
+      "bbox": [
+        753,
+        616,
+        159,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Ihr Kontakt zu uns unter:.",
+      "confidence": 98.3,
+      "bbox": [
+        686,
+        646,
+        291,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "www.mcdonalds-tinme.de",
+      "confidence": 90.93,
+      "bbox": [
+        698,
+        683,
+        261,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "QUITIUNG",
+      "confidence": 95.76,
+      "bbox": [
+        718,
+        740,
+        195,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "#ORD 76-KS4- 16/03/2018 23:04:39",
+      "confidence": 94.55,
+      "bbox": [
+        607,
+        818,
+        451,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "ANZ ARTIKEL GESAMT",
+      "confidence": 99.87,
+      "bbox": [
+        607,
+        850,
+        451,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "2 My McF1urry 5.38",
+      "confidence": 99.83,
+      "bbox": [
+        626,
+        882,
+        434,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "2 Mi1ka",
+      "confidence": 93.57,
+      "bbox": [
+        648,
+        911,
+        94,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "2 Erdbeersauce",
+      "confidence": 99.97,
+      "bbox": [
+        651,
+        949,
+        167,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "2 0hne Zutat",
+      "confidence": 97.56,
+      "bbox": [
+        649,
+        976,
+        144,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "1 My McF1urry 2.69",
+      "confidence": 99.73,
+      "bbox": [
+        628,
+        1006,
+        432,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "1 Schokolinsen",
+      "confidence": 95.97,
+      "bbox": [
+        651,
+        1047,
+        164,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "1 Daim",
+      "confidence": 99.74,
+      "bbox": [
+        651,
+        1075,
+        79,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "1 Erdbeersauce 0.30",
+      "confidence": 99.93,
+      "bbox": [
+        649,
+        1102,
+        411,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "AUSSENTOTAL 8.37",
+      "confidence": 99.77,
+      "bbox": [
+        605,
+        1164,
+        455,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "EUR 10.00",
+      "confidence": 99.88,
+      "bbox": [
+        605,
+        1193,
+        456,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Rueckge1d 1.63",
+      "confidence": 98.67,
+      "bbox": [
+        603,
+        1228,
+        457,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "St.Nr./UStIDNr. 231/281/16613",
+      "confidence": 97.94,
+      "bbox": [
+        605,
+        1292,
+        337,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "SATZ BRUTTO MWST",
+      "confidence": 99.4,
+      "bbox": [
+        762,
+        1322,
+        289,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "INCL. MwSt 7.00% 8.37 0.55",
+      "confidence": 99.08,
+      "bbox": [
+        605,
+        1351,
+        456,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Hat Ihnen Ihr Besuch gefallen?.",
+      "confidence": 97.99,
+      "bbox": [
+        651,
+        1421,
+        349,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Feedback geben und 1x kleinen Softdrink",
+      "confidence": 99.65,
+      "bbox": [
+        605,
+        1453,
+        453,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "oder 1x kleinen Kaffee gratis erhalten!",
+      "confidence": 99.61,
+      "bbox": [
+        605,
+        1485,
+        451,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "www.mcdonalds.de/deinfeedback",
+      "confidence": 97.18,
+      "bbox": [
+        661,
+        1517,
+        341,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "c619-3fpa-bxbf",
+      "confidence": 98.19,
+      "bbox": [
+        744,
+        1549,
+        161,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Mit dem neuen McDonald's Lieferservice.",
+      "confidence": 96.8,
+      "bbox": [
+        600,
+        1636,
+        449,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "bringen wir Ihre Lieblingsburger.",
+      "confidence": 97.79,
+      "bbox": [
+        635,
+        1670,
+        372,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "jetzt auch zu Ihnen.",
+      "confidence": 99.49,
+      "bbox": [
+        706,
+        1705,
+        234,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Informationen erhalten Sie unter",
+      "confidence": 98.17,
+      "bbox": [
+        639,
+        1730,
+        371,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "www.mcdelivery.de",
+      "confidence": 98.59,
+      "bbox": [
+        727,
+        1766,
+        204,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Vielen Dank fuer Ihren Besuch",
+      "confidence": 96.32,
+      "bbox": [
+        648,
+        1828,
+        348,
+        47
+      ],
+      "column": 0
+    }
+  ]
+}

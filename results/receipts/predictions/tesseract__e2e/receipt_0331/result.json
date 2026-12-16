@@ -1,0 +1,174 @@
+{
+  "image_id": "receipt_0331",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "wrssany, Sokolovsks 42/217, Wysogany, 190.00 Praha 9 @ o in o jizdenka",
+  "text_raw": "opravni podnik hl, m.rahy,akciové spolegnost\nwrssany, Sokolovsks 42/217, Wysogany, 190.00 Praha 9 @ o\n‘Co: 0005886, oie: cZ00008886\nJizdné je ve. sn. sazby DPH nrgcw Bek Gorman wisothorte hy\nin\nnied exo\no\nEd\nKL18049 .\n=a\njizdenka\narin\nWSO Ke",
+  "n_regions": 13,
+  "n_accepted": 4,
+  "n_rejected": 9,
+  "mean_conf": 66.06,
+  "ocr_time_s": 0.362,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "opravni podnik hl, m.rahy,akciové spolegnost",
+      "confidence": 33.2,
+      "bbox": [
+        70,
+        13,
+        239,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "wrssany, Sokolovsks 42/217, Wysogany, 190.00 Praha 9 @ o",
+      "confidence": 52.22,
+      "bbox": [
+        21,
+        14,
+        458,
+        61
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "‘Co: 0005886, oie: cZ00008886",
+      "confidence": 26.75,
+      "bbox": [
+        66,
+        43,
+        164,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Jizdné je ve. sn. sazby DPH nrgcw Bek Gorman wisothorte hy",
+      "confidence": 36.18,
+      "bbox": [
+        66,
+        61,
+        429,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "in",
+      "confidence": 85.0,
+      "bbox": [
+        521,
+        71,
+        26,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "nied exo",
+      "confidence": 24.5,
+      "bbox": [
+        75,
+        111,
+        471,
+        15
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "o",
+      "confidence": 65.0,
+      "bbox": [
+        521,
+        128,
+        26,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Ed",
+      "confidence": 8.0,
+      "bbox": [
+        520,
+        149,
+        27,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "KL18049 .",
+      "confidence": 19.5,
+      "bbox": [
+        389,
+        170,
+        191,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "=a",
+      "confidence": 39.0,
+      "bbox": [
+        509,
+        177,
+        36,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "jizdenka",
+      "confidence": 62.0,
+      "bbox": [
+        269,
+        203,
+        79,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "arin",
+      "confidence": 15.0,
+      "bbox": [
+        357,
+        204,
+        98,
+        53
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "WSO Ke",
+      "confidence": 46.5,
+      "bbox": [
+        178,
+        347,
+        95,
+        20
+      ],
+      "column": 0
+    }
+  ]
+}

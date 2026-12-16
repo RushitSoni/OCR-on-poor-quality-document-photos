@@ -1,0 +1,618 @@
+{
+  "image_id": "receipt_1095",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "CSATURN SATURN ELECTRO HANDELSGESELLSCHAFT MBH Hamburg-Altstadt MonckebergstraBe 1\n\n20095 HAMBURG\n\n040-30958-0\n\n2565382 24,99b\n\nSITECOM CA-002USB-C TO USB-C CABLE 3350USB KABEL Total EUR 24,99 **Kundenbeleg** SATURN-ELECTRO HAMBURG-ALTSTADT MOENCKEBERGSTR.1\n\n20095 HAMBURG\n\nDatum: 03.02.2020 Uhrzeit: 17:52:38 Uhr Beleg-Nr. 0732 Trace-Nr. 013344 Bezahlung Kontaktlos DEBIT MASTERCARD Nr. ###########89690000 VU-Nr. 4556112969 Genehmigungs-Nr NLHBHH Terminal-ID 65458511 Pos-Info 0007500 AS-7eit 03.02. 17:52 Uhr AS-Proc-Code=00 075 00 Capt.-Ref.=0000\n\n00 GENEHMIGT\n\nBetrag EUR 24,99 Zahlung erfolgt Bitte Beleg aufbewahren Informationen zur Datenverarbeitung durch Ingenico Payment Services www.ingenico.de /datenschutz MASTERCARD 24,99 inc.19,00% Mwstb 3,99 Netto-Warenwert:b 21,00 Vielen Dank fur Ihren Einkauf UStIDDE812741240 43469S027109888903.02.202017:53 SATURN CARD",
+  "text_raw": "CSATURN\nSATURN ELECTRO HANDELSGESELLSCHAFT MBH\nHamburg-Altstadt\nMonckebergstraBe 1\n20095 HAMBURG\n040-30958-0\n2565382 24,99b\nSITECOM\nCA-002USB-C TO USB-C CABLE\n3350USB KABEL\nTotal EUR 24,99\n**Kundenbeleg**\nSATURN-ELECTRO\nHAMBURG-ALTSTADT\nMOENCKEBERGSTR.1\n20095 HAMBURG\nDatum: 03.02.2020\nUhrzeit: 17:52:38 Uhr\nBeleg-Nr. 0732\nTrace-Nr. 013344\nBezahlung\nKontaktlos\nDEBIT MASTERCARD\nNr. ###########89690000\nVU-Nr. 4556112969\nGenehmigungs-Nr NLHBHH\nTerminal-ID 65458511\nPos-Info 0007500\nAS-7eit 03.02. 17:52 Uhr\nAS-Proc-Code=00 075 00\nCapt.-Ref.=0000\n00 GENEHMIGT\nBetrag EUR 24,99\nZahlung erfolgt\nBitte Beleg aufbewahren\nInformationen zur\nDatenverarbeitung durch\nIngenico Payment\nServices www.ingenico.de\n/datenschutz\nMASTERCARD 24,99\ninc.19,00% Mwstb 3,99\nNetto-Warenwert:b 21,00\nVielen Dank\nfur Ihren Einkauf\nUStIDDE812741240\n43469S027109888903.02.202017:53\n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nSATURN\nCARD",
+  "n_regions": 50,
+  "n_accepted": 49,
+  "n_rejected": 1,
+  "mean_conf": 96.0,
+  "ocr_time_s": 3.465,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "CSATURN",
+      "confidence": 86.84,
+      "bbox": [
+        41,
+        167,
+        538,
+        104
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "SATURN ELECTRO HANDELSGESELLSCHAFT MBH",
+      "confidence": 97.04,
+      "bbox": [
+        61,
+        313,
+        514,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Hamburg-Altstadt",
+      "confidence": 98.15,
+      "bbox": [
+        193,
+        346,
+        244,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "MonckebergstraBe 1",
+      "confidence": 97.49,
+      "bbox": [
+        193,
+        380,
+        247,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "20095 HAMBURG",
+      "confidence": 96.57,
+      "bbox": [
+        215,
+        410,
+        187,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "040-30958-0",
+      "confidence": 97.15,
+      "bbox": [
+        219,
+        444,
+        183,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2565382 24,99b",
+      "confidence": 92.91,
+      "bbox": [
+        48,
+        541,
+        540,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "SITECOM",
+      "confidence": 99.61,
+      "bbox": [
+        48,
+        577,
+        106,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "CA-002USB-C TO USB-C CABLE",
+      "confidence": 89.65,
+      "bbox": [
+        42,
+        605,
+        369,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "3350USB KABEL",
+      "confidence": 97.25,
+      "bbox": [
+        45,
+        641,
+        196,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Total EUR 24,99",
+      "confidence": 92.42,
+      "bbox": [
+        48,
+        735,
+        514,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "**Kundenbeleg**",
+      "confidence": 94.74,
+      "bbox": [
+        125,
+        866,
+        293,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "SATURN-ELECTRO",
+      "confidence": 99.02,
+      "bbox": [
+        180,
+        902,
+        199,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "HAMBURG-ALTSTADT",
+      "confidence": 98.14,
+      "bbox": [
+        167,
+        933,
+        219,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "MOENCKEBERGSTR.1",
+      "confidence": 96.95,
+      "bbox": [
+        154,
+        966,
+        235,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "20095 HAMBURG",
+      "confidence": 96.96,
+      "bbox": [
+        180,
+        1000,
+        180,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Datum: 03.02.2020",
+      "confidence": 98.79,
+      "bbox": [
+        74,
+        1063,
+        459,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Uhrzeit: 17:52:38 Uhr",
+      "confidence": 92.34,
+      "bbox": [
+        71,
+        1097,
+        462,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Beleg-Nr. 0732",
+      "confidence": 97.33,
+      "bbox": [
+        71,
+        1130,
+        466,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Trace-Nr. 013344",
+      "confidence": 98.56,
+      "bbox": [
+        71,
+        1164,
+        469,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Bezahlung",
+      "confidence": 98.4,
+      "bbox": [
+        202,
+        1224,
+        133,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Kontaktlos",
+      "confidence": 98.82,
+      "bbox": [
+        202,
+        1261,
+        145,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 98.44,
+      "bbox": [
+        167,
+        1294,
+        219,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Nr. ###########89690000",
+      "confidence": 88.75,
+      "bbox": [
+        67,
+        1355,
+        467,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "VU-Nr. 4556112969",
+      "confidence": 95.86,
+      "bbox": [
+        71,
+        1392,
+        462,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Genehmigungs-Nr NLHBHH",
+      "confidence": 97.6,
+      "bbox": [
+        71,
+        1425,
+        466,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Terminal-ID 65458511",
+      "confidence": 97.31,
+      "bbox": [
+        74,
+        1452,
+        460,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Pos-Info 0007500",
+      "confidence": 97.42,
+      "bbox": [
+        74,
+        1489,
+        459,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "AS-7eit 03.02. 17:52 Uhr",
+      "confidence": 92.45,
+      "bbox": [
+        74,
+        1522,
+        459,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "AS-Proc-Code=00 075 00",
+      "confidence": 88.41,
+      "bbox": [
+        112,
+        1586,
+        325,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Capt.-Ref.=0000",
+      "confidence": 95.96,
+      "bbox": [
+        167,
+        1623,
+        225,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "00 GENEHMIGT",
+      "confidence": 93.66,
+      "bbox": [
+        190,
+        1656,
+        170,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Betrag EUR 24,99",
+      "confidence": 94.12,
+      "bbox": [
+        74,
+        1720,
+        469,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Zahlung erfolgt",
+      "confidence": 97.29,
+      "bbox": [
+        170,
+        1787,
+        200,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Bitte Beleg aufbewahren",
+      "confidence": 98.07,
+      "bbox": [
+        109,
+        1847,
+        322,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Informationen zur",
+      "confidence": 97.8,
+      "bbox": [
+        154,
+        1911,
+        232,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Datenverarbeitung durch",
+      "confidence": 99.01,
+      "bbox": [
+        109,
+        1945,
+        322,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Ingenico Payment",
+      "confidence": 95.86,
+      "bbox": [
+        167,
+        1981,
+        225,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Services www.ingenico.de",
+      "confidence": 99.09,
+      "bbox": [
+        109,
+        2012,
+        334,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "/datenschutz",
+      "confidence": 99.3,
+      "bbox": [
+        196,
+        2048,
+        164,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "MASTERCARD 24,99",
+      "confidence": 95.71,
+      "bbox": [
+        48,
+        2142,
+        514,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "inc.19,00% Mwstb 3,99",
+      "confidence": 92.5,
+      "bbox": [
+        45,
+        2239,
+        517,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Netto-Warenwert:b 21,00",
+      "confidence": 93.77,
+      "bbox": [
+        48,
+        2276,
+        514,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "Vielen Dank",
+      "confidence": 95.82,
+      "bbox": [
+        235,
+        2340,
+        154,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "fur Ihren Einkauf",
+      "confidence": 96.99,
+      "bbox": [
+        193,
+        2376,
+        231,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "UStIDDE812741240",
+      "confidence": 98.75,
+      "bbox": [
+        193,
+        2407,
+        247,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "43469S027109888903.02.202017:53",
+      "confidence": 95.32,
+      "bbox": [
+        51,
+        2473,
+        531,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": ">>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>",
+      "confidence": 81.29,
+      "bbox": [
+        48,
+        2665,
+        534,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "SATURN",
+      "confidence": 99.14,
+      "bbox": [
+        57,
+        2734,
+        358,
+        114
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "CARD",
+      "confidence": 94.41,
+      "bbox": [
+        166,
+        2840,
+        240,
+        75
+      ],
+      "column": 0
+    }
+  ]
+}

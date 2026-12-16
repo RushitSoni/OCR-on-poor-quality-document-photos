@@ -1,0 +1,402 @@
+{
+  "image_id": "receipt_1027",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "PIZZERIA NO.900-12\n\n444 Rue McGill, Montreal, Qc\n\nH2Y 21, Tel: (514) 379-4900 MAR 10 SEPTEMBRE 2024 ADDITION #338604-1 TABLE #14\n\n2 BOREALE ROUSSE $13.00\n\n1 PIZZA JAMBON $19.00\n\nSOUS-TOTAL : $32.00 T.P.S. $1.60 T.V.Q. $3.19 TOTAL $36.79 T.P.S.# 726418692 RTO001 T.V.0.# 1224468600 TQ0001 NO.900MC marque de commerce de Groupe NO.900 Pizzeria Napolitaine Inc, employee sous licence Heure: 19:55 1 CLIENT MERCI !\n\nTHANK YOU !\n\nVOUS AVEZ ETE SERVI PAR : Maya TPS: 1,60 $ TVQ: 3,19 $ Total : 36,79 $ FACTURE ORIGINALE 09-10 MEV: 15746601 - 10261549 444, RUE MCG",
+  "text_raw": "PIZZERIA NO.900-12\n444 Rue McGill, Montreal, Qc\nH2Y 21, Tel: (514) 379-4900\nMAR 10 SEPTEMBRE 2024\nADDITION #338604-1\nTABLE #14\n2 BOREALE ROUSSE $13.00\n1 PIZZA JAMBON $19.00\nSOUS-TOTAL : $32.00\nT.P.S. $1.60\nT.V.Q. $3.19\nTOTAL $36.79\nT.P.S.# 726418692 RTO001\nT.V.0.# 1224468600 TQ0001\nNO.900MC marque de commerce\nde Groupe NO.900 Pizzeria\nNapolitaine Inc, employee sous\nlicence\nHeure: 19:55 1 CLIENT\nMERCI !\nTHANK YOU !\nVOUS AVEZ ETE SERVI\nPAR : Maya\nTPS: 1,60 $ TVQ: 3,19 $\nTotal : 36,79 $\nFACTURE ORIGINALE\nLe ||\n09-10 MEV: 15746601 - 10261549\nBIAZERTA NO. a 35 ,\nSi WaNTREAL\n444, RUE MCG\nNSZECrZ ll oo wm Pts",
+  "n_regions": 32,
+  "n_accepted": 28,
+  "n_rejected": 4,
+  "mean_conf": 83.99,
+  "ocr_time_s": 0.65,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "PIZZERIA NO.900-12",
+      "confidence": 91.5,
+      "bbox": [
+        41,
+        118,
+        476,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "444 Rue McGill, Montreal, Qc",
+      "confidence": 92.6,
+      "bbox": [
+        108,
+        151,
+        370,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "H2Y 21, Tel: (514) 379-4900",
+      "confidence": 79.8,
+      "bbox": [
+        108,
+        184,
+        370,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "MAR 10 SEPTEMBRE 2024",
+      "confidence": 94.75,
+      "bbox": [
+        148,
+        284,
+        279,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ADDITION #338604-1",
+      "confidence": 84.0,
+      "bbox": [
+        42,
+        316,
+        469,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TABLE #14",
+      "confidence": 96.0,
+      "bbox": [
+        228,
+        349,
+        119,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 BOREALE ROUSSE $13.00",
+      "confidence": 94.0,
+      "bbox": [
+        83,
+        413,
+        423,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 PIZZA JAMBON $19.00",
+      "confidence": 92.25,
+      "bbox": [
+        85,
+        446,
+        422,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SOUS-TOTAL : $32.00",
+      "confidence": 70.67,
+      "bbox": [
+        110,
+        479,
+        397,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "T.P.S. $1.60",
+      "confidence": 83.0,
+      "bbox": [
+        110,
+        512,
+        397,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "T.V.Q. $3.19",
+      "confidence": 60.0,
+      "bbox": [
+        110,
+        544,
+        397,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TOTAL $36.79",
+      "confidence": 90.5,
+      "bbox": [
+        71,
+        577,
+        422,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "T.P.S.# 726418692 RTO001",
+      "confidence": 71.67,
+      "bbox": [
+        125,
+        644,
+        327,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "T.V.0.# 1224468600 TQ0001",
+      "confidence": 66.67,
+      "bbox": [
+        125,
+        676,
+        328,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "NO.900MC marque de commerce",
+      "confidence": 87.75,
+      "bbox": [
+        100,
+        709,
+        356,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "de Groupe NO.900 Pizzeria",
+      "confidence": 90.5,
+      "bbox": [
+        126,
+        742,
+        330,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Napolitaine Inc, employee sous",
+      "confidence": 93.75,
+      "bbox": [
+        100,
+        774,
+        396,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "licence",
+      "confidence": 96.0,
+      "bbox": [
+        249,
+        808,
+        88,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Heure: 19:55 1 CLIENT",
+      "confidence": 90.5,
+      "bbox": [
+        126,
+        840,
+        330,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "MERCI !",
+      "confidence": 84.0,
+      "bbox": [
+        247,
+        907,
+        87,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "THANK YOU !",
+      "confidence": 90.0,
+      "bbox": [
+        220,
+        940,
+        141,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "VOUS AVEZ ETE SERVI",
+      "confidence": 94.0,
+      "bbox": [
+        168,
+        1004,
+        250,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "PAR : Maya",
+      "confidence": 79.0,
+      "bbox": [
+        235,
+        1037,
+        130,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "TPS: 1,60 $ TVQ: 3,19 $",
+      "confidence": 61.0,
+      "bbox": [
+        147,
+        1134,
+        318,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Total : 36,79 $",
+      "confidence": 86.25,
+      "bbox": [
+        95,
+        1173,
+        422,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "FACTURE ORIGINALE",
+      "confidence": 91.0,
+      "bbox": [
+        195,
+        1213,
+        225,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Le ||",
+      "confidence": 30.5,
+      "bbox": [
+        24,
+        1244,
+        574,
+        126
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "09-10 MEV: 15746601 - 10261549",
+      "confidence": 52.6,
+      "bbox": [
+        92,
+        1330,
+        490,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "BIAZERTA NO. a 35 ,",
+      "confidence": 32.4,
+      "bbox": [
+        25,
+        1337,
+        252,
+        65
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Si WaNTREAL",
+      "confidence": 12.0,
+      "bbox": [
+        172,
+        1364,
+        172,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "444, RUE MCG",
+      "confidence": 88.0,
+      "bbox": [
+        27,
+        1399,
+        157,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "NSZECrZ ll oo wm Pts",
+      "confidence": 25.0,
+      "bbox": [
+        27,
+        1413,
+        375,
+        45
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "image_id": "receipt_0116",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dm-drogerle markt Rathausmarkt7\n\n20095 Hamburg\n\nHIER BIN ICH MENSCH HIER KAUF ICH EIN 040/28059786 28.02.201819:202147/3264069/3 4574 EUR Visiomax Kombi Hyal.360m1 7.95 1 Summe 7.95 BAR EUR -8,00 Ruckgeld EUR 0,05 MwSt-Satz Brutto Netto MwSt 1=19.00% 7.95 6,68 1,27 Fur diesen Einkauf hatten Sie\n\n7 PAYBACK Punkte erhalten\n\nMontag-Samstag 09:00-20:00 Uhn Geanderte Offnungszeiten: Sonntag 25.03.13:00-18:00 Uhr Steuer-Nr.: 35039/20203 28.02.201819:202147/3 264069/3 4574",
+  "text_raw": "dm-drogerle markt\nRathausmarkt7\n20095 Hamburg\nHIER BIN ICH MENSCH HIER KAUF ICH EIN 040/28059786\n28.02.201819:202147/3264069/3 4574\nEUR\nVisiomax Kombi Hyal.360m1 7.95 1\nSumme 7.95\nBAR EUR -8,00\nRuckgeld EUR 0,05\nMwSt-Satz Brutto Netto MwSt\n1=19.00% 7.95 6,68 1,27\nFur diesen Einkauf hatten Sie\n7 PAYBACK Punkte erhalten\nMontag-Samstag 09:00-20:00 Uhn\nGeanderte Offnungszeiten:\nSonntag 25.03.13:00-18:00 Uhr\nSteuer-Nr.: 35039/20203\n28.02.201819:202147/3 264069/3 4574",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": 95.8,
+  "ocr_time_s": 2.601,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dm-drogerle markt",
+      "confidence": 95.6,
+      "bbox": [
+        889,
+        364,
+        291,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Rathausmarkt7",
+      "confidence": 99.57,
+      "bbox": [
+        912,
+        408,
+        245,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 97.18,
+      "bbox": [
+        910,
+        442,
+        243,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "HIER BIN ICH MENSCH HIER KAUF ICH EIN 040/28059786",
+      "confidence": 95.02,
+      "bbox": [
+        469,
+        465,
+        672,
+        74
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "28.02.201819:202147/3264069/3 4574",
+      "confidence": 99.34,
+      "bbox": [
+        425,
+        610,
+        845,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "EUR",
+      "confidence": 99.6,
+      "bbox": [
+        1139,
+        715,
+        71,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Visiomax Kombi Hyal.360m1 7.95 1",
+      "confidence": 95.12,
+      "bbox": [
+        432,
+        768,
+        829,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Summe 7.95",
+      "confidence": 98.69,
+      "bbox": [
+        424,
+        871,
+        789,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "BAR EUR -8,00",
+      "confidence": 91.93,
+      "bbox": [
+        427,
+        976,
+        783,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Ruckgeld EUR 0,05",
+      "confidence": 91.86,
+      "bbox": [
+        430,
+        1027,
+        780,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MwSt-Satz Brutto Netto MwSt",
+      "confidence": 99.1,
+      "bbox": [
+        427,
+        1130,
+        841,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1=19.00% 7.95 6,68 1,27",
+      "confidence": 91.5,
+      "bbox": [
+        430,
+        1176,
+        840,
+        50
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 93.98,
+      "bbox": [
+        545,
+        1334,
+        580,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "7 PAYBACK Punkte erhalten",
+      "confidence": 92.46,
+      "bbox": [
+        584,
+        1384,
+        504,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Montag-Samstag 09:00-20:00 Uhn",
+      "confidence": 94.0,
+      "bbox": [
+        547,
+        1490,
+        596,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Geanderte Offnungszeiten:",
+      "confidence": 95.99,
+      "bbox": [
+        587,
+        1590,
+        496,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Sonntag 25.03.13:00-18:00 Uhr",
+      "confidence": 93.85,
+      "bbox": [
+        550,
+        1645,
+        593,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Steuer-Nr.: 35039/20203",
+      "confidence": 96.04,
+      "bbox": [
+        607,
+        1746,
+        460,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "28.02.201819:202147/3 264069/3 4574",
+      "confidence": 99.39,
+      "bbox": [
+        430,
+        1854,
+        845,
+        41
+      ],
+      "column": 0
+    }
+  ]
+}

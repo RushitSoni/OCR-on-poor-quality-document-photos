@@ -1,0 +1,1 @@
+"""OCR Lab: your 11-stage OCR study pipeline, extended for multi-engine benchmarking."""

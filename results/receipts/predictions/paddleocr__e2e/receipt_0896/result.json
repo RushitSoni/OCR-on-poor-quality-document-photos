@@ -1,0 +1,294 @@
+{
+  "image_id": "receipt_0896",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "[Page number: 253]\n\nMulkoald's Deutschland lI C GlockeyiesserWal 810\n\n20095 Hamburg\n\n[eefon040 32693 QUITTUNG #ORD53KS.28 19/01/202021:56:37 ANZ. ARTIKEL. GESAMT\n\n1 Big Rosti MS 1.99\n\n1 Pomnes Frites mittel\n\n1 Ketp\n\n1 Coke Zero 0,\n\nINNEN TOTAL 1.99 Credit Sales 1 99 St.N./0StIDNr.14/311/138 SAIZ BRUTTO MWST INCL.MwSt19.00% 7.99 1.28 Hat Ihnen Ihr Besuch gefal len?.\n\nFeedback geben und 1x kleinen Softdrink oder 1x kleinen Kaffee gratis erhalten!\n\nwww.mcdonalds.de/deinfeedback bo03-kuet-kdop Vielen Dank fuer Inren Besucn!",
+  "text_raw": "253\nMulkoald's Deutschland lI C\nGlockeyiesserWal 810\n20095 Hamburg\n[eefon040 32693\nQUITTUNG\n#ORD53KS.28 19/01/202021:56:37\nANZ. ARTIKEL. GESAMT\n1 Big Rosti MS 1.99\n1 Pomnes Frites mittel\n1 Ketp\n1 Coke Zero 0,\nINNEN TOTAL 1.99\nCredit Sales 1 99\nSt.N./0StIDNr.14/311/138\nSAIZ BRUTTO MWST\nINCL.MwSt19.00% 7.99 1.28\nHat Ihnen Ihr Besuch gefal len?.\nFeedback geben und 1x kleinen Softdrink\noder 1x kleinen Kaffee gratis erhalten!\nwww.mcdonalds.de/deinfeedback\nbo03-kuet-kdop\nVielen Dank fuer Inren Besucn!",
+  "n_regions": 23,
+  "n_accepted": 23,
+  "n_rejected": 0,
+  "mean_conf": 94.19,
+  "ocr_time_s": 2.775,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "253",
+      "confidence": 99.92,
+      "bbox": [
+        266,
+        181,
+        195,
+        109
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Mulkoald's Deutschland lI C",
+      "confidence": 81.78,
+      "bbox": [
+        151,
+        301,
+        335,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "GlockeyiesserWal 810",
+      "confidence": 89.55,
+      "bbox": [
+        165,
+        328,
+        307,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "20095 Hamburg",
+      "confidence": 99.65,
+      "bbox": [
+        240,
+        351,
+        171,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "[eefon040 32693",
+      "confidence": 87.9,
+      "bbox": [
+        190,
+        381,
+        269,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "QUITTUNG",
+      "confidence": 99.44,
+      "bbox": [
+        205,
+        436,
+        201,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "#ORD53KS.28 19/01/202021:56:37",
+      "confidence": 96.99,
+      "bbox": [
+        74,
+        503,
+        499,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "ANZ. ARTIKEL. GESAMT",
+      "confidence": 95.24,
+      "bbox": [
+        74,
+        530,
+        499,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "1 Big Rosti MS 1.99",
+      "confidence": 97.22,
+      "bbox": [
+        98,
+        554,
+        477,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 Pomnes Frites mittel",
+      "confidence": 92.11,
+      "bbox": [
+        125,
+        585,
+        277,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Ketp",
+      "confidence": 89.94,
+      "bbox": [
+        146,
+        608,
+        122,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 Coke Zero 0,",
+      "confidence": 90.59,
+      "bbox": [
+        125,
+        634,
+        193,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "INNEN TOTAL 1.99",
+      "confidence": 92.01,
+      "bbox": [
+        73,
+        684,
+        503,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Credit Sales 1 99",
+      "confidence": 97.98,
+      "bbox": [
+        73,
+        712,
+        502,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "St.N./0StIDNr.14/311/138",
+      "confidence": 82.68,
+      "bbox": [
+        75,
+        767,
+        369,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "SAIZ BRUTTO MWST",
+      "confidence": 95.43,
+      "bbox": [
+        252,
+        789,
+        309,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "INCL.MwSt19.00% 7.99 1.28",
+      "confidence": 97.94,
+      "bbox": [
+        73,
+        815,
+        502,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Hat Ihnen Ihr Besuch gefal len?.",
+      "confidence": 96.38,
+      "bbox": [
+        125,
+        869,
+        384,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Feedback geben und 1x kleinen Softdrink",
+      "confidence": 98.18,
+      "bbox": [
+        73,
+        896,
+        499,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "oder 1x kleinen Kaffee gratis erhalten!",
+      "confidence": 97.76,
+      "bbox": [
+        73,
+        920,
+        497,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "www.mcdonalds.de/deinfeedback",
+      "confidence": 98.77,
+      "bbox": [
+        137,
+        947,
+        373,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "bo03-kuet-kdop",
+      "confidence": 99.08,
+      "bbox": [
+        225,
+        969,
+        182,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Vielen Dank fuer Inren Besucn!",
+      "confidence": 89.92,
+      "bbox": [
+        128,
+        1104,
+        377,
+        21
+      ],
+      "column": 0
+    }
+  ]
+}

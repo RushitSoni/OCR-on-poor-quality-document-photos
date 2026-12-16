@@ -1,0 +1,970 @@
+{
+  "image_id": "receipt_1089",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "classical",
+  "error": null,
+  "text": "Store 2948 Dir Enisa Sehic Main:(650) 948-4533\n\n645 San Antonio Road\n\nMOUNTAIN VIEW CA 94040 GROCERY\n\n1 QTY\n\nSAHALE TANGERINE\n\n1.25 S\n\nBAKED GOODS COOKIES OATMEAL RAAC\n\n4.99 S\n\nPRODUCE KIWI PINEAPPLE\n\n4.99 S\n\n0.00 TAX 11.23 **** BALANCE 05/06/19 17:56 Credit Purchase CARD # ************2825 AUTH: OONUJPTZ REF: 40001555198 11.23 PAYMENT AMOUNT AL Debit MasterCard AID A0000000041010 TVR 0000048000 TSI E800 Mastercard 11.23 CHANGE 0.00 1OTAL NUMBER OF ITEMS SOLD =\n\n[Page number: 3]\n\n(5/06/19 17:56 2948 2 303 1863 MONOPOLY 2019 Monopoly Tickets Earned\n\n[Page number: 3]\n\nCollect & Win through 5/07 TOTAL SAVINGS COULD BE APPROX $1.OO Join the Safeway Club today.\n\nMembership .is Free and Instant YOUR CASHIER TODAY WAS KENAN HOW WAS YOUR SHOPPING EXPERIENCE?\n\nWE VALUE YOUR FEEDBACK!\n\nENTER TO WIN A $1OO.OO GIFT CARD GO TO: www.safeway.com/suryey..\n\nENTER THE SURVEY CODE BELOW: 294805/0617:562/303...\n\n02948030 Thank you for shopping Safeway For just for U or Rewards questions cal1 877-276-9637 or Safeway.com",
+  "text_raw": "Store 2948 Dir Enisa Sehic\nMain:(650) 948-4533\n645 San Antonio Road\nMOUNTAIN VIEW CA 94040\nGROCERY\n1 QTY\nSAHALE TANGERINE\n1.25 S\nBAKED GOODS\nCOOKIES OATMEAL RAAC\n4.99 S\nPRODUCE\n KIWI PINEAPPLE\n4.99 S\n0.00\nTAX\n11.23\n**** BALANCE\n05/06/19 17:56\nCredit Purchase\nCARD # ************2825\nAUTH: OONUJPTZ\nREF: 40001555198\n11.23\nPAYMENT AMOUNT\nAL Debit MasterCard\nAID A0000000041010\nTVR 0000048000\nTSI E800\nMastercard\n11.23\nCHANGE\n0.00\n1OTAL NUMBER OF ITEMS SOLD =\n3\n(5/06/19 17:56 2948 2 303 1863\nMONOPOLY 2019\nMonopoly Tickets Earned\n3\nCollect & Win through 5/07\nTOTAL SAVINGS COULD BE APPROX $1.OO\nJoin the Safeway Club today.\nMembership .is Free and Instant\nYOUR CASHIER TODAY WAS KENAN\nHOW WAS YOUR SHOPPING EXPERIENCE?\nWE VALUE YOUR FEEDBACK!\nENTER TO WIN A $1OO.OO GIFT CARD\nGO TO: www.safeway.com/suryey..\n1\nENTER THE SURVEY CODE BELOW:\n294805/0617:562/303...\n02948030\nThank you for shopping Safeway\nFor just for U or Rewards questions\ncal1 877-276-9637 or Safeway.com",
+  "n_regions": 56,
+  "n_accepted": 54,
+  "n_rejected": 2,
+  "mean_conf": 96.89,
+  "ocr_time_s": 8.015,
+  "prep_time_s": 0.089,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        114,
+        227,
+        366,
+        19
+      ],
+      "original_width": 378,
+      "original_height": 27,
+      "enlarged_width": 756,
+      "enlarged_height": 54,
+      "text": "Store 2948 Dir Enisa Sehic",
+      "confidence": 99.88,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        152,
+        251,
+        276,
+        21
+      ],
+      "original_width": 288,
+      "original_height": 29,
+      "enlarged_width": 576,
+      "enlarged_height": 58,
+      "text": "Main:(650) 948-4533",
+      "confidence": 97.74,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        153,
+        276,
+        288,
+        21
+      ],
+      "original_width": 300,
+      "original_height": 29,
+      "enlarged_width": 600,
+      "enlarged_height": 58,
+      "text": "645 San Antonio Road",
+      "confidence": 97.77,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        139,
+        301,
+        315,
+        21
+      ],
+      "original_width": 327,
+      "original_height": 29,
+      "enlarged_width": 654,
+      "enlarged_height": 58,
+      "text": "MOUNTAIN VIEW CA 94040",
+      "confidence": 98.95,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        229,
+        378,
+        124,
+        21
+      ],
+      "original_width": 136,
+      "original_height": 29,
+      "enlarged_width": 272,
+      "enlarged_height": 58,
+      "text": "GROCERY",
+      "confidence": 98.81,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        51,
+        430,
+        108,
+        21
+      ],
+      "original_width": 120,
+      "original_height": 29,
+      "enlarged_width": 240,
+      "enlarged_height": 58,
+      "text": "1 QTY",
+      "confidence": 92.22,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        139,
+        454,
+        238,
+        21
+      ],
+      "original_width": 250,
+      "original_height": 29,
+      "enlarged_width": 500,
+      "enlarged_height": 58,
+      "text": "SAHALE TANGERINE",
+      "confidence": 99.49,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        448,
+        454,
+        108,
+        20
+      ],
+      "original_width": 120,
+      "original_height": 28,
+      "enlarged_width": 240,
+      "enlarged_height": 56,
+      "text": "1.25 S",
+      "confidence": 88.65,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        203,
+        505,
+        175,
+        22
+      ],
+      "original_width": 187,
+      "original_height": 30,
+      "enlarged_width": 374,
+      "enlarged_height": 60,
+      "text": "BAKED GOODS",
+      "confidence": 96.58,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        139,
+        556,
+        289,
+        20
+      ],
+      "original_width": 301,
+      "original_height": 28,
+      "enlarged_width": 602,
+      "enlarged_height": 56,
+      "text": "COOKIES OATMEAL RAAC",
+      "confidence": 96.2,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        447,
+        556,
+        109,
+        19
+      ],
+      "original_width": 121,
+      "original_height": 27,
+      "enlarged_width": 242,
+      "enlarged_height": 54,
+      "text": "4.99 S",
+      "confidence": 93.7,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        229,
+        606,
+        123,
+        21
+      ],
+      "original_width": 135,
+      "original_height": 29,
+      "enlarged_width": 270,
+      "enlarged_height": 58,
+      "text": "PRODUCE",
+      "confidence": 98.01,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        139,
+        658,
+        212,
+        21
+      ],
+      "original_width": 224,
+      "original_height": 29,
+      "enlarged_width": 448,
+      "enlarged_height": 58,
+      "text": " KIWI PINEAPPLE",
+      "confidence": 96.56,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        447,
+        658,
+        109,
+        20
+      ],
+      "original_width": 121,
+      "original_height": 28,
+      "enlarged_width": 242,
+      "enlarged_height": 56,
+      "text": "4.99 S",
+      "confidence": 93.59,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        447,
+        709,
+        83,
+        20
+      ],
+      "original_width": 95,
+      "original_height": 28,
+      "enlarged_width": 190,
+      "enlarged_height": 56,
+      "text": "0.00",
+      "confidence": 99.44,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        139,
+        710,
+        71,
+        19
+      ],
+      "original_width": 83,
+      "original_height": 27,
+      "enlarged_width": 166,
+      "enlarged_height": 54,
+      "text": "TAX",
+      "confidence": 96.73,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        435,
+        734,
+        95,
+        20
+      ],
+      "original_width": 107,
+      "original_height": 28,
+      "enlarged_width": 214,
+      "enlarged_height": 56,
+      "text": "11.23",
+      "confidence": 99.9,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        75,
+        735,
+        186,
+        20
+      ],
+      "original_width": 198,
+      "original_height": 28,
+      "enlarged_width": 396,
+      "enlarged_height": 56,
+      "text": "**** BALANCE",
+      "confidence": 97.43,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        267,
+        784,
+        212,
+        19
+      ],
+      "original_width": 224,
+      "original_height": 27,
+      "enlarged_width": 448,
+      "enlarged_height": 54,
+      "text": "05/06/19 17:56",
+      "confidence": 98.27,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        37,
+        785,
+        224,
+        19
+      ],
+      "original_width": 236,
+      "original_height": 27,
+      "enlarged_width": 472,
+      "enlarged_height": 54,
+      "text": "Credit Purchase",
+      "confidence": 96.81,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        37,
+        809,
+        327,
+        21
+      ],
+      "original_width": 339,
+      "original_height": 29,
+      "enlarged_width": 678,
+      "enlarged_height": 58,
+      "text": "CARD # ************2825",
+      "confidence": 98.39,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        279,
+        834,
+        213,
+        20
+      ],
+      "original_width": 225,
+      "original_height": 28,
+      "enlarged_width": 450,
+      "enlarged_height": 56,
+      "text": "AUTH: OONUJPTZ",
+      "confidence": 98.64,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        37,
+        835,
+        237,
+        19
+      ],
+      "original_width": 249,
+      "original_height": 27,
+      "enlarged_width": 498,
+      "enlarged_height": 54,
+      "text": "REF: 40001555198",
+      "confidence": 99.02,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        383,
+        911,
+        95,
+        20
+      ],
+      "original_width": 107,
+      "original_height": 28,
+      "enlarged_width": 214,
+      "enlarged_height": 56,
+      "text": "11.23",
+      "confidence": 99.88,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        36,
+        912,
+        211,
+        19
+      ],
+      "original_width": 223,
+      "original_height": 27,
+      "enlarged_width": 446,
+      "enlarged_height": 54,
+      "text": "PAYMENT AMOUNT",
+      "confidence": 96.81,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        36,
+        961,
+        276,
+        20
+      ],
+      "original_width": 288,
+      "original_height": 28,
+      "enlarged_width": 576,
+      "enlarged_height": 56,
+      "text": "AL Debit MasterCard",
+      "confidence": 99.7,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        36,
+        986,
+        263,
+        21
+      ],
+      "original_width": 275,
+      "original_height": 29,
+      "enlarged_width": 550,
+      "enlarged_height": 58,
+      "text": "AID A0000000041010",
+      "confidence": 97.24,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        36,
+        1012,
+        212,
+        20
+      ],
+      "original_width": 224,
+      "original_height": 28,
+      "enlarged_width": 448,
+      "enlarged_height": 56,
+      "text": "TVR 0000048000",
+      "confidence": 98.82,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        37,
+        1037,
+        134,
+        20
+      ],
+      "original_width": 146,
+      "original_height": 28,
+      "enlarged_width": 292,
+      "enlarged_height": 56,
+      "text": "TSI E800",
+      "confidence": 96.3,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        138,
+        1086,
+        161,
+        21
+      ],
+      "original_width": 173,
+      "original_height": 29,
+      "enlarged_width": 346,
+      "enlarged_height": 58,
+      "text": "Mastercard",
+      "confidence": 99.62,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        434,
+        1086,
+        95,
+        20
+      ],
+      "original_width": 107,
+      "original_height": 28,
+      "enlarged_width": 214,
+      "enlarged_height": 56,
+      "text": "11.23",
+      "confidence": 99.88,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        138,
+        1138,
+        109,
+        20
+      ],
+      "original_width": 121,
+      "original_height": 28,
+      "enlarged_width": 242,
+      "enlarged_height": 56,
+      "text": "CHANGE",
+      "confidence": 99.61,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        446,
+        1138,
+        83,
+        19
+      ],
+      "original_width": 95,
+      "original_height": 27,
+      "enlarged_width": 190,
+      "enlarged_height": 54,
+      "text": "0.00",
+      "confidence": 99.36,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        40,
+        1162,
+        386,
+        21
+      ],
+      "original_width": 398,
+      "original_height": 29,
+      "enlarged_width": 796,
+      "enlarged_height": 58,
+      "text": "1OTAL NUMBER OF ITEMS SOLD =",
+      "confidence": 94.94,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        446,
+        1163,
+        45,
+        19
+      ],
+      "original_width": 57,
+      "original_height": 27,
+      "enlarged_width": 114,
+      "enlarged_height": 54,
+      "text": "3",
+      "confidence": 99.32,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        36,
+        1188,
+        416,
+        19
+      ],
+      "original_width": 428,
+      "original_height": 27,
+      "enlarged_width": 856,
+      "enlarged_height": 54,
+      "text": "(5/06/19 17:56 2948 2 303 1863",
+      "confidence": 95.73,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        36,
+        1319,
+        199,
+        20
+      ],
+      "original_width": 211,
+      "original_height": 28,
+      "enlarged_width": 422,
+      "enlarged_height": 56,
+      "text": "MONOPOLY 2019",
+      "confidence": 98.56,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        36,
+        1394,
+        327,
+        22
+      ],
+      "original_width": 339,
+      "original_height": 30,
+      "enlarged_width": 678,
+      "enlarged_height": 60,
+      "text": "Monopoly Tickets Earned",
+      "confidence": 99.9,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        509,
+        1394,
+        45,
+        19
+      ],
+      "original_width": 57,
+      "original_height": 27,
+      "enlarged_width": 114,
+      "enlarged_height": 54,
+      "text": "3",
+      "confidence": 99.07,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        35,
+        1445,
+        365,
+        21
+      ],
+      "original_width": 377,
+      "original_height": 29,
+      "enlarged_width": 754,
+      "enlarged_height": 58,
+      "text": "Collect & Win through 5/07",
+      "confidence": 99.74,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        35,
+        1573,
+        480,
+        19
+      ],
+      "original_width": 492,
+      "original_height": 27,
+      "enlarged_width": 984,
+      "enlarged_height": 54,
+      "text": "TOTAL SAVINGS COULD BE APPROX $1.OO",
+      "confidence": 98.53,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        35,
+        1596,
+        387,
+        22
+      ],
+      "original_width": 399,
+      "original_height": 30,
+      "enlarged_width": 798,
+      "enlarged_height": 60,
+      "text": "Join the Safeway Club today.",
+      "confidence": 98.67,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        35,
+        1622,
+        415,
+        21
+      ],
+      "original_width": 427,
+      "original_height": 29,
+      "enlarged_width": 854,
+      "enlarged_height": 58,
+      "text": "Membership .is Free and Instant",
+      "confidence": 98.62,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        35,
+        1697,
+        392,
+        21
+      ],
+      "original_width": 404,
+      "original_height": 29,
+      "enlarged_width": 808,
+      "enlarged_height": 58,
+      "text": "YOUR CASHIER TODAY WAS KENAN",
+      "confidence": 99.79,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        73,
+        1771,
+        456,
+        21
+      ],
+      "original_width": 468,
+      "original_height": 29,
+      "enlarged_width": 936,
+      "enlarged_height": 58,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 98.66,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        137,
+        1795,
+        324,
+        22
+      ],
+      "original_width": 336,
+      "original_height": 30,
+      "enlarged_width": 672,
+      "enlarged_height": 60,
+      "text": "WE VALUE YOUR FEEDBACK!",
+      "confidence": 96.25,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        73,
+        1820,
+        443,
+        22
+      ],
+      "original_width": 455,
+      "original_height": 30,
+      "enlarged_width": 910,
+      "enlarged_height": 60,
+      "text": "ENTER TO WIN A $1OO.OO GIFT CARD",
+      "confidence": 94.99,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        34,
+        1845,
+        405,
+        22
+      ],
+      "original_width": 417,
+      "original_height": 30,
+      "enlarged_width": 834,
+      "enlarged_height": 60,
+      "text": "GO TO: www.safeway.com/suryey..",
+      "confidence": 91.78,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        553,
+        1865,
+        41,
+        16
+      ],
+      "original_width": 53,
+      "original_height": 24,
+      "enlarged_width": 106,
+      "enlarged_height": 48,
+      "text": "1",
+      "confidence": 19.7,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        85,
+        1869,
+        389,
+        22
+      ],
+      "original_width": 401,
+      "original_height": 30,
+      "enlarged_width": 802,
+      "enlarged_height": 60,
+      "text": "ENTER THE SURVEY CODE BELOW:",
+      "confidence": 96.4,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        549,
+        1883,
+        38,
+        9
+      ],
+      "original_width": 50,
+      "original_height": 17,
+      "enlarged_width": 100,
+      "enlarged_height": 34,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        137,
+        1894,
+        277,
+        21
+      ],
+      "original_width": 289,
+      "original_height": 29,
+      "enlarged_width": 578,
+      "enlarged_height": 58,
+      "text": "294805/0617:562/303...",
+      "confidence": 98.66,
+      "column": 0
+    },
+    {
+      "region": 53,
+      "filename": "region_53.png",
+      "bbox": [
+        112,
+        1918,
+        365,
+        55
+      ],
+      "original_width": 377,
+      "original_height": 63,
+      "enlarged_width": 754,
+      "enlarged_height": 126,
+      "text": "02948030",
+      "confidence": 57.87,
+      "column": 0
+    },
+    {
+      "region": 54,
+      "filename": "region_54.png",
+      "bbox": [
+        86,
+        1977,
+        416,
+        22
+      ],
+      "original_width": 428,
+      "original_height": 30,
+      "enlarged_width": 856,
+      "enlarged_height": 60,
+      "text": "Thank you for shopping Safeway",
+      "confidence": 99.13,
+      "column": 0
+    },
+    {
+      "region": 55,
+      "filename": "region_55.png",
+      "bbox": [
+        47,
+        2001,
+        480,
+        23
+      ],
+      "original_width": 492,
+      "original_height": 31,
+      "enlarged_width": 984,
+      "enlarged_height": 62,
+      "text": "For just for U or Rewards questions",
+      "confidence": 98.88,
+      "column": 0
+    },
+    {
+      "region": 56,
+      "filename": "region_56.png",
+      "bbox": [
+        72,
+        2026,
+        442,
+        21
+      ],
+      "original_width": 454,
+      "original_height": 29,
+      "enlarged_width": 908,
+      "enlarged_height": 58,
+      "text": "cal1 877-276-9637 or Safeway.com",
+      "confidence": 96.83,
+      "column": 0
+    }
+  ]
+}

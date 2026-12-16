@@ -1,0 +1,44 @@
+{
+  "image_id": "04_database_systems",
+  "image_shape": [
+    456,
+    543,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 10,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 37,
+    "filtered_boxes": 10
+  },
+  "diagnostics": {
+    "otsu_threshold": 140.0,
+    "denoise": {
+      "noisy": {
+        "mse": 356.93,
+        "psnr_db": 22.6
+      },
+      "gaussian": {
+        "mse": 674.61,
+        "psnr_db": 19.84
+      },
+      "median": {
+        "mse": 1456.97,
+        "psnr_db": 16.5
+      },
+      "bilateral": {
+        "mse": 199.76,
+        "psnr_db": 25.13
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 6.996,
+      "remaining_error": 0.004
+    }
+  },
+  "diagnostics_time_s": 6.204,
+  "prep_time_s": 1.934
+}

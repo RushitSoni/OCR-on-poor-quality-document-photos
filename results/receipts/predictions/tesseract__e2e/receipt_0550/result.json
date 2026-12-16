@@ -1,0 +1,414 @@
+{
+  "image_id": "receipt_0550",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Rechnung RG2020/3515 07.10.2020 isch: Masu 2 Mitarbeiter: Taka Belegdatum: 07.10.2020 n = POSITIONEN === x (1) Sake No Yuan Yaki 2x (12) Kobachi Set 4 7,00 Ix (15) Kabocha Kroketten 2x (3) Katsu-Don 4 16,50 Ix Bier Kirin Ichiban 0,331 x Bier Sapporo Pils 0,33L |x Calpis Soda 0,31 Gesant davon 5X USt davon 16% USt Terminal-1D MDE4G7SC Transakt jons-ID TOFFZCYPUL R20-Transakt ions-1D BZEFLCAE Betrag 82,00 EUR Typ PAYMENT Tokyo Cafe - GbR Steuernummer: 23115408402\n\n04109 Leipzig, Kolonnadenstr. 17\n\n+491726274721 tokyo.cafe.de@gmail .com waw. tokyocafe de ready4signature",
+  "text_raw": "Rechnung RG2020/3515\n07.10.2020\nisch: Masu 2\nMitarbeiter: Taka\nBelegdatum: 07.10.2020\nn = POSITIONEN ===\nx (1) Sake No Yuan Yaki\n2x (12) Kobachi Set 4 7,00\nIx (15) Kabocha Kroketten\n2x (3) Katsu-Don 4 16,50\nIx Bier Kirin Ichiban 0,331\nx Bier Sapporo Pils 0,33L\n|x Calpis Soda 0,31\nGesant\ndavon 5X USt\ndavon 16% USt\nTerminal-1D MDE4G7SC\nTransakt jons-ID TOFFZCYPUL\nR20-Transakt ions-1D BZEFLCAE\nBetrag 82,00 EUR\nTyp PAYMENT\nPAN ee RAAAgAT\nTokyo Cafe - GbR\nUSt-IdNr; DE327390261\nSteuernummer: 23115408402\n04109 Leipzig, Kolonnadenstr. 17\n+491726274721\ntokyo.cafe.de@gmail .com\nwaw. tokyocafe de\nready4signature\nmrs\nBarkin\nwww. ready2order .com",
+  "n_regions": 33,
+  "n_accepted": 28,
+  "n_rejected": 5,
+  "mean_conf": 83.97,
+  "ocr_time_s": 0.737,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Rechnung RG2020/3515",
+      "confidence": 84.0,
+      "bbox": [
+        18,
+        387,
+        235,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "07.10.2020",
+      "confidence": 90.0,
+      "bbox": [
+        18,
+        417,
+        116,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "isch: Masu 2",
+      "confidence": 93.33,
+      "bbox": [
+        32,
+        446,
+        137,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Mitarbeiter: Taka",
+      "confidence": 95.5,
+      "bbox": [
+        18,
+        475,
+        198,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Belegdatum: 07.10.2020",
+      "confidence": 86.0,
+      "bbox": [
+        18,
+        504,
+        257,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "n = POSITIONEN ===",
+      "confidence": 70.0,
+      "bbox": [
+        207,
+        564,
+        197,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "x (1) Sake No Yuan Yaki",
+      "confidence": 93.67,
+      "bbox": [
+        30,
+        593,
+        266,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "2x (12) Kobachi Set 4 7,00",
+      "confidence": 93.17,
+      "bbox": [
+        18,
+        621,
+        305,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Ix (15) Kabocha Kroketten",
+      "confidence": 83.25,
+      "bbox": [
+        20,
+        651,
+        291,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "2x (3) Katsu-Don 4 16,50",
+      "confidence": 92.8,
+      "bbox": [
+        18,
+        681,
+        281,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Ix Bier Kirin Ichiban 0,331",
+      "confidence": 79.6,
+      "bbox": [
+        20,
+        710,
+        314,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "x Bier Sapporo Pils 0,33L",
+      "confidence": 87.4,
+      "bbox": [
+        30,
+        740,
+        292,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "|x Calpis Soda 0,31",
+      "confidence": 76.5,
+      "bbox": [
+        20,
+        768,
+        219,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Gesant",
+      "confidence": 87.0,
+      "bbox": [
+        18,
+        829,
+        67,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "davon 5X USt",
+      "confidence": 83.67,
+      "bbox": [
+        18,
+        903,
+        139,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "davon 16% USt",
+      "confidence": 94.0,
+      "bbox": [
+        18,
+        932,
+        150,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Terminal-1D MDE4G7SC",
+      "confidence": 78.5,
+      "bbox": [
+        20,
+        1108,
+        561,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Transakt jons-ID TOFFZCYPUL",
+      "confidence": 51.67,
+      "bbox": [
+        18,
+        1138,
+        563,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "R20-Transakt ions-1D BZEFLCAE",
+      "confidence": 72.67,
+      "bbox": [
+        17,
+        1167,
+        564,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Betrag 82,00 EUR",
+      "confidence": 94.67,
+      "bbox": [
+        17,
+        1197,
+        564,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Typ PAYMENT",
+      "confidence": 96.0,
+      "bbox": [
+        17,
+        1226,
+        564,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "PAN ee RAAAgAT",
+      "confidence": 38.33,
+      "bbox": [
+        17,
+        1254,
+        563,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Tokyo Cafe - GbR",
+      "confidence": 94.0,
+      "bbox": [
+        206,
+        1313,
+        187,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "USt-IdNr; DE327390261",
+      "confidence": 42.0,
+      "bbox": [
+        176,
+        1342,
+        243,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Steuernummer: 23115408402",
+      "confidence": 84.5,
+      "bbox": [
+        152,
+        1371,
+        293,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "04109 Leipzig, Kolonnadenstr. 17",
+      "confidence": 94.25,
+      "bbox": [
+        111,
+        1399,
+        375,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "+491726274721",
+      "confidence": 89.0,
+      "bbox": [
+        224,
+        1429,
+        148,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "tokyo.cafe.de@gmail .com",
+      "confidence": 57.0,
+      "bbox": [
+        166,
+        1453,
+        271,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "waw. tokyocafe de",
+      "confidence": 60.0,
+      "bbox": [
+        205,
+        1482,
+        191,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "ready4signature",
+      "confidence": 89.0,
+      "bbox": [
+        127,
+        1573,
+        346,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "mrs",
+      "confidence": 20.0,
+      "bbox": [
+        227,
+        1611,
+        106,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Barkin",
+      "confidence": 12.0,
+      "bbox": [
+        262,
+        1731,
+        67,
+        12
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "www. ready2order .com",
+      "confidence": 49.0,
+      "bbox": [
+        75,
+        1756,
+        449,
+        35
+      ],
+      "column": 0
+    }
+  ]
+}

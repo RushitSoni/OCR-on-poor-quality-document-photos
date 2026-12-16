@@ -1,0 +1,690 @@
+{
+  "image_id": "receipt_0620",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dm dm-drogerie markt Grimmaische StraBe 14\n\n04109 Leipzig\n\n0341/2247541\n\n19.08.2022 17:28 1384/3 237980/1 9962\n\nCupper Weisser Tee u.Himb.34g 2,95 2 dmBic Gruner Tee Chun Mee 2,65 2 Bad Heilbr. Mate Pur Tee 27g 1,952 SUMME EUR 7,55 MasterCard EUR -7,55 MwSt-Satz Brutto Netto MwSt 2=7,00% 7,55 7,06 0,49 Fur diesen Einkauf hatten Sie\n\n3 PAYBACK Punkte erhal ten\n\nOffnungszeiten auf dm.de Steuer-Nr.:34092/30007 ******* FISKALINFORMATIONEN (TSE ****** Start: 2022-08-19 17:28:08 Ende: 2022-08-19 17:28:23 SN-Kasse: FD138413 TA-Nummer: 318709 Signaturzahler: 637520 Signatur: i6y/XW8t hQEHW0HtLjc96Uk0vL4nIj61SapbQx/tuw9Bwr^nM/T z26DJRp5I2yB8WB1VPXRtM1 oou+CxWu5JbFw== -K-U-N-D-E-N-B-E-L-E-G- Terminal-ID : 65370479 TA-Nr 042356 BNr 4674 Kartenzahlung contactless DEBIT MASTERCARD EUR 7,55 PAN #####################4528 Karte 0 gultig bis #/ EMV-AID A0000000041010 VU-Nr 4556546988 Genehmi gungs-Nr NVP3QT Datum19.08.22 17:27 Uhr *** Zahlung erfolgt *** AS-Proc-Code = 00 075 00 Capt.-Ref.= 0000 APPROVED BITTE BELEG AUFBEWAHREN Die zahlt sich fur Dich aus: die Mein dm-App Jetzt bei jedem Einkauf an der Kasse scannen Bis zu\n\n[Page number: 15]\n\nichsten Elnkaufe erhalten ~bis 25.9.2022* Mein dm-App Mein Vorteil aden und inmelden nter aktiviert im Coupon Center der Mein dm-Apn bereit gestellt wert 10 dn-Markt nDeut and bzw.40 Cntineshop)Rabatt mind.1,50 Voraussctzung Mein dmApp inkg",
+  "text_raw": "dm dm-drogerie markt\nGrimmaische StraBe 14\n04109 Leipzig\n0341/2247541\n19.08.2022 17:28 1384/3 237980/1 9962\nCupper Weisser Tee u.Himb.34g 2,95 2\ndmBic Gruner Tee Chun Mee 2,65 2\nBad Heilbr. Mate Pur Tee 27g 1,952\nSUMME EUR 7,55\nMasterCard EUR -7,55\nMwSt-Satz Brutto Netto MwSt\n2=7,00% 7,55 7,06 0,49\nFur diesen Einkauf hatten Sie\n3 PAYBACK Punkte erhal ten\nOffnungszeiten auf dm.de\nSteuer-Nr.:34092/30007\n******* FISKALINFORMATIONEN (TSE ******\nStart: 2022-08-19 17:28:08\nEnde: 2022-08-19 17:28:23\nSN-Kasse: FD138413 TA-Nummer: 318709\nSignaturzahler: 637520 Signatur: i6y/XW8t\nhQEHW0HtLjc96Uk0vL4nIj61SapbQx/tuw9Bwr^nM/T\nz26DJRp5I2yB8WB1VPXRtM1 oou+CxWu5JbFw==\n-K-U-N-D-E-N-B-E-L-E-G-\nTerminal-ID : 65370479\nTA-Nr 042356 BNr 4674\nKartenzahlung\ncontactless\nDEBIT MASTERCARD\nEUR 7,55\nPAN #####################4528\nKarte 0 gultig bis #/\nEMV-AID A0000000041010\nVU-Nr 4556546988\nGenehmi gungs-Nr NVP3QT\nDatum19.08.22 17:27 Uhr\n*** Zahlung erfolgt ***\nAS-Proc-Code = 00 075 00\nCapt.-Ref.= 0000\nAPPROVED\nBITTE BELEG AUFBEWAHREN\nDie zahlt sich\nfur Dich aus:\ndie Mein dm-App\nJetzt bei jedem Einkauf an der Kasse scannen\nBis zu\n15\nichsten Elnkaufe erhalten ~bis 25.9.2022*\nMein dm-App\nMein Vorteil\naden und\ninmelden\nnter aktiviert im Coupon Center der Mein dm-Apn bereit gestellt\nwert 10 dn-Markt nDeut\nand bzw.40  Cntineshop)Rabatt mind.1,50 Voraussctzung Mein dmApp\ninkg",
+  "n_regions": 56,
+  "n_accepted": 56,
+  "n_rejected": 0,
+  "mean_conf": 95.63,
+  "ocr_time_s": 4.656,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dm dm-drogerie markt",
+      "confidence": 99.32,
+      "bbox": [
+        141,
+        51,
+        385,
+        51
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Grimmaische StraBe 14",
+      "confidence": 94.93,
+      "bbox": [
+        321,
+        88,
+        224,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "04109 Leipzig",
+      "confidence": 95.36,
+      "bbox": [
+        360,
+        110,
+        141,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "0341/2247541",
+      "confidence": 99.05,
+      "bbox": [
+        365,
+        136,
+        133,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "19.08.2022 17:28 1384/3 237980/1 9962",
+      "confidence": 97.47,
+      "bbox": [
+        39,
+        209,
+        545,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Cupper Weisser Tee u.Himb.34g 2,95 2",
+      "confidence": 98.55,
+      "bbox": [
+        42,
+        275,
+        548,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "dmBic Gruner Tee Chun Mee 2,65 2",
+      "confidence": 97.2,
+      "bbox": [
+        39,
+        308,
+        545,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Bad Heilbr. Mate Pur Tee 27g 1,952",
+      "confidence": 94.68,
+      "bbox": [
+        36,
+        337,
+        551,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SUMME EUR 7,55",
+      "confidence": 98.22,
+      "bbox": [
+        42,
+        369,
+        509,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "MasterCard EUR -7,55",
+      "confidence": 96.2,
+      "bbox": [
+        39,
+        404,
+        509,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MwSt-Satz Brutto Netto MwSt",
+      "confidence": 98.75,
+      "bbox": [
+        35,
+        462,
+        552,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "2=7,00% 7,55 7,06 0,49",
+      "confidence": 93.25,
+      "bbox": [
+        39,
+        497,
+        548,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 97.35,
+      "bbox": [
+        113,
+        535,
+        382,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "3 PAYBACK Punkte erhal ten",
+      "confidence": 92.74,
+      "bbox": [
+        138,
+        564,
+        333,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Offnungszeiten auf dm.de",
+      "confidence": 99.75,
+      "bbox": [
+        152,
+        596,
+        319,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Steuer-Nr.:34092/30007",
+      "confidence": 98.18,
+      "bbox": [
+        166,
+        631,
+        288,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "******* FISKALINFORMATIONEN (TSE ******",
+      "confidence": 81.92,
+      "bbox": [
+        44,
+        695,
+        532,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Start: 2022-08-19 17:28:08",
+      "confidence": 98.91,
+      "bbox": [
+        39,
+        722,
+        548,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Ende: 2022-08-19 17:28:23",
+      "confidence": 98.93,
+      "bbox": [
+        39,
+        754,
+        548,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "SN-Kasse: FD138413 TA-Nummer: 318709",
+      "confidence": 97.05,
+      "bbox": [
+        39,
+        786,
+        548,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Signaturzahler: 637520 Signatur: i6y/XW8t",
+      "confidence": 97.57,
+      "bbox": [
+        39,
+        818,
+        545,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "hQEHW0HtLjc96Uk0vL4nIj61SapbQx/tuw9Bwr^nM/T",
+      "confidence": 97.43,
+      "bbox": [
+        39,
+        850,
+        545,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "z26DJRp5I2yB8WB1VPXRtM1 oou+CxWu5JbFw==",
+      "confidence": 99.51,
+      "bbox": [
+        39,
+        882,
+        490,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "-K-U-N-D-E-N-B-E-L-E-G-",
+      "confidence": 90.63,
+      "bbox": [
+        147,
+        1027,
+        288,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Terminal-ID : 65370479",
+      "confidence": 99.39,
+      "bbox": [
+        39,
+        1091,
+        520,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "TA-Nr 042356 BNr 4674",
+      "confidence": 98.52,
+      "bbox": [
+        42,
+        1118,
+        520,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Kartenzahlung",
+      "confidence": 97.04,
+      "bbox": [
+        202,
+        1152,
+        178,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "contactless",
+      "confidence": 99.73,
+      "bbox": [
+        216,
+        1190,
+        149,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 99.42,
+      "bbox": [
+        194,
+        1219,
+        213,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "EUR 7,55",
+      "confidence": 90.81,
+      "bbox": [
+        191,
+        1254,
+        213,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "PAN #####################4528",
+      "confidence": 87.06,
+      "bbox": [
+        36,
+        1324,
+        523,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Karte 0 gultig bis #/",
+      "confidence": 90.41,
+      "bbox": [
+        42,
+        1355,
+        518,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "EMV-AID A0000000041010",
+      "confidence": 98.94,
+      "bbox": [
+        39,
+        1390,
+        520,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "VU-Nr 4556546988",
+      "confidence": 99.11,
+      "bbox": [
+        42,
+        1425,
+        517,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Genehmi gungs-Nr NVP3QT",
+      "confidence": 99.19,
+      "bbox": [
+        42,
+        1449,
+        515,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Datum19.08.22 17:27 Uhr",
+      "confidence": 97.42,
+      "bbox": [
+        42,
+        1487,
+        514,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "*** Zahlung erfolgt ***",
+      "confidence": 91.39,
+      "bbox": [
+        147,
+        1521,
+        290,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "AS-Proc-Code = 00 075 00",
+      "confidence": 99.42,
+      "bbox": [
+        39,
+        1580,
+        318,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Capt.-Ref.= 0000",
+      "confidence": 99.68,
+      "bbox": [
+        42,
+        1615,
+        213,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "APPROVED",
+      "confidence": 99.7,
+      "bbox": [
+        42,
+        1650,
+        107,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 99.75,
+      "bbox": [
+        138,
+        1709,
+        310,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "Die zahlt sich",
+      "confidence": 98.24,
+      "bbox": [
+        136,
+        1850,
+        382,
+        65
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "fur Dich aus:",
+      "confidence": 99.32,
+      "bbox": [
+        144,
+        1917,
+        371,
+        70
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "die Mein dm-App",
+      "confidence": 99.72,
+      "bbox": [
+        135,
+        1984,
+        380,
+        57
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "Jetzt bei jedem Einkauf an der Kasse scannen",
+      "confidence": 95.37,
+      "bbox": [
+        141,
+        2046,
+        363,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "Bis zu",
+      "confidence": 93.09,
+      "bbox": [
+        302,
+        2080,
+        50,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "15",
+      "confidence": 99.97,
+      "bbox": [
+        244,
+        2102,
+        163,
+        91
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "ichsten Elnkaufe erhalten ~bis 25.9.2022*",
+      "confidence": 93.04,
+      "bbox": [
+        202,
+        2195,
+        352,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "Mein dm-App",
+      "confidence": 98.69,
+      "bbox": [
+        448,
+        2257,
+        100,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "Mein Vorteil",
+      "confidence": 95.64,
+      "bbox": [
+        454,
+        2278,
+        83,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "aden und",
+      "confidence": 97.82,
+      "bbox": [
+        454,
+        2326,
+        66,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 52,
+      "text": "inmelden",
+      "confidence": 87.7,
+      "bbox": [
+        454,
+        2348,
+        69,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 53,
+      "text": "nter aktiviert im Coupon Center der Mein dm-Apn bereit gestellt",
+      "confidence": 92.2,
+      "bbox": [
+        108,
+        2423,
+        440,
+        18
+      ],
+      "column": 0
+    },
+    {
+      "region": 54,
+      "text": "wert 10 dn-Markt nDeut",
+      "confidence": 82.29,
+      "bbox": [
+        371,
+        2444,
+        163,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 55,
+      "text": "and bzw.40  Cntineshop)Rabatt mind.1,50 Voraussctzung Mein dmApp",
+      "confidence": 88.63,
+      "bbox": [
+        105,
+        2465,
+        446,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 56,
+      "text": "inkg",
+      "confidence": 73.41,
+      "bbox": [
+        111,
+        2522,
+        25,
+        16
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "image_id": "receipt_0644",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dm-drogerie inarkt GrimrnalscheStraBe14 HIER BIN ICh MINSH 04109 Leipzig HIER KADF ICH EIN 0341/2247541\n\n06.05.2022 16:04 1384/3 311319/7 3283\n\nProfissimo Teefilter 1, 45 Cupper weisser Tee u.Himb.34g 2,95 dnBio Grime! Tee Chu Mee 2,65 Visiomax Kombi Hyal. 36Oml 7, 95 SUMME EUR 15, 00 MasterCard EuR -15, 00 Mwst-Sarz Brutto Netto MwSt 119,00% 9.40 7,90 1,50\n\n2 = 7 , 00% 5,60 5,23 0,37\n\nFur diesen Einkauf hatten sie ? PAYBACK Funkre erhalten offril.ngszeiten auf dm.de steuer-Nr . :34092/30007 ******x F[SKALINFORMATIONEN (TSE) *火火火火火 start: 2022-05-06 16:04:37 Ernde: 2022-05-06 16 : 04 : 59 SN-KasS?:FD138413 TA--Nummer : 212225 sigraturzahler: 424538 Signatur: 1rwBSU8C YsHihgzRXVefz7pNHROI0VM3sBLD1YPVucIZk5EEJcP fUrRBQ7km3+/X7v9ePyq+vRAr6YDfs9t1IoW=: K-JN-D-E-N-BE-L-E--G- Terminal-ID : 65370479 TA-Nr 942083 BNr 3843 Kartenzahlung contactless Debit MasterCard EUR 15,00 PAN ###机转转##押#5562 Karte 2 guitig bis ##/# EMV-AID A0000000041010 VU-Nr 4556546988 Genehm i sgt.ings-Nr N1BZKN Datm Os.05.22 16:04 Uhr *x* Zahlung erfolgt *** AS-Proc-Code : 00 075 00 Capt.-Rf .= 0000 APPROVED BTTTE BELEG AUFBEWAHREN",
+  "text_raw": "dm-drogerie inarkt\nGrimrnalscheStraBe14\nHIER BIN ICh MINSH 04109 Leipzig\nHIER KADF ICH EIN 0341/2247541\n06.05.2022 16:04 1384/3 311319/7 3283\nProfissimo Teefilter 1, 45\nCupper weisser Tee u.Himb.34g 2,95\ndnBio Grime! Tee Chu Mee 2,65\nVisiomax Kombi Hyal. 36Oml 7, 95\nSUMME EUR 15, 00\nMasterCard EuR -15, 00\nMwst-Sarz Brutto Netto MwSt\n119,00% 9.40 7,90 1,50\n2 = 7 , 00% 5,60 5,23 0,37\nFur diesen Einkauf hatten sie\n? PAYBACK Funkre erhalten\noffril.ngszeiten auf dm.de\nsteuer-Nr . :34092/30007\n******x F[SKALINFORMATIONEN (TSE) *火火火火火\nstart: 2022-05-06 16:04:37\nErnde: 2022-05-06 16 : 04 : 59\nSN-KasS?:FD138413 TA--Nummer : 212225\nsigraturzahler: 424538 Signatur: 1rwBSU8C\nYsHihgzRXVefz7pNHROI0VM3sBLD1YPVucIZk5EEJcP\nfUrRBQ7km3+/X7v9ePyq+vRAr6YDfs9t1IoW=:\nK-JN-D-E-N-BE-L-E--G-\nTerminal-ID : 65370479\nTA-Nr 942083 BNr 3843\nKartenzahlung\ncontactless\nDebit MasterCard\nEUR 15,00\nPAN ###机转转##押#5562\nKarte 2 guitig bis ##/#\nEMV-AID A0000000041010\nVU-Nr 4556546988\nGenehm i sgt.ings-Nr N1BZKN\nDatm Os.05.22 16:04 Uhr\n*x* Zahlung erfolgt ***\nAS-Proc-Code : 00 075 00\nCapt.-Rf .= 0000\nAPPROVED\nBTTTE BELEG AUFBEWAHREN",
+  "n_regions": 43,
+  "n_accepted": 43,
+  "n_rejected": 0,
+  "mean_conf": 80.76,
+  "ocr_time_s": 5.948,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dm-drogerie inarkt",
+      "confidence": 86.97,
+      "bbox": [
+        325,
+        65,
+        185,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "GrimrnalscheStraBe14",
+      "confidence": 84.31,
+      "bbox": [
+        307,
+        90,
+        221,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "HIER BIN ICh MINSH 04109 Leipzig",
+      "confidence": 84.45,
+      "bbox": [
+        55,
+        112,
+        427,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "HIER KADF ICH EIN 0341/2247541",
+      "confidence": 84.41,
+      "bbox": [
+        137,
+        138,
+        344,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "06.05.2022 16:04 1384/3 311319/7 3283",
+      "confidence": 81.33,
+      "bbox": [
+        29,
+        216,
+        539,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Profissimo Teefilter 1, 45",
+      "confidence": 83.72,
+      "bbox": [
+        29,
+        279,
+        503,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Cupper weisser Tee u.Himb.34g 2,95",
+      "confidence": 84.23,
+      "bbox": [
+        29,
+        313,
+        501,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "dnBio Grime! Tee Chu Mee 2,65",
+      "confidence": 77.37,
+      "bbox": [
+        29,
+        345,
+        501,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Visiomax Kombi Hyal. 36Oml 7, 95",
+      "confidence": 81.46,
+      "bbox": [
+        29,
+        377,
+        501,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "SUMME EUR 15, 00",
+      "confidence": 80.0,
+      "bbox": [
+        29,
+        408,
+        502,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "MasterCard EuR -15, 00",
+      "confidence": 81.15,
+      "bbox": [
+        28,
+        441,
+        502,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Mwst-Sarz Brutto Netto MwSt",
+      "confidence": 76.14,
+      "bbox": [
+        27,
+        505,
+        541,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "119,00% 9.40 7,90 1,50",
+      "confidence": 78.21,
+      "bbox": [
+        28,
+        534,
+        542,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "2 = 7 , 00% 5,60 5,23 0,37",
+      "confidence": 72.69,
+      "bbox": [
+        27,
+        568,
+        541,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Fur diesen Einkauf hatten sie",
+      "confidence": 89.68,
+      "bbox": [
+        104,
+        603,
+        373,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "? PAYBACK Funkre erhalten",
+      "confidence": 85.59,
+      "bbox": [
+        132,
+        634,
+        321,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "offril.ngszeiten auf dm.de",
+      "confidence": 84.75,
+      "bbox": [
+        142,
+        667,
+        309,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "steuer-Nr . :34092/30007",
+      "confidence": 86.19,
+      "bbox": [
+        155,
+        699,
+        283,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "******x F[SKALINFORMATIONEN (TSE) *火火火火火",
+      "confidence": 70.59,
+      "bbox": [
+        28,
+        764,
+        540,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "start: 2022-05-06 16:04:37",
+      "confidence": 79.07,
+      "bbox": [
+        28,
+        796,
+        539,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Ernde: 2022-05-06 16 : 04 : 59",
+      "confidence": 75.16,
+      "bbox": [
+        25,
+        827,
+        542,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "SN-KasS?:FD138413 TA--Nummer : 212225",
+      "confidence": 82.09,
+      "bbox": [
+        30,
+        861,
+        538,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "sigraturzahler: 424538 Signatur: 1rwBSU8C",
+      "confidence": 83.76,
+      "bbox": [
+        28,
+        892,
+        540,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "YsHihgzRXVefz7pNHROI0VM3sBLD1YPVucIZk5EEJcP",
+      "confidence": 82.29,
+      "bbox": [
+        28,
+        924,
+        538,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "fUrRBQ7km3+/X7v9ePyq+vRAr6YDfs9t1IoW=:",
+      "confidence": 86.17,
+      "bbox": [
+        31,
+        958,
+        483,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "K-JN-D-E-N-BE-L-E--G-",
+      "confidence": 82.24,
+      "bbox": [
+        136,
+        1100,
+        288,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Terminal-ID : 65370479",
+      "confidence": 77.26,
+      "bbox": [
+        29,
+        1164,
+        513,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "TA-Nr 942083 BNr 3843",
+      "confidence": 80.36,
+      "bbox": [
+        30,
+        1196,
+        512,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Kartenzahlung",
+      "confidence": 84.72,
+      "bbox": [
+        194,
+        1227,
+        169,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "contactless",
+      "confidence": 87.34,
+      "bbox": [
+        208,
+        1263,
+        142,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Debit MasterCard",
+      "confidence": 83.71,
+      "bbox": [
+        184,
+        1294,
+        205,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "EUR 15,00",
+      "confidence": 80.44,
+      "bbox": [
+        183,
+        1324,
+        231,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "PAN ###机转转##押#5562",
+      "confidence": 63.41,
+      "bbox": [
+        25,
+        1400,
+        516,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Karte 2 guitig bis ##/#",
+      "confidence": 78.25,
+      "bbox": [
+        27,
+        1431,
+        515,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "EMV-AID A0000000041010",
+      "confidence": 81.11,
+      "bbox": [
+        27,
+        1464,
+        514,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "VU-Nr 4556546988",
+      "confidence": 79.95,
+      "bbox": [
+        28,
+        1495,
+        514,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Genehm i sgt.ings-Nr N1BZKN",
+      "confidence": 75.75,
+      "bbox": [
+        29,
+        1527,
+        515,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Datm Os.05.22 16:04 Uhr",
+      "confidence": 76.55,
+      "bbox": [
+        29,
+        1559,
+        513,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "*x* Zahlung erfolgt ***",
+      "confidence": 83.01,
+      "bbox": [
+        127,
+        1590,
+        300,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "AS-Proc-Code : 00 075 00",
+      "confidence": 80.6,
+      "bbox": [
+        29,
+        1654,
+        307,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Capt.-Rf .= 0000",
+      "confidence": 83.6,
+      "bbox": [
+        29,
+        1686,
+        206,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "APPROVED",
+      "confidence": 69.34,
+      "bbox": [
+        29,
+        1718,
+        105,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "BTTTE BELEG AUFBEWAHREN",
+      "confidence": 83.4,
+      "bbox": [
+        130,
+        1783,
+        296,
+        24
+      ],
+      "column": 0
+    }
+  ]
+}

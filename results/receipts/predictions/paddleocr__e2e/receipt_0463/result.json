@@ -1,0 +1,330 @@
+{
+  "image_id": "receipt_0463",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Big Boy Welcome to Our Restaurant!\n\n4211 W Riverside Dr.\n\nBurbank,CA 91505 818843-9334 11/27/216:56M Ticket: K13 Server: Virginia M Station-5,6,7813 Table 43 Invoice: 211127-14-13\n\n1 Bob's Famous Onion Rings 5.29\n\nRegular Ranch\n\n1 Super Big Boy Combo 13.49\n\nDinner Salad Italian\n\n1 Coca-Cola 3.29\n\nSubtotal 22.07 Sales Tax 2.26 Total 24.33 Suggested Tips 15%=3.3218%=3.9820%4.42 Thank you for visiting us!\n\nScan to Pay Download Our Guest App\n\n2021 Heartland Payment Systems",
+  "text_raw": "Big\nBoy\nWelcome to Our Restaurant!\n4211 W Riverside Dr.\nBurbank,CA 91505\n818843-9334\n11/27/216:56M Ticket: K13\nServer: Virginia M\nStation-5,6,7813 Table 43\nInvoice: 211127-14-13\n1 Bob's Famous Onion Rings 5.29\nRegular\nRanch\n1 Super Big Boy Combo 13.49\nDinner Salad\nItalian\n1 Coca-Cola 3.29\nSubtotal 22.07\nSales Tax 2.26\nTotal 24.33\nSuggested Tips\n15%=3.3218%=3.9820%4.42\nThank you for visiting us!\nScan to Pay\nDownload Our Guest App\n2021 Heartland Payment Systems",
+  "n_regions": 26,
+  "n_accepted": 26,
+  "n_rejected": 0,
+  "mean_conf": 97.23,
+  "ocr_time_s": 2.285,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Big",
+      "confidence": 99.64,
+      "bbox": [
+        298,
+        171,
+        114,
+        69
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Boy",
+      "confidence": 99.85,
+      "bbox": [
+        297,
+        226,
+        141,
+        73
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Welcome to Our Restaurant!",
+      "confidence": 97.81,
+      "bbox": [
+        69,
+        300,
+        479,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "4211 W Riverside Dr.",
+      "confidence": 93.0,
+      "bbox": [
+        135,
+        341,
+        347,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Burbank,CA 91505",
+      "confidence": 95.82,
+      "bbox": [
+        146,
+        380,
+        325,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "818843-9334",
+      "confidence": 99.58,
+      "bbox": [
+        185,
+        421,
+        247,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "11/27/216:56M Ticket: K13",
+      "confidence": 94.14,
+      "bbox": [
+        23,
+        513,
+        559,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Server: Virginia M",
+      "confidence": 94.46,
+      "bbox": [
+        23,
+        541,
+        264,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Station-5,6,7813 Table 43",
+      "confidence": 92.4,
+      "bbox": [
+        25,
+        566,
+        444,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Invoice: 211127-14-13",
+      "confidence": 96.55,
+      "bbox": [
+        27,
+        598,
+        301,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "1 Bob's Famous Onion Rings 5.29",
+      "confidence": 96.76,
+      "bbox": [
+        35,
+        674,
+        549,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Regular",
+      "confidence": 96.69,
+      "bbox": [
+        79,
+        707,
+        104,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Ranch",
+      "confidence": 99.64,
+      "bbox": [
+        81,
+        737,
+        85,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "1 Super Big Boy Combo 13.49",
+      "confidence": 96.59,
+      "bbox": [
+        35,
+        754,
+        549,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Dinner Salad",
+      "confidence": 98.73,
+      "bbox": [
+        65,
+        784,
+        180,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Italian",
+      "confidence": 99.49,
+      "bbox": [
+        81,
+        817,
+        104,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "1 Coca-Cola 3.29",
+      "confidence": 96.67,
+      "bbox": [
+        35,
+        832,
+        552,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Subtotal 22.07",
+      "confidence": 99.77,
+      "bbox": [
+        27,
+        892,
+        559,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Sales Tax 2.26",
+      "confidence": 97.88,
+      "bbox": [
+        25,
+        919,
+        561,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Total 24.33",
+      "confidence": 99.76,
+      "bbox": [
+        27,
+        974,
+        559,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Suggested Tips",
+      "confidence": 98.4,
+      "bbox": [
+        210,
+        1085,
+        205,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "15%=3.3218%=3.9820%4.42",
+      "confidence": 97.92,
+      "bbox": [
+        125,
+        1109,
+        373,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Thank you for visiting us!",
+      "confidence": 93.16,
+      "bbox": [
+        98,
+        1223,
+        428,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Scan to Pay",
+      "confidence": 99.77,
+      "bbox": [
+        158,
+        1283,
+        303,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Download Our Guest App",
+      "confidence": 97.21,
+      "bbox": [
+        166,
+        1701,
+        297,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "2021 Heartland Payment Systems",
+      "confidence": 96.25,
+      "bbox": [
+        179,
+        1818,
+        270,
+        20
+      ],
+      "column": 0
+    }
+  ]
+}

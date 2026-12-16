@@ -1,0 +1,546 @@
+{
+  "image_id": "receipt_1048",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "REWE CITY R E W E City Neuer_Steinweg 18 UID Nr . DE812706034 BIERSCHINKEN 0 DaS VOLLE KORN 2 TOM, INTENSE SUMME EUR 8,43 Geg. Mastercard EUR 8,43\n\n3 * Kundenbeleg X *\n\nDatum: 02.0g.2019 Uhrzeit 19:11:19 Uhr Beleg-Nr . 1759 Trace-Nr _ 261459 Eezahlung Kontaktlos Debit MasterCard 4556002079 Terminal-ID 56003026 Pos_ Info 00 073 00 AS-Zeit 02. 09. 19:11 Uhr AS-Proc-Code Q0 075 00 Capt; Ref 00o0\n\n00 GENEHMIGT\n\nBetrag EUR 8,43 Zahlung erfolgt Steuer Metto Steuer\" Brutto B= 7,0\" 7 ,88 0,55 8,43 Gesantbetrag 7,88 0,55 8,43 02. 09. 2019 19:11 Bon-Nr . 7298 Markt:0073 Kasse Bed_ 333333 Noch keine PAYBACK Karte?\n\nFur diesen Einkauf hatten Sie\n\n4 Punkte erhalten!\n\nGleich hier am REWE Service-Punkt im Markt anielden oder auf WWW. rewe. de/payhack REWE Markt GmbH ihren Einkauf",
+  "text_raw": "REWE\nCITY\nR E W E City\nNeuer_Steinweg 18\nTelefo59 8a0b3480994\nUID Nr . DE812706034\nRoepuevksesewi 1, 8\nBIERSCHINKEN 0\nDaS VOLLE KORN 2\nTOM, INTENSE\nSUMME EUR 8,43\nGeg. Mastercard EUR 8,43\n3 * Kundenbeleg X *\nDatum: 02.0g.2019\nUhrzeit 19:11:19 Uhr\nBeleg-Nr . 1759\nTrace-Nr _ 261459\nEezahlung\nKontaktlos\nDebit MasterCard\nVu-Nr . ##rraw#4r###2825 00Q2\n4556002079\nTerminal-ID 56003026\nPos_ Info 00 073 00\nAS-Zeit 02. 09. 19:11 Uhr\nAS-Proc-Code Q0 075 00\nCapt; Ref 00o0\n00 GENEHMIGT\nBetrag EUR 8,43\nZahlung erfolgt\nSteuer Metto Steuer\" Brutto\nB= 7,0\" 7 ,88 0,55 8,43\nGesantbetrag 7,88 0,55 8,43\n02. 09. 2019 19:11 Bon-Nr . 7298\nMarkt:0073 Kasse Bed_ 333333\n#*#rxkxx\nNoch keine PAYBACK Karte?\nFur diesen Einkauf hatten Sie\n4 Punkte erhalten!\nGleich hier am REWE Service-Punkt im Markt\nanielden oder auf WWW. rewe. de/payhack\nTXxxxxai X#\nREWE Markt GmbH\nihren Einkauf",
+  "n_regions": 44,
+  "n_accepted": 39,
+  "n_rejected": 5,
+  "mean_conf": 80.75,
+  "ocr_time_s": 10.542,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "REWE",
+      "confidence": 99.95,
+      "bbox": [
+        68,
+        143,
+        413,
+        135
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CITY",
+      "confidence": 55.95,
+      "bbox": [
+        378,
+        264,
+        132,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "R E W E City",
+      "confidence": 99.44,
+      "bbox": [
+        179,
+        299,
+        170,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Neuer_Steinweg 18",
+      "confidence": 99.42,
+      "bbox": [
+        139,
+        325,
+        236,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Telefo59 8a0b3480994",
+      "confidence": 29.9,
+      "bbox": [
+        123,
+        349,
+        282,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "UID Nr . DE812706034",
+      "confidence": 96.63,
+      "bbox": [
+        126,
+        405,
+        275,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Roepuevksesewi 1, 8",
+      "confidence": 37.59,
+      "bbox": [
+        5,
+        441,
+        532,
+        176
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "BIERSCHINKEN 0",
+      "confidence": 99.67,
+      "bbox": [
+        7,
+        471,
+        460,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "DaS VOLLE KORN 2",
+      "confidence": 85.49,
+      "bbox": [
+        7,
+        526,
+        465,
+        86
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "TOM, INTENSE",
+      "confidence": 68.72,
+      "bbox": [
+        7,
+        577,
+        167,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "SUMME EUR 8,43",
+      "confidence": 96.47,
+      "bbox": [
+        8,
+        632,
+        500,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Geg. Mastercard EUR 8,43",
+      "confidence": 73.49,
+      "bbox": [
+        8,
+        686,
+        500,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "3 * Kundenbeleg X *",
+      "confidence": 73.07,
+      "bbox": [
+        141,
+        737,
+        284,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Datum: 02.0g.2019",
+      "confidence": 65.1,
+      "bbox": [
+        6,
+        763,
+        541,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Uhrzeit 19:11:19 Uhr",
+      "confidence": 93.67,
+      "bbox": [
+        5,
+        789,
+        542,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Beleg-Nr . 1759",
+      "confidence": 98.01,
+      "bbox": [
+        7,
+        817,
+        539,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Trace-Nr _ 261459",
+      "confidence": 96.78,
+      "bbox": [
+        8,
+        844,
+        538,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Eezahlung",
+      "confidence": 62.19,
+      "bbox": [
+        220,
+        870,
+        126,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Kontaktlos",
+      "confidence": 98.37,
+      "bbox": [
+        220,
+        898,
+        140,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Debit MasterCard",
+      "confidence": 87.73,
+      "bbox": [
+        180,
+        924,
+        222,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Vu-Nr . ##rraw#4r###2825 00Q2",
+      "confidence": 6.85,
+      "bbox": [
+        3,
+        945,
+        544,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "4556002079",
+      "confidence": 67.76,
+      "bbox": [
+        405,
+        973,
+        142,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Terminal-ID 56003026",
+      "confidence": 84.79,
+      "bbox": [
+        8,
+        1002,
+        540,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Pos_ Info 00 073 00",
+      "confidence": 81.37,
+      "bbox": [
+        2,
+        1026,
+        543,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "AS-Zeit 02. 09. 19:11 Uhr",
+      "confidence": 80.77,
+      "bbox": [
+        6,
+        1056,
+        540,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "AS-Proc-Code Q0 075 00",
+      "confidence": 75.78,
+      "bbox": [
+        5,
+        1080,
+        329,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Capt; Ref 00o0",
+      "confidence": 50.09,
+      "bbox": [
+        8,
+        1108,
+        220,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "00 GENEHMIGT",
+      "confidence": 55.2,
+      "bbox": [
+        7,
+        1131,
+        168,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Betrag EUR 8,43",
+      "confidence": 85.84,
+      "bbox": [
+        8,
+        1162,
+        540,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Zahlung erfolgt",
+      "confidence": 99.52,
+      "bbox": [
+        179,
+        1187,
+        208,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Steuer Metto Steuer\" Brutto",
+      "confidence": 82.42,
+      "bbox": [
+        6,
+        1238,
+        526,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "B= 7,0\" 7 ,88 0,55 8,43",
+      "confidence": 75.08,
+      "bbox": [
+        6,
+        1266,
+        526,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Gesantbetrag 7,88 0,55 8,43",
+      "confidence": 98.62,
+      "bbox": [
+        6,
+        1294,
+        526,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "02. 09. 2019 19:11 Bon-Nr . 7298",
+      "confidence": 88.81,
+      "bbox": [
+        20,
+        1345,
+        501,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Markt:0073 Kasse Bed_ 333333",
+      "confidence": 94.1,
+      "bbox": [
+        20,
+        1371,
+        489,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "#*#rxkxx",
+      "confidence": 4.11,
+      "bbox": [
+        9,
+        1405,
+        122,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Noch keine PAYBACK Karte?",
+      "confidence": 65.79,
+      "bbox": [
+        114,
+        1451,
+        342,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Fur diesen Einkauf hatten Sie",
+      "confidence": 56.21,
+      "bbox": [
+        71,
+        1503,
+        398,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "4 Punkte erhalten!",
+      "confidence": 90.45,
+      "bbox": [
+        156,
+        1531,
+        244,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Gleich hier am REWE Service-Punkt im Markt",
+      "confidence": 60.72,
+      "bbox": [
+        6,
+        1581,
+        566,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "anielden oder auf WWW. rewe. de/payhack",
+      "confidence": 58.29,
+      "bbox": [
+        34,
+        1607,
+        501,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "TXxxxxai X#",
+      "confidence": 8.03,
+      "bbox": [
+        9,
+        1667,
+        176,
+        20
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "REWE Markt GmbH",
+      "confidence": 62.84,
+      "bbox": [
+        153,
+        1711,
+        210,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "ihren Einkauf",
+      "confidence": 84.68,
+      "bbox": [
+        276,
+        1766,
+        178,
+        32
+      ],
+      "column": 0
+    }
+  ]
+}

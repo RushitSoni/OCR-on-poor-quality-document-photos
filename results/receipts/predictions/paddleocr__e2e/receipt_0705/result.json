@@ -1,0 +1,402 @@
+{
+  "image_id": "receipt_0705",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "CHECK #2336091 DATE9/29/22.\n\nTABLE#B3 TIME 2:42PM DOWN-DINE : Cecilia ITEMS ORDERED AMOUNT\n\n1 SML STF MEAT &MORE 28.95\n\n2 TALL SAM ADAMS LAGER 22.50\n\nSUBTOTAL 51.45 Surcharge 1.54 TAX 6.22 TOTAL DUE 59.21 #OF GUESTS 1 Giordano's Gold Coast / Magnificent Mile 312951-0747 How did we do? Tell us at: giordanos.com/talk-to-us This Giordano's restaurant is temporarily administering a 3% surcharge on all guest checks.\n\nPlease scan the code below to pay DE * For your convenience we are * * providing a suggested gratuity * 15% $7.72 * an 18% $9.26 * 20% $10.29 * K******** ***********************",
+  "text_raw": "****************************************\nCHECK #2336091 DATE9/29/22.\nTABLE#B3 TIME 2:42PM\nDOWN-DINE : Cecilia\nITEMS ORDERED AMOUNT\n1 SML STF MEAT &MORE 28.95\n2 TALL SAM ADAMS LAGER 22.50\n****************************************\nSUBTOTAL 51.45\nSurcharge 1.54\nTAX 6.22\nTOTAL DUE 59.21\n#OF GUESTS 1\nGiordano's Gold Coast / Magnificent Mile\n312951-0747\nHow did we do? Tell us at:\ngiordanos.com/talk-to-us\nThis Giordano's restaurant is\ntemporarily administering a\n3% surcharge\non all guest checks.\nPlease scan the code below to pay\nDE\n****************************************\n* For your convenience we are *\n* providing a suggested gratuity *\n* *\n15% $7.72 *\nan 18% $9.26 *\n20% $10.29 *\n*\nK******** ***********************",
+  "n_regions": 32,
+  "n_accepted": 27,
+  "n_rejected": 5,
+  "mean_conf": 94.64,
+  "ocr_time_s": 4.154,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "****************************************",
+      "confidence": 97.01,
+      "bbox": [
+        45,
+        117,
+        533,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "CHECK #2336091 DATE9/29/22.",
+      "confidence": 96.53,
+      "bbox": [
+        56,
+        149,
+        511,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "TABLE#B3 TIME 2:42PM",
+      "confidence": 96.33,
+      "bbox": [
+        58,
+        177,
+        511,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "DOWN-DINE : Cecilia",
+      "confidence": 92.43,
+      "bbox": [
+        164,
+        282,
+        255,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ITEMS ORDERED AMOUNT",
+      "confidence": 98.18,
+      "bbox": [
+        111,
+        345,
+        469,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "1 SML STF MEAT &MORE 28.95",
+      "confidence": 95.53,
+      "bbox": [
+        109,
+        412,
+        471,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 TALL SAM ADAMS LAGER 22.50",
+      "confidence": 88.86,
+      "bbox": [
+        109,
+        444,
+        471,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "****************************************",
+      "confidence": 94.15,
+      "bbox": [
+        47,
+        512,
+        531,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "SUBTOTAL 51.45",
+      "confidence": 98.16,
+      "bbox": [
+        97,
+        577,
+        479,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Surcharge 1.54",
+      "confidence": 99.39,
+      "bbox": [
+        72,
+        605,
+        508,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "TAX 6.22",
+      "confidence": 99.19,
+      "bbox": [
+        234,
+        642,
+        344,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "TOTAL DUE 59.21",
+      "confidence": 99.4,
+      "bbox": [
+        74,
+        734,
+        501,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "#OF GUESTS 1",
+      "confidence": 95.66,
+      "bbox": [
+        282,
+        874,
+        298,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Giordano's Gold Coast / Magnificent Mile",
+      "confidence": 94.3,
+      "bbox": [
+        45,
+        938,
+        533,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "312951-0747",
+      "confidence": 99.53,
+      "bbox": [
+        220,
+        973,
+        185,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "How did we do? Tell us at:",
+      "confidence": 96.46,
+      "bbox": [
+        134,
+        1033,
+        351,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "giordanos.com/talk-to-us",
+      "confidence": 99.16,
+      "bbox": [
+        148,
+        1071,
+        325,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "This Giordano's restaurant is",
+      "confidence": 97.19,
+      "bbox": [
+        115,
+        1136,
+        383,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "temporarily administering a",
+      "confidence": 98.49,
+      "bbox": [
+        127,
+        1170,
+        362,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "3% surcharge",
+      "confidence": 95.51,
+      "bbox": [
+        230,
+        1205,
+        165,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "on all guest checks.",
+      "confidence": 94.51,
+      "bbox": [
+        177,
+        1235,
+        265,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Please scan the code below to pay",
+      "confidence": 95.31,
+      "bbox": [
+        86,
+        1301,
+        438,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "DE",
+      "confidence": 54.07,
+      "bbox": [
+        212,
+        1352,
+        61,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "****************************************",
+      "confidence": 97.34,
+      "bbox": [
+        47,
+        1566,
+        533,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "* For your convenience we are *",
+      "confidence": 95.19,
+      "bbox": [
+        45,
+        1600,
+        537,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "* providing a suggested gratuity *",
+      "confidence": 93.38,
+      "bbox": [
+        45,
+        1630,
+        541,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "* *",
+      "confidence": 87.94,
+      "bbox": [
+        45,
+        1663,
+        541,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "15% $7.72 *",
+      "confidence": 96.39,
+      "bbox": [
+        234,
+        1695,
+        352,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "an 18% $9.26 *",
+      "confidence": 96.75,
+      "bbox": [
+        96,
+        1700,
+        490,
+        78
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "20% $10.29 *",
+      "confidence": 97.18,
+      "bbox": [
+        226,
+        1759,
+        360,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "*",
+      "confidence": 91.06,
+      "bbox": [
+        565,
+        1796,
+        17,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "K******** ***********************",
+      "confidence": 92.17,
+      "bbox": [
+        53,
+        1826,
+        527,
+        26
+      ],
+      "column": 0
+    }
+  ]
+}

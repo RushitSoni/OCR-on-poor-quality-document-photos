@@ -1,0 +1,902 @@
+{
+  "image_id": "receipt_0705",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "classical",
+  "error": null,
+  "text": "DA /29 /22 CHEO 23360 IME : 42PM AF B3 DOWN-DINE : Cecilia TEMS ORDERED INT 1SML STF MEAT &MORE\n\n28 95\n\n22.\n\n2 TALL SAM ADAMS LAGER\n\nSurcharge TOTAL DUE GUI Giordano's Gold Coast / Magnificent Mile\n\n[Page number: 95]\n\nHow did we do? Tell us at: giordanos.com/talk-to-us This Giordano's restaurant is temporarily administering a 3% surcharge on all guest checks.\n\nPlease scan the code below to pay For your convenience we are.\n\nproviding a suggested gratuity 5% %8 $9 26\n\n[Page number: 29]",
+  "text_raw": "****************************************\nDA /29 /22\nCHEO 23360\nIME\n: 42PM\nAF B3\nDOWN-DINE : Cecilia\nTEMS ORDERED\nINT\n1SML STF MEAT &MORE\n28 95\n22.\n2 TALL SAM ADAMS LAGER\n Surcharge\nTOTAL DUE\nGUI\nGiordano's Gold Coast / Magnificent Mile\n95\nHow did we do? Tell us at:\ngiordanos.com/talk-to-us\nThis Giordano's restaurant is\ntemporarily administering a\n3% surcharge\non all guest checks.\n Please scan the code below to pay\n****************************************\nFor your convenience we are.\nproviding a suggested gratuity\n5%\n%8\n$9 26\n29",
+  "n_regions": 52,
+  "n_accepted": 30,
+  "n_rejected": 22,
+  "mean_conf": 76.61,
+  "ocr_time_s": 24.354,
+  "prep_time_s": 0.091,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        29,
+        121,
+        565,
+        20
+      ],
+      "original_width": 577,
+      "original_height": 28,
+      "enlarged_width": 1154,
+      "enlarged_height": 56,
+      "text": "****************************************",
+      "confidence": 81.91,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        374,
+        153,
+        207,
+        26
+      ],
+      "original_width": 219,
+      "original_height": 34,
+      "enlarged_width": 438,
+      "enlarged_height": 68,
+      "text": "DA /29 /22",
+      "confidence": 60.7,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        42,
+        154,
+        230,
+        23
+      ],
+      "original_width": 242,
+      "original_height": 31,
+      "enlarged_width": 484,
+      "enlarged_height": 62,
+      "text": "CHEO 23360",
+      "confidence": 70.23,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        374,
+        185,
+        86,
+        24
+      ],
+      "original_width": 98,
+      "original_height": 32,
+      "enlarged_width": 196,
+      "enlarged_height": 64,
+      "text": "IME",
+      "confidence": 65.77,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        468,
+        185,
+        113,
+        24
+      ],
+      "original_width": 125,
+      "original_height": 32,
+      "enlarged_width": 250,
+      "enlarged_height": 64,
+      "text": ": 42PM",
+      "confidence": 76.4,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        43,
+        186,
+        165,
+        24
+      ],
+      "original_width": 177,
+      "original_height": 32,
+      "enlarged_width": 354,
+      "enlarged_height": 64,
+      "text": "AF B3",
+      "confidence": 54.74,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        148,
+        283,
+        287,
+        25
+      ],
+      "original_width": 299,
+      "original_height": 33,
+      "enlarged_width": 598,
+      "enlarged_height": 66,
+      "text": "DOWN-DINE : Cecilia",
+      "confidence": 89.59,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        96,
+        349,
+        206,
+        26
+      ],
+      "original_width": 218,
+      "original_height": 34,
+      "enlarged_width": 436,
+      "enlarged_height": 68,
+      "text": "TEMS ORDERED",
+      "confidence": 80.73,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        481,
+        349,
+        113,
+        25
+      ],
+      "original_width": 125,
+      "original_height": 33,
+      "enlarged_width": 250,
+      "enlarged_height": 66,
+      "text": "INT",
+      "confidence": 68.4,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        97,
+        416,
+        298,
+        24
+      ],
+      "original_width": 310,
+      "original_height": 32,
+      "enlarged_width": 620,
+      "enlarged_height": 64,
+      "text": "1SML STF MEAT &MORE",
+      "confidence": 86.89,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        494,
+        416,
+        101,
+        22
+      ],
+      "original_width": 113,
+      "original_height": 30,
+      "enlarged_width": 226,
+      "enlarged_height": 60,
+      "text": "28 95",
+      "confidence": 66.64,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        494,
+        448,
+        101,
+        24
+      ],
+      "original_width": 113,
+      "original_height": 32,
+      "enlarged_width": 226,
+      "enlarged_height": 64,
+      "text": "22.",
+      "confidence": 53.95,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        95,
+        449,
+        327,
+        24
+      ],
+      "original_width": 339,
+      "original_height": 32,
+      "enlarged_width": 678,
+      "enlarged_height": 64,
+      "text": "2 TALL SAM ADAMS LAGER",
+      "confidence": 85.94,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        30,
+        517,
+        564,
+        19
+      ],
+      "original_width": 576,
+      "original_height": 27,
+      "enlarged_width": 1152,
+      "enlarged_height": 54,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        82,
+        580,
+        244,
+        25
+      ],
+      "original_width": 256,
+      "original_height": 33,
+      "enlarged_width": 512,
+      "enlarged_height": 66,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        428,
+        580,
+        165,
+        24
+      ],
+      "original_width": 177,
+      "original_height": 32,
+      "enlarged_width": 354,
+      "enlarged_height": 64,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        459,
+        612,
+        136,
+        24
+      ],
+      "original_width": 148,
+      "original_height": 32,
+      "enlarged_width": 296,
+      "enlarged_height": 64,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        55,
+        613,
+        272,
+        26
+      ],
+      "original_width": 284,
+      "original_height": 34,
+      "enlarged_width": 568,
+      "enlarged_height": 68,
+      "text": " Surcharge",
+      "confidence": 80.29,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        216,
+        645,
+        110,
+        25
+      ],
+      "original_width": 122,
+      "original_height": 33,
+      "enlarged_width": 244,
+      "enlarged_height": 66,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        455,
+        645,
+        138,
+        24
+      ],
+      "original_width": 150,
+      "original_height": 32,
+      "enlarged_width": 300,
+      "enlarged_height": 64,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        428,
+        744,
+        158,
+        24
+      ],
+      "original_width": 170,
+      "original_height": 32,
+      "enlarged_width": 340,
+      "enlarged_height": 64,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        56,
+        745,
+        270,
+        26
+      ],
+      "original_width": 282,
+      "original_height": 34,
+      "enlarged_width": 564,
+      "enlarged_height": 68,
+      "text": "TOTAL DUE",
+      "confidence": 81.96,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        269,
+        876,
+        180,
+        24
+      ],
+      "original_width": 192,
+      "original_height": 32,
+      "enlarged_width": 384,
+      "enlarged_height": 64,
+      "text": "GUI",
+      "confidence": 56.59,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        551,
+        877,
+        41,
+        23
+      ],
+      "original_width": 53,
+      "original_height": 31,
+      "enlarged_width": 106,
+      "enlarged_height": 62,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        30,
+        941,
+        565,
+        28
+      ],
+      "original_width": 577,
+      "original_height": 36,
+      "enlarged_width": 1154,
+      "enlarged_height": 72,
+      "text": "Giordano's Gold Coast / Magnificent Mile",
+      "confidence": 91.27,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        204,
+        974,
+        218,
+        29
+      ],
+      "original_width": 230,
+      "original_height": 37,
+      "enlarged_width": 460,
+      "enlarged_height": 74,
+      "text": "95",
+      "confidence": 60.71,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        123,
+        1040,
+        376,
+        26
+      ],
+      "original_width": 388,
+      "original_height": 34,
+      "enlarged_width": 776,
+      "enlarged_height": 68,
+      "text": "How did we do? Tell us at:",
+      "confidence": 87.55,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        136,
+        1073,
+        353,
+        29
+      ],
+      "original_width": 365,
+      "original_height": 37,
+      "enlarged_width": 730,
+      "enlarged_height": 74,
+      "text": "giordanos.com/talk-to-us",
+      "confidence": 91.1,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        96,
+        1139,
+        420,
+        26
+      ],
+      "original_width": 432,
+      "original_height": 34,
+      "enlarged_width": 864,
+      "enlarged_height": 68,
+      "text": "This Giordano's restaurant is",
+      "confidence": 89.25,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        110,
+        1171,
+        393,
+        29
+      ],
+      "original_width": 405,
+      "original_height": 37,
+      "enlarged_width": 810,
+      "enlarged_height": 74,
+      "text": "temporarily administering a",
+      "confidence": 95.8,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        216,
+        1204,
+        193,
+        28
+      ],
+      "original_width": 205,
+      "original_height": 36,
+      "enlarged_width": 410,
+      "enlarged_height": 72,
+      "text": "3% surcharge",
+      "confidence": 75.35,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        163,
+        1238,
+        297,
+        27
+      ],
+      "original_width": 309,
+      "original_height": 35,
+      "enlarged_width": 618,
+      "enlarged_height": 70,
+      "text": "on all guest checks.",
+      "confidence": 93.88,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        70,
+        1303,
+        473,
+        27
+      ],
+      "original_width": 485,
+      "original_height": 35,
+      "enlarged_width": 970,
+      "enlarged_height": 70,
+      "text": " Please scan the code below to pay",
+      "confidence": 88.22,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        31,
+        1570,
+        566,
+        20
+      ],
+      "original_width": 578,
+      "original_height": 28,
+      "enlarged_width": 1156,
+      "enlarged_height": 56,
+      "text": "****************************************",
+      "confidence": 78.22,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        111,
+        1603,
+        392,
+        26
+      ],
+      "original_width": 404,
+      "original_height": 34,
+      "enlarged_width": 808,
+      "enlarged_height": 68,
+      "text": "For your convenience we are.",
+      "confidence": 91.02,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        550,
+        1603,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        31,
+        1605,
+        46,
+        17
+      ],
+      "original_width": 58,
+      "original_height": 25,
+      "enlarged_width": 116,
+      "enlarged_height": 50,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 38,
+      "filename": "region_38.png",
+      "bbox": [
+        97,
+        1633,
+        433,
+        29
+      ],
+      "original_width": 445,
+      "original_height": 37,
+      "enlarged_width": 890,
+      "enlarged_height": 74,
+      "text": "providing a suggested gratuity",
+      "confidence": 92.87,
+      "column": 0
+    },
+    {
+      "region": 39,
+      "filename": "region_39.png",
+      "bbox": [
+        550,
+        1635,
+        47,
+        19
+      ],
+      "original_width": 59,
+      "original_height": 27,
+      "enlarged_width": 118,
+      "enlarged_height": 54,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 40,
+      "filename": "region_40.png",
+      "bbox": [
+        31,
+        1639,
+        46,
+        16
+      ],
+      "original_width": 58,
+      "original_height": 24,
+      "enlarged_width": 116,
+      "enlarged_height": 48,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 41,
+      "filename": "region_41.png",
+      "bbox": [
+        550,
+        1668,
+        47,
+        19
+      ],
+      "original_width": 59,
+      "original_height": 27,
+      "enlarged_width": 118,
+      "enlarged_height": 54,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 42,
+      "filename": "region_42.png",
+      "bbox": [
+        31,
+        1671,
+        46,
+        17
+      ],
+      "original_width": 58,
+      "original_height": 25,
+      "enlarged_width": 116,
+      "enlarged_height": 50,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 43,
+      "filename": "region_43.png",
+      "bbox": [
+        220,
+        1699,
+        71,
+        24
+      ],
+      "original_width": 83,
+      "original_height": 32,
+      "enlarged_width": 166,
+      "enlarged_height": 64,
+      "text": "5%",
+      "confidence": 66.49,
+      "column": 0
+    },
+    {
+      "region": 44,
+      "filename": "region_44.png",
+      "bbox": [
+        297,
+        1699,
+        100,
+        27
+      ],
+      "original_width": 112,
+      "original_height": 35,
+      "enlarged_width": 224,
+      "enlarged_height": 70,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 45,
+      "filename": "region_45.png",
+      "bbox": [
+        550,
+        1701,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 46,
+      "filename": "region_46.png",
+      "bbox": [
+        31,
+        1703,
+        45,
+        18
+      ],
+      "original_width": 57,
+      "original_height": 26,
+      "enlarged_width": 114,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 47,
+      "filename": "region_47.png",
+      "bbox": [
+        221,
+        1732,
+        70,
+        24
+      ],
+      "original_width": 82,
+      "original_height": 32,
+      "enlarged_width": 164,
+      "enlarged_height": 64,
+      "text": "%8",
+      "confidence": 64.87,
+      "column": 0
+    },
+    {
+      "region": 48,
+      "filename": "region_48.png",
+      "bbox": [
+        297,
+        1732,
+        100,
+        25
+      ],
+      "original_width": 112,
+      "original_height": 33,
+      "enlarged_width": 224,
+      "enlarged_height": 66,
+      "text": "$9 26",
+      "confidence": 65.85,
+      "column": 0
+    },
+    {
+      "region": 49,
+      "filename": "region_49.png",
+      "bbox": [
+        550,
+        1733,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 50,
+      "filename": "region_50.png",
+      "bbox": [
+        297,
+        1764,
+        114,
+        26
+      ],
+      "original_width": 126,
+      "original_height": 34,
+      "enlarged_width": 252,
+      "enlarged_height": 68,
+      "text": "29",
+      "confidence": 65.12,
+      "column": 0
+    },
+    {
+      "region": 51,
+      "filename": "region_51.png",
+      "bbox": [
+        550,
+        1766,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 52,
+      "filename": "region_52.png",
+      "bbox": [
+        550,
+        1798,
+        47,
+        18
+      ],
+      "original_width": 59,
+      "original_height": 26,
+      "enlarged_width": 118,
+      "enlarged_height": 52,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    }
+  ]
+}

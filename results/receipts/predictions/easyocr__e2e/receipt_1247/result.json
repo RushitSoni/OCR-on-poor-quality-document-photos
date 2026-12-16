@@ -1,0 +1,390 @@
+{
+  "image_id": "receipt_1247",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Wynn/Encore\n\n3131 $ Las Vegas Blvd\n\nLas Vegas , Nv 89109 (702) 770-7000 SW Steakhouse\n\n10000186 James\n\nCHK 180178 TBL 20/1 GST 2\n\n20 WALTER\n\n12/1/2022 7:29 PM Bread Basket 0,00\n\n[Page number: 2]\n\n2 Singing Frog Lager 8.00 16.00\n\nBud Light 9.00 Tuna Checkerboad 33.00\n\n2 #rrrrrtr* 0.00\n\nNew York 78 . 00 Filet 12oz 94,00 Gratin 19.00 Spinach Grat 19.00 Mac & Cheese 19.00 Wild Mushrooms 19.00\n\n2 Double Espresso 7,00 14.00\n\nCreme Brulee 18 , 00 Subtotal 8338.00 Tax 828.31 Total Due $366.31 Gratuity Total Wynn/Encore Rm # (Please Print Last Name) Signature",
+  "text_raw": "Wynn/Encore\n3131 $ Las Vegas Blvd\nLas Vegas , Nv 89109\n(702)   770-7000\nSW Steakhouse\n10000186   James\nCHK   180178 TBL 20/1 GST 2\n20 WALTER\n12/1/2022 7:29 PM\nBread Basket 0,00\n2\n2 Singing Frog Lager 8.00 16.00\nBud Light 9.00\nTuna Checkerboad 33.00\n2 #rrrrrtr* 0.00\nNew York 78 . 00\nFilet 12oz 94,00\nGratin 19.00\nSpinach Grat 19.00\nMac & Cheese 19.00\nWild Mushrooms 19.00\n2 Double Espresso 7,00 14.00\nCreme Brulee 18 , 00\nSubtotal 8338.00\nTax 828.31\nTotal Due $366.31\nGratuity\nTotal\nWynn/Encore Rm #\n(Please Print Last Name)\nSignature",
+  "n_regions": 31,
+  "n_accepted": 31,
+  "n_rejected": 0,
+  "mean_conf": 82.06,
+  "ocr_time_s": 8.967,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Wynn/Encore",
+      "confidence": 99.84,
+      "bbox": [
+        210,
+        148,
+        159,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "3131 $ Las Vegas Blvd",
+      "confidence": 61.92,
+      "bbox": [
+        143,
+        181,
+        292,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Las Vegas , Nv 89109",
+      "confidence": 59.97,
+      "bbox": [
+        159,
+        215,
+        262,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "(702)   770-7000",
+      "confidence": 62.98,
+      "bbox": [
+        198,
+        247,
+        197,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "SW Steakhouse",
+      "confidence": 91.7,
+      "bbox": [
+        199,
+        281,
+        184,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "10000186   James",
+      "confidence": 62.73,
+      "bbox": [
+        27,
+        315,
+        196,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "CHK   180178 TBL 20/1 GST 2",
+      "confidence": 84.66,
+      "bbox": [
+        25,
+        381,
+        540,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "20 WALTER",
+      "confidence": 99.9,
+      "bbox": [
+        226,
+        416,
+        128,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "12/1/2022 7:29 PM",
+      "confidence": 55.63,
+      "bbox": [
+        173,
+        447,
+        236,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Bread Basket 0,00",
+      "confidence": 97.02,
+      "bbox": [
+        67,
+        513,
+        421,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "2",
+      "confidence": 100.0,
+      "bbox": [
+        69,
+        551,
+        16,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "2 Singing Frog Lager 8.00 16.00",
+      "confidence": 80.53,
+      "bbox": [
+        41,
+        578,
+        448,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Bud Light 9.00",
+      "confidence": 89.66,
+      "bbox": [
+        65,
+        613,
+        423,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Tuna Checkerboad 33.00",
+      "confidence": 91.85,
+      "bbox": [
+        67,
+        645,
+        422,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "2 #rrrrrtr* 0.00",
+      "confidence": 66.82,
+      "bbox": [
+        43,
+        677,
+        446,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "New York 78 . 00",
+      "confidence": 66.24,
+      "bbox": [
+        67,
+        711,
+        422,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Filet 12oz 94,00",
+      "confidence": 68.67,
+      "bbox": [
+        65,
+        743,
+        423,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Gratin 19.00",
+      "confidence": 99.49,
+      "bbox": [
+        66,
+        777,
+        423,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Spinach Grat 19.00",
+      "confidence": 86.11,
+      "bbox": [
+        65,
+        811,
+        424,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Mac & Cheese 19.00",
+      "confidence": 97.79,
+      "bbox": [
+        65,
+        843,
+        424,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Wild Mushrooms 19.00",
+      "confidence": 74.62,
+      "bbox": [
+        65,
+        875,
+        424,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "2 Double Espresso 7,00 14.00",
+      "confidence": 83.06,
+      "bbox": [
+        41,
+        909,
+        448,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Creme Brulee 18 , 00",
+      "confidence": 79.76,
+      "bbox": [
+        65,
+        943,
+        423,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Subtotal 8338.00",
+      "confidence": 69.42,
+      "bbox": [
+        66,
+        1005,
+        423,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Tax 828.31",
+      "confidence": 88.95,
+      "bbox": [
+        65,
+        1041,
+        422,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Total Due $366.31",
+      "confidence": 91.59,
+      "bbox": [
+        29,
+        1073,
+        532,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Gratuity",
+      "confidence": 99.99,
+      "bbox": [
+        25,
+        1172,
+        115,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Total",
+      "confidence": 62.1,
+      "bbox": [
+        39,
+        1237,
+        74,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Wynn/Encore Rm #",
+      "confidence": 99.88,
+      "bbox": [
+        25,
+        1303,
+        222,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "(Please Print Last Name)",
+      "confidence": 73.31,
+      "bbox": [
+        133,
+        1431,
+        326,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Signature",
+      "confidence": 97.69,
+      "bbox": [
+        225,
+        1561,
+        130,
+        38
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "image_id": "receipt_0195",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "MONOPRIX *HOWOPRIX LES HALLES* Code accas sanitaires RDC: C2246 T PAIN 50€ PANINIS 4,706 TOTAL HORS AVANTAGE 6,50€ NOMBRE D'ARTICLES : Loar.\n\nTOTAL A PAYER 6, 50€ Carte Bancaire 6, 50€ Taux Tot. AT Tot.T¥A Total We 10,003 4,27€ 0,43¢ 4,10 ‘ 5.50% 1,71€ 0,09¢€ 1,60 10/02/18 14:44 2394 14 0086 28 (0 800 800 01 08 4( 4000 Service & appel gratuits 10% sur alinentaire & entretien de 1@ marque Honoprix crédité sur LA carte",
+  "text_raw": "MONOPRIX\n*HOWOPRIX LES HALLES*\nCode accas sanitaires RDC: C2246\nBOULANGERIE/RESTAURAT ION\nT PAIN 50€\nPAIN 0, 30€\n]\nPANINIS 4,706\nTOTAL HORS AVANTAGE 6,50€\nNOMBRE D'ARTICLES : Loar.\nTOTAL A PAYER 6, 50€\nPAITEMENT\n>\nCarte Bancaire 6, 50€\nTaux Tot. AT Tot.T¥A Total We\n10,003 4,27€ 0,43¢ 4,10 ‘\n5.50% 1,71€ 0,09¢€ 1,60\n10/02/18 14:44 2394 14 0086 28\nWINLOU NTI)\nSERVICE CLIENTS /S MONGPRIX www.manoprl tll\n(0 800 800 01 08 4( 4000 Service & appel gratuits\n10% sur alinentaire & entretien de 1@\nmarque Honoprix crédité sur LA carte",
+  "n_regions": 23,
+  "n_accepted": 16,
+  "n_rejected": 7,
+  "mean_conf": 74.6,
+  "ocr_time_s": 0.926,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MONOPRIX",
+      "confidence": 91.0,
+      "bbox": [
+        693,
+        263,
+        398,
+        78
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "*HOWOPRIX LES HALLES*",
+      "confidence": 80.33,
+      "bbox": [
+        722,
+        419,
+        365,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Code accas sanitaires RDC: C2246",
+      "confidence": 82.6,
+      "bbox": [
+        560,
+        458,
+        561,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "BOULANGERIE/RESTAURAT ION",
+      "confidence": 41.0,
+      "bbox": [
+        561,
+        577,
+        496,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "T PAIN 50€",
+      "confidence": 51.33,
+      "bbox": [
+        451,
+        612,
+        784,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "PAIN 0, 30€",
+      "confidence": 44.67,
+      "bbox": [
+        561,
+        656,
+        674,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "]",
+      "confidence": 69.0,
+      "bbox": [
+        451,
+        694,
+        6,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "PANINIS 4,706",
+      "confidence": 73.5,
+      "bbox": [
+        561,
+        697,
+        674,
+        57
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "TOTAL HORS AVANTAGE 6,50€",
+      "confidence": 72.5,
+      "bbox": [
+        564,
+        777,
+        672,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "NOMBRE D'ARTICLES : Loar.",
+      "confidence": 69.5,
+      "bbox": [
+        562,
+        827,
+        669,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "TOTAL A PAYER 6, 50€",
+      "confidence": 87.6,
+      "bbox": [
+        563,
+        897,
+        673,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "PAITEMENT",
+      "confidence": 21.0,
+      "bbox": [
+        763,
+        1015,
+        156,
+        54
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": ">",
+      "confidence": 49.0,
+      "bbox": [
+        1145,
+        1068,
+        71,
+        9
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Carte Bancaire 6, 50€",
+      "confidence": 64.75,
+      "bbox": [
+        452,
+        1076,
+        783,
+        63
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Taux Tot. AT Tot.T¥A Total We",
+      "confidence": 51.5,
+      "bbox": [
+        433,
+        1209,
+        802,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "10,003 4,27€ 0,43¢ 4,10 ‘",
+      "confidence": 69.2,
+      "bbox": [
+        435,
+        1251,
+        800,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "5.50% 1,71€ 0,09¢€ 1,60",
+      "confidence": 64.75,
+      "bbox": [
+        453,
+        1291,
+        761,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "10/02/18 14:44 2394 14 0086 28",
+      "confidence": 89.5,
+      "bbox": [
+        434,
+        1384,
+        615,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "WINLOU NTI)",
+      "confidence": 0.0,
+      "bbox": [
+        539,
+        1463,
+        484,
+        171
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "SERVICE CLIENTS /S MONGPRIX www.manoprl tll",
+      "confidence": 43.33,
+      "bbox": [
+        478,
+        1702,
+        771,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "(0 800 800 01 08 4( 4000 Service & appel gratuits",
+      "confidence": 81.0,
+      "bbox": [
+        477,
+        1744,
+        737,
+        90
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "10% sur alinentaire & entretien de 1@",
+      "confidence": 84.71,
+      "bbox": [
+        504,
+        1870,
+        650,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "marque Honoprix crédité sur LA carte",
+      "confidence": 79.83,
+      "bbox": [
+        500,
+        1913,
+        635,
+        35
+      ],
+      "column": 0
+    }
+  ]
+}

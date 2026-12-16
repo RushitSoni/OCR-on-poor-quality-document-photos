@@ -1,0 +1,222 @@
+{
+  "image_id": "receipt_1171",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "F.G.V.\n\nTRANSACCION ELECTRONICA LINEA:5 ESTACION: 182 VEST: 1 HAq:4 NUH . SERIE: 4282 FECHA: |6/05/22 19;58 OPERACION: 000000017630 AUTORIZACION:383133323238 IHPORTE:5,80 TIPO BILLETE:Senci | Io ABC Nuh . SERIE BILLETE:2095095478 CANTIDAD: FUC: 285766010 TIPO TRANSACCIOH;Venta ARC:00 AID:A0000000041010",
+  "text_raw": "F.G.V.\nTRANSACCION ELECTRONICA\nIt81\nLINEA:5 ESTACION: 182 VEST: 1 HAq:4\nNUH . SERIE: 4282 FECHA: |6/05/22  19;58\nTAR:************2961\nOPERACION: 000000017630\nAUTORIZACION:383133323238\nIHPORTE:5,80\nTIPO BILLETE:Senci | Io ABC\nNuh . SERIE BILLETE:2095095478\nCANTIDAD:\nFUC: 285766010\nTIPO TRANSACCIOH;Venta\nARC:00\nAID:A0000000041010\nAPP LABEL: Hestercard",
+  "n_regions": 17,
+  "n_accepted": 14,
+  "n_rejected": 3,
+  "mean_conf": 81.74,
+  "ocr_time_s": 3.146,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "F.G.V.",
+      "confidence": 93.56,
+      "bbox": [
+        133,
+        141,
+        166,
+        66
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "TRANSACCION ELECTRONICA",
+      "confidence": 97.53,
+      "bbox": [
+        24,
+        218,
+        413,
+        48
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "It81",
+      "confidence": 2.96,
+      "bbox": [
+        15,
+        291,
+        36,
+        14
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "LINEA:5 ESTACION: 182 VEST: 1 HAq:4",
+      "confidence": 79.51,
+      "bbox": [
+        42,
+        312,
+        322,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "NUH . SERIE: 4282 FECHA: |6/05/22  19;58",
+      "confidence": 68.39,
+      "bbox": [
+        42,
+        336,
+        326,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TAR:************2961",
+      "confidence": 22.93,
+      "bbox": [
+        42,
+        382,
+        184,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "OPERACION: 000000017630",
+      "confidence": 90.04,
+      "bbox": [
+        42,
+        404,
+        202,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "AUTORIZACION:383133323238",
+      "confidence": 94.08,
+      "bbox": [
+        42,
+        426,
+        228,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "IHPORTE:5,80",
+      "confidence": 90.87,
+      "bbox": [
+        44,
+        472,
+        112,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "TIPO BILLETE:Senci | Io ABC",
+      "confidence": 67.86,
+      "bbox": [
+        44,
+        496,
+        226,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Nuh . SERIE BILLETE:2095095478",
+      "confidence": 70.21,
+      "bbox": [
+        42,
+        518,
+        256,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "CANTIDAD:",
+      "confidence": 79.33,
+      "bbox": [
+        42,
+        542,
+        86,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "FUC: 285766010",
+      "confidence": 79.73,
+      "bbox": [
+        42,
+        574,
+        122,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "TIPO TRANSACCIOH;Venta",
+      "confidence": 71.94,
+      "bbox": [
+        44,
+        596,
+        200,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "ARC:00",
+      "confidence": 96.58,
+      "bbox": [
+        44,
+        620,
+        58,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "AID:A0000000041010",
+      "confidence": 64.71,
+      "bbox": [
+        42,
+        642,
+        168,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "APP LABEL: Hestercard",
+      "confidence": 42.8,
+      "bbox": [
+        44,
+        664,
+        182,
+        26
+      ],
+      "column": 0
+    }
+  ]
+}

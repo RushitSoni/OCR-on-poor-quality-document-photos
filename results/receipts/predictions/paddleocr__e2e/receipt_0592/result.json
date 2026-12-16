@@ -1,0 +1,378 @@
+{
+  "image_id": "receipt_0592",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "D DEICHMANN Deichmann SE sagt Danke fur Ihren Einkauf und Auf Wiedersehen Willy-Brandt-Platz7\n\n04109 Leipzig\n\nUSt-IdNr.DE119663402\n\n184175001145 280 39,99\n\nPuma 49,99 Rabatt 20,00% 10,00- SUMFE EUR 39,99 Mastercard EUR 39,99 Ruckgeld EUR 0,00 MwSt 0=19,00% 33,61 6,38 000016960100099030920225 Datlm03.09.2022 Ze1t:13:12:59 Bon Firna:0000 VkSt:1696 Kasse:01 Bed:002958 Trends rund um die Uhr online einkaufen oder uber 0800/5020500 bestellen www.deichmann.coml Kassen-Seriennummer:Root.0000.00.1696.01 TSE-Seriennummer: dOb03uIGMuPPGtexU07d Transaktionsnummer: 106044 Signaturzahler: 247137 Begirn: 2022-09-03 13:12:38 Ende: 2022-09-0313:12:57",
+  "text_raw": "D\nDEICHMANN\nDeichmann SE\nsagt Danke fur Ihren Einkauf\nund Auf Wiedersehen\nWilly-Brandt-Platz7\n04109 Leipzig\n******************************\nUSt-IdNr.DE119663402\n184175001145 280 39,99\nPuma 49,99\nRabatt 20,00% 10,00-\nSUMFE EUR 39,99\nMastercard EUR 39,99\nRuckgeld EUR 0,00\nMwSt 0=19,00% 33,61 6,38\n000016960100099030920225\nDatlm03.09.2022 Ze1t:13:12:59 Bon\nFirna:0000 VkSt:1696 Kasse:01 Bed:002958\nTrends rund um die Uhr\nonline einkaufen\noder uber 0800/5020500\nbestellen\nwww.deichmann.coml\nKassen-Seriennummer:Root.0000.00.1696.01\nTSE-Seriennummer: dOb03uIGMuPPGtexU07d\nTransaktionsnummer: 106044\nSignaturzahler: 247137\nBegirn: 2022-09-03 13:12:38\nEnde: 2022-09-0313:12:57",
+  "n_regions": 30,
+  "n_accepted": 29,
+  "n_rejected": 1,
+  "mean_conf": 96.25,
+  "ocr_time_s": 3.163,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "D",
+      "confidence": 99.7,
+      "bbox": [
+        242,
+        136,
+        107,
+        100
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "DEICHMANN",
+      "confidence": 99.54,
+      "bbox": [
+        195,
+        268,
+        204,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Deichmann SE",
+      "confidence": 97.09,
+      "bbox": [
+        212,
+        383,
+        161,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "sagt Danke fur Ihren Einkauf",
+      "confidence": 95.45,
+      "bbox": [
+        105,
+        411,
+        373,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "und Auf Wiedersehen",
+      "confidence": 97.15,
+      "bbox": [
+        158,
+        443,
+        262,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Willy-Brandt-Platz7",
+      "confidence": 91.94,
+      "bbox": [
+        161,
+        478,
+        270,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "04109 Leipzig",
+      "confidence": 96.96,
+      "bbox": [
+        197,
+        508,
+        182,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "******************************",
+      "confidence": 92.46,
+      "bbox": [
+        96,
+        543,
+        399,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "USt-IdNr.DE119663402",
+      "confidence": 98.07,
+      "bbox": [
+        148,
+        577,
+        295,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "184175001145 280 39,99",
+      "confidence": 96.94,
+      "bbox": [
+        26,
+        638,
+        499,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Puma 49,99",
+      "confidence": 97.41,
+      "bbox": [
+        20,
+        669,
+        359,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Rabatt 20,00% 10,00-",
+      "confidence": 92.47,
+      "bbox": [
+        24,
+        707,
+        364,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "SUMFE EUR 39,99",
+      "confidence": 92.86,
+      "bbox": [
+        26,
+        802,
+        499,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Mastercard EUR 39,99",
+      "confidence": 98.88,
+      "bbox": [
+        26,
+        836,
+        499,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Ruckgeld EUR 0,00",
+      "confidence": 97.43,
+      "bbox": [
+        26,
+        869,
+        499,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "MwSt 0=19,00% 33,61 6,38",
+      "confidence": 91.13,
+      "bbox": [
+        26,
+        934,
+        499,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "000016960100099030920225",
+      "confidence": 99.81,
+      "bbox": [
+        120,
+        1065,
+        354,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Datlm03.09.2022 Ze1t:13:12:59 Bon",
+      "confidence": 88.67,
+      "bbox": [
+        26,
+        1161,
+        482,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Firna:0000 VkSt:1696 Kasse:01 Bed:002958",
+      "confidence": 90.85,
+      "bbox": [
+        24,
+        1191,
+        537,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Trends rund um die Uhr",
+      "confidence": 94.95,
+      "bbox": [
+        148,
+        1260,
+        291,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "online einkaufen",
+      "confidence": 97.69,
+      "bbox": [
+        182,
+        1290,
+        223,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "oder uber 0800/5020500",
+      "confidence": 97.0,
+      "bbox": [
+        146,
+        1323,
+        295,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "bestellen",
+      "confidence": 99.21,
+      "bbox": [
+        223,
+        1357,
+        130,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "www.deichmann.coml",
+      "confidence": 94.32,
+      "bbox": [
+        171,
+        1390,
+        232,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Kassen-Seriennummer:Root.0000.00.1696.01",
+      "confidence": 96.86,
+      "bbox": [
+        15,
+        1489,
+        544,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "TSE-Seriennummer: dOb03uIGMuPPGtexU07d",
+      "confidence": 96.72,
+      "bbox": [
+        13,
+        1517,
+        548,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Transaktionsnummer: 106044",
+      "confidence": 98.93,
+      "bbox": [
+        13,
+        1554,
+        364,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Signaturzahler: 247137",
+      "confidence": 99.52,
+      "bbox": [
+        8,
+        1582,
+        369,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Begirn: 2022-09-03 13:12:38",
+      "confidence": 96.29,
+      "bbox": [
+        8,
+        1612,
+        538,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Ende: 2022-09-0313:12:57",
+      "confidence": 97.43,
+      "bbox": [
+        9,
+        1647,
+        537,
+        33
+      ],
+      "column": 0
+    }
+  ]
+}

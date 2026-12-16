@@ -1,0 +1,318 @@
+{
+  "image_id": "receipt_0704",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "giordano s\n\n740 n rush st reet\n\nchicago il 60611\n\n312951 10747\n\nhitaktatet transaction record iftaffitat tran hi 3108c workstation hi 49 table hi b3 check ha 23e091 emp loyee ha 711 emip loyees cece dry mida 1200006470169 terminal hi 027 device idi 02 rrna 14450o0000o premauth purchase xnxxxxxxxx8z mastercard ent ry methoda manual amount 559 21 tip s total s\n\n0912912022 21 48150 pm\n\no0001 nxzcb3 cvv responses m oooooangiorshccl approved nxzcbb i agree to pay the above total amount according to the card issuer agreement signature x customer copy",
+  "text_raw": "giordano s\n740 n rush st reet\nchicago il 60611\n312951 10747\nhitaktatet transaction record iftaffitat\ntran hi 3108c workstation hi 49\ntable hi b3 check ha 23e091\nemp loyee ha 711 emip loyees cece dry\nmida 1200006470169 terminal hi 027\ndevice idi 02 rrna 14450o0000o\npremauth purchase\nxnxxxxxxxx8z\nmastercard ent ry methoda manual\namount 559 21\ntip s\ntotal s\n0912912022 21 48150 pm\no0001 nxzcb3\ncvv responses m\noooooangiorshccl\napproved nxzcbb\ni agree to pay the above total amount\naccording to the card issuer agreement\nsignature x\ncustomer copy",
+  "n_regions": 25,
+  "n_accepted": 25,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 12.474,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "giordano s",
+      "confidence": null,
+      "bbox": [
+        230,
+        111,
+        137,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "740 n rush st reet",
+      "confidence": null,
+      "bbox": [
+        179,
+        147,
+        228,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "chicago il 60611",
+      "confidence": null,
+      "bbox": [
+        189,
+        177,
+        216,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "312951 10747",
+      "confidence": null,
+      "bbox": [
+        217,
+        211,
+        164,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "hitaktatet transaction record iftaffitat",
+      "confidence": null,
+      "bbox": [
+        44,
+        278,
+        535,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "tran hi 3108c workstation hi 49",
+      "confidence": null,
+      "bbox": [
+        46,
+        310,
+        522,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "table hi b3 check ha 23e091",
+      "confidence": null,
+      "bbox": [
+        44,
+        342,
+        508,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "emp loyee ha 711 emip loyees cece dry",
+      "confidence": null,
+      "bbox": [
+        43,
+        376,
+        538,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "mida 1200006470169 terminal hi 027",
+      "confidence": null,
+      "bbox": [
+        43,
+        409,
+        498,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "device idi 02 rrna 14450o0000o",
+      "confidence": null,
+      "bbox": [
+        44,
+        439,
+        524,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "premauth purchase",
+      "confidence": null,
+      "bbox": [
+        177,
+        508,
+        231,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "xnxxxxxxxx8z",
+      "confidence": null,
+      "bbox": [
+        45,
+        575,
+        217,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "mastercard ent ry methoda manual",
+      "confidence": null,
+      "bbox": [
+        43,
+        607,
+        537,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "amount 559 21",
+      "confidence": null,
+      "bbox": [
+        244,
+        673,
+        322,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "tip s",
+      "confidence": null,
+      "bbox": [
+        281,
+        737,
+        73,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "total s",
+      "confidence": null,
+      "bbox": [
+        258,
+        804,
+        95,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "0912912022 21 48150 pm",
+      "confidence": null,
+      "bbox": [
+        44,
+        871,
+        537,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "o0001 nxzcb3",
+      "confidence": null,
+      "bbox": [
+        46,
+        903,
+        175,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "cvv responses m",
+      "confidence": null,
+      "bbox": [
+        44,
+        938,
+        203,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "oooooangiorshccl",
+      "confidence": null,
+      "bbox": [
+        44,
+        968,
+        272,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "approved nxzcbb",
+      "confidence": null,
+      "bbox": [
+        191,
+        1034,
+        204,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "i agree to pay the above total amount",
+      "confidence": null,
+      "bbox": [
+        46,
+        1099,
+        495,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "according to the card issuer agreement",
+      "confidence": null,
+      "bbox": [
+        44,
+        1132,
+        511,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "signature x",
+      "confidence": null,
+      "bbox": [
+        42,
+        1230,
+        152,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "customer copy",
+      "confidence": null,
+      "bbox": [
+        204,
+        1294,
+        179,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

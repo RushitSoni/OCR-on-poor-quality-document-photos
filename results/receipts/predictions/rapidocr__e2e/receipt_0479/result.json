@@ -1,0 +1,474 @@
+{
+  "image_id": "receipt_0479",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "E.Breuninger GmbH & Co.\n\nMarkt 12\n\n04109 Leipzig\n\n09448777 K. RaBmann\n\nOL YMP Businesshemd 0122/4049445178789 M 1 49,99 A SUMME M 1 EUR 49,99 Mastercard EUR 49,99 MwSt. A = 19% 42, 01 7,98 Datum:30.03.2019 Zeit:12:35:22 Bon:00076 Filiale: 6 Kasse:023 Bediener:09445291 -K-U-N-D-E-N-B-E-L-E-G- Terminal-ID : 54008723 TA-Nr 179701 BNr 4279 Kartenzahlung Debit MasterCard EUR q9.99 PAN ############2825 Karte 2 EMV-AID A0000000041010 VU-Nr 11455025 AIDPara 0100000002 Genehmigungs-Nr N71Q9Q Datum 30.03.19 12:34 Uhr EMV-Daten 0000048000/E800/0400000000/F850ACF80 0/FC50ACF800/420300///516C79E7/40 Zahlung erfolgt AS-Pr0c-Code = 00 055 00 Capt.-Ref. 0000 BITTE BELEG AUFBEWAHREN Umtausch ist irnerhalb von 30 Tagen mit Etikett am Artikel und Kassenbon moglich.\n\nHerzlichen Dank fur Ihren Besuch !\n\nWir freuen uns, Sie auch in unserem Online-Shop unter breuninger.com zu begruBen.",
+  "text_raw": "E.Breuninger GmbH & Co.\nMarkt 12\n04109 Leipzig\n09448777 K. RaBmann\nOL YMP\nBusinesshemd\n0122/4049445178789 M 1 49,99 A\nSUMME M 1 EUR 49,99\nMastercard EUR 49,99\nMwSt. A = 19% 42, 01 7,98\nDatum:30.03.2019 Zeit:12:35:22 Bon:00076\nFiliale: 6 Kasse:023 Bediener:09445291\n-K-U-N-D-E-N-B-E-L-E-G-\nTerminal-ID : 54008723\nTA-Nr 179701 BNr 4279\nKartenzahlung\nDebit MasterCard\nEUR q9.99\nPAN ############2825\nKarte 2\nEMV-AID A0000000041010\nVU-Nr 11455025\nAIDPara 0100000002\nGenehmigungs-Nr N71Q9Q\nDatum 30.03.19 12:34 Uhr\nEMV-Daten\n0000048000/E800/0400000000/F850ACF80\n0/FC50ACF800/420300///516C79E7/40\nZahlung erfolgt\nAS-Pr0c-Code = 00 055 00\nCapt.-Ref. 0000\nBITTE BELEG AUFBEWAHREN\nUmtausch ist irnerhalb von 30 Tagen mit\nEtikett am Artikel und Kassenbon moglich.\nHerzlichen Dank fur Ihren Besuch !\nWir freuen uns, Sie auch in unserem\nOnline-Shop unter breuninger.com zu\nbegruBen.",
+  "n_regions": 38,
+  "n_accepted": 38,
+  "n_rejected": 0,
+  "mean_conf": 84.68,
+  "ocr_time_s": 4.236,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "E.Breuninger GmbH & Co.",
+      "confidence": 83.65,
+      "bbox": [
+        147,
+        151,
+        292,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Markt 12",
+      "confidence": 79.48,
+      "bbox": [
+        247,
+        186,
+        108,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "04109 Leipzig",
+      "confidence": 79.22,
+      "bbox": [
+        209,
+        215,
+        171,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "09448777 K. RaBmann",
+      "confidence": 81.53,
+      "bbox": [
+        32,
+        283,
+        272,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "OL YMP",
+      "confidence": 70.94,
+      "bbox": [
+        30,
+        316,
+        69,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Businesshemd",
+      "confidence": 86.45,
+      "bbox": [
+        31,
+        350,
+        157,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "0122/4049445178789 M 1 49,99 A",
+      "confidence": 72.69,
+      "bbox": [
+        32,
+        384,
+        541,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "SUMME M 1 EUR 49,99",
+      "confidence": 75.92,
+      "bbox": [
+        30,
+        482,
+        516,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Mastercard EUR 49,99",
+      "confidence": 79.29,
+      "bbox": [
+        30,
+        549,
+        517,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "MwSt. A = 19% 42, 01 7,98",
+      "confidence": 76.94,
+      "bbox": [
+        32,
+        617,
+        515,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Datum:30.03.2019 Zeit:12:35:22 Bon:00076",
+      "confidence": 88.42,
+      "bbox": [
+        32,
+        685,
+        524,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Filiale: 6 Kasse:023 Bediener:09445291",
+      "confidence": 90.1,
+      "bbox": [
+        31,
+        718,
+        522,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "-K-U-N-D-E-N-B-E-L-E-G-",
+      "confidence": 88.36,
+      "bbox": [
+        137,
+        896,
+        290,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Terminal-ID : 54008723",
+      "confidence": 88.23,
+      "bbox": [
+        60,
+        999,
+        461,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "TA-Nr 179701 BNr 4279",
+      "confidence": 81.2,
+      "bbox": [
+        59,
+        1032,
+        461,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Kartenzahlung",
+      "confidence": 90.35,
+      "bbox": [
+        197,
+        1098,
+        169,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Debit MasterCard",
+      "confidence": 87.92,
+      "bbox": [
+        184,
+        1131,
+        209,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "EUR q9.99",
+      "confidence": 79.02,
+      "bbox": [
+        184,
+        1200,
+        232,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "PAN ############2825",
+      "confidence": 69.39,
+      "bbox": [
+        54,
+        1300,
+        463,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Karte 2",
+      "confidence": 78.02,
+      "bbox": [
+        56,
+        1335,
+        97,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "EMV-AID A0000000041010",
+      "confidence": 87.52,
+      "bbox": [
+        57,
+        1369,
+        462,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "VU-Nr 11455025",
+      "confidence": 82.34,
+      "bbox": [
+        56,
+        1400,
+        464,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "AIDPara 0100000002",
+      "confidence": 84.02,
+      "bbox": [
+        56,
+        1434,
+        465,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Genehmigungs-Nr N71Q9Q",
+      "confidence": 80.62,
+      "bbox": [
+        59,
+        1468,
+        462,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Datum 30.03.19 12:34 Uhr",
+      "confidence": 85.79,
+      "bbox": [
+        57,
+        1500,
+        463,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "EMV-Daten",
+      "confidence": 86.42,
+      "bbox": [
+        57,
+        1533,
+        119,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "0000048000/E800/0400000000/F850ACF80",
+      "confidence": 94.49,
+      "bbox": [
+        59,
+        1567,
+        460,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "0/FC50ACF800/420300///516C79E7/40",
+      "confidence": 94.54,
+      "bbox": [
+        59,
+        1602,
+        421,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Zahlung erfolgt",
+      "confidence": 88.56,
+      "bbox": [
+        59,
+        1670,
+        192,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "AS-Pr0c-Code = 00 055 00",
+      "confidence": 83.57,
+      "bbox": [
+        59,
+        1737,
+        309,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Capt.-Ref. 0000",
+      "confidence": 88.36,
+      "bbox": [
+        59,
+        1771,
+        206,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 91.18,
+      "bbox": [
+        136,
+        1871,
+        294,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Umtausch ist irnerhalb von 30 Tagen mit",
+      "confidence": 93.17,
+      "bbox": [
+        34,
+        2106,
+        498,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Etikett am Artikel und Kassenbon moglich.",
+      "confidence": 92.59,
+      "bbox": [
+        33,
+        2138,
+        520,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Herzlichen Dank fur Ihren Besuch !",
+      "confidence": 91.82,
+      "bbox": [
+        85,
+        2204,
+        433,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Wir freuen uns, Sie auch in unserem",
+      "confidence": 90.77,
+      "bbox": [
+        71,
+        2237,
+        452,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Online-Shop unter breuninger.com zu",
+      "confidence": 93.3,
+      "bbox": [
+        71,
+        2270,
+        452,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "begruBen.",
+      "confidence": 81.72,
+      "bbox": [
+        235,
+        2305,
+        119,
+        28
+      ],
+      "column": 0
+    }
+  ]
+}

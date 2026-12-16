@@ -1,0 +1,330 @@
+{
+  "image_id": "receipt_0515",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "THE CHEESECAKE FACTORY LAS VEGAS O727a TABLE 82 #Party 1 BRANDON L SvrCk: 32 19:34 12/06/19 DINING ROOM Separate checks: 2-or-4\n\n1 Great Basin Dr 7.50\n\n1 louisiana Chicken Pasta 18.50\n\n1 Blue Moon Draft 7.50\n\n1 Original Cheesecake 7.95\n\nSub Total: 41.45 Tax: 3.42 12/06 20:57T0TAL: 44.87 Gratuity Not included.\n\nSuggested Gratuity: 22% 9.87 20% 8.97 18% 8.08 15% 6.73 We'd love to hear about your visit!\n\nwww.ccfsurvey.com Enter this code within 5 days: 1092-60171-02027 Join us for Brunch, Sat/Sun 10-2 For to-go orders, please visit order.thecheesecakefactory.com",
+  "text_raw": "THE CHEESECAKE FACTORY\nLAS VEGAS\nO727a TABLE 82 #Party 1\nBRANDON L SvrCk: 32 19:34 12/06/19\nDINING ROOM\nSeparate checks: 2-or-4\n1 Great Basin Dr 7.50\n1 louisiana Chicken Pasta 18.50\n1 Blue Moon Draft 7.50\n1 Original Cheesecake 7.95\nSub Total: 41.45\nTax: 3.42\n12/06 20:57T0TAL: 44.87\nGratuity Not included.\nSuggested Gratuity:\n22% 9.87\n20% 8.97\n18% 8.08\n15% 6.73\nWe'd love to hear about your visit!\nwww.ccfsurvey.com\nEnter this code within 5 days:\n1092-60171-02027\nJoin us for Brunch, Sat/Sun 10-2\nFor to-go orders, please visit\norder.thecheesecakefactory.com",
+  "n_regions": 26,
+  "n_accepted": 26,
+  "n_rejected": 0,
+  "mean_conf": 97.32,
+  "ocr_time_s": 3.211,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THE CHEESECAKE FACTORY",
+      "confidence": 99.5,
+      "bbox": [
+        153,
+        151,
+        292,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "LAS VEGAS",
+      "confidence": 99.69,
+      "bbox": [
+        241,
+        181,
+        127,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "O727a TABLE 82 #Party 1",
+      "confidence": 91.57,
+      "bbox": [
+        32,
+        248,
+        421,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "BRANDON L SvrCk: 32 19:34 12/06/19",
+      "confidence": 90.15,
+      "bbox": [
+        34,
+        282,
+        476,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "DINING ROOM",
+      "confidence": 97.17,
+      "bbox": [
+        32,
+        313,
+        293,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Separate checks: 2-or-4",
+      "confidence": 98.61,
+      "bbox": [
+        71,
+        345,
+        308,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "1 Great Basin Dr 7.50",
+      "confidence": 96.95,
+      "bbox": [
+        34,
+        440,
+        536,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 louisiana Chicken Pasta 18.50",
+      "confidence": 98.74,
+      "bbox": [
+        33,
+        475,
+        536,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "1 Blue Moon Draft 7.50",
+      "confidence": 98.94,
+      "bbox": [
+        33,
+        507,
+        537,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 Original Cheesecake 7.95",
+      "confidence": 99.07,
+      "bbox": [
+        32,
+        540,
+        537,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Sub Total: 41.45",
+      "confidence": 99.96,
+      "bbox": [
+        299,
+        604,
+        270,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Tax: 3.42",
+      "confidence": 99.97,
+      "bbox": [
+        374,
+        636,
+        195,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "12/06 20:57T0TAL: 44.87",
+      "confidence": 91.6,
+      "bbox": [
+        36,
+        670,
+        529,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Gratuity Not included.",
+      "confidence": 97.94,
+      "bbox": [
+        33,
+        735,
+        281,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Suggested Gratuity:",
+      "confidence": 99.74,
+      "bbox": [
+        33,
+        772,
+        253,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "22% 9.87",
+      "confidence": 99.98,
+      "bbox": [
+        136,
+        800,
+        179,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "20% 8.97",
+      "confidence": 99.98,
+      "bbox": [
+        135,
+        831,
+        182,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "18% 8.08",
+      "confidence": 90.0,
+      "bbox": [
+        138,
+        863,
+        179,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "15% 6.73",
+      "confidence": 99.93,
+      "bbox": [
+        136,
+        894,
+        181,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "We'd love to hear about your visit!",
+      "confidence": 98.15,
+      "bbox": [
+        85,
+        960,
+        466,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "www.ccfsurvey.com",
+      "confidence": 94.03,
+      "bbox": [
+        84,
+        994,
+        455,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Enter this code within 5 days:",
+      "confidence": 95.9,
+      "bbox": [
+        127,
+        1027,
+        399,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "1092-60171-02027",
+      "confidence": 99.54,
+      "bbox": [
+        220,
+        1059,
+        214,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Join us for Brunch, Sat/Sun 10-2",
+      "confidence": 94.83,
+      "bbox": [
+        113,
+        1121,
+        427,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "For to-go orders, please visit",
+      "confidence": 99.89,
+      "bbox": [
+        125,
+        1184,
+        401,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "order.thecheesecakefactory.com",
+      "confidence": 98.6,
+      "bbox": [
+        128,
+        1222,
+        397,
+        23
+      ],
+      "column": 0
+    }
+  ]
+}

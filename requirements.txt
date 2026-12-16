@@ -1,0 +1,16 @@
+# ---- core (always needed) ----
+opencv-python
+numpy
+pandas
+matplotlib
+rapidfuzz
+python-dotenv
+requests
+pymupdf              # PDF -> image for the receipts dataset
+huggingface_hub      # lists the receipt dataset files
+groq                 # VLM gold labels
+
+# ---- engines ----
+pytesseract          # + install the Tesseract program itself
+rapidocr-onnxruntime # easy on Windows, no heavy framework
+easyocr              # pulls PyTorch (large download)

@@ -1,0 +1,258 @@
+{
+  "image_id": "receipt_1167",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TapaTapa TapA TapA ANG , SL CENTRE COMERCIAL ARENES LOCAL B-4C\n\n08045 BARCELONA\n\n863853618 TEL. 93 2924644 TAULA 137\n\n1 COMENSA BRUNO STANCIU\n\n2 ESTRELLA 0,5 5.40 10.80\n\n1 PATATES BRAUES 5,75\n\nCROQ 3 FORM 5.95\n\n1 RAVES ANDALUSA 7.95\n\nB. IMP TASA TOTAL IVA 10. 27. 68 2.77 30 . 45 Total 30 . 45 DIVENDRES 15-03-2024 20:57:16 Cl 40-Oper 40-Han 8-Fra:0023001048024/004 VISITINS A LA NOSTRA WEB WIM . angrup .Com Recupere el IVA de esta Fact ura",
+  "text_raw": "TapaTapa\nTapA TapA ANG , SL\nCENTRE COMERCIAL ARENES LOCAL B-4C\n08045 BARCELONA\n863853618\nTEL. 93 2924644\nTAULA 137\n1 COMENSA BRUNO   STANCIU\n2 ESTRELLA 0,5 5.40 10.80\n1 PATATES BRAUES 5,75\nCROQ 3 FORM 5.95\n1 RAVES   ANDALUSA 7.95\nB. IMP TASA TOTAL\nIVA 10. 27. 68 2.77 30 . 45\nTotal 30 . 45\nDIVENDRES  15-03-2024 20:57:16\nCl 40-Oper 40-Han 8-Fra:0023001048024/004\nVISITINS A LA NOSTRA WEB WIM . angrup .Com\nRecupere el IVA de esta Fact ura\nen DevoluIVA.com",
+  "n_regions": 20,
+  "n_accepted": 19,
+  "n_rejected": 1,
+  "mean_conf": 76.83,
+  "ocr_time_s": 5.525,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TapaTapa",
+      "confidence": 96.62,
+      "bbox": [
+        69,
+        83,
+        447,
+        125
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "TapA TapA ANG , SL",
+      "confidence": 68.26,
+      "bbox": [
+        91,
+        215,
+        342,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "CENTRE COMERCIAL ARENES LOCAL B-4C",
+      "confidence": 81.59,
+      "bbox": [
+        39,
+        253,
+        456,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "08045 BARCELONA",
+      "confidence": 56.54,
+      "bbox": [
+        165,
+        289,
+        202,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "863853618",
+      "confidence": 67.43,
+      "bbox": [
+        239,
+        323,
+        108,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TEL. 93 2924644",
+      "confidence": 86.71,
+      "bbox": [
+        179,
+        357,
+        200,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "TAULA 137",
+      "confidence": 86.61,
+      "bbox": [
+        15,
+        413,
+        202,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 COMENSA BRUNO   STANCIU",
+      "confidence": 90.37,
+      "bbox": [
+        56,
+        451,
+        323,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "2 ESTRELLA 0,5 5.40 10.80",
+      "confidence": 79.0,
+      "bbox": [
+        65,
+        509,
+        480,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1 PATATES BRAUES 5,75",
+      "confidence": 68.83,
+      "bbox": [
+        70,
+        545,
+        475,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "CROQ 3 FORM 5.95",
+      "confidence": 91.02,
+      "bbox": [
+        89,
+        579,
+        456,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 RAVES   ANDALUSA 7.95",
+      "confidence": 75.09,
+      "bbox": [
+        67,
+        610,
+        477,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "B. IMP TASA TOTAL",
+      "confidence": 98.79,
+      "bbox": [
+        229,
+        679,
+        328,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "IVA 10. 27. 68 2.77 30 . 45",
+      "confidence": 69.51,
+      "bbox": [
+        39,
+        713,
+        520,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Total 30 . 45",
+      "confidence": 50.73,
+      "bbox": [
+        21,
+        801,
+        519,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "DIVENDRES  15-03-2024 20:57:16",
+      "confidence": 63.56,
+      "bbox": [
+        13,
+        949,
+        380,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Cl 40-Oper 40-Han 8-Fra:0023001048024/004",
+      "confidence": 69.3,
+      "bbox": [
+        13,
+        981,
+        544,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "VISITINS A LA NOSTRA WEB WIM . angrup .Com",
+      "confidence": 70.23,
+      "bbox": [
+        25,
+        1039,
+        505,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Recupere el IVA de esta Fact ura",
+      "confidence": 89.62,
+      "bbox": [
+        75,
+        1105,
+        404,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "en DevoluIVA.com",
+      "confidence": 29.9,
+      "bbox": [
+        179,
+        1139,
+        212,
+        36
+      ],
+      "column": 0
+    }
+  ]
+}

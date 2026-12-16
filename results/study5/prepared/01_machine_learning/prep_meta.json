@@ -1,0 +1,44 @@
+{
+  "image_id": "01_machine_learning",
+  "image_shape": [
+    556,
+    505,
+    3
+  ],
+  "param_scale": 1.0,
+  "skew_applied": 0.0,
+  "n_regions": 15,
+  "detection": {
+    "kernel": "30x2",
+    "raw_boxes": 25,
+    "filtered_boxes": 15
+  },
+  "diagnostics": {
+    "otsu_threshold": 140.0,
+    "denoise": {
+      "noisy": {
+        "mse": 336.46,
+        "psnr_db": 22.86
+      },
+      "gaussian": {
+        "mse": 634.16,
+        "psnr_db": 20.11
+      },
+      "median": {
+        "mse": 1368.92,
+        "psnr_db": 16.77
+      },
+      "bilateral": {
+        "mse": 173.34,
+        "psnr_db": 25.74
+      }
+    },
+    "deskew_demo": {
+      "known_tilt": -7.0,
+      "estimated": 6.975,
+      "remaining_error": 0.025
+    }
+  },
+  "diagnostics_time_s": 5.773,
+  "prep_time_s": 2.164
+}

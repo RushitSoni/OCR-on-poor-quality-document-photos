@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0357",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Ticket Coupon Riders AMTRAK Baggage acknowledg- Zugmg xree RECEIPT 01 01 PURCHASE RECEIPT of\n\n9 accept billing 1e Date of Issue Place _ @itle Res_ Name of Passenger\n\n2 800_USA_RAIL WASHINGTON , DC\n\nName of Passenger 21Sep221LO6AM Riders RESH Ra96BFE9 210922 From JENS/WALTER Carier Train TKEA 2649472026758\n\n1 To 21 CHI-STL 22Sep22 $ 53.00 SpacelCar\n\nNot Valid Before/ After Accom\n\n8 Endorsement/Restrictions Carrier Train Date\n\n0 Accom Space Car\n\nRail Fare MC 3987 {anss53.00 Tkt Ptr: Rail Fare Accom Charge\n\n7 Ad0472 Pricing '1325882 NOT VALID FOR TRAVEL IREFUND /EXCHNGE PENALTIES MAY APPLY\n\nMERCH ID AUTH CODE Fare Plans Total Total Charge 098195809865 Date of Issue Reservatlon $53 . 00 NRPT 96 SSEENREVERSE] SIDEKTFQB NSONDETTQMSBQF CONTRACT . PASSENGER RECEIPT",
+  "text_raw": "Ticket Coupon Riders AMTRAK Baggage\nacknowledg- Zugmg xree RECEIPT 01 01 PURCHASE RECEIPT\nof\n9 accept billing 1e Date of Issue Place _ @itle Res_ Name of Passenger\n2 800_USA_RAIL WASHINGTON , DC\nName of Passenger 21Sep221LO6AM Riders RESH Ra96BFE9 210922 From\nJENS/WALTER Carier Train TKEA 2649472026758\n1 To 21 CHI-STL 22Sep22 $ 53.00 SpacelCar\nNot Valid Before/ After Accom\n8 Endorsement/Restrictions Carrier Train Date\n0 Accom Space Car\n1 Form F}FpayneREFER T0 YAUR ETiCKET Tivet D8E4KF-FORABBETIONtt FARE RESTRIETIOX IMFORHATIOM or Payment\nRail Fare MC 3987 {anss53.00 Tkt Ptr: Rail Fare Accom Charge\n7 Ad0472 Pricing '1325882 NOT VALID FOR TRAVEL IREFUND /EXCHNGE  PENALTIES MAY APPLY\nMERCH ID AUTH CODE Fare Plans Total\nOTHERUTERMS AND CONDITIONS #PPleY .\nTotal Charge 098195809865 Date of Issue Reservatlon\n$53 . 00 NRPT 96 SSEENREVERSE] SIDEKTFQB NSONDETTQMSBQF CONTRACT . PASSENGER RECEIPT",
+  "n_regions": 18,
+  "n_accepted": 16,
+  "n_rejected": 2,
+  "mean_conf": 77.68,
+  "ocr_time_s": 9.48,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Ticket Coupon Riders AMTRAK Baggage",
+      "confidence": 85.78,
+      "bbox": [
+        586,
+        0,
+        981,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "acknowledg- Zugmg xree RECEIPT 01 01 PURCHASE RECEIPT",
+      "confidence": 60.94,
+      "bbox": [
+        173,
+        10,
+        1178,
+        103
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "of",
+      "confidence": 98.48,
+      "bbox": [
+        639,
+        25,
+        22,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "9 accept billing 1e Date of Issue Place _ @itle Res_ Name of Passenger",
+      "confidence": 59.53,
+      "bbox": [
+        100,
+        60,
+        1190,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "2 800_USA_RAIL WASHINGTON , DC",
+      "confidence": 56.38,
+      "bbox": [
+        101,
+        97,
+        1307,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Name of Passenger 21Sep221LO6AM Riders RESH Ra96BFE9 210922 From",
+      "confidence": 77.2,
+      "bbox": [
+        128,
+        129,
+        1115,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "JENS/WALTER Carier Train TKEA 2649472026758",
+      "confidence": 68.27,
+      "bbox": [
+        126,
+        152,
+        984,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "1 To 21 CHI-STL 22Sep22 $ 53.00 SpacelCar",
+      "confidence": 84.31,
+      "bbox": [
+        101,
+        205,
+        854,
+        52
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Not Valid Before/ After Accom",
+      "confidence": 86.27,
+      "bbox": [
+        555,
+        247,
+        302,
+        16
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "8 Endorsement/Restrictions Carrier Train Date",
+      "confidence": 97.42,
+      "bbox": [
+        101,
+        261,
+        1366,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "0 Accom Space Car",
+      "confidence": 80.11,
+      "bbox": [
+        101,
+        343,
+        1256,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1 Form F}FpayneREFER T0 YAUR ETiCKET Tivet D8E4KF-FORABBETIONtt FARE RESTRIETIOX IMFORHATIOM or Payment",
+      "confidence": 24.93,
+      "bbox": [
+        101,
+        385,
+        1183,
+        80
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Rail Fare MC 3987 {anss53.00 Tkt Ptr: Rail Fare Accom Charge",
+      "confidence": 75.48,
+      "bbox": [
+        129,
+        425,
+        1394,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "7 Ad0472 Pricing '1325882 NOT VALID FOR TRAVEL IREFUND /EXCHNGE  PENALTIES MAY APPLY",
+      "confidence": 70.37,
+      "bbox": [
+        101,
+        465,
+        1465,
+        98
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "MERCH ID AUTH CODE Fare Plans Total",
+      "confidence": 96.87,
+      "bbox": [
+        126,
+        470,
+        1343,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "OTHERUTERMS AND CONDITIONS #PPleY .",
+      "confidence": 35.54,
+      "bbox": [
+        1158,
+        534,
+        390,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Total Charge 098195809865 Date of Issue Reservatlon",
+      "confidence": 83.27,
+      "bbox": [
+        128,
+        552,
+        1419,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "$53 . 00 NRPT 96 SSEENREVERSE] SIDEKTFQB NSONDETTQMSBQF CONTRACT . PASSENGER RECEIPT",
+      "confidence": 62.22,
+      "bbox": [
+        128,
+        593,
+        1335,
+        42
+      ],
+      "column": 0
+    }
+  ]
+}

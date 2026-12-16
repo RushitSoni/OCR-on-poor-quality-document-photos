@@ -1,0 +1,426 @@
+{
+  "image_id": "receipt_0043",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "THE MADISON HAMBURG MADISON Hotel GmbH Schaarsteinweg 4 20459 Hamburg APlmeister Consulting GmbH Friedrichstr. 123\n\n10117 Berlin\n\nRECHNUNG Zimmer : 525 Rechnungs.-Nr. 480203 / Anreise : 04.11.18 Datum: 09.11.18 Abreise : 09.11.18 Seite : 1 of 1 Benutzer ID : BD Gastname : Herr Jens Walter Datum Beschreibung Belastung Entlastung\n\n04.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n\n05.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n\n06.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n\n07.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n\n08.11.18 Ubernachtung exklusive Fruhstuick* 110.00\n\n09.11.18 Mastercard IFC 550.00\n\nUmsatzsteuer Detail Netto EUR MwSt. EUR Brutto EUR Total 550.00 550.00 Total inkl. MwSt. 514.02 35.98 550.00 MwSt. 7% * 514.02 35.98 550.00 Saldo 0.00 EUR Finanzamt: Hamburg Mitte Steuernummer: 48/741/01228 Kreditkartendetails Vertragsnummer ：154694832 Beleg Nr. : 19312 ich authorisiere den aufgefuhrten Betrag.\n\nKreditkartennummer : XXXXXXXXXXXX5621 Transaktionsbetrag : 550.00 Verfallsdatum : XXIXX Genehmigter Betrag : 550.00 Terminal ID : 69264892 Genehmigungscode : 987079 Unterschrift des Karteninhabers MADISONHotelGmbH T+49.40.37666-0 Geschaftsfuhrer: HypoVereinsbank WORLDHOTELS\n\n20459 Hamburg info@madisonhotel.de AGHamburgHRB47881 IBAN:DE48200300000003602711 AEMBEROF\n\nSchaarsteinweg 4 F+49.40.37666-137 Marlies Head, Thomas Kleinertz BLZ20030000,Konto-Nr.3602711 Germany madisonhotel.de VAT:DE118696407 BIC: HYVEDEMM300",
+  "text_raw": "THE\nMADISON\nHAMBURG\nMADISON Hotel GmbH Schaarsteinweg 4 20459 Hamburg\nAPlmeister Consulting GmbH\nFriedrichstr. 123\n10117 Berlin\nRECHNUNG Zimmer : 525\nRechnungs.-Nr. 480203 / Anreise : 04.11.18\nDatum: 09.11.18 Abreise : 09.11.18\nSeite : 1 of 1\nBenutzer ID : BD\nGastname : Herr Jens Walter\nDatum Beschreibung Belastung Entlastung\n04.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n05.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n06.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n07.11.18 Ubernachtung exklusive Fruhstuck* 110.00\n08.11.18 Ubernachtung exklusive Fruhstuick* 110.00\n09.11.18 Mastercard IFC 550.00\nUmsatzsteuer Detail Netto EUR MwSt. EUR Brutto EUR Total 550.00 550.00\nTotal inkl. MwSt. 514.02 35.98 550.00\nMwSt. 7% * 514.02 35.98 550.00 Saldo 0.00 EUR\nFinanzamt: Hamburg Mitte\nSteuernummer: 48/741/01228\nKreditkartendetails\nVertragsnummer ：154694832 Beleg Nr. : 19312 ich authorisiere den aufgefuhrten Betrag.\nKreditkartennummer : XXXXXXXXXXXX5621 Transaktionsbetrag : 550.00\nVerfallsdatum : XXIXX Genehmigter Betrag : 550.00\nTerminal ID : 69264892 Genehmigungscode : 987079 Unterschrift des Karteninhabers\nMADISONHotelGmbH T+49.40.37666-0 Geschaftsfuhrer: HypoVereinsbank WORLDHOTELS\n20459 Hamburg info@madisonhotel.de AGHamburgHRB47881 IBAN:DE48200300000003602711 AEMBEROF\nSchaarsteinweg 4 F+49.40.37666-137 Marlies Head, Thomas Kleinertz BLZ20030000,Konto-Nr.3602711\nGermany madisonhotel.de VAT:DE118696407 BIC: HYVEDEMM300",
+  "n_regions": 34,
+  "n_accepted": 34,
+  "n_rejected": 0,
+  "mean_conf": 83.62,
+  "ocr_time_s": 5.752,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THE",
+      "confidence": 63.53,
+      "bbox": [
+        1133,
+        77,
+        200,
+        72
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "MADISON",
+      "confidence": 81.63,
+      "bbox": [
+        1134,
+        155,
+        437,
+        70
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "HAMBURG",
+      "confidence": 83.41,
+      "bbox": [
+        1137,
+        232,
+        425,
+        68
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "MADISON Hotel GmbH Schaarsteinweg 4 20459 Hamburg",
+      "confidence": 90.17,
+      "bbox": [
+        189,
+        362,
+        473,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "APlmeister Consulting GmbH",
+      "confidence": 92.03,
+      "bbox": [
+        129,
+        490,
+        320,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Friedrichstr. 123",
+      "confidence": 86.84,
+      "bbox": [
+        130,
+        519,
+        177,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "10117 Berlin",
+      "confidence": 75.92,
+      "bbox": [
+        129,
+        544,
+        142,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "RECHNUNG Zimmer : 525",
+      "confidence": 85.04,
+      "bbox": [
+        126,
+        821,
+        1192,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "Rechnungs.-Nr. 480203 / Anreise : 04.11.18",
+      "confidence": 85.74,
+      "bbox": [
+        125,
+        854,
+        1245,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Datum: 09.11.18 Abreise : 09.11.18",
+      "confidence": 86.55,
+      "bbox": [
+        124,
+        889,
+        1246,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Seite : 1 of 1",
+      "confidence": 79.12,
+      "bbox": [
+        1081,
+        920,
+        255,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Benutzer ID : BD",
+      "confidence": 85.33,
+      "bbox": [
+        1081,
+        952,
+        228,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Gastname : Herr Jens Walter",
+      "confidence": 85.16,
+      "bbox": [
+        124,
+        990,
+        386,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Datum Beschreibung Belastung Entlastung",
+      "confidence": 83.35,
+      "bbox": [
+        119,
+        1039,
+        1424,
+        34
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "04.11.18 Ubernachtung exklusive Fruhstuck* 110.00",
+      "confidence": 84.32,
+      "bbox": [
+        121,
+        1091,
+        1223,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "05.11.18 Ubernachtung exklusive Fruhstuck* 110.00",
+      "confidence": 78.3,
+      "bbox": [
+        121,
+        1134,
+        1223,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "06.11.18 Ubernachtung exklusive Fruhstuck* 110.00",
+      "confidence": 75.46,
+      "bbox": [
+        121,
+        1175,
+        1222,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "07.11.18 Ubernachtung exklusive Fruhstuck* 110.00",
+      "confidence": 79.83,
+      "bbox": [
+        121,
+        1218,
+        1223,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "08.11.18 Ubernachtung exklusive Fruhstuick* 110.00",
+      "confidence": 84.99,
+      "bbox": [
+        122,
+        1260,
+        1222,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "09.11.18 Mastercard IFC 550.00",
+      "confidence": 82.44,
+      "bbox": [
+        121,
+        1300,
+        1429,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Umsatzsteuer Detail Netto EUR MwSt. EUR Brutto EUR Total 550.00 550.00",
+      "confidence": 81.41,
+      "bbox": [
+        119,
+        1351,
+        1431,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Total inkl. MwSt. 514.02 35.98 550.00",
+      "confidence": 78.05,
+      "bbox": [
+        118,
+        1384,
+        760,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "MwSt. 7% * 514.02 35.98 550.00 Saldo 0.00 EUR",
+      "confidence": 76.21,
+      "bbox": [
+        118,
+        1400,
+        1298,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "Finanzamt: Hamburg Mitte",
+      "confidence": 92.06,
+      "bbox": [
+        122,
+        1461,
+        255,
+        23
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Steuernummer: 48/741/01228",
+      "confidence": 89.82,
+      "bbox": [
+        121,
+        1484,
+        289,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Kreditkartendetails",
+      "confidence": 89.15,
+      "bbox": [
+        117,
+        1528,
+        159,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Vertragsnummer ：154694832 Beleg Nr. : 19312 ich authorisiere den aufgefuhrten Betrag.",
+      "confidence": 87.34,
+      "bbox": [
+        116,
+        1552,
+        1346,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Kreditkartennummer : XXXXXXXXXXXX5621 Transaktionsbetrag : 550.00",
+      "confidence": 85.75,
+      "bbox": [
+        114,
+        1580,
+        768,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Verfallsdatum : XXIXX Genehmigter Betrag : 550.00",
+      "confidence": 82.68,
+      "bbox": [
+        114,
+        1606,
+        767,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "Terminal ID : 69264892 Genehmigungscode : 987079 Unterschrift des Karteninhabers",
+      "confidence": 89.67,
+      "bbox": [
+        116,
+        1634,
+        1270,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "MADISONHotelGmbH T+49.40.37666-0 Geschaftsfuhrer: HypoVereinsbank WORLDHOTELS",
+      "confidence": 85.7,
+      "bbox": [
+        189,
+        2070,
+        1395,
+        167
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "20459 Hamburg info@madisonhotel.de AGHamburgHRB47881 IBAN:DE48200300000003602711 AEMBEROF",
+      "confidence": 85.57,
+      "bbox": [
+        187,
+        2162,
+        1373,
+        73
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "Schaarsteinweg 4 F+49.40.37666-137 Marlies Head, Thomas Kleinertz BLZ20030000,Konto-Nr.3602711",
+      "confidence": 85.86,
+      "bbox": [
+        187,
+        2163,
+        1208,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Germany madisonhotel.de VAT:DE118696407 BIC: HYVEDEMM300",
+      "confidence": 84.58,
+      "bbox": [
+        186,
+        2212,
+        1058,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

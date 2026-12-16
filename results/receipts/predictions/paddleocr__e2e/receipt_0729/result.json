@@ -1,0 +1,906 @@
+{
+  "image_id": "receipt_0729",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "ECHTE VIELFALT.\n\nHIT100 Leipzig HIT Handelsgruppe GmbH & Co.KG StraBe des 18.Oktober 44\n\n04103 Leipzig\n\nTelefon: 0341-224670 EUR 0liven Cocktail 4260154101244 3 Champ.creme 40544281241343 Aprikosen 4327475090951 Apfel Schale 8008757306026 DR OETKER Si11k04044935012796 FM Pfannenwender4008033302036 NIR0STA Universa4008033437158 Frischfisch \"Meer-Bar\n\n2340640012222 3 F 12,22\n\nLa Baguette 3412290054811 3 F 8888 Gurken Stuck 51663 Popp Hirtensalat4045800723861 DeliGenSuBkarAuf8713734016873 3 Irischer Cheddar 2970391 3F EUR/kg 14,90 Chorizoro11eManc87137340311973 Lauchzw./Schl. 5322 Rispentomaten 4049732898451 Gaggli Frische1e40003981521413 POSTEN 18 SUMME EUR 77,38 -K-U-N-D-E-N-B-E-L-E-G HIT 4100 Leipzig Strasse des 18.Oktober\n\n04103 Leipzig\n\nTerminal-ID: 61208962 TA-Nr194495 BNr 0568 Kartenzahlung contactless Debit MasterCard EUR7738 PAN #2825 Karte 2 gultig bis ##/## EMV-AID A0000000041010 VU-Nr 4556474863 Genehmigungs-NrN512SE Datum 30.06.20 18:21 Uhr EMV-Daten 0000048000//420300// OO GENEHMIGUNG KARTE GEPRUEFT Capt.-Ref.:0000 Serien-Nr.:00 07500\n\n00 GENEHMIGT\n\nBITTE BELEG AUFBEWAHREN TERMINAL 77.38 Rueckgeld EUR 0,00 Steuer% Netto Steuer 2:19,00% 30,23 5.79 3:7,00% 38,70 Summe 68,93 8,45 77,38 Fur diesen Kassenbon erhal ten Sie 15 Treuepunkt (e) Die mit F gekennzeichneten Artikel und die darauf ent fallene MWST werden verkauft im Namen und Rechnung von HIT Frische GmbH &Co.KG.Strasse des 18.Oktober 44\n\n04103 LeipzigUSt-ID-NrDE122274982\n\nKas:011/0081 Bon 0112 PCO1 P Dat.30.06.2020 Zeit 18:21:50 18 UST -ID DE123380123 Vielen Dank fur Ihren Einkauf!\n\nOffnungszeiten: Mo-Sa 08:00-22:00 Uhr",
+  "text_raw": "ECHTE\nVIELFALT.\nHIT100\nLeipzig\nHIT Handelsgruppe GmbH & Co.KG\nStraBe des 18.Oktober 44\n04103 Leipzig\nTelefon: 0341-224670\nEUR\n0liven Cocktail 4260154101244 3\nChamp.creme 40544281241343\nAprikosen 4327475090951\nApfel Schale 8008757306026\nDR OETKER Si11k04044935012796\nFM Pfannenwender4008033302036\nNIR0STA Universa4008033437158\nFrischfisch \"Meer-Bar\n2340640012222 3 F 12,22\nLa Baguette 3412290054811 3 F 8888\nGurken Stuck 51663\nPopp Hirtensalat4045800723861\nDeliGenSuBkarAuf8713734016873 3\nIrischer Cheddar 2970391 3F\nEUR/kg\n14,90\nChorizoro11eManc87137340311973\nLauchzw./Schl. 5322\nRispentomaten 4049732898451\nGaggli Frische1e40003981521413\nPOSTEN 18\nSUMME EUR 77,38\n-K-U-N-D-E-N-B-E-L-E-G\nHIT 4100 Leipzig\nStrasse des 18.Oktober\n04103 Leipzig\nTerminal-ID: 61208962\nTA-Nr194495 BNr 0568\nKartenzahlung\ncontactless\nDebit MasterCard\nEUR7738\nPAN #2825\nKarte 2 gultig bis ##/##\nEMV-AID A0000000041010\nVU-Nr 4556474863\nGenehmigungs-NrN512SE\nDatum 30.06.20 18:21 Uhr\nEMV-Daten\n0000048000//420300//\nOO GENEHMIGUNG KARTE\nGEPRUEFT\nCapt.-Ref.:0000\nSerien-Nr.:00 07500\n00 GENEHMIGT\nBITTE BELEG AUFBEWAHREN\nTERMINAL 77.38\nRueckgeld EUR 0,00\nSteuer% Netto Steuer\n2:19,00% 30,23 5.79\n3:7,00% 38,70\nSumme 68,93 8,45 77,38\nFur diesen Kassenbon\nerhal ten Sie 15 Treuepunkt (e)\nDie mit F gekennzeichneten Artikel und die darauf ent\nfallene MWST werden verkauft im Namen und Rechnung von\nHIT Frische GmbH &Co.KG.Strasse des 18.Oktober 44\n04103 LeipzigUSt-ID-NrDE122274982\nKas:011/0081 Bon 0112 PCO1 P\nDat.30.06.2020 Zeit 18:21:50 18\nUST -ID DE123380123\nVielen Dank\nfur Ihren Einkauf!\nOffnungszeiten:\nMo-Sa 08:00-22:00 Uhr",
+  "n_regions": 74,
+  "n_accepted": 74,
+  "n_rejected": 0,
+  "mean_conf": 95.31,
+  "ocr_time_s": 5.955,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ECHTE",
+      "confidence": 99.43,
+      "bbox": [
+        256,
+        227,
+        109,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "VIELFALT.",
+      "confidence": 98.96,
+      "bbox": [
+        217,
+        251,
+        180,
+        49
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "HIT100",
+      "confidence": 99.52,
+      "bbox": [
+        214,
+        344,
+        186,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Leipzig",
+      "confidence": 99.54,
+      "bbox": [
+        211,
+        371,
+        192,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "HIT Handelsgruppe GmbH & Co.KG",
+      "confidence": 92.99,
+      "bbox": [
+        109,
+        395,
+        409,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "StraBe des 18.Oktober 44",
+      "confidence": 93.93,
+      "bbox": [
+        150,
+        419,
+        323,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "04103 Leipzig",
+      "confidence": 97.39,
+      "bbox": [
+        217,
+        439,
+        180,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Telefon: 0341-224670",
+      "confidence": 91.71,
+      "bbox": [
+        182,
+        461,
+        266,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "EUR",
+      "confidence": 99.38,
+      "bbox": [
+        528,
+        521,
+        51,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "0liven Cocktail 4260154101244 3",
+      "confidence": 90.48,
+      "bbox": [
+        42,
+        548,
+        406,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Champ.creme 40544281241343",
+      "confidence": 99.15,
+      "bbox": [
+        41,
+        568,
+        407,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Aprikosen 4327475090951",
+      "confidence": 99.73,
+      "bbox": [
+        48,
+        596,
+        377,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Apfel Schale 8008757306026",
+      "confidence": 96.57,
+      "bbox": [
+        48,
+        622,
+        371,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "DR OETKER Si11k04044935012796",
+      "confidence": 91.69,
+      "bbox": [
+        48,
+        649,
+        374,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "FM Pfannenwender4008033302036",
+      "confidence": 97.67,
+      "bbox": [
+        48,
+        673,
+        374,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "NIR0STA Universa4008033437158",
+      "confidence": 96.58,
+      "bbox": [
+        45,
+        700,
+        377,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Frischfisch \"Meer-Bar",
+      "confidence": 95.5,
+      "bbox": [
+        48,
+        730,
+        275,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "2340640012222 3 F 12,22",
+      "confidence": 93.22,
+      "bbox": [
+        246,
+        748,
+        333,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "La Baguette 3412290054811 3 F 8888",
+      "confidence": 88.71,
+      "bbox": [
+        48,
+        763,
+        544,
+        135
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Gurken Stuck 51663",
+      "confidence": 96.42,
+      "bbox": [
+        45,
+        772,
+        412,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Popp Hirtensalat4045800723861",
+      "confidence": 97.93,
+      "bbox": [
+        48,
+        823,
+        374,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "DeliGenSuBkarAuf8713734016873 3",
+      "confidence": 97.29,
+      "bbox": [
+        48,
+        853,
+        400,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Irischer Cheddar 2970391 3F",
+      "confidence": 95.25,
+      "bbox": [
+        41,
+        874,
+        432,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "EUR/kg",
+      "confidence": 92.09,
+      "bbox": [
+        296,
+        894,
+        93,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "14,90",
+      "confidence": 93.74,
+      "bbox": [
+        307,
+        925,
+        80,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Chorizoro11eManc87137340311973",
+      "confidence": 94.93,
+      "bbox": [
+        48,
+        952,
+        397,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Lauchzw./Schl. 5322",
+      "confidence": 96.79,
+      "bbox": [
+        48,
+        979,
+        371,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Rispentomaten 4049732898451",
+      "confidence": 99.7,
+      "bbox": [
+        48,
+        1000,
+        374,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Gaggli Frische1e40003981521413",
+      "confidence": 92.88,
+      "bbox": [
+        48,
+        1026,
+        400,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "POSTEN 18",
+      "confidence": 99.68,
+      "bbox": [
+        58,
+        1077,
+        150,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "SUMME EUR 77,38",
+      "confidence": 95.78,
+      "bbox": [
+        54,
+        1124,
+        529,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "-K-U-N-D-E-N-B-E-L-E-G",
+      "confidence": 84.47,
+      "bbox": [
+        166,
+        1206,
+        291,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "HIT 4100 Leipzig",
+      "confidence": 95.66,
+      "bbox": [
+        159,
+        1278,
+        219,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Strasse des 18.Oktober",
+      "confidence": 96.04,
+      "bbox": [
+        160,
+        1305,
+        304,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "04103 Leipzig",
+      "confidence": 94.93,
+      "bbox": [
+        156,
+        1332,
+        183,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Terminal-ID: 61208962",
+      "confidence": 96.74,
+      "bbox": [
+        163,
+        1386,
+        310,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "TA-Nr194495 BNr 0568",
+      "confidence": 95.89,
+      "bbox": [
+        163,
+        1410,
+        310,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "Kartenzahlung",
+      "confidence": 98.79,
+      "bbox": [
+        224,
+        1460,
+        176,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "contactless",
+      "confidence": 99.43,
+      "bbox": [
+        240,
+        1490,
+        147,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Debit MasterCard",
+      "confidence": 98.43,
+      "bbox": [
+        214,
+        1511,
+        211,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "EUR7738",
+      "confidence": 98.91,
+      "bbox": [
+        211,
+        1562,
+        240,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "PAN #2825",
+      "confidence": 98.32,
+      "bbox": [
+        166,
+        1616,
+        304,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Karte 2 gultig bis ##/##",
+      "confidence": 87.72,
+      "bbox": [
+        160,
+        1634,
+        317,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 44,
+      "text": "EMV-AID A0000000041010",
+      "confidence": 96.7,
+      "bbox": [
+        160,
+        1664,
+        316,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 45,
+      "text": "VU-Nr 4556474863",
+      "confidence": 97.73,
+      "bbox": [
+        166,
+        1688,
+        310,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 46,
+      "text": "Genehmigungs-NrN512SE",
+      "confidence": 96.63,
+      "bbox": [
+        163,
+        1715,
+        313,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 47,
+      "text": "Datum 30.06.20 18:21 Uhr",
+      "confidence": 93.23,
+      "bbox": [
+        160,
+        1736,
+        316,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 48,
+      "text": "EMV-Daten",
+      "confidence": 99.06,
+      "bbox": [
+        163,
+        1766,
+        125,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 49,
+      "text": "0000048000//420300//",
+      "confidence": 96.15,
+      "bbox": [
+        160,
+        1790,
+        265,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 50,
+      "text": "OO GENEHMIGUNG KARTE",
+      "confidence": 92.76,
+      "bbox": [
+        163,
+        1841,
+        262,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 51,
+      "text": "GEPRUEFT",
+      "confidence": 98.72,
+      "bbox": [
+        160,
+        1867,
+        118,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 52,
+      "text": "Capt.-Ref.:0000",
+      "confidence": 97.46,
+      "bbox": [
+        163,
+        1966,
+        227,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 53,
+      "text": "Serien-Nr.:00 07500",
+      "confidence": 95.38,
+      "bbox": [
+        166,
+        1993,
+        285,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 54,
+      "text": "00 GENEHMIGT",
+      "confidence": 89.61,
+      "bbox": [
+        160,
+        2017,
+        173,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 55,
+      "text": "BITTE BELEG AUFBEWAHREN",
+      "confidence": 96.73,
+      "bbox": [
+        163,
+        2095,
+        297,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 56,
+      "text": "TERMINAL 77.38",
+      "confidence": 96.29,
+      "bbox": [
+        74,
+        2167,
+        502,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 57,
+      "text": "Rueckgeld EUR 0,00",
+      "confidence": 96.37,
+      "bbox": [
+        74,
+        2194,
+        502,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 58,
+      "text": "Steuer% Netto Steuer",
+      "confidence": 99.32,
+      "bbox": [
+        48,
+        2248,
+        374,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 59,
+      "text": "2:19,00% 30,23 5.79",
+      "confidence": 85.74,
+      "bbox": [
+        41,
+        2265,
+        391,
+        69
+      ],
+      "column": 0
+    },
+    {
+      "region": 60,
+      "text": "3:7,00% 38,70",
+      "confidence": 87.89,
+      "bbox": [
+        45,
+        2292,
+        243,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 61,
+      "text": "Summe 68,93 8,45 77,38",
+      "confidence": 93.38,
+      "bbox": [
+        51,
+        2312,
+        529,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 62,
+      "text": "Fur diesen Kassenbon",
+      "confidence": 96.85,
+      "bbox": [
+        58,
+        2373,
+        268,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 63,
+      "text": "erhal ten Sie 15 Treuepunkt (e)",
+      "confidence": 91.65,
+      "bbox": [
+        54,
+        2394,
+        419,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 64,
+      "text": "Die mit F gekennzeichneten Artikel und die darauf ent",
+      "confidence": 96.4,
+      "bbox": [
+        32,
+        2448,
+        540,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 65,
+      "text": "fallene MWST werden verkauft im Namen und Rechnung von",
+      "confidence": 93.82,
+      "bbox": [
+        35,
+        2469,
+        538,
+        36
+      ],
+      "column": 0
+    },
+    {
+      "region": 66,
+      "text": "HIT Frische GmbH &Co.KG.Strasse des 18.Oktober 44",
+      "confidence": 90.5,
+      "bbox": [
+        29,
+        2490,
+        537,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 67,
+      "text": "04103 LeipzigUSt-ID-NrDE122274982",
+      "confidence": 97.59,
+      "bbox": [
+        35,
+        2523,
+        384,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 68,
+      "text": "Kas:011/0081 Bon 0112 PCO1 P",
+      "confidence": 86.02,
+      "bbox": [
+        45,
+        2598,
+        518,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 69,
+      "text": "Dat.30.06.2020 Zeit 18:21:50 18",
+      "confidence": 95.78,
+      "bbox": [
+        41,
+        2616,
+        538,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 70,
+      "text": "UST -ID DE123380123",
+      "confidence": 93.9,
+      "bbox": [
+        189,
+        2672,
+        246,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 71,
+      "text": "Vielen Dank",
+      "confidence": 96.91,
+      "bbox": [
+        237,
+        2723,
+        153,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 72,
+      "text": "fur Ihren Einkauf!",
+      "confidence": 96.24,
+      "bbox": [
+        195,
+        2747,
+        240,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 73,
+      "text": "Offnungszeiten:",
+      "confidence": 97.86,
+      "bbox": [
+        211,
+        2801,
+        198,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 74,
+      "text": "Mo-Sa 08:00-22:00 Uhr",
+      "confidence": 90.24,
+      "bbox": [
+        163,
+        2822,
+        301,
+        30
+      ],
+      "column": 0
+    }
+  ]
+}

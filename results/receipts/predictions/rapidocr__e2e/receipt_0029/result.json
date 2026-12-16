@@ -1,0 +1,222 @@
+{
+  "image_id": "receipt_0029",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "中东：1001（1001）牌号：0043 ：2181012174604875 F.+: 2:18-10-12 17:46:14 #学（LWanilla 36 Iette 诗海许乐Strawber 35 ry Fapca 房：71 总数：2 联价：71 支付：现金：71； 实：100 找零：29 西城区地安门外大街内19号\n\n[Page number: 36]\n\n[Page number: 35]",
+  "text_raw": "嘟啡陪你烟袋斜街店\n中东：1001（1001）牌号：0043\n：2181012174604875\nF.+: 2:18-10-12 17:46:14\n单价 数量\n#学（LWanilla 36\nIette\n诗海许乐Strawber 35\nry Fapca\n房：71 总数：2\n联价：71 支付：现金：71；\n实：100 找零：29\n西城区地安门外大街内19号\n欢迎光临！\n小计\n36\n35",
+  "n_regions": 17,
+  "n_accepted": 13,
+  "n_rejected": 4,
+  "mean_conf": 72.29,
+  "ocr_time_s": 1.528,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "嘟啡陪你烟袋斜街店",
+      "confidence": 81.61,
+      "bbox": [
+        140,
+        130,
+        219,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "中东：1001（1001）牌号：0043",
+      "confidence": 83.27,
+      "bbox": [
+        71,
+        182,
+        321,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "：2181012174604875",
+      "confidence": 88.5,
+      "bbox": [
+        71,
+        214,
+        274,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "F.+: 2:18-10-12 17:46:14",
+      "confidence": 78.06,
+      "bbox": [
+        69,
+        247,
+        299,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "单价 数量",
+      "confidence": 66.53,
+      "bbox": [
+        307,
+        345,
+        147,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "#学（LWanilla 36",
+      "confidence": 61.22,
+      "bbox": [
+        73,
+        377,
+        275,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Iette",
+      "confidence": 63.64,
+      "bbox": [
+        77,
+        412,
+        68,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "诗海许乐Strawber 35",
+      "confidence": 64.41,
+      "bbox": [
+        74,
+        441,
+        274,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "ry Fapca",
+      "confidence": 68.1,
+      "bbox": [
+        70,
+        478,
+        109,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "房：71 总数：2",
+      "confidence": 69.98,
+      "bbox": [
+        68,
+        570,
+        256,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "联价：71 支付：现金：71；",
+      "confidence": 73.15,
+      "bbox": [
+        69,
+        605,
+        332,
+        32
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "实：100 找零：29",
+      "confidence": 75.2,
+      "bbox": [
+        69,
+        636,
+        278,
+        33
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "西城区地安门外大街内19号",
+      "confidence": 85.41,
+      "bbox": [
+        157,
+        769,
+        278,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "欢迎光临！",
+      "confidence": 79.13,
+      "bbox": [
+        223,
+        831,
+        108,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "小计",
+      "confidence": 66.46,
+      "bbox": [
+        517,
+        344,
+        54,
+        35
+      ],
+      "column": 1
+    },
+    {
+      "region": 16,
+      "text": "36",
+      "confidence": 62.22,
+      "bbox": [
+        516,
+        378,
+        31,
+        30
+      ],
+      "column": 1
+    },
+    {
+      "region": 17,
+      "text": "35",
+      "confidence": 66.62,
+      "bbox": [
+        516,
+        442,
+        31,
+        32
+      ],
+      "column": 1
+    }
+  ]
+}

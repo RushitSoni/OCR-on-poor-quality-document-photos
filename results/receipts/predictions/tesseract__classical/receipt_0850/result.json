@@ -1,0 +1,647 @@
+{
+  "image_id": "receipt_0850",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "classical",
+  "error": null,
+  "text": "Café Luise | 0341-9611488 www. luise-leipzig.de\n\n09.06.2021 21:08\n\nSeite: 1\n\n1 Pfefferminzaufgu8 in der Kanne 4,80€\n\n4,80€\n\n2 Abendangebot\n\n8,90€ 17,80¢€\n\n2 Strongbow 0.5 1\n\n5,50€ 11,00€\n\n1 Joghurt kirsch\n\n4,50¢€\n\n1 groBer Kaffee\n\n3,60€\n\n1 groBer Kakao\n\n4,50€\n\n2 Torte 3,50\n\n3,50€ 7,00€ 53,20€ Bargeld 53, 20€ Steuer Brutto 7% Hust 23, 18€ 19% Hust 23,67€ : 09.06.2021 21:08:33",
+  "text_raw": "Café Luise | 0341-9611488\nwww. luise-leipzig.de\n09.06.2021 21:08\nSeite: 1\n1 Pfefferminzaufgu8 in der Kanne 4,80€\n4,80€\n2 Abendangebot\n8,90€ 17,80¢€\n2 Strongbow 0.5 1\n5,50€ 11,00€\n1 Joghurt kirsch\n4,50€\n4,50¢€\n1 groBer Kaffee\n3,60€\n3, 60€\n1 groBer Kakao\n4,50¢€\n4,50€\n2 Torte 3,50\n3,50€\n7,00€\n53,20€\nBargeld\n53, 20€\nSteuer\nNetto\nBrutto\n7% Hust\n23, 18€\nay abe\n19% Hust\n4, 53¢€\n23,67€\n: 09.06.2021 21:08:33\n3b916acf549ab9 10916 1e52398d66c9b",
+  "n_regions": 37,
+  "n_accepted": 29,
+  "n_rejected": 8,
+  "mean_conf": 80.85,
+  "ocr_time_s": 6.116,
+  "prep_time_s": 0.071,
+  "regions": [
+    {
+      "region": 1,
+      "filename": "region_01.png",
+      "bbox": [
+        131,
+        344,
+        330,
+        26
+      ],
+      "original_width": 342,
+      "original_height": 34,
+      "enlarged_width": 684,
+      "enlarged_height": 68,
+      "text": "Café Luise | 0341-9611488",
+      "confidence": 94.0,
+      "column": 0
+    },
+    {
+      "region": 2,
+      "filename": "region_02.png",
+      "bbox": [
+        155,
+        377,
+        270,
+        25
+      ],
+      "original_width": 282,
+      "original_height": 33,
+      "enlarged_width": 564,
+      "enlarged_height": 66,
+      "text": "www. luise-leipzig.de",
+      "confidence": 86.0,
+      "column": 0
+    },
+    {
+      "region": 3,
+      "filename": "region_03.png",
+      "bbox": [
+        361,
+        474,
+        227,
+        22
+      ],
+      "original_width": 239,
+      "original_height": 30,
+      "enlarged_width": 478,
+      "enlarged_height": 60,
+      "text": "09.06.2021 21:08",
+      "confidence": 92.5,
+      "column": 0
+    },
+    {
+      "region": 4,
+      "filename": "region_04.png",
+      "bbox": [
+        444,
+        497,
+        138,
+        22
+      ],
+      "original_width": 150,
+      "original_height": 30,
+      "enlarged_width": 300,
+      "enlarged_height": 60,
+      "text": "Seite: 1",
+      "confidence": 70.5,
+      "column": 0
+    },
+    {
+      "region": 5,
+      "filename": "region_05.png",
+      "bbox": [
+        10,
+        566,
+        492,
+        26
+      ],
+      "original_width": 504,
+      "original_height": 34,
+      "enlarged_width": 1008,
+      "enlarged_height": 68,
+      "text": "1 Pfefferminzaufgu8 in der Kanne 4,80€",
+      "confidence": 91.17,
+      "column": 0
+    },
+    {
+      "region": 6,
+      "filename": "region_06.png",
+      "bbox": [
+        503,
+        567,
+        93,
+        25
+      ],
+      "original_width": 105,
+      "original_height": 33,
+      "enlarged_width": 210,
+      "enlarged_height": 66,
+      "text": "4,80€",
+      "confidence": 59.0,
+      "column": 0
+    },
+    {
+      "region": 7,
+      "filename": "region_07.png",
+      "bbox": [
+        8,
+        593,
+        198,
+        26
+      ],
+      "original_width": 210,
+      "original_height": 34,
+      "enlarged_width": 420,
+      "enlarged_height": 68,
+      "text": "2 Abendangebot",
+      "confidence": 89.5,
+      "column": 0
+    },
+    {
+      "region": 8,
+      "filename": "region_08.png",
+      "bbox": [
+        408,
+        595,
+        188,
+        24
+      ],
+      "original_width": 200,
+      "original_height": 32,
+      "enlarged_width": 400,
+      "enlarged_height": 64,
+      "text": "8,90€ 17,80¢€",
+      "confidence": 65.5,
+      "column": 0
+    },
+    {
+      "region": 9,
+      "filename": "region_09.png",
+      "bbox": [
+        8,
+        621,
+        232,
+        25
+      ],
+      "original_width": 244,
+      "original_height": 33,
+      "enlarged_width": 488,
+      "enlarged_height": 66,
+      "text": "2 Strongbow 0.5 1",
+      "confidence": 95.75,
+      "column": 0
+    },
+    {
+      "region": 10,
+      "filename": "region_10.png",
+      "bbox": [
+        408,
+        622,
+        188,
+        24
+      ],
+      "original_width": 200,
+      "original_height": 32,
+      "enlarged_width": 400,
+      "enlarged_height": 64,
+      "text": "5,50€ 11,00€",
+      "confidence": 87.0,
+      "column": 0
+    },
+    {
+      "region": 11,
+      "filename": "region_11.png",
+      "bbox": [
+        10,
+        648,
+        221,
+        25
+      ],
+      "original_width": 233,
+      "original_height": 33,
+      "enlarged_width": 466,
+      "enlarged_height": 66,
+      "text": "1 Joghurt kirsch",
+      "confidence": 89.67,
+      "column": 0
+    },
+    {
+      "region": 12,
+      "filename": "region_12.png",
+      "bbox": [
+        408,
+        650,
+        94,
+        23
+      ],
+      "original_width": 106,
+      "original_height": 31,
+      "enlarged_width": 212,
+      "enlarged_height": 62,
+      "text": "4,50€",
+      "confidence": 23.0,
+      "column": 0
+    },
+    {
+      "region": 13,
+      "filename": "region_13.png",
+      "bbox": [
+        503,
+        650,
+        93,
+        24
+      ],
+      "original_width": 105,
+      "original_height": 32,
+      "enlarged_width": 210,
+      "enlarged_height": 64,
+      "text": "4,50¢€",
+      "confidence": 55.0,
+      "column": 0
+    },
+    {
+      "region": 14,
+      "filename": "region_14.png",
+      "bbox": [
+        10,
+        676,
+        209,
+        25
+      ],
+      "original_width": 221,
+      "original_height": 33,
+      "enlarged_width": 442,
+      "enlarged_height": 66,
+      "text": "1 groBer Kaffee",
+      "confidence": 84.0,
+      "column": 0
+    },
+    {
+      "region": 15,
+      "filename": "region_15.png",
+      "bbox": [
+        409,
+        677,
+        93,
+        24
+      ],
+      "original_width": 105,
+      "original_height": 32,
+      "enlarged_width": 210,
+      "enlarged_height": 64,
+      "text": "3,60€",
+      "confidence": 80.0,
+      "column": 0
+    },
+    {
+      "region": 16,
+      "filename": "region_16.png",
+      "bbox": [
+        503,
+        677,
+        93,
+        24
+      ],
+      "original_width": 105,
+      "original_height": 32,
+      "enlarged_width": 210,
+      "enlarged_height": 64,
+      "text": "3, 60€",
+      "confidence": 36.0,
+      "column": 0
+    },
+    {
+      "region": 17,
+      "filename": "region_17.png",
+      "bbox": [
+        10,
+        703,
+        197,
+        25
+      ],
+      "original_width": 209,
+      "original_height": 33,
+      "enlarged_width": 418,
+      "enlarged_height": 66,
+      "text": "1 groBer Kakao",
+      "confidence": 79.0,
+      "column": 0
+    },
+    {
+      "region": 18,
+      "filename": "region_18.png",
+      "bbox": [
+        408,
+        704,
+        94,
+        24
+      ],
+      "original_width": 106,
+      "original_height": 32,
+      "enlarged_width": 212,
+      "enlarged_height": 64,
+      "text": "4,50¢€",
+      "confidence": 39.0,
+      "column": 0
+    },
+    {
+      "region": 19,
+      "filename": "region_19.png",
+      "bbox": [
+        503,
+        704,
+        93,
+        24
+      ],
+      "original_width": 105,
+      "original_height": 32,
+      "enlarged_width": 210,
+      "enlarged_height": 64,
+      "text": "4,50€",
+      "confidence": 78.0,
+      "column": 0
+    },
+    {
+      "region": 20,
+      "filename": "region_20.png",
+      "bbox": [
+        7,
+        731,
+        176,
+        24
+      ],
+      "original_width": 188,
+      "original_height": 32,
+      "enlarged_width": 376,
+      "enlarged_height": 64,
+      "text": "2 Torte 3,50",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 21,
+      "filename": "region_21.png",
+      "bbox": [
+        408,
+        731,
+        94,
+        24
+      ],
+      "original_width": 106,
+      "original_height": 32,
+      "enlarged_width": 212,
+      "enlarged_height": 64,
+      "text": "3,50€",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 22,
+      "filename": "region_22.png",
+      "bbox": [
+        503,
+        731,
+        93,
+        24
+      ],
+      "original_width": 105,
+      "original_height": 32,
+      "enlarged_width": 210,
+      "enlarged_height": 64,
+      "text": "7,00€",
+      "confidence": 69.0,
+      "column": 0
+    },
+    {
+      "region": 23,
+      "filename": "region_23.png",
+      "bbox": [
+        456,
+        784,
+        138,
+        35
+      ],
+      "original_width": 150,
+      "original_height": 43,
+      "enlarged_width": 300,
+      "enlarged_height": 86,
+      "text": "53,20€",
+      "confidence": 88.0,
+      "column": 0
+    },
+    {
+      "region": 24,
+      "filename": "region_24.png",
+      "bbox": [
+        19,
+        862,
+        117,
+        25
+      ],
+      "original_width": 129,
+      "original_height": 33,
+      "enlarged_width": 258,
+      "enlarged_height": 66,
+      "text": "Bargeld",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 25,
+      "filename": "region_25.png",
+      "bbox": [
+        420,
+        863,
+        106,
+        25
+      ],
+      "original_width": 118,
+      "original_height": 33,
+      "enlarged_width": 236,
+      "enlarged_height": 66,
+      "text": "53, 20€",
+      "confidence": 81.0,
+      "column": 0
+    },
+    {
+      "region": 26,
+      "filename": "region_26.png",
+      "bbox": [
+        305,
+        909,
+        87,
+        18
+      ],
+      "original_width": 99,
+      "original_height": 26,
+      "enlarged_width": 198,
+      "enlarged_height": 52,
+      "text": "Steuer",
+      "confidence": 96.0,
+      "column": 0
+    },
+    {
+      "region": 27,
+      "filename": "region_27.png",
+      "bbox": [
+        207,
+        910,
+        80,
+        17
+      ],
+      "original_width": 92,
+      "original_height": 25,
+      "enlarged_width": 184,
+      "enlarged_height": 50,
+      "text": "Netto",
+      "confidence": 45.0,
+      "column": 0
+    },
+    {
+      "region": 28,
+      "filename": "region_28.png",
+      "bbox": [
+        429,
+        910,
+        88,
+        18
+      ],
+      "original_width": 100,
+      "original_height": 26,
+      "enlarged_width": 200,
+      "enlarged_height": 52,
+      "text": "Brutto",
+      "confidence": 91.0,
+      "column": 0
+    },
+    {
+      "region": 29,
+      "filename": "region_29.png",
+      "bbox": [
+        315,
+        928,
+        78,
+        19
+      ],
+      "original_width": 90,
+      "original_height": 27,
+      "enlarged_width": 180,
+      "enlarged_height": 54,
+      "text": "",
+      "confidence": 0.0,
+      "column": 0
+    },
+    {
+      "region": 30,
+      "filename": "region_30.png",
+      "bbox": [
+        31,
+        929,
+        96,
+        17
+      ],
+      "original_width": 108,
+      "original_height": 25,
+      "enlarged_width": 216,
+      "enlarged_height": 50,
+      "text": "7% Hust",
+      "confidence": 62.0,
+      "column": 0
+    },
+    {
+      "region": 31,
+      "filename": "region_31.png",
+      "bbox": [
+        199,
+        929,
+        88,
+        19
+      ],
+      "original_width": 100,
+      "original_height": 27,
+      "enlarged_width": 200,
+      "enlarged_height": 54,
+      "text": "23, 18€",
+      "confidence": 80.0,
+      "column": 0
+    },
+    {
+      "region": 32,
+      "filename": "region_32.png",
+      "bbox": [
+        429,
+        929,
+        88,
+        39
+      ],
+      "original_width": 100,
+      "original_height": 47,
+      "enlarged_width": 200,
+      "enlarged_height": 94,
+      "text": "ay abe",
+      "confidence": 29.5,
+      "column": 0
+    },
+    {
+      "region": 33,
+      "filename": "region_33.png",
+      "bbox": [
+        14,
+        948,
+        104,
+        18
+      ],
+      "original_width": 116,
+      "original_height": 26,
+      "enlarged_width": 232,
+      "enlarged_height": 52,
+      "text": "19% Hust",
+      "confidence": 63.0,
+      "column": 0
+    },
+    {
+      "region": 34,
+      "filename": "region_34.png",
+      "bbox": [
+        314,
+        948,
+        79,
+        18
+      ],
+      "original_width": 91,
+      "original_height": 26,
+      "enlarged_width": 182,
+      "enlarged_height": 52,
+      "text": "4, 53¢€",
+      "confidence": 26.0,
+      "column": 0
+    },
+    {
+      "region": 35,
+      "filename": "region_35.png",
+      "bbox": [
+        199,
+        949,
+        88,
+        18
+      ],
+      "original_width": 100,
+      "original_height": 26,
+      "enlarged_width": 200,
+      "enlarged_height": 52,
+      "text": "23,67€",
+      "confidence": 50.0,
+      "column": 0
+    },
+    {
+      "region": 36,
+      "filename": "region_36.png",
+      "bbox": [
+        176,
+        1123,
+        278,
+        22
+      ],
+      "original_width": 290,
+      "original_height": 30,
+      "enlarged_width": 580,
+      "enlarged_height": 60,
+      "text": ": 09.06.2021 21:08:33",
+      "confidence": 93.0,
+      "column": 0
+    },
+    {
+      "region": 37,
+      "filename": "region_37.png",
+      "bbox": [
+        50,
+        2092,
+        413,
+        24
+      ],
+      "original_width": 425,
+      "original_height": 32,
+      "enlarged_width": 850,
+      "enlarged_height": 64,
+      "text": "3b916acf549ab9 10916 1e52398d66c9b",
+      "confidence": 30.67,
+      "column": 0
+    }
+  ]
+}

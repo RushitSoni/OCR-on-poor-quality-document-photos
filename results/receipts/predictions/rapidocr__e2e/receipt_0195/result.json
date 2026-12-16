@@ -1,0 +1,234 @@
+{
+  "image_id": "receipt_0195",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "MONOPRIX *HONOPRIXLESHALLES* PAIN 1,506 PAIN 0,306 PANINIS 4,70元 TOTALHORS AUANTAGE 6,506 NOMBRE D'ARTICLES: TOTAL A PAYER 6,50E PAIEMENT Carte Bancaire 6,506 Taux Tot. Hl Tot.TUA Total Ilc 10,00% 4,27E 0,43 4,70E 5,50% 1,716 0,09t 1,80 10/02/1814:44239414008628 SERVICE CLIENTSMONOPRIX www.manoprix.fr\n\n0800084000 Service &appel gratuits\n\n10 sur alinentaire & entretien de la\n\nnarque Monoprix credite sur LA carte",
+  "text_raw": "MONOPRIX\n*HONOPRIXLESHALLES*\nPAIN 1,506\nPAIN 0,306\nPANINIS 4,70元\nTOTALHORS AUANTAGE 6,506\nNOMBRE D'ARTICLES:\nTOTAL A PAYER 6,50E\nPAIEMENT\nCarte Bancaire 6,506\nTaux Tot. Hl Tot.TUA Total Ilc\n10,00% 4,27E 0,43 4,70E\n5,50% 1,716 0,09t 1,80\n10/02/1814:44239414008628\nSERVICE CLIENTSMONOPRIX www.manoprix.fr\n0800084000 Service &appel gratuits\n10 sur alinentaire & entretien de la\nnarque Monoprix credite sur LA carte",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 81.2,
+  "ocr_time_s": 3.088,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MONOPRIX",
+      "confidence": 85.45,
+      "bbox": [
+        687,
+        258,
+        410,
+        89
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "*HONOPRIXLESHALLES*",
+      "confidence": 90.67,
+      "bbox": [
+        716,
+        413,
+        376,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "PAIN 1,506",
+      "confidence": 69.71,
+      "bbox": [
+        553,
+        608,
+        692,
+        57
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "PAIN 0,306",
+      "confidence": 73.8,
+      "bbox": [
+        551,
+        649,
+        693,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "PANINIS 4,70元",
+      "confidence": 75.84,
+      "bbox": [
+        554,
+        690,
+        690,
+        58
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "TOTALHORS AUANTAGE 6,506",
+      "confidence": 80.19,
+      "bbox": [
+        555,
+        769,
+        690,
+        64
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "NOMBRE D'ARTICLES:",
+      "confidence": 85.42,
+      "bbox": [
+        556,
+        823,
+        394,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "TOTAL A PAYER 6,50E",
+      "confidence": 78.8,
+      "bbox": [
+        557,
+        890,
+        688,
+        61
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "PAIEMENT",
+      "confidence": 86.94,
+      "bbox": [
+        759,
+        1027,
+        163,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Carte Bancaire 6,506",
+      "confidence": 75.35,
+      "bbox": [
+        446,
+        1086,
+        799,
+        60
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "Taux Tot. Hl Tot.TUA Total Ilc",
+      "confidence": 74.34,
+      "bbox": [
+        426,
+        1204,
+        814,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "10,00% 4,27E 0,43 4,70E",
+      "confidence": 68.73,
+      "bbox": [
+        428,
+        1243,
+        816,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "5,50% 1,716 0,09t 1,80",
+      "confidence": 68.1,
+      "bbox": [
+        445,
+        1283,
+        799,
+        56
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "10/02/1814:44239414008628",
+      "confidence": 90.37,
+      "bbox": [
+        429,
+        1379,
+        627,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "SERVICE CLIENTSMONOPRIX www.manoprix.fr",
+      "confidence": 89.48,
+      "bbox": [
+        478,
+        1700,
+        775,
+        65
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "0800084000 Service &appel gratuits",
+      "confidence": 85.86,
+      "bbox": [
+        489,
+        1759,
+        733,
+        72
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "10 sur alinentaire & entretien de la",
+      "confidence": 91.84,
+      "bbox": [
+        497,
+        1861,
+        663,
+        55
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "narque Monoprix credite sur LA carte",
+      "confidence": 90.64,
+      "bbox": [
+        492,
+        1906,
+        649,
+        49
+      ],
+      "column": 0
+    }
+  ]
+}

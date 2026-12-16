@@ -1,0 +1,498 @@
+{
+  "image_id": "receipt_1233",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET Pasadena PAS 626-351-5994\n\n3751 E Foothi1l Blyd\n\nPasadena, CA91107 OMSSN IPA 6PK $9.99 T CRV 6PK UNDER 24OZ $0.30 OG GREEN SDL GRAPES\n\n2.47 lb @$3.99 /lb $9.86 F\n\nTare Weight: 0.02 1b OATMEAL RAISIN COOK1E 6C:T $5.49 F Subtotal: $25.64 Net Sales: $2.5.64 Tax: 10.25% $1.05 Total: $26.69 Sold Items: 3 Paid: MasterCard *5562 $26.69 Chip Card:DEBIT MASTERCARD Chip Card AID:A0000000041010 RETuRNS: All returns require a receiot.\n\nNo returns on items purchased after\n\n90 days. For additional infornation\n\nplease visit wfm.com/returrs..\n\nPrime members save at whole Foods Market, and get Free Shipping, 'Video, Music & more Learn more: at amazon.com/Pr imeSavings Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa Learn nore at amazon.com/wfmvisa HOW WAS YOUR SHOPPING EXPERIENCE?\n\nGo to: http://www.wfm.con/feedback NIER FOR A CHANCE IO WIN A $25O GIFT CARO 2056600411/24/202105:38PM 63011010820566004112420210 WULMZKVVEC Thanks for shopping at Whole Foods Market WholeFoodsMarket .com",
+  "text_raw": "WHOLE FOODS\nMARKET\nPasadena PAS 626-351-5994\n3751 E Foothi1l Blyd\nPasadena, CA91107\nOMSSN IPA 6PK $9.99 T\nCRV 6PK UNDER 24OZ $0.30\nOG GREEN SDL GRAPES\n2.47 lb @$3.99 /lb $9.86 F\nTare Weight: 0.02 1b\nOATMEAL RAISIN COOK1E 6C:T $5.49 F\nSubtotal: $25.64\nNet Sales: $2.5.64\nTax: 10.25% $1.05\nTotal: $26.69\nSold Items: 3\nPaid:\nMasterCard *5562 $26.69\nChip Card:DEBIT MASTERCARD\nChip Card AID:A0000000041010\nRETuRNS: All returns require a receiot.\nNo returns on items purchased after\n90 days. For additional infornation\nplease visit wfm.com/returrs..\n************************\nPrime members save at whole Foods Market,\nand get Free Shipping, 'Video, Music & more\nLearn more: at amazon.com/Pr imeSavings\nEarn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa\nLearn nore at amazon.com/wfmvisa\n***********************\nHOW WAS YOUR SHOPPING EXPERIENCE?\nGo to: http://www.wfm.con/feedback\nNIER FOR A CHANCE IO WIN A $25O GIFT CARO\n2056600411/24/202105:38PM\n63011010820566004112420210\nWULMZKVVEC\nThanks for shopping at Whole Foods Market\nWholeFoodsMarket .com",
+  "n_regions": 40,
+  "n_accepted": 38,
+  "n_rejected": 2,
+  "mean_conf": 96.04,
+  "ocr_time_s": 4.377,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 96.72,
+      "bbox": [
+        61,
+        172,
+        488,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 92.73,
+      "bbox": [
+        188,
+        236,
+        232,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Pasadena PAS 626-351-5994",
+      "confidence": 97.07,
+      "bbox": [
+        123,
+        299,
+        334,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "3751 E Foothi1l Blyd",
+      "confidence": 84.96,
+      "bbox": [
+        163,
+        329,
+        269,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Pasadena, CA91107",
+      "confidence": 95.4,
+      "bbox": [
+        175,
+        356,
+        242,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "OMSSN IPA 6PK $9.99 T",
+      "confidence": 97.24,
+      "bbox": [
+        18,
+        376,
+        536,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "CRV 6PK UNDER 24OZ $0.30",
+      "confidence": 97.45,
+      "bbox": [
+        43,
+        409,
+        482,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "OG GREEN SDL GRAPES",
+      "confidence": 94.18,
+      "bbox": [
+        15,
+        436,
+        268,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "2.47 lb @$3.99 /lb $9.86 F",
+      "confidence": 93.65,
+      "bbox": [
+        42,
+        463,
+        510,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Tare Weight: 0.02 1b",
+      "confidence": 95.9,
+      "bbox": [
+        43,
+        491,
+        255,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "OATMEAL RAISIN COOK1E 6C:T $5.49 F",
+      "confidence": 93.33,
+      "bbox": [
+        18,
+        521,
+        532,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "Subtotal: $25.64",
+      "confidence": 99.92,
+      "bbox": [
+        148,
+        543,
+        379,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "Net Sales: $2.5.64",
+      "confidence": 96.61,
+      "bbox": [
+        150,
+        577,
+        372,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Tax: 10.25% $1.05",
+      "confidence": 95.3,
+      "bbox": [
+        150,
+        605,
+        374,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Total: $26.69",
+      "confidence": 99.96,
+      "bbox": [
+        200,
+        627,
+        325,
+        35
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Sold Items: 3",
+      "confidence": 97.73,
+      "bbox": [
+        200,
+        659,
+        328,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Paid:",
+      "confidence": 99.92,
+      "bbox": [
+        147,
+        690,
+        71,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "MasterCard *5562 $26.69",
+      "confidence": 99.39,
+      "bbox": [
+        147,
+        714,
+        390,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Chip Card:DEBIT MASTERCARD",
+      "confidence": 99.14,
+      "bbox": [
+        175,
+        747,
+        349,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Chip Card AID:A0000000041010",
+      "confidence": 97.67,
+      "bbox": [
+        176,
+        774,
+        373,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "RETuRNS: All returns require a receiot.",
+      "confidence": 95.17,
+      "bbox": [
+        41,
+        813,
+        515,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "No returns on items purchased after",
+      "confidence": 97.95,
+      "bbox": [
+        68,
+        841,
+        464,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "90 days. For additional infornation",
+      "confidence": 96.76,
+      "bbox": [
+        68,
+        869,
+        467,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "please visit wfm.com/returrs..",
+      "confidence": 94.99,
+      "bbox": [
+        108,
+        898,
+        383,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "************************",
+      "confidence": 80.97,
+      "bbox": [
+        104,
+        925,
+        393,
+        19
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Prime members save at whole Foods Market,",
+      "confidence": 94.51,
+      "bbox": [
+        28,
+        959,
+        542,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "and get Free Shipping, 'Video, Music & more",
+      "confidence": 95.03,
+      "bbox": [
+        21,
+        986,
+        559,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Learn more: at amazon.com/Pr imeSavings",
+      "confidence": 97.14,
+      "bbox": [
+        50,
+        1014,
+        496,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "Earn 5% Back at Whole Foods Market",
+      "confidence": 91.72,
+      "bbox": [
+        70,
+        1047,
+        449,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "with the Amazon Prime Rewards Visa",
+      "confidence": 97.28,
+      "bbox": [
+        68,
+        1076,
+        457,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "Learn nore at amazon.com/wfmvisa",
+      "confidence": 97.01,
+      "bbox": [
+        88,
+        1104,
+        428,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "***********************",
+      "confidence": 73.79,
+      "bbox": [
+        105,
+        1135,
+        387,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 97.72,
+      "bbox": [
+        80,
+        1162,
+        439,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "Go to: http://www.wfm.con/feedback",
+      "confidence": 96.06,
+      "bbox": [
+        74,
+        1192,
+        451,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "NIER FOR A CHANCE IO WIN A $25O GIFT CARO",
+      "confidence": 88.43,
+      "bbox": [
+        27,
+        1220,
+        551,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "2056600411/24/202105:38PM",
+      "confidence": 97.83,
+      "bbox": [
+        104,
+        1247,
+        384,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "63011010820566004112420210",
+      "confidence": 98.78,
+      "bbox": [
+        125,
+        1304,
+        351,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "WULMZKVVEC",
+      "confidence": 92.7,
+      "bbox": [
+        233,
+        1332,
+        136,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "Thanks for shopping at Whole Foods Market",
+      "confidence": 98.08,
+      "bbox": [
+        30,
+        1367,
+        541,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "WholeFoodsMarket .com",
+      "confidence": 97.92,
+      "bbox": [
+        166,
+        1392,
+        270,
+        30
+      ],
+      "column": 0
+    }
+  ]
+}

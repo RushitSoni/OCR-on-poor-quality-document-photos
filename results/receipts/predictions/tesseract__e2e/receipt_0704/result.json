@@ -1,0 +1,342 @@
+{
+  "image_id": "receipt_0704",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "GIORDANO'S\n\n740 N Rush Street\n\nChicago IL 60611 312-951-0747 eee TRANSACTION RECORD kee Tran. #: 31080 Workstation #; 49 Table #: B3 Check #: 2336091 Employee #: 711 Employee: Cece DRV MID: 720000647099 Terminal #: 027 Device ID; 02 RRN; 144500000000 PRE-AUTH PURCHASE MasterCard Entry Method: Manual Amount. - $59.21 Tip $ TOTAL $ 09/29/2022 2:48:50 PM 00-001 NXZCB3 CVV Response: M 000000049/GTORSHCCO2 APPROVED NXZCB3 I agree to pay the above total amount according to the card issuer agreement Signature X _ - Customer Copy",
+  "text_raw": "GIORDANO'S\n740 N Rush Street\nChicago IL 60611\n312-951-0747\neee TRANSACTION RECORD kee\nTran. #: 31080 Workstation #; 49\nTable #: B3 Check #: 2336091\nEmployee #: 711 Employee: Cece DRV\nMID: 720000647099 Terminal #: 027\nDevice ID; 02 RRN; 144500000000\nPRE-AUTH PURCHASE\nXXXXXXXXXXXXOOS\nMasterCard Entry Method: Manual\n_\n~\nAmount. - $59.21\nTip $\nTOTAL $\n09/29/2022 2:48:50 PM\n00-001 NXZCB3\nCVV Response: M\n000000049/GTORSHCCO2\nAPPROVED NXZCB3\nI agree to pay the above total amount\naccording to the card issuer agreement\nSignature X _ -\nCustomer Copy",
+  "n_regions": 27,
+  "n_accepted": 24,
+  "n_rejected": 3,
+  "mean_conf": 87.08,
+  "ocr_time_s": 0.515,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "GIORDANO'S",
+      "confidence": 91.0,
+      "bbox": [
+        234,
+        115,
+        132,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "740 N Rush Street",
+      "confidence": 92.0,
+      "bbox": [
+        181,
+        148,
+        223,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "Chicago IL 60611",
+      "confidence": 96.0,
+      "bbox": [
+        194,
+        182,
+        208,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "312-951-0747",
+      "confidence": 95.0,
+      "bbox": [
+        221,
+        214,
+        158,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "eee TRANSACTION RECORD kee",
+      "confidence": 54.0,
+      "bbox": [
+        48,
+        281,
+        530,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Tran. #: 31080 Workstation #; 49",
+      "confidence": 86.83,
+      "bbox": [
+        48,
+        314,
+        517,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "Table #: B3 Check #: 2336091",
+      "confidence": 87.67,
+      "bbox": [
+        48,
+        345,
+        500,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "Employee #: 711 Employee: Cece DRV",
+      "confidence": 93.5,
+      "bbox": [
+        48,
+        378,
+        530,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "MID: 720000647099 Terminal #: 027",
+      "confidence": 90.4,
+      "bbox": [
+        47,
+        411,
+        491,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "Device ID; 02 RRN; 144500000000",
+      "confidence": 91.2,
+      "bbox": [
+        47,
+        445,
+        518,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "PRE-AUTH PURCHASE",
+      "confidence": 83.5,
+      "bbox": [
+        181,
+        511,
+        224,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "XXXXXXXXXXXXOOS",
+      "confidence": 0.0,
+      "bbox": [
+        47,
+        578,
+        212,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "MasterCard Entry Method: Manual",
+      "confidence": 93.0,
+      "bbox": [
+        47,
+        609,
+        538,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "_",
+      "confidence": 83.0,
+      "bbox": [
+        603,
+        637,
+        9,
+        3
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "~",
+      "confidence": 12.0,
+      "bbox": [
+        458,
+        668,
+        5,
+        2
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Amount. - $59.21",
+      "confidence": 78.33,
+      "bbox": [
+        247,
+        675,
+        315,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Tip $",
+      "confidence": 81.0,
+      "bbox": [
+        287,
+        742,
+        65,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "TOTAL $",
+      "confidence": 92.0,
+      "bbox": [
+        261,
+        807,
+        91,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "09/29/2022 2:48:50 PM",
+      "confidence": 94.67,
+      "bbox": [
+        47,
+        874,
+        532,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "00-001 NXZCB3",
+      "confidence": 88.5,
+      "bbox": [
+        47,
+        907,
+        172,
+        24
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "CVV Response: M",
+      "confidence": 93.0,
+      "bbox": [
+        47,
+        940,
+        199,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "000000049/GTORSHCCO2",
+      "confidence": 70.0,
+      "bbox": [
+        47,
+        973,
+        265,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "APPROVED NXZCB3",
+      "confidence": 80.5,
+      "bbox": [
+        194,
+        1038,
+        198,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "I agree to pay the above total amount",
+      "confidence": 96.0,
+      "bbox": [
+        49,
+        1102,
+        489,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "according to the card issuer agreement",
+      "confidence": 96.0,
+      "bbox": [
+        47,
+        1135,
+        504,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Signature X _ -",
+      "confidence": 69.75,
+      "bbox": [
+        48,
+        1235,
+        533,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "Customer Copy",
+      "confidence": 96.0,
+      "bbox": [
+        207,
+        1299,
+        172,
+        27
+      ],
+      "column": 0
+    }
+  ]
+}

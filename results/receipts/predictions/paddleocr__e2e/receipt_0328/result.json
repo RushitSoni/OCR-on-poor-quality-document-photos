@@ -1,0 +1,222 @@
+{
+  "image_id": "receipt_0328",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "AIANIKO EMNOPIO TAA/KON TIPOIONTON KEIPIAQN 80 &AI.AIKATEPINH NETPAAQNA AM8009028330YAA0HNQN THA2111821397 ANOAEIEH AIANIKH SAHH 772616 7/9/2022 12:36:30 TAMIAE: USER TAMEIO : 1\n\n061310 CONTREXMETAAA.K0NEP01LT 13%\n\n1,000TEMx0.96= 0,96 039308A/0MI BPMHOPTOXQPZ13% 1000TEMx199= 1,99 YNOAO TPAMMQN2 EYNOAO 2,95 MASTERCARD 2,95 10A4165900C24974F101BADFBE8305260C9850C20\n\n080007725902209071236 FGG17018990",
+  "text_raw": "AIANIKO EMNOPIO TAA/KON TIPOIONTON\nKEIPIAQN 80 &AI.AIKATEPINH NETPAAQNA\nAM8009028330YAA0HNQN\nTHA2111821397\nANOAEIEH AIANIKH SAHH 772616\n7/9/2022 12:36:30\nTAMIAE: USER\nTAMEIO : 1\n061310 CONTREXMETAAA.K0NEP01LT 13%\n1,000TEMx0.96= 0,96\n039308A/0MI BPMHOPTOXQPZ13%\n1000TEMx199= 1,99\nYNOAO TPAMMQN2\nEYNOAO 2,95\nMASTERCARD 2,95\n10A4165900C24974F101BADFBE8305260C9850C20\n080007725902209071236 FGG17018990",
+  "n_regions": 17,
+  "n_accepted": 17,
+  "n_rejected": 0,
+  "mean_conf": 93.77,
+  "ocr_time_s": 2.637,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "AIANIKO EMNOPIO TAA/KON TIPOIONTON",
+      "confidence": 92.8,
+      "bbox": [
+        95,
+        223,
+        387,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "KEIPIAQN 80 &AI.AIKATEPINH NETPAAQNA",
+      "confidence": 89.34,
+      "bbox": [
+        57,
+        250,
+        472,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "AM8009028330YAA0HNQN",
+      "confidence": 93.15,
+      "bbox": [
+        118,
+        282,
+        353,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "THA2111821397",
+      "confidence": 99.33,
+      "bbox": [
+        199,
+        309,
+        178,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "ANOAEIEH AIANIKH SAHH 772616",
+      "confidence": 89.59,
+      "bbox": [
+        48,
+        365,
+        497,
+        27
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "7/9/2022 12:36:30",
+      "confidence": 95.27,
+      "bbox": [
+        47,
+        393,
+        497,
+        30
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "TAMIAE: USER",
+      "confidence": 97.74,
+      "bbox": [
+        43,
+        420,
+        503,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "TAMEIO : 1",
+      "confidence": 94.87,
+      "bbox": [
+        46,
+        453,
+        500,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "061310 CONTREXMETAAA.K0NEP01LT 13%",
+      "confidence": 92.66,
+      "bbox": [
+        48,
+        512,
+        495,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "1,000TEMx0.96= 0,96",
+      "confidence": 89.87,
+      "bbox": [
+        136,
+        540,
+        379,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "039308A/0MI BPMHOPTOXQPZ13%",
+      "confidence": 87.84,
+      "bbox": [
+        45,
+        569,
+        499,
+        26
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "1000TEMx199= 1,99",
+      "confidence": 94.32,
+      "bbox": [
+        137,
+        598,
+        378,
+        29
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "YNOAO TPAMMQN2",
+      "confidence": 89.72,
+      "bbox": [
+        189,
+        658,
+        211,
+        21
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "EYNOAO 2,95",
+      "confidence": 95.59,
+      "bbox": [
+        69,
+        708,
+        451,
+        59
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "MASTERCARD 2,95",
+      "confidence": 96.94,
+      "bbox": [
+        76,
+        788,
+        439,
+        28
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "10A4165900C24974F101BADFBE8305260C9850C20",
+      "confidence": 96.57,
+      "bbox": [
+        49,
+        846,
+        491,
+        22
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "080007725902209071236 FGG17018990",
+      "confidence": 98.42,
+      "bbox": [
+        87,
+        873,
+        413,
+        26
+      ],
+      "column": 0
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "image_id": "receipt_0526",
+  "dataset": "receipts",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "China White Petersteinweg 17\n\n04107 Leipzig\n\nSteuernr _ 231-244-09136 Rechnung Nr 803 Tisch #15\n\n2 x Gr , Apfelschorle 7,,80\n\n2 X Kann. Gruner Tee 7,,80\n\nX Mango Lassi 4,90 X Entenhaut Spie8 5,50 2 X Let s Wrap RolI 6,90 2 X Hong Kong Ente 15,50 2 X Mango Curry Ente 15,90 2 Total 64,30 Nettoumsatz 58, 16 Steuersumme 6,14 Verkaufe 19% inkh , 20 ,50 Mwst 193 3,27 Verkaufe 7% ink] . 43,80 ; Mwst 7% 2,87 Mastercard 64 30 Seq , ~Nr 9937 S/N: 2717953 Transakt ion: 9936 Signaturzahler: 31877 NwHDI-PLMdH-RSryX-gukhT-qvs 20:52 2,2,2022 2 Bediener 2 Bewirtungsaufwand-Angaben (Par 4 Abs.5 Ziff.2 EstG) Bewirtete Person(en): Anla8 der Bewirtung: Hihe der Aufwendungen: bei Bewirtung Restaurant in anderen Fa] Ien: Ort Datum Unterschrift Sie wurden bedient von: Bediener 2 Vielen Dank fur Ihren Besuch.",
+  "text_raw": "China White\nPetersteinweg 17\n04107 Leipzig\nSteuernr _ 231-244-09136\nRechnung Nr 803\nTisch #15\n2 x Gr , Apfelschorle 7,,80\n2 X Kann. Gruner  Tee 7,,80\nX Mango Lassi 4,90\nX Entenhaut Spie8 5,50 2\nX Let s Wrap RolI 6,90 2\nX Hong Kong Ente 15,50 2\nX Mango Curry Ente 15,90 2\nTotal 64,30\nNettoumsatz 58, 16\nSteuersumme 6,14\nVerkaufe 19% inkh , 20 ,50\nMwst  193 3,27\nVerkaufe 7% ink] . 43,80 ;\nMwst 7% 2,87\nMastercard 64 30\nSeq , ~Nr 9937 S/N: 2717953\nBeginn/Ende: 2.2.2022 20:47 2,2,2022\n20:52\nTransakt ion: 9936 Signaturzahler: 31877\nWfhgo-gESrA-F/zfe-X1pt-RhFNK-19IMF-9iDFD-\nCORSr-6YBEK-IEF4k-vsa/P-FOZmW-RZyhP-Lm/ta-\nKjoov-IaOnz-9ga+S-khspa-Lk4DS-wWPj4-PiGpA-\nNwHDI-PLMdH-RSryX-gukhT-qvs\n20:52 2,2,2022 2 Bediener 2\n##trrtttttttttrtrrrrr*\nBewirtungsaufwand-Angaben\n(Par 4 Abs.5 Ziff.2 EstG)\n#\nBewirtete Person(en):\nAnla8 der Bewirtung:\nHihe der Aufwendungen:\nbei Bewirtung Restaurant\nin anderen Fa] Ien:\nOrt Datum\nUnterschrift\nSie wurden bedient von: Bediener 2\nVielen Dank fur Ihren Besuch.",
+  "n_regions": 43,
+  "n_accepted": 36,
+  "n_rejected": 7,
+  "mean_conf": 80.52,
+  "ocr_time_s": 10.748,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "China White",
+      "confidence": 86.08,
+      "bbox": [
+        209,
+        145,
+        159,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 2,
+      "text": "Petersteinweg 17",
+      "confidence": 92.41,
+      "bbox": [
+        184,
+        179,
+        223,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 3,
+      "text": "04107 Leipzig",
+      "confidence": 99.36,
+      "bbox": [
+        197,
+        211,
+        185,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 4,
+      "text": "Steuernr _ 231-244-09136",
+      "confidence": 95.17,
+      "bbox": [
+        131,
+        243,
+        318,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 5,
+      "text": "Rechnung Nr 803",
+      "confidence": 93.47,
+      "bbox": [
+        66,
+        308,
+        433,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 6,
+      "text": "Tisch #15",
+      "confidence": 56.79,
+      "bbox": [
+        12,
+        376,
+        130,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 7,
+      "text": "2 x Gr , Apfelschorle 7,,80",
+      "confidence": 60.18,
+      "bbox": [
+        44,
+        473,
+        497,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 8,
+      "text": "2 X Kann. Gruner  Tee 7,,80",
+      "confidence": 78.29,
+      "bbox": [
+        44,
+        504,
+        500,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 9,
+      "text": "X Mango Lassi 4,90",
+      "confidence": 79.55,
+      "bbox": [
+        71,
+        536,
+        473,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 10,
+      "text": "X Entenhaut Spie8 5,50 2",
+      "confidence": 95.16,
+      "bbox": [
+        71,
+        570,
+        507,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 11,
+      "text": "X Let s Wrap RolI 6,90 2",
+      "confidence": 83.04,
+      "bbox": [
+        66,
+        601,
+        512,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 12,
+      "text": "X Hong Kong Ente 15,50 2",
+      "confidence": 95.02,
+      "bbox": [
+        71,
+        632,
+        507,
+        47
+      ],
+      "column": 0
+    },
+    {
+      "region": 13,
+      "text": "X Mango Curry Ente 15,90 2",
+      "confidence": 85.94,
+      "bbox": [
+        68,
+        667,
+        513,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 14,
+      "text": "Total 64,30",
+      "confidence": 72.51,
+      "bbox": [
+        13,
+        730,
+        520,
+        69
+      ],
+      "column": 0
+    },
+    {
+      "region": 15,
+      "text": "Nettoumsatz 58, 16",
+      "confidence": 69.97,
+      "bbox": [
+        17,
+        780,
+        450,
+        46
+      ],
+      "column": 0
+    },
+    {
+      "region": 16,
+      "text": "Steuersumme 6,14",
+      "confidence": 99.99,
+      "bbox": [
+        16,
+        820,
+        449,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 17,
+      "text": "Verkaufe 19% inkh , 20 ,50",
+      "confidence": 54.7,
+      "bbox": [
+        17,
+        852,
+        448,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 18,
+      "text": "Mwst  193 3,27",
+      "confidence": 67.9,
+      "bbox": [
+        17,
+        884,
+        448,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 19,
+      "text": "Verkaufe 7% ink] . 43,80 ;",
+      "confidence": 54.19,
+      "bbox": [
+        18,
+        888,
+        563,
+        90
+      ],
+      "column": 0
+    },
+    {
+      "region": 20,
+      "text": "Mwst 7% 2,87",
+      "confidence": 87.06,
+      "bbox": [
+        17,
+        949,
+        448,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 21,
+      "text": "Mastercard 64 30",
+      "confidence": 99.98,
+      "bbox": [
+        17,
+        981,
+        513,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 22,
+      "text": "Seq , ~Nr 9937 S/N: 2717953",
+      "confidence": 81.61,
+      "bbox": [
+        18,
+        1046,
+        395,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 23,
+      "text": "Beginn/Ende: 2.2.2022 20:47 2,2,2022",
+      "confidence": 41.3,
+      "bbox": [
+        15,
+        1079,
+        517,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 24,
+      "text": "20:52",
+      "confidence": 49.49,
+      "bbox": [
+        17,
+        1116,
+        78,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 25,
+      "text": "Transakt ion: 9936 Signaturzahler: 31877",
+      "confidence": 81.73,
+      "bbox": [
+        19,
+        1142,
+        555,
+        44
+      ],
+      "column": 0
+    },
+    {
+      "region": 26,
+      "text": "Wfhgo-gESrA-F/zfe-X1pt-RhFNK-19IMF-9iDFD-",
+      "confidence": 42.65,
+      "bbox": [
+        17,
+        1177,
+        568,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 27,
+      "text": "CORSr-6YBEK-IEF4k-vsa/P-FOZmW-RZyhP-Lm/ta-",
+      "confidence": 47.99,
+      "bbox": [
+        19,
+        1208,
+        566,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 28,
+      "text": "Kjoov-IaOnz-9ga+S-khspa-Lk4DS-wWPj4-PiGpA-",
+      "confidence": 49.73,
+      "bbox": [
+        19,
+        1241,
+        566,
+        45
+      ],
+      "column": 0
+    },
+    {
+      "region": 29,
+      "text": "NwHDI-PLMdH-RSryX-gukhT-qvs",
+      "confidence": 76.03,
+      "bbox": [
+        21,
+        1278,
+        365,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 30,
+      "text": "20:52 2,2,2022 2 Bediener 2",
+      "confidence": 80.1,
+      "bbox": [
+        19,
+        1344,
+        365,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 31,
+      "text": "##trrtttttttttrtrrrrr*",
+      "confidence": 0.03,
+      "bbox": [
+        20,
+        1377,
+        352,
+        31
+      ],
+      "column": 0
+    },
+    {
+      "region": 32,
+      "text": "Bewirtungsaufwand-Angaben",
+      "confidence": 93.84,
+      "bbox": [
+        127,
+        1407,
+        343,
+        42
+      ],
+      "column": 0
+    },
+    {
+      "region": 33,
+      "text": "(Par 4 Abs.5 Ziff.2 EstG)",
+      "confidence": 84.01,
+      "bbox": [
+        127,
+        1438,
+        340,
+        41
+      ],
+      "column": 0
+    },
+    {
+      "region": 34,
+      "text": "#",
+      "confidence": 90.89,
+      "bbox": [
+        22,
+        1480,
+        45,
+        25
+      ],
+      "column": 0
+    },
+    {
+      "region": 35,
+      "text": "Bewirtete Person(en):",
+      "confidence": 55.44,
+      "bbox": [
+        21,
+        1538,
+        277,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 36,
+      "text": "Anla8 der Bewirtung:",
+      "confidence": 51.22,
+      "bbox": [
+        24,
+        1867,
+        273,
+        38
+      ],
+      "column": 0
+    },
+    {
+      "region": 37,
+      "text": "Hihe der Aufwendungen:",
+      "confidence": 61.8,
+      "bbox": [
+        24,
+        2094,
+        300,
+        39
+      ],
+      "column": 0
+    },
+    {
+      "region": 38,
+      "text": "bei Bewirtung Restaurant",
+      "confidence": 94.72,
+      "bbox": [
+        26,
+        2190,
+        367,
+        43
+      ],
+      "column": 0
+    },
+    {
+      "region": 39,
+      "text": "in anderen Fa] Ien:",
+      "confidence": 59.98,
+      "bbox": [
+        28,
+        2290,
+        241,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 40,
+      "text": "Ort Datum",
+      "confidence": 99.96,
+      "bbox": [
+        26,
+        2484,
+        193,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 41,
+      "text": "Unterschrift",
+      "confidence": 99.99,
+      "bbox": [
+        24,
+        2610,
+        170,
+        40
+      ],
+      "column": 0
+    },
+    {
+      "region": 42,
+      "text": "Sie wurden bedient von: Bediener 2",
+      "confidence": 80.53,
+      "bbox": [
+        65,
+        2676,
+        486,
+        37
+      ],
+      "column": 0
+    },
+    {
+      "region": 43,
+      "text": "Vielen Dank fur Ihren Besuch.",
+      "confidence": 91.17,
+      "bbox": [
+        103,
+        2709,
+        394,
+        38
+      ],
+      "column": 0
+    }
+  ]
+}
