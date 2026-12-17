@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "19/09/9090 OPA 18:47 501300 0,00 13,00% 4,700",
+  "text_raw": "19/09/9090 OPA 18:47\n501300\n0,00 13,00%\n4,700",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 84.61,
+  "ocr_time_s": 0.356,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "19/09/9090 OPA 18:47",
+      "confidence": 73.86,
+      "bbox": [
+        370,
+        524,
+        739,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "501300",
+      "confidence": 92.87,
+      "bbox": [
+        842,
+        661,
+        271,
+        73
+      ]
+    },
+    {
+      "region": 3,
+      "text": "0,00 13,00%",
+      "confidence": 76.44,
+      "bbox": [
+        846,
+        729,
+        270,
+        78
+      ]
+    },
+    {
+      "region": 4,
+      "text": "4,700",
+      "confidence": 95.28,
+      "bbox": [
+        981,
+        794,
+        137,
+        82
+      ]
+    }
+  ]
+}

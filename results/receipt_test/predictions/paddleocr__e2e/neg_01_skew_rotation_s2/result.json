@@ -1,0 +1,150 @@
+{
+  "image_id": "neg_01_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS Pasadena PAS 626-351-5994 3751 E Foothi11 B1vd MARKET ANNIE CLASSIC MAC CHEESE ANNIE WHT CHDR MAC CHEESE OPPY COTTON CANDY GRAPES Pasadena, CA 91107 TER SWEET APL CINNA CHIPS Net Sales: Subtotal: $3.99 F $2.19 F $1.99F $4.99 F MasterCard Paid: Sold Items: Total: $13.16 $13.16 $13.16 Chip Card AID:A0000000041010 Chip Card:DEBIT MASTERCARD *5562 $13.16 4 RETURNS: A11 returns require a receipt 90 No returns on items purchased after days. For additional information Prime members save at Whole Foods Market ****************************** please visit wfm.com/returns.\n\nand get Free Shipping, Video, Music & more Learn more at amazon.com/PrimeSavings. Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa Learn more at amazon.com/wfmvisa ***************************** ENTER FOR A CHANCE TO WIN A $25O GIFT CARD Go to:http://www.wfm.com/feedback HOW WAS YOUR SHOPPING EXPERIENCE? 206 81017 11/27/2021 07:41 PM Thanks for shopping at Whole Foods Market WholeFoodsMarket.com 928PQAY1FS",
+  "text_raw": "WHOLE FOODS\nPasadena PAS 626-351-5994 3751 E Foothi11 B1vd MARKET\nANNIE CLASSIC MAC CHEESE ANNIE WHT CHDR MAC CHEESE OPPY COTTON CANDY GRAPES Pasadena, CA 91107\nTER SWEET APL CINNA CHIPS Net Sales: Subtotal: $3.99 F $2.19 F $1.99F $4.99 F\nMasterCard Paid: Sold Items: Total: $13.16 $13.16 $13.16\nChip Card AID:A0000000041010 Chip Card:DEBIT MASTERCARD *5562 $13.16 4\nRETURNS: A11 returns require a receipt 90 No returns on items purchased after days. For additional information\nPrime members save at Whole Foods Market ****************************** please visit wfm.com/returns.\nand get Free Shipping, Video, Music & more Learn more at amazon.com/PrimeSavings. Earn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa Learn more at amazon.com/wfmvisa *****************************\nENTER FOR A CHANCE TO WIN A $25O GIFT CARD Go to:http://www.wfm.com/feedback HOW WAS YOUR SHOPPING EXPERIENCE? 206 81017 11/27/2021 07:41 PM\nThanks for shopping at Whole Foods Market WholeFoodsMarket.com 928PQAY1FS",
+  "n_regions": 12,
+  "n_accepted": 12,
+  "n_rejected": 0,
+  "mean_conf": 97.26,
+  "ocr_time_s": 2.504,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 99.82,
+      "bbox": [
+        621,
+        149,
+        693,
+        259
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Pasadena PAS 626-351-5994 3751 E Foothi11 B1vd MARKET",
+      "confidence": 90.85,
+      "bbox": [
+        662,
+        300,
+        471,
+        241
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ANNIE CLASSIC MAC CHEESE ANNIE WHT CHDR MAC CHEESE OPPY COTTON CANDY GRAPES Pasadena, CA 91107",
+      "confidence": 97.22,
+      "bbox": [
+        470,
+        429,
+        589,
+        232
+      ]
+    },
+    {
+      "region": 4,
+      "text": "TER SWEET APL CINNA CHIPS Net Sales: Subtotal: $3.99 F $2.19 F $1.99F $4.99 F",
+      "confidence": 97.38,
+      "bbox": [
+        463,
+        547,
+        770,
+        221
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MasterCard Paid: Sold Items: Total: $13.16 $13.16 $13.16",
+      "confidence": 99.82,
+      "bbox": [
+        575,
+        723,
+        578,
+        183
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Chip Card AID:A0000000041010 Chip Card:DEBIT MASTERCARD *5562 $13.16 4",
+      "confidence": 98.9,
+      "bbox": [
+        590,
+        863,
+        538,
+        218
+      ]
+    },
+    {
+      "region": 7,
+      "text": "RETURNS: A11 returns require a receipt 90 No returns on items purchased after days. For additional information",
+      "confidence": 96.79,
+      "bbox": [
+        390,
+        906,
+        716,
+        306
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Prime members save at Whole Foods Market ****************************** please visit wfm.com/returns.",
+      "confidence": 98.33,
+      "bbox": [
+        317,
+        1046,
+        754,
+        297
+      ]
+    },
+    {
+      "region": 9,
+      "text": "and get Free Shipping, Video, Music & more Learn more at amazon.com/PrimeSavings. Earn 5% Back at Whole Foods Market",
+      "confidence": 96.71,
+      "bbox": [
+        299,
+        1135,
+        791,
+        317
+      ]
+    },
+    {
+      "region": 10,
+      "text": "with the Amazon Prime Rewards Visa Learn more at amazon.com/wfmvisa *****************************",
+      "confidence": 97.51,
+      "bbox": [
+        330,
+        1278,
+        645,
+        287
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ENTER FOR A CHANCE TO WIN A $25O GIFT CARD Go to:http://www.wfm.com/feedback HOW WAS YOUR SHOPPING EXPERIENCE? 206 81017 11/27/2021 07:41 PM",
+      "confidence": 95.09,
+      "bbox": [
+        209,
+        1404,
+        795,
+        320
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Thanks for shopping at Whole Foods Market WholeFoodsMarket.com 928PQAY1FS",
+      "confidence": 98.74,
+      "bbox": [
+        161,
+        1668,
+        775,
+        271
+      ]
+    }
+  ]
+}

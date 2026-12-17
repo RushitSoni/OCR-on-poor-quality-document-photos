@@ -1,0 +1,502 @@
+{
+  "image_id": "neg_10_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "PURCHASE* Panda Express #0833 Lasgs (702)369-1108 11/29/2022612:4PM -TOG Order:502320 Servers Brenda M\n\n1 Bigger Plate 12.80\n\nFRIED RICE-1/2 FRIED RICE-12 BROCCOLIBEEF HYKTSRP 1.25 CKN EGG ROLL 0.00\n\n1 Sma Entree CKN EGG ROLL 2.00\n\n1SMALL DRINK 11.30 2.80 1Plate FRIED RICE-1/2 FRIED RICE-1/2 CRANCE CKN BROCCOLI BEEF 3.10\n\n1 MDIUM DRINK\n\nSubTotal 33.25 TAK 2.78 Total 36.03 Master Card 36.03 Acct000000064702 AuthCode:NG.CCI Card detalls below EM: Contactless ML DEBIT MASTERCARD AID: A0000000041010\n\n1 E'D LOVE TO\n\nHEAR FROMYOU!\n\nShare your thoughts and receive a Free Smal1 A La Carte Entree w/purchase of 2-entree Plate.\n\nithin 2 days.go to pandsexgress.con/feedback.\n\nSurvey Code 2922-0232-5330-0081-1812-03 Emat1 address is required to receive the coupon code for participating in the survey.\n\nJoin the Panda tean General Marager wlth $10ck potential PandaCareers.con Custoner Copy",
+  "text_raw": "PURCHASE*\nPanda Express #0833\nLasgs\n(702)369-1108\n11/29/2022612:4PM -TOG\nOrder:502320 Servers Brenda M\n1 Bigger Plate 12.80\nFRIED RICE-1/2\nFRIED RICE-12\nBROCCOLIBEEF HYKTSRP 1.25\nCKN EGG ROLL 0.00\n1 Sma Entree CKN EGG ROLL 2.00\n1SMALL DRINK 11.30 2.80\n1Plate FRIED RICE-1/2\nFRIED RICE-1/2\nCRANCE CKN\nBROCCOLI BEEF 3.10\n1 MDIUM DRINK\nSubTotal 33.25\nTAK 2.78\nTotal 36.03\nMaster Card 36.03\nAcct000000064702\nAuthCode:NG.CCI\nCard detalls below\nEM: Contactless\nML DEBIT MASTERCARD\nAID: A0000000041010\n1 E'D LOVE TO\nHEAR FROMYOU!\nShare your thoughts and receive\na Free Smal1 A La Carte Entree\nw/purchase of  2-entree Plate.\nithin 2 days.go to\npandsexgress.con/feedback.\nSurvey Code\n2922-0232-5330-0081-1812-03\nEmat1 address is required to\nreceive the coupon code for\nparticipating in the survey.\nJoin the Panda tean\nGeneral Marager wlth $10ck potential\nPandaCareers.con\nCustoner Copy",
+  "n_regions": 44,
+  "n_accepted": 44,
+  "n_rejected": 0,
+  "mean_conf": 87.51,
+  "ocr_time_s": 6.085,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "PURCHASE*",
+      "confidence": 73.95,
+      "bbox": [
+        676,
+        80,
+        202,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0833",
+      "confidence": 89.27,
+      "bbox": [
+        638,
+        157,
+        266,
+        63
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Lasgs",
+      "confidence": 71.23,
+      "bbox": [
+        678,
+        206,
+        200,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(702)369-1108",
+      "confidence": 83.46,
+      "bbox": [
+        682,
+        228,
+        185,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/2022612:4PM -TOG",
+      "confidence": 80.9,
+      "bbox": [
+        486,
+        282,
+        537,
+        53
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order:502320 Servers Brenda M",
+      "confidence": 83.46,
+      "bbox": [
+        488,
+        305,
+        544,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Bigger Plate 12.80",
+      "confidence": 87.72,
+      "bbox": [
+        523,
+        358,
+        511,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2",
+      "confidence": 89.32,
+      "bbox": [
+        589,
+        396,
+        197,
+        35
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-12",
+      "confidence": 88.07,
+      "bbox": [
+        591,
+        420,
+        195,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLIBEEF HYKTSRP 1.25",
+      "confidence": 88.43,
+      "bbox": [
+        593,
+        448,
+        445,
+        64
+      ]
+    },
+    {
+      "region": 11,
+      "text": "CKN EGG ROLL 0.00",
+      "confidence": 91.66,
+      "bbox": [
+        596,
+        506,
+        441,
+        47
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 Sma Entree CKN EGG ROLL 2.00",
+      "confidence": 88.0,
+      "bbox": [
+        528,
+        529,
+        508,
+        60
+      ]
+    },
+    {
+      "region": 13,
+      "text": "1SMALL DRINK 11.30 2.80",
+      "confidence": 92.69,
+      "bbox": [
+        532,
+        570,
+        507,
+        64
+      ]
+    },
+    {
+      "region": 14,
+      "text": "1Plate FRIED RICE-1/2",
+      "confidence": 86.68,
+      "bbox": [
+        537,
+        617,
+        253,
+        51
+      ]
+    },
+    {
+      "region": 15,
+      "text": "FRIED RICE-1/2",
+      "confidence": 90.24,
+      "bbox": [
+        597,
+        657,
+        193,
+        37
+      ]
+    },
+    {
+      "region": 16,
+      "text": "CRANCE CKN",
+      "confidence": 76.78,
+      "bbox": [
+        597,
+        684,
+        143,
+        35
+      ]
+    },
+    {
+      "region": 17,
+      "text": "BROCCOLI BEEF 3.10",
+      "confidence": 92.27,
+      "bbox": [
+        598,
+        710,
+        446,
+        59
+      ]
+    },
+    {
+      "region": 18,
+      "text": "1 MDIUM DRINK",
+      "confidence": 85.33,
+      "bbox": [
+        532,
+        740,
+        193,
+        35
+      ]
+    },
+    {
+      "region": 19,
+      "text": "SubTotal 33.25",
+      "confidence": 83.51,
+      "bbox": [
+        700,
+        783,
+        343,
+        45
+      ]
+    },
+    {
+      "region": 20,
+      "text": "TAK 2.78",
+      "confidence": 95.99,
+      "bbox": [
+        709,
+        811,
+        332,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Total 36.03",
+      "confidence": 98.86,
+      "bbox": [
+        707,
+        834,
+        340,
+        66
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Master Card 36.03",
+      "confidence": 96.24,
+      "bbox": [
+        706,
+        915,
+        341,
+        60
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Acct000000064702",
+      "confidence": 93.62,
+      "bbox": [
+        709,
+        964,
+        243,
+        43
+      ]
+    },
+    {
+      "region": 24,
+      "text": "AuthCode:NG.CCI",
+      "confidence": 87.37,
+      "bbox": [
+        711,
+        992,
+        215,
+        43
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Card detalls below",
+      "confidence": 93.38,
+      "bbox": [
+        713,
+        1024,
+        265,
+        34
+      ]
+    },
+    {
+      "region": 26,
+      "text": "EM: Contactless",
+      "confidence": 96.45,
+      "bbox": [
+        500,
+        1084,
+        222,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ML DEBIT MASTERCARD",
+      "confidence": 83.74,
+      "bbox": [
+        500,
+        1105,
+        288,
+        38
+      ]
+    },
+    {
+      "region": 28,
+      "text": "AID: A0000000041010",
+      "confidence": 94.35,
+      "bbox": [
+        500,
+        1135,
+        264,
+        34
+      ]
+    },
+    {
+      "region": 29,
+      "text": "1 E'D LOVE TO",
+      "confidence": 69.82,
+      "bbox": [
+        543,
+        1239,
+        334,
+        54
+      ]
+    },
+    {
+      "region": 30,
+      "text": "HEAR FROMYOU!",
+      "confidence": 84.79,
+      "bbox": [
+        687,
+        1290,
+        199,
+        57
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Share your thoughts and receive",
+      "confidence": 87.32,
+      "bbox": [
+        582,
+        1340,
+        433,
+        40
+      ]
+    },
+    {
+      "region": 32,
+      "text": "a Free Smal1 A La Carte Entree",
+      "confidence": 86.35,
+      "bbox": [
+        582,
+        1367,
+        417,
+        39
+      ]
+    },
+    {
+      "region": 33,
+      "text": "w/purchase of  2-entree Plate.",
+      "confidence": 84.63,
+      "bbox": [
+        582,
+        1395,
+        426,
+        39
+      ]
+    },
+    {
+      "region": 34,
+      "text": "ithin 2 days.go to",
+      "confidence": 80.88,
+      "bbox": [
+        652,
+        1429,
+        282,
+        30
+      ]
+    },
+    {
+      "region": 35,
+      "text": "pandsexgress.con/feedback.",
+      "confidence": 92.22,
+      "bbox": [
+        624,
+        1448,
+        358,
+        39
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Survey Code",
+      "confidence": 85.49,
+      "bbox": [
+        709,
+        1508,
+        162,
+        30
+      ]
+    },
+    {
+      "region": 37,
+      "text": "2922-0232-5330-0081-1812-03",
+      "confidence": 95.1,
+      "bbox": [
+        613,
+        1525,
+        378,
+        41
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Emat1 address is required to",
+      "confidence": 84.48,
+      "bbox": [
+        604,
+        1587,
+        400,
+        30
+      ]
+    },
+    {
+      "region": 39,
+      "text": "receive the coupon code for",
+      "confidence": 88.61,
+      "bbox": [
+        611,
+        1613,
+        377,
+        32
+      ]
+    },
+    {
+      "region": 40,
+      "text": "participating in the survey.",
+      "confidence": 93.45,
+      "bbox": [
+        602,
+        1643,
+        386,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Join the Panda tean",
+      "confidence": 87.88,
+      "bbox": [
+        674,
+        1749,
+        277,
+        30
+      ]
+    },
+    {
+      "region": 42,
+      "text": "General Marager wlth $10ck potential",
+      "confidence": 80.03,
+      "bbox": [
+        554,
+        1777,
+        522,
+        30
+      ]
+    },
+    {
+      "region": 43,
+      "text": "PandaCareers.con",
+      "confidence": 96.69,
+      "bbox": [
+        696,
+        1803,
+        229,
+        32
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Custoner Copy",
+      "confidence": 89.59,
+      "bbox": [
+        680,
+        1881,
+        252,
+        59
+      ]
+    }
+  ]
+}

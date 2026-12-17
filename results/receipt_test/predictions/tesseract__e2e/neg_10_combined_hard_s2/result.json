@@ -1,0 +1,84 @@
+{
+  "image_id": "neg_10_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "rae ‘4 x Tote)",
+  "text_raw": "ot Ep ry\nANG hae a\nroca, Uy rt one\nOrr Boe\nrae ‘4 x Tote)\nlotay",
+  "n_regions": 6,
+  "n_accepted": 1,
+  "n_rejected": 5,
+  "mean_conf": 56.25,
+  "ocr_time_s": 0.881,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ot Ep ry",
+      "confidence": 44.0,
+      "bbox": [
+        764,
+        530,
+        113,
+        47
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ANG hae a",
+      "confidence": 14.67,
+      "bbox": [
+        758,
+        546,
+        175,
+        77
+      ]
+    },
+    {
+      "region": 3,
+      "text": "roca, Uy rt one",
+      "confidence": 41.0,
+      "bbox": [
+        750,
+        581,
+        128,
+        60
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Orr Boe",
+      "confidence": 36.0,
+      "bbox": [
+        792,
+        625,
+        114,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "rae ‘4 x Tote)",
+      "confidence": 56.25,
+      "bbox": [
+        824,
+        688,
+        94,
+        64
+      ]
+    },
+    {
+      "region": 6,
+      "text": "lotay",
+      "confidence": 41.0,
+      "bbox": [
+        813,
+        738,
+        59,
+        55
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRADER JOE'S\n\n00 Frant Stree\n\nSanta Cru.CA 9060 Store #0193 - 831-425-0140 OPEN 8:CNTO 9:COPH DAILY ALE TRANSACTION APRGSHSOHC CUT FRUITFULNEDLFY 160 It in rancsct lon2 Balance to pe MasterCard PAEN CFPRE IRAAC CLSTOMER COPY DEBIT MASTENCA *********42 .\n\nwb:**22313 LyEe:_CONTACTLESS Auth Code: N6AK1 TOTAL PUROHACE TLD: ***6000 $9.98 Please ratatn for your records\n\n0193 2 39.512 TEANS, 09-01-2316:56 DATE\n\nTHA YUFRHOPPNG AT TRADER JOE'S mw.traderjoes.com",
+  "text_raw": "TRADER JOE'S\n00 Frant Stree\nSanta Cru.CA 9060\nStore #0193 - 831-425-0140\nOPEN 8:CNTO 9:COPH DAILY\nALE TRANSACTION\nAPRGSHSOHC\nCUT FRUITFULNEDLFY 160\nIt in rancsct lon2\nBalance to pe\nMasterCard\nPAEN CFPRE IRAAC\nCLSTOMER COPY\nDEBIT MASTENCA *********42 .\nwb:**22313 LyEe:_CONTACTLESS Auth Code: N6AK1\nTOTAL PUROHACE TLD: ***6000\n$9.98\nPlease ratatn for your records\n0193 2 39.512 TEANS, 09-01-2316:56 DATE\nTHA YUFRHOPPNG AT\nTRADER JOE'S\nmw.traderjoes.com",
+  "n_regions": 22,
+  "n_accepted": 22,
+  "n_rejected": 0,
+  "mean_conf": 82.13,
+  "ocr_time_s": 1.666,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 90.91,
+      "bbox": [
+        344,
+        132,
+        861,
+        135
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Frant Stree",
+      "confidence": 93.96,
+      "bbox": [
+        584,
+        383,
+        359,
+        74
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru.CA 9060",
+      "confidence": 85.74,
+      "bbox": [
+        410,
+        430,
+        605,
+        61
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 91.72,
+      "bbox": [
+        469,
+        473,
+        579,
+        73
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CNTO 9:COPH DAILY",
+      "confidence": 76.39,
+      "bbox": [
+        429,
+        556,
+        586,
+        78
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 87.84,
+      "bbox": [
+        576,
+        650,
+        358,
+        65
+      ]
+    },
+    {
+      "region": 7,
+      "text": "APRGSHSOHC",
+      "confidence": 62.27,
+      "bbox": [
+        340,
+        770,
+        511,
+        67
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFULNEDLFY 160",
+      "confidence": 82.0,
+      "bbox": [
+        337,
+        816,
+        517,
+        76
+      ]
+    },
+    {
+      "region": 9,
+      "text": "It in rancsct lon2",
+      "confidence": 74.31,
+      "bbox": [
+        292,
+        895,
+        479,
+        76
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pe",
+      "confidence": 76.55,
+      "bbox": [
+        293,
+        933,
+        304,
+        84
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 94.19,
+      "bbox": [
+        292,
+        989,
+        226,
+        61
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAEN CFPRE IRAAC",
+      "confidence": 70.41,
+      "bbox": [
+        346,
+        1104,
+        719,
+        91
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 85.87,
+      "bbox": [
+        532,
+        1164,
+        295,
+        65
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTENCA *********42 .",
+      "confidence": 72.43,
+      "bbox": [
+        285,
+        1210,
+        902,
+        105
+      ]
+    },
+    {
+      "region": 15,
+      "text": "wb:**22313 LyEe:_CONTACTLESS Auth Code: N6AK1",
+      "confidence": 66.85,
+      "bbox": [
+        284,
+        1289,
+        903,
+        103
+      ]
+    },
+    {
+      "region": 16,
+      "text": "TOTAL PUROHACE TLD: ***6000",
+      "confidence": 73.76,
+      "bbox": [
+        283,
+        1337,
+        902,
+        95
+      ]
+    },
+    {
+      "region": 17,
+      "text": "$9.98",
+      "confidence": 90.84,
+      "bbox": [
+        1060,
+        1387,
+        127,
+        66
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratatn for your records",
+      "confidence": 93.99,
+      "bbox": [
+        403,
+        1493,
+        643,
+        82
+      ]
+    },
+    {
+      "region": 19,
+      "text": "0193 2 39.512 TEANS, 09-01-2316:56 DATE",
+      "confidence": 89.32,
+      "bbox": [
+        300,
+        1704,
+        848,
+        125
+      ]
+    },
+    {
+      "region": 20,
+      "text": "THA YUFRHOPPNG AT",
+      "confidence": 74.6,
+      "bbox": [
+        455,
+        1825,
+        541,
+        83
+      ]
+    },
+    {
+      "region": 21,
+      "text": "TRADER JOE'S",
+      "confidence": 92.51,
+      "bbox": [
+        589,
+        1879,
+        273,
+        65
+      ]
+    },
+    {
+      "region": 22,
+      "text": "mw.traderjoes.com",
+      "confidence": 80.33,
+      "bbox": [
+        521,
+        1921,
+        398,
+        72
+      ]
+    }
+  ]
+}

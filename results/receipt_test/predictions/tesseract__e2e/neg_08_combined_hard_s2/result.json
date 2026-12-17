@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_08_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "",
+  "text_raw": "nite\nIng be}\nSeapay\n:",
+  "n_regions": 4,
+  "n_accepted": 0,
+  "n_rejected": 4,
+  "mean_conf": null,
+  "ocr_time_s": 0.75,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "nite",
+      "confidence": 0.0,
+      "bbox": [
+        690,
+        924,
+        101,
+        52
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ing be}",
+      "confidence": 37.5,
+      "bbox": [
+        690,
+        959,
+        104,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Seapay",
+      "confidence": 9.0,
+      "bbox": [
+        654,
+        973,
+        80,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": ":",
+      "confidence": 30.0,
+      "bbox": [
+        784,
+        1033,
+        2,
+        2
+      ]
+    }
+  ]
+}

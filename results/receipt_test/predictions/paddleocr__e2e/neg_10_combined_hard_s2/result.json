@@ -1,0 +1,249 @@
+{
+  "image_id": "neg_10_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "xxPURCHASEx\n\n[Page number: 108]\n\nnda 12.80 FRIED RICE IL -1/2 1.25 CKN Total SubTotal TAX 3.10 Master Card Contactless *Card details below AuthCode:NGLCCI Acctxxxxxxx4702 36.03 A0000000041010 DEBIT MASTERCARD WE'D LOVE TO Share your thoughts and receive a HEAR FROM YOU!\n\nw/purchase ot a 2-entree Plate. Free Smal1 A La Carte Entree Wi thin 2 days, go to pandaexpress.com/feedback 2922-0232-5330-0081-1812-03 Survey Code participating in the survey. *Email address is required to receive the coupon code for ******************************x ************************************** Join the Panda team!\n\n*General Manager with $100k potential PandaCareers.com *********x**x**********x***x**x***x Customer Copy x",
+  "text_raw": "xxPURCHASEx\n108\nnda\n12.80\nFRIED RICE IL -1/2 1.25\nCKN\nTotal SubTotal TAX 3.10\nMaster Card\nContactless *Card details below AuthCode:NGLCCI Acctxxxxxxx4702 36.03\nA0000000041010 DEBIT MASTERCARD\nWE'D LOVE TO\nShare your thoughts and receive a HEAR FROM YOU!\nw/purchase ot a 2-entree Plate. Free Smal1 A La Carte Entree Wi thin 2 days, go to\npandaexpress.com/feedback\n2922-0232-5330-0081-1812-03 Survey Code\nparticipating in the survey. *Email address is required to receive the coupon code for\n******************************x\n************************************** Join the Panda team!\n*General Manager with $100k potential PandaCareers.com\n*********x**x**********x***x**x***x\nCustomer Copy x",
+  "n_regions": 21,
+  "n_accepted": 21,
+  "n_rejected": 0,
+  "mean_conf": 90.03,
+  "ocr_time_s": 5.517,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "xxPURCHASEx",
+      "confidence": 88.01,
+      "bbox": [
+        944,
+        119,
+        183,
+        133
+      ]
+    },
+    {
+      "region": 2,
+      "text": "108",
+      "confidence": 97.61,
+      "bbox": [
+        1028,
+        288,
+        65,
+        43
+      ]
+    },
+    {
+      "region": 3,
+      "text": "nda",
+      "confidence": 72.71,
+      "bbox": [
+        1118,
+        400,
+        42,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "12.80",
+      "confidence": 97.79,
+      "bbox": [
+        1100,
+        438,
+        78,
+        59
+      ]
+    },
+    {
+      "region": 5,
+      "text": "FRIED RICE IL -1/2 1.25",
+      "confidence": 88.11,
+      "bbox": [
+        756,
+        500,
+        396,
+        132
+      ]
+    },
+    {
+      "region": 6,
+      "text": "CKN",
+      "confidence": 99.26,
+      "bbox": [
+        834,
+        590,
+        53,
+        39
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Total SubTotal TAX 3.10",
+      "confidence": 99.36,
+      "bbox": [
+        804,
+        677,
+        308,
+        121
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Master Card",
+      "confidence": 97.41,
+      "bbox": [
+        774,
+        797,
+        169,
+        104
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Contactless *Card details below AuthCode:NGLCCI Acctxxxxxxx4702 36.03",
+      "confidence": 93.84,
+      "bbox": [
+        596,
+        841,
+        482,
+        161
+      ]
+    },
+    {
+      "region": 10,
+      "text": "A0000000041010 DEBIT MASTERCARD",
+      "confidence": 98.07,
+      "bbox": [
+        584,
+        915,
+        240,
+        124
+      ]
+    },
+    {
+      "region": 11,
+      "text": "WE'D LOVE TO",
+      "confidence": 85.89,
+      "bbox": [
+        679,
+        1090,
+        191,
+        98
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Share your thoughts and receive a HEAR FROM YOU!",
+      "confidence": 96.58,
+      "bbox": [
+        532,
+        1139,
+        431,
+        163
+      ]
+    },
+    {
+      "region": 13,
+      "text": "w/purchase ot a 2-entree Plate. Free Smal1 A La Carte Entree Wi thin 2 days, go to",
+      "confidence": 92.3,
+      "bbox": [
+        518,
+        1198,
+        423,
+        168
+      ]
+    },
+    {
+      "region": 14,
+      "text": "pandaexpress.com/feedback",
+      "confidence": 99.53,
+      "bbox": [
+        547,
+        1295,
+        348,
+        98
+      ]
+    },
+    {
+      "region": 15,
+      "text": "2922-0232-5330-0081-1812-03 Survey Code",
+      "confidence": 97.66,
+      "bbox": [
+        508,
+        1363,
+        383,
+        115
+      ]
+    },
+    {
+      "region": 16,
+      "text": "participating in the survey. *Email address is required to receive the coupon code for",
+      "confidence": 94.7,
+      "bbox": [
+        455,
+        1434,
+        437,
+        153
+      ]
+    },
+    {
+      "region": 17,
+      "text": "******************************x",
+      "confidence": 60.25,
+      "bbox": [
+        389,
+        1522,
+        524,
+        96
+      ]
+    },
+    {
+      "region": 18,
+      "text": "************************************** Join the Panda team!",
+      "confidence": 79.7,
+      "bbox": [
+        370,
+        1586,
+        543,
+        114
+      ]
+    },
+    {
+      "region": 19,
+      "text": "*General Manager with $100k potential PandaCareers.com",
+      "confidence": 95.93,
+      "bbox": [
+        346,
+        1646,
+        559,
+        115
+      ]
+    },
+    {
+      "region": 20,
+      "text": "*********x**x**********x***x**x***x",
+      "confidence": 62.18,
+      "bbox": [
+        329,
+        1719,
+        560,
+        76
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Customer Copy x",
+      "confidence": 93.82,
+      "bbox": [
+        461,
+        1797,
+        271,
+        80
+      ]
+    }
+  ]
+}

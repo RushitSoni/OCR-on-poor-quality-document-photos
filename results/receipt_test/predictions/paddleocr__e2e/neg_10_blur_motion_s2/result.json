@@ -1,0 +1,40 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": ".4 EONED",
+  "text_raw": ".4\nEONED",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 58.2,
+  "ocr_time_s": 9.005,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": ".4",
+      "confidence": 50.16,
+      "bbox": [
+        962,
+        834,
+        87,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "EONED",
+      "confidence": 66.24,
+      "bbox": [
+        700,
+        1239,
+        179,
+        54
+      ]
+    }
+  ]
+}

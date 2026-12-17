@@ -1,0 +1,73 @@
+{
+  "image_id": "neg_04_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "ve ve",
+  "text_raw": "** Gedeteles **\nve\nnm\neuIU\nve",
+  "n_regions": 5,
+  "n_accepted": 2,
+  "n_rejected": 3,
+  "mean_conf": 89.0,
+  "ocr_time_s": 0.854,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "** Gedeteles **",
+      "confidence": 17.0,
+      "bbox": [
+        705,
+        672,
+        184,
+        12
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ve",
+      "confidence": 88.0,
+      "bbox": [
+        619,
+        1588,
+        23,
+        10
+      ]
+    },
+    {
+      "region": 3,
+      "text": "nm",
+      "confidence": 0.0,
+      "bbox": [
+        605,
+        1609,
+        91,
+        10
+      ]
+    },
+    {
+      "region": 4,
+      "text": "euIU",
+      "confidence": 0.0,
+      "bbox": [
+        600,
+        1629,
+        57,
+        13
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ve",
+      "confidence": 90.0,
+      "bbox": [
+        618,
+        1655,
+        23,
+        11
+      ]
+    }
+  ]
+}

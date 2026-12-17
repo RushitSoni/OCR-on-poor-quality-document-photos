@@ -1,0 +1,51 @@
+{
+  "image_id": "neg_07_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "",
+  "text_raw": "yr i e\na\\lund 9” aie oes\ncay",
+  "n_regions": 3,
+  "n_accepted": 0,
+  "n_rejected": 3,
+  "mean_conf": null,
+  "ocr_time_s": 0.82,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "yr i e",
+      "confidence": 27.67,
+      "bbox": [
+        1130,
+        1581,
+        183,
+        26
+      ]
+    },
+    {
+      "region": 2,
+      "text": "a\\lund 9” aie oes",
+      "confidence": 10.25,
+      "bbox": [
+        1037,
+        1601,
+        263,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "cay",
+      "confidence": 48.0,
+      "bbox": [
+        1053,
+        1634,
+        29,
+        22
+      ]
+    }
+  ]
+}

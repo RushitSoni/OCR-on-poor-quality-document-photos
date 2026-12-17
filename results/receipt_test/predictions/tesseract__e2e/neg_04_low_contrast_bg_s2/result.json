@@ -1,0 +1,689 @@
+{
+  "image_id": "neg_04_low_contrast_bg_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "de +? 089 ~\n\n[Page number: 777]\n\n| 24 Stunden | Ur Sie 23,00 1 23,00 ER 23,00 EuR 9,00 EuR Typ Nett 17,008 1,50 4, 0 oe Kundenbeleg + + 25.10.2023 9265 093361 Bezahlung Contactless DEBIT MASTERCARD Wr.\n\nW-Nr. 158618107 Genehnigungs-Wr. 591221 Terninal-ID 69085549 Pos-Info 00 075 00 AS-Zeit 25.10. 16:12 Uhr EHV-Daten 0000008001//// /3F0002///0181BCFC/80 Betrag EUR 23,00 Autorisierung erfolgt Bitte Beleg aufbewahren st teuernummer : 143/528/10038 i 130499587 Kassen-ID: Cpt\n\n25.10.2023 F 16:12:45 -3-\n\nTSE Daten ‘tion a i 326362 sant 25.10.2023 16:12:44 Ende 25.10.2023 16:12:44 naturzéhler 1963876 | 332 1482690799AF 1 109189254544 1436 | aaa tur 6p8CAo7WbrT9TCGpHYcV86sYNVxMmesSU | xAYFVGOBMKA==",
+  "text_raw": "‘Mugenduber,\nde\n+? 089 ~\n| . MatsApp 5\n017) - 13 75\n777\n| 24 Stunden\n| Ur Sie\nWw, hugendype ete\nelgg\n23,00 1\n23,00 ER\n23,00 EuR\nad.\n9,00 EuR\nTyp\nMist\nNett\n17,008 1,50 4, 0 oe\n_\n**\nKundenbeleg + +\nDatun:\n25.10.2023\nUbrzeit: 16:12:45 unr\nBeles-Hr,\n9265\nTrace-Hr,\n093361\nBezahlung\nContactless\nDEBIT MASTERCARD\nWr.\n‘snbaesaese884702 0000\nW-Nr. 158618107\nGenehnigungs-Wr. 591221\nTerninal-ID 69085549\nPos-Info 00 075 00\nAS-Zeit 25.10. 16:12 Uhr\nEHV-Daten 0000008001////\n/3F0002///0181BCFC/80\nBetrag EUR 23,00\nAutorisierung erfolgt\nBitte Beleg aufbewahren\nst teuernummer : 143/528/10038\nist tar,\ni 130499587\nKassen-ID: Cpt\nclad pecan\n25.10.2023 F 16:12:45 -3-\nFh\nTSE Daten\n‘tion a i 326362\nsant 25.10.2023 16:12:44\nEnde 25.10.2023 16:12:44\nnaturzéhler 1963876\nSenleviaser 5D4254AEC 1DF2ED207 14468189067\n| 332 1482690799AF 1 109189254544 1436\n| aaa tur 6p8CAo7WbrT9TCGpHYcV86sYNVxMmesSU\n1DgcOZaufq13B 1xqHvAZSHaBZg1kXxBB63W9FSUK9C\n| xAYFVGOBMKA==",
+  "n_regions": 61,
+  "n_accepted": 42,
+  "n_rejected": 19,
+  "mean_conf": 74.94,
+  "ocr_time_s": 1.243,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "‘Mugenduber,",
+      "confidence": 0.0,
+      "bbox": [
+        638,
+        39,
+        369,
+        166
+      ]
+    },
+    {
+      "region": 2,
+      "text": "de",
+      "confidence": 96.0,
+      "bbox": [
+        989,
+        130,
+        48,
+        38
+      ]
+    },
+    {
+      "region": 3,
+      "text": "+? 089 ~",
+      "confidence": 67.33,
+      "bbox": [
+        758,
+        236,
+        67,
+        16
+      ]
+    },
+    {
+      "region": 4,
+      "text": "| . MatsApp 5",
+      "confidence": 35.5,
+      "bbox": [
+        629,
+        247,
+        212,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "017) - 13 75",
+      "confidence": 49.25,
+      "bbox": [
+        799,
+        260,
+        107,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "777",
+      "confidence": 75.0,
+      "bbox": [
+        918,
+        277,
+        24,
+        16
+      ]
+    },
+    {
+      "region": 7,
+      "text": "| 24 Stunden",
+      "confidence": 63.0,
+      "bbox": [
+        626,
+        290,
+        169,
+        31
+      ]
+    },
+    {
+      "region": 8,
+      "text": "| Ur Sie",
+      "confidence": 93.0,
+      "bbox": [
+        625,
+        313,
+        243,
+        19
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ww, hugendype ete",
+      "confidence": 28.0,
+      "bbox": [
+        749,
+        315,
+        205,
+        40
+      ]
+    },
+    {
+      "region": 10,
+      "text": "elgg",
+      "confidence": 24.0,
+      "bbox": [
+        856,
+        316,
+        47,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "23,00 1",
+      "confidence": 56.5,
+      "bbox": [
+        913,
+        476,
+        83,
+        25
+      ]
+    },
+    {
+      "region": 12,
+      "text": "23,00 ER",
+      "confidence": 69.0,
+      "bbox": [
+        910,
+        499,
+        78,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "23,00 EuR",
+      "confidence": 83.0,
+      "bbox": [
+        907,
+        557,
+        77,
+        24
+      ]
+    },
+    {
+      "region": 14,
+      "text": "ad.",
+      "confidence": 15.0,
+      "bbox": [
+        871,
+        584,
+        121,
+        14
+      ]
+    },
+    {
+      "region": 15,
+      "text": "9,00 EuR",
+      "confidence": 89.5,
+      "bbox": [
+        913,
+        603,
+        68,
+        22
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Typ",
+      "confidence": 96.0,
+      "bbox": [
+        631,
+        620,
+        26,
+        20
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Mist",
+      "confidence": 36.0,
+      "bbox": [
+        759,
+        633,
+        34,
+        19
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Nett",
+      "confidence": 85.0,
+      "bbox": [
+        841,
+        642,
+        32,
+        18
+      ]
+    },
+    {
+      "region": 19,
+      "text": "17,008 1,50 4, 0 oe",
+      "confidence": 52.6,
+      "bbox": [
+        632,
+        644,
+        345,
+        56
+      ]
+    },
+    {
+      "region": 20,
+      "text": "_",
+      "confidence": 73.0,
+      "bbox": [
+        814,
+        693,
+        13,
+        2
+      ]
+    },
+    {
+      "region": 21,
+      "text": "**",
+      "confidence": 49.0,
+      "bbox": [
+        726,
+        724,
+        25,
+        12
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Kundenbeleg + +",
+      "confidence": 69.67,
+      "bbox": [
+        770,
+        726,
+        140,
+        25
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Datun:",
+      "confidence": 46.0,
+      "bbox": [
+        685,
+        755,
+        39,
+        32
+      ]
+    },
+    {
+      "region": 24,
+      "text": "25.10.2023",
+      "confidence": 90.0,
+      "bbox": [
+        780,
+        771,
+        66,
+        17
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Ubrzeit: 16:12:45 unr",
+      "confidence": 49.33,
+      "bbox": [
+        684,
+        786,
+        160,
+        24
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Beles-Hr,",
+      "confidence": 37.0,
+      "bbox": [
+        683,
+        801,
+        58,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "9265",
+      "confidence": 95.0,
+      "bbox": [
+        818,
+        819,
+        25,
+        13
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Trace-Hr,",
+      "confidence": 48.0,
+      "bbox": [
+        682,
+        823,
+        58,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "093361",
+      "confidence": 73.0,
+      "bbox": [
+        803,
+        840,
+        37,
+        15
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Bezahlung",
+      "confidence": 71.0,
+      "bbox": [
+        769,
+        883,
+        78,
+        22
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Contactless",
+      "confidence": 84.0,
+      "bbox": [
+        759,
+        905,
+        95,
+        20
+      ]
+    },
+    {
+      "region": 32,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 94.0,
+      "bbox": [
+        735,
+        926,
+        140,
+        22
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Wr.",
+      "confidence": 58.0,
+      "bbox": [
+        673,
+        966,
+        18,
+        12
+      ]
+    },
+    {
+      "region": 34,
+      "text": "‘snbaesaese884702 0000",
+      "confidence": 47.5,
+      "bbox": [
+        672,
+        989,
+        139,
+        18
+      ]
+    },
+    {
+      "region": 35,
+      "text": "W-Nr. 158618107",
+      "confidence": 67.0,
+      "bbox": [
+        671,
+        1003,
+        159,
+        28
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Genehnigungs-Wr. 591221",
+      "confidence": 63.0,
+      "bbox": [
+        669,
+        1032,
+        158,
+        19
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Terninal-ID 69085549",
+      "confidence": 80.0,
+      "bbox": [
+        669,
+        1054,
+        157,
+        18
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Pos-Info 00 075 00",
+      "confidence": 86.75,
+      "bbox": [
+        667,
+        1076,
+        158,
+        18
+      ]
+    },
+    {
+      "region": 39,
+      "text": "AS-Zeit 25.10. 16:12 Uhr",
+      "confidence": 82.0,
+      "bbox": [
+        665,
+        1098,
+        158,
+        18
+      ]
+    },
+    {
+      "region": 40,
+      "text": "EHV-Daten 0000008001////",
+      "confidence": 56.0,
+      "bbox": [
+        663,
+        1142,
+        157,
+        18
+      ]
+    },
+    {
+      "region": 41,
+      "text": "/3F0002///0181BCFC/80",
+      "confidence": 51.0,
+      "bbox": [
+        662,
+        1164,
+        137,
+        16
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Betrag EUR 23,00",
+      "confidence": 89.0,
+      "bbox": [
+        658,
+        1207,
+        157,
+        16
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Autorisierung erfolgt",
+      "confidence": 89.5,
+      "bbox": [
+        691,
+        1253,
+        180,
+        35
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Bitte Beleg aufbewahren",
+      "confidence": 91.67,
+      "bbox": [
+        679,
+        1307,
+        197,
+        18
+      ]
+    },
+    {
+      "region": 45,
+      "text": "st teuernummer : 143/528/10038",
+      "confidence": 74.75,
+      "bbox": [
+        584,
+        1374,
+        337,
+        42
+      ]
+    },
+    {
+      "region": 46,
+      "text": "ist tar,",
+      "confidence": 36.0,
+      "bbox": [
+        584,
+        1388,
+        77,
+        49
+      ]
+    },
+    {
+      "region": 47,
+      "text": "i 130499587",
+      "confidence": 53.5,
+      "bbox": [
+        667,
+        1413,
+        252,
+        15
+      ]
+    },
+    {
+      "region": 48,
+      "text": "Kassen-ID: Cpt",
+      "confidence": 57.0,
+      "bbox": [
+        582,
+        1431,
+        193,
+        26
+      ]
+    },
+    {
+      "region": 49,
+      "text": "clad pecan",
+      "confidence": 3.0,
+      "bbox": [
+        797,
+        1430,
+        120,
+        43
+      ]
+    },
+    {
+      "region": 50,
+      "text": "25.10.2023 F 16:12:45 -3-",
+      "confidence": 69.5,
+      "bbox": [
+        581,
+        1455,
+        300,
+        15
+      ]
+    },
+    {
+      "region": 51,
+      "text": "Fh",
+      "confidence": 32.0,
+      "bbox": [
+        882,
+        1475,
+        32,
+        15
+      ]
+    },
+    {
+      "region": 52,
+      "text": "TSE Daten",
+      "confidence": 96.0,
+      "bbox": [
+        577,
+        1520,
+        78,
+        14
+      ]
+    },
+    {
+      "region": 53,
+      "text": "‘tion a i 326362",
+      "confidence": 71.25,
+      "bbox": [
+        638,
+        1536,
+        270,
+        18
+      ]
+    },
+    {
+      "region": 54,
+      "text": "sant 25.10.2023 16:12:44",
+      "confidence": 76.33,
+      "bbox": [
+        573,
+        1540,
+        334,
+        36
+      ]
+    },
+    {
+      "region": 55,
+      "text": "Ende 25.10.2023 16:12:44",
+      "confidence": 93.0,
+      "bbox": [
+        573,
+        1577,
+        331,
+        20
+      ]
+    },
+    {
+      "region": 56,
+      "text": "naturzéhler 1963876",
+      "confidence": 62.0,
+      "bbox": [
+        597,
+        1597,
+        306,
+        20
+      ]
+    },
+    {
+      "region": 57,
+      "text": "Senleviaser 5D4254AEC 1DF2ED207 14468189067",
+      "confidence": 44.0,
+      "bbox": [
+        569,
+        1599,
+        357,
+        47
+      ]
+    },
+    {
+      "region": 58,
+      "text": "| 332 1482690799AF 1 109189254544 1436",
+      "confidence": 74.5,
+      "bbox": [
+        547,
+        1635,
+        319,
+        30
+      ]
+    },
+    {
+      "region": 59,
+      "text": "| aaa tur 6p8CAo7WbrT9TCGpHYcV86sYNVxMmesSU",
+      "confidence": 51.0,
+      "bbox": [
+        545,
+        1644,
+        376,
+        38
+      ]
+    },
+    {
+      "region": 60,
+      "text": "1DgcOZaufq13B 1xqHvAZSHaBZg1kXxBB63W9FSUK9C",
+      "confidence": 25.5,
+      "bbox": [
+        567,
+        1677,
+        353,
+        25
+      ]
+    },
+    {
+      "region": 61,
+      "text": "| xAYFVGOBMKA==",
+      "confidence": 52.0,
+      "bbox": [
+        543,
+        1705,
+        132,
+        16
+      ]
+    }
+  ]
+}

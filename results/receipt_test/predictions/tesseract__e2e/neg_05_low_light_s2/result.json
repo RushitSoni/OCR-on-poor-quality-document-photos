@@ -1,0 +1,293 @@
+{
+  "image_id": "neg_05_low_light_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRADER JOE'S\n\n00 Front Street\n\nStore #0193 - 831-425-0140 OPEN 8:CJAM TO 9:00PM DATLY VALE TRANSACTION WRAP ORG SOLTHWEST CHICK CUT FRUITFUL MEDLEY 16 0 Items in Trargaction:2 Balance to pay MasterCard AR CONTACTLESS Auth Code: N64K 4H TOTAL PURCHASE $9.98 Please ratain for your records N, Natalie STORE TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "TRADER JOE'S\n00 Front Street\nsanta Cruz, CA 95060\nStore #0193 - 831-425-0140\nOPEN 8:CJAM TO 9:00PM DATLY\nVALE TRANSACTION\nWRAP ORG SOLTHWEST CHICK\nCUT FRUITFUL MEDLEY 16 0\nItems in Trargaction:2\nBalance to pay\nMasterCard\nPAYMENT CAR) PURCHASE TRANS AC LGN\nCUSTOMER COPY :\nDEBIT MASTERGA 2) PERAK RA KEE ATP\nAR CONTACTLESS Auth Code: N64K 4H\nMID: -&KERERDT 13 TI: “k++ H000\nTOTAL PURCHASE\n$9.98\nPlease ratain for your records\nN, Natalie\nSTORE TRANS. DATE\n0193 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nWw. traderjoes cut",
+  "n_regions": 25,
+  "n_accepted": 19,
+  "n_rejected": 6,
+  "mean_conf": 80.61,
+  "ocr_time_s": 1.313,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 70.5,
+      "bbox": [
+        351,
+        143,
+        846,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 52.0,
+      "bbox": [
+        596,
+        399,
+        336,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa Cruz, CA 95060",
+      "confidence": 34.5,
+      "bbox": [
+        413,
+        438,
+        620,
+        60
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 93.25,
+      "bbox": [
+        486,
+        482,
+        554,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO 9:00PM DATLY",
+      "confidence": 81.0,
+      "bbox": [
+        435,
+        567,
+        573,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "VALE TRANSACTION",
+      "confidence": 75.5,
+      "bbox": [
+        589,
+        658,
+        341,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHWEST CHICK",
+      "confidence": 77.25,
+      "bbox": [
+        341,
+        776,
+        510,
+        65
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0",
+      "confidence": 90.6,
+      "bbox": [
+        343,
+        821,
+        508,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Trargaction:2",
+      "confidence": 77.0,
+      "bbox": [
+        302,
+        907,
+        461,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay",
+      "confidence": 95.0,
+      "bbox": [
+        299,
+        948,
+        289,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 96.0,
+      "bbox": [
+        298,
+        991,
+        209,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAR) PURCHASE TRANS AC LGN",
+      "confidence": 48.83,
+      "bbox": [
+        359,
+        1121,
+        698,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CUSTOMER COPY :",
+      "confidence": 35.67,
+      "bbox": [
+        547,
+        1169,
+        448,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERGA 2) PERAK RA KEE ATP",
+      "confidence": 27.86,
+      "bbox": [
+        292,
+        1240,
+        890,
+        65
+      ]
+    },
+    {
+      "region": 15,
+      "text": "AR CONTACTLESS Auth Code: N64K 4H",
+      "confidence": 78.0,
+      "bbox": [
+        298,
+        1286,
+        883,
+        77
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID: -&KERERDT 13 TI: “k++ H000",
+      "confidence": 27.67,
+      "bbox": [
+        290,
+        1325,
+        889,
+        64
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE",
+      "confidence": 53.5,
+      "bbox": [
+        296,
+        1370,
+        282,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "$9.98",
+      "confidence": 52.0,
+      "bbox": [
+        1074,
+        1394,
+        104,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Please ratain for your records",
+      "confidence": 93.4,
+      "bbox": [
+        412,
+        1500,
+        633,
+        55
+      ]
+    },
+    {
+      "region": 20,
+      "text": "N, Natalie",
+      "confidence": 94.0,
+      "bbox": [
+        283,
+        1666,
+        204,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "STORE TRANS. DATE",
+      "confidence": 86.67,
+      "bbox": [
+        301,
+        1706,
+        630,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 78.5,
+      "bbox": [
+        321,
+        1749,
+        823,
+        63
+      ]
+    },
+    {
+      "region": 23,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 92.4,
+      "bbox": [
+        465,
+        1838,
+        522,
+        53
+      ]
+    },
+    {
+      "region": 24,
+      "text": "TRADER JOE'S",
+      "confidence": 95.0,
+      "bbox": [
+        598,
+        1885,
+        251,
+        42
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Ww. traderjoes cut",
+      "confidence": 45.33,
+      "bbox": [
+        533,
+        1925,
+        379,
+        51
+      ]
+    }
+  ]
+}

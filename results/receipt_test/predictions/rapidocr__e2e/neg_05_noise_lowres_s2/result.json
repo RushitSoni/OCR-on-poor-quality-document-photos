@@ -1,0 +1,282 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TKADER JOE'S\n\n00 Front Street\n\nSanta Cru? CA 95060 Store #0193-831-425-0140 OPEN8:CJAMTO9:OOPMDAILY ALE TRANSACTION WRAP ORG SOLTHWESI CHICK $5.99 CUTFRUITFUL MEOLEY 160 $3.99 Items in Transaction:2 Balance to pay 99.98 MasterCard $9.98 PAYMENE CAF PURCHASE TRANSAC GN CLSTOMER COPY DEBIT MASTERCARD ****+*4702 EIC1Z*+*****OIW TYDe:CONTACTLESS Auth Code: N64K4H TOTAL PURCHASE 11O: 串**6000 8664 Please ratain for your records N,Natalie STORE TILI TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADERJOE'S ww.traderjoes.con",
+  "text_raw": "TKADER JOE'S\n00 Front Street\nSanta Cru? CA 95060\nStore #0193-831-425-0140\nOPEN8:CJAMTO9:OOPMDAILY\nALE TRANSACTION\nWRAP ORG SOLTHWESI CHICK $5.99\nCUTFRUITFUL MEOLEY 160 $3.99\nItems in Transaction:2\nBalance to pay 99.98\nMasterCard $9.98\nPAYMENE CAF PURCHASE TRANSAC GN\nCLSTOMER COPY\nDEBIT MASTERCARD ****+*4702\nEIC1Z*+*****OIW TYDe:CONTACTLESS Auth Code: N64K4H\nTOTAL PURCHASE 11O: 串**6000\n8664\nPlease ratain for your records\nN,Natalie\nSTORE TILI TRANS. DATE\n0193 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADERJOE'S\nww.traderjoes.con",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 81.11,
+  "ocr_time_s": 2.096,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 81.89,
+      "bbox": [
+        130,
+        50,
+        324,
+        43
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 85.18,
+      "bbox": [
+        222,
+        146,
+        133,
+        25
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru? CA 95060",
+      "confidence": 78.27,
+      "bbox": [
+        154,
+        162,
+        229,
+        22
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193-831-425-0140",
+      "confidence": 88.56,
+      "bbox": [
+        180,
+        179,
+        216,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN8:CJAMTO9:OOPMDAILY",
+      "confidence": 87.53,
+      "bbox": [
+        161,
+        211,
+        223,
+        24
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 85.41,
+      "bbox": [
+        217,
+        244,
+        137,
+        23
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHWESI CHICK $5.99",
+      "confidence": 83.36,
+      "bbox": [
+        127,
+        290,
+        330,
+        29
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUTFRUITFUL MEOLEY 160 $3.99",
+      "confidence": 81.77,
+      "bbox": [
+        128,
+        307,
+        328,
+        29
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 86.24,
+      "bbox": [
+        112,
+        338,
+        179,
+        27
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay 99.98",
+      "confidence": 77.41,
+      "bbox": [
+        111,
+        355,
+        343,
+        30
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 84.21,
+      "bbox": [
+        110,
+        372,
+        343,
+        29
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENE CAF PURCHASE TRANSAC GN",
+      "confidence": 84.29,
+      "bbox": [
+        131,
+        420,
+        271,
+        28
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 87.52,
+      "bbox": [
+        202,
+        437,
+        110,
+        24
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ****+*4702",
+      "confidence": 70.67,
+      "bbox": [
+        107,
+        466,
+        342,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "EIC1Z*+*****OIW TYDe:CONTACTLESS Auth Code: N64K4H",
+      "confidence": 76.2,
+      "bbox": [
+        107,
+        483,
+        341,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": "TOTAL PURCHASE 11O: 串**6000",
+      "confidence": 67.51,
+      "bbox": [
+        108,
+        503,
+        340,
+        35
+      ]
+    },
+    {
+      "region": 17,
+      "text": "8664",
+      "confidence": 55.06,
+      "bbox": [
+        401,
+        523,
+        47,
+        22
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain for your records",
+      "confidence": 86.35,
+      "bbox": [
+        152,
+        563,
+        245,
+        29
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N,Natalie",
+      "confidence": 83.48,
+      "bbox": [
+        102,
+        625,
+        87,
+        23
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILI TRANS. DATE",
+      "confidence": 73.5,
+      "bbox": [
+        110,
+        640,
+        247,
+        31
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 80.61,
+      "bbox": [
+        117,
+        658,
+        318,
+        31
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 88.91,
+      "bbox": [
+        173,
+        689,
+        203,
+        29
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADERJOE'S",
+      "confidence": 84.7,
+      "bbox": [
+        225,
+        710,
+        99,
+        21
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderjoes.con",
+      "confidence": 87.92,
+      "bbox": [
+        198,
+        725,
+        149,
+        23
+      ]
+    }
+  ]
+}

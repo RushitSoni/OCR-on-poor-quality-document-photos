@@ -1,0 +1,183 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TKADER JOE'S\n\n00 Front Street -831-425-0140 95060\n\nSanta Cruz. OPEN 8:CJAM TO 9:0OPM DAILY Store #0193 CA :ALE TRANSACTION $5.\n\nWRAP ORG SCIL THWEST CHICK CUTFRUITFUL MEDLFY 16 0 $9 Items in Transaction:2 Balance to pey MasterCard PAYMENT CARD PURCHASE TRANSACIION CL STOMER COPY Auth Code: 6000 N64K4H DEBIT MASTERCA RD CONTACTLESS $9.98 Type: MID:*******27313 TOTAL PURCHASE Please ratain for your records N,Natalie TRANS. DATE 09-01-23 16:56 STORE 0193 393512 THAAK YOU FOR SHOPPING AT TRADER JOE'S w.traderjoes.culm",
+  "text_raw": "TKADER JOE'S\n00 Front Street -831-425-0140 95060\nSanta Cruz. OPEN 8:CJAM TO 9:0OPM DAILY Store #0193 CA\n:ALE TRANSACTION $5.\nWRAP ORG SCIL THWEST CHICK CUTFRUITFUL MEDLFY 16 0 $9\nItems in Transaction:2\nBalance to pey MasterCard PAYMENT CARD PURCHASE TRANSACIION\nCL STOMER COPY Auth Code: 6000 N64K4H\nDEBIT MASTERCA RD CONTACTLESS $9.98\nType: MID:*******27313 TOTAL PURCHASE\nPlease ratain for your records\nN,Natalie TRANS. DATE 09-01-23 16:56\nSTORE 0193 393512\nTHAAK YOU FOR SHOPPING AT TRADER JOE'S\nw.traderjoes.culm",
+  "n_regions": 15,
+  "n_accepted": 15,
+  "n_rejected": 0,
+  "mean_conf": 81.63,
+  "ocr_time_s": 2.773,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 82.14,
+      "bbox": [
+        202,
+        83,
+        657,
+        359
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street -831-425-0140 95060",
+      "confidence": 85.3,
+      "bbox": [
+        427,
+        355,
+        377,
+        165
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz. OPEN 8:CJAM TO 9:0OPM DAILY Store #0193 CA",
+      "confidence": 76.5,
+      "bbox": [
+        292,
+        456,
+        502,
+        218
+      ]
+    },
+    {
+      "region": 4,
+      "text": ":ALE TRANSACTION $5.",
+      "confidence": 71.04,
+      "bbox": [
+        457,
+        548,
+        526,
+        144
+      ]
+    },
+    {
+      "region": 5,
+      "text": "WRAP ORG SCIL THWEST CHICK CUTFRUITFUL MEDLFY 16 0 $9",
+      "confidence": 77.26,
+      "bbox": [
+        305,
+        672,
+        714,
+        218
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Items in Transaction:2",
+      "confidence": 85.74,
+      "bbox": [
+        294,
+        806,
+        380,
+        164
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Balance to pey MasterCard PAYMENT CARD PURCHASE TRANSACIION",
+      "confidence": 86.03,
+      "bbox": [
+        296,
+        890,
+        703,
+        243
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CL STOMER COPY Auth Code: 6000 N64K4H",
+      "confidence": 80.4,
+      "bbox": [
+        532,
+        1009,
+        663,
+        170
+      ]
+    },
+    {
+      "region": 9,
+      "text": "DEBIT MASTERCA RD CONTACTLESS $9.98",
+      "confidence": 82.5,
+      "bbox": [
+        345,
+        1110,
+        866,
+        151
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Type: MID:*******27313 TOTAL PURCHASE",
+      "confidence": 80.26,
+      "bbox": [
+        355,
+        1208,
+        324,
+        161
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Please ratain for your records",
+      "confidence": 88.04,
+      "bbox": [
+        493,
+        1284,
+        623,
+        182
+      ]
+    },
+    {
+      "region": 12,
+      "text": "N,Natalie TRANS. DATE 09-01-23 16:56",
+      "confidence": 77.99,
+      "bbox": [
+        417,
+        1534,
+        908,
+        125
+      ]
+    },
+    {
+      "region": 13,
+      "text": "STORE 0193 393512",
+      "confidence": 80.85,
+      "bbox": [
+        442,
+        1613,
+        487,
+        128
+      ]
+    },
+    {
+      "region": 14,
+      "text": "THAAK YOU FOR SHOPPING AT TRADER JOE'S",
+      "confidence": 87.33,
+      "bbox": [
+        622,
+        1672,
+        555,
+        164
+      ]
+    },
+    {
+      "region": 15,
+      "text": "w.traderjoes.culm",
+      "confidence": 83.11,
+      "bbox": [
+        713,
+        1793,
+        415,
+        102
+      ]
+    }
+  ]
+}

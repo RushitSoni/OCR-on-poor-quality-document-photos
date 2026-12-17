@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "M TAOER WEA M EC",
+  "text_raw": "M\nTAOER WEA\nM\nEC",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 58.4,
+  "ocr_time_s": 3.719,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "M",
+      "confidence": 53.33,
+      "bbox": [
+        588,
+        347,
+        364,
+        63
+      ]
+    },
+    {
+      "region": 2,
+      "text": "TAOER WEA",
+      "confidence": 57.41,
+      "bbox": [
+        429,
+        477,
+        303,
+        63
+      ]
+    },
+    {
+      "region": 3,
+      "text": "M",
+      "confidence": 55.5,
+      "bbox": [
+        430,
+        689,
+        369,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "EC",
+      "confidence": 67.35,
+      "bbox": [
+        432,
+        1022,
+        76,
+        49
+      ]
+    }
+  ]
+}

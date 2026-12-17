@@ -1,0 +1,315 @@
+{
+  "image_id": "neg_05_crease_wrinkle_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "00 Front\n\nsanta Cruz, CA ee 5060 Store #0193 - 831-425-0140 OPEN 8:C JAM TO 9:00PM DATLY WRAP ORG SOL THHEST CHICK CUT FRUITFUL MEDLEY 16 0 Items in Transact ion:2 Balance to pay MasterCard PAYMENT CAR) PURCHASE TRANSAC YON CUSTOMER COPY DEBIT MASTERCGE 20 BRE EAA TZ ope: CONTACTLESS Auth Code: — N64K4} TOTAL PURCHASE $9.98 Please r3tain for your vecords N, Natal ie STORE TILL TRANS. DATE\n\n0193 Fi 393512 09-01-23 16:56\n\nTHANK YOu FOR SHOPPING AT",
+  "text_raw": "TRADER JOE'S\n00 Front\nsanta Cruz, CA ee 5060\nStore #0193 - 831-425-0140\nOPEN 8:C JAM TO 9:00PM DATLY\nTALE TRANSACTION\nWRAP ORG SOL THHEST CHICK\nCUT FRUITFUL MEDLEY 16 0\nItems in Transact ion:2\nBalance to pay\nMasterCard\nPAYMENT CAR) PURCHASE TRANSAC YON\nCUSTOMER COPY\n-\nDEBIT MASTERCGE 20 BRE EAA TZ\nope: CONTACTLESS Auth Code: — N64K4}\nMID: KKK? 13 TIO: “hGH OOO\nTOTAL PURCHASE\n$9.98\nPlease r3tain for your vecords\na os\nN, Natal ie\nSTORE TILL TRANS. DATE\n0193 Fi 393512 09-01-23 16:56\nTHANK YOu FOR SHOPPING AT\nXADER JOE'S\nWw. traderjoes cum",
+  "n_regions": 27,
+  "n_accepted": 20,
+  "n_rejected": 7,
+  "mean_conf": 72.96,
+  "ocr_time_s": 1.251,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 33.0,
+      "bbox": [
+        352,
+        142,
+        844,
+        99
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front",
+      "confidence": 54.5,
+      "bbox": [
+        596,
+        397,
+        186,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa Cruz, CA ee 5060",
+      "confidence": 55.2,
+      "bbox": [
+        412,
+        402,
+        621,
+        96
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 88.5,
+      "bbox": [
+        486,
+        484,
+        553,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C JAM TO 9:00PM DATLY",
+      "confidence": 85.0,
+      "bbox": [
+        434,
+        565,
+        576,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "TALE TRANSACTION",
+      "confidence": 49.5,
+      "bbox": [
+        589,
+        657,
+        342,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOL THHEST CHICK",
+      "confidence": 67.6,
+      "bbox": [
+        346,
+        780,
+        505,
+        57
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0",
+      "confidence": 91.2,
+      "bbox": [
+        343,
+        820,
+        509,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transact ion:2",
+      "confidence": 60.5,
+      "bbox": [
+        302,
+        906,
+        462,
+        45
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay",
+      "confidence": 96.0,
+      "bbox": [
+        298,
+        948,
+        290,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 95.0,
+      "bbox": [
+        297,
+        992,
+        209,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAR) PURCHASE TRANSAC YON",
+      "confidence": 59.2,
+      "bbox": [
+        360,
+        1121,
+        697,
+        55
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CUSTOMER COPY",
+      "confidence": 68.5,
+      "bbox": [
+        547,
+        1170,
+        275,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "-",
+      "confidence": 64.0,
+      "bbox": [
+        1007,
+        1230,
+        16,
+        8
+      ]
+    },
+    {
+      "region": 15,
+      "text": "DEBIT MASTERCGE 20 BRE EAA TZ",
+      "confidence": 51.83,
+      "bbox": [
+        293,
+        1241,
+        890,
+        73
+      ]
+    },
+    {
+      "region": 16,
+      "text": "ope: CONTACTLESS Auth Code: — N64K4}",
+      "confidence": 62.5,
+      "bbox": [
+        293,
+        1288,
+        890,
+        74
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MID: KKK? 13 TIO: “hGH OOO",
+      "confidence": 26.67,
+      "bbox": [
+        289,
+        1323,
+        891,
+        79
+      ]
+    },
+    {
+      "region": 18,
+      "text": "TOTAL PURCHASE",
+      "confidence": 70.5,
+      "bbox": [
+        295,
+        1370,
+        284,
+        45
+      ]
+    },
+    {
+      "region": 19,
+      "text": "$9.98",
+      "confidence": 54.0,
+      "bbox": [
+        1075,
+        1396,
+        102,
+        35
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Please r3tain for your vecords",
+      "confidence": 63.8,
+      "bbox": [
+        412,
+        1502,
+        632,
+        52
+      ]
+    },
+    {
+      "region": 21,
+      "text": "a os",
+      "confidence": 14.5,
+      "bbox": [
+        593,
+        1607,
+        381,
+        17
+      ]
+    },
+    {
+      "region": 22,
+      "text": "N, Natal ie",
+      "confidence": 88.67,
+      "bbox": [
+        283,
+        1665,
+        206,
+        41
+      ]
+    },
+    {
+      "region": 23,
+      "text": "STORE TILL TRANS. DATE",
+      "confidence": 86.25,
+      "bbox": [
+        302,
+        1706,
+        629,
+        58
+      ]
+    },
+    {
+      "region": 24,
+      "text": "0193 Fi 393512 09-01-23 16:56",
+      "confidence": 70.0,
+      "bbox": [
+        322,
+        1749,
+        823,
+        65
+      ]
+    },
+    {
+      "region": 25,
+      "text": "THANK YOu FOR SHOPPING AT",
+      "confidence": 90.4,
+      "bbox": [
+        465,
+        1838,
+        521,
+        54
+      ]
+    },
+    {
+      "region": 26,
+      "text": "XADER JOE'S",
+      "confidence": 42.0,
+      "bbox": [
+        626,
+        1888,
+        224,
+        39
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Ww. traderjoes cum",
+      "confidence": 30.0,
+      "bbox": [
+        532,
+        1925,
+        383,
+        51
+      ]
+    }
+  ]
+}

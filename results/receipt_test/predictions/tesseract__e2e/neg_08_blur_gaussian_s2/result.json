@@ -1,0 +1,84 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "she ee!\n\n1 Blueberry Muffin\n\n$20.( Not Hot SU.\n\nDine In $0.",
+  "text_raw": "she ee!\n1 ColdBrew:v $44.\n1 Blueberry Muffin\n$20.(\nNot Hot SU.\nDine In $0.",
+  "n_regions": 6,
+  "n_accepted": 5,
+  "n_rejected": 1,
+  "mean_conf": 72.5,
+  "ocr_time_s": 0.709,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "she ee!",
+      "confidence": 52.5,
+      "bbox": [
+        733,
+        259,
+        127,
+        31
+      ]
+    },
+    {
+      "region": 2,
+      "text": "1 ColdBrew:v $44.",
+      "confidence": 44.67,
+      "bbox": [
+        489,
+        325,
+        597,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 Blueberry Muffin",
+      "confidence": 91.67,
+      "bbox": [
+        489,
+        428,
+        523,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$20.(",
+      "confidence": 66.0,
+      "bbox": [
+        963,
+        502,
+        118,
+        47
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Not Hot SU.",
+      "confidence": 67.67,
+      "bbox": [
+        624,
+        569,
+        433,
+        49
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Dine In $0.",
+      "confidence": 84.67,
+      "bbox": [
+        624,
+        634,
+        458,
+        51
+      ]
+    }
+  ]
+}

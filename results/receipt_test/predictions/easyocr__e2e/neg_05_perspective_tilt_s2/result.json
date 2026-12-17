@@ -1,0 +1,260 @@
+{
+  "image_id": "neg_05_perspective_tilt_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRAIJER JOE'S Santa Cru?_ 00 Front Street CA Store #o193 831-425-0140 95060 Items in Traris action;2 Ba lance to pay 89.98 MasterCard 89 . 98 MYBe: ##84+4*21)13 CONTACTLESS TID: :+4*600Q $9.98 TOTAL PURCHASE Please retain for yuur recorils N Natalie TILL TRANS {g-61-23 16:56 DATE 'STORE 393512\n\n0193 YQU FCR SHOpping AT\n\nTHAAK TRADER JOE \" S culli Ni W tralerjoes _",
+  "text_raw": "TRAIJER\nJOE'S\nSanta Cru?_ 00 Front Street CA\nStore #o193 831-425-0140 95060\nOpEN 8:€ JAM To 9;OOPM Datly\n\" ALE TRANSACT ION\nWRAP   ORG   SCUL THWEST   CHICK 85,99\nCUT   FRUItfUl   MEDLEY 16 0 83.99\nItems in Traris action;2\nBa lance to pay 89.98\nMasterCard 89 . 98\nPAYMENT C46)_PURCHASE, TRANSALC \"LUN\n\"Cl STOMER COPY\nDEBIT MAS[ERce ?4 Auth h Code: #*N64747 N64KAH\nMYBe: ##84+4*21)13 CONTACTLESS TID: :+4*600Q $9.98\nTOTAL  PURCHASE\nPlease retain for yuur recorils\nN Natalie TILL TRANS {g-61-23 16:56 DATE\n'STORE 393512\n0193 YQU FCR SHOpping AT\nTHAAK TRADER JOE \" S culli\nNi W tralerjoes _",
+  "n_regions": 22,
+  "n_accepted": 15,
+  "n_rejected": 7,
+  "mean_conf": 67.0,
+  "ocr_time_s": 17.98,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIJER",
+      "confidence": 66.1,
+      "bbox": [
+        301,
+        128,
+        560,
+        197
+      ]
+    },
+    {
+      "region": 2,
+      "text": "JOE'S",
+      "confidence": 56.03,
+      "bbox": [
+        855,
+        189,
+        376,
+        176
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?_ 00 Front Street CA",
+      "confidence": 68.97,
+      "bbox": [
+        401,
+        471,
+        569,
+        109
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #o193 831-425-0140 95060",
+      "confidence": 59.86,
+      "bbox": [
+        483,
+        537,
+        580,
+        106
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OpEN 8:€ JAM To 9;OOPM Datly",
+      "confidence": 16.72,
+      "bbox": [
+        433,
+        649,
+        598,
+        84
+      ]
+    },
+    {
+      "region": 6,
+      "text": "\" ALE TRANSACT ION",
+      "confidence": 26.47,
+      "bbox": [
+        609,
+        755,
+        350,
+        62
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP   ORG   SCUL THWEST   CHICK 85,99",
+      "confidence": 41.43,
+      "bbox": [
+        352,
+        884,
+        837,
+        59
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT   FRUItfUl   MEDLEY 16 0 83.99",
+      "confidence": 48.23,
+      "bbox": [
+        353,
+        927,
+        833,
+        60
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traris action;2",
+      "confidence": 68.95,
+      "bbox": [
+        313,
+        1017,
+        485,
+        54
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lance to pay 89.98",
+      "confidence": 52.95,
+      "bbox": [
+        313,
+        1056,
+        865,
+        65
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89 . 98",
+      "confidence": 73.66,
+      "bbox": [
+        316,
+        1094,
+        860,
+        60
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT C46)_PURCHASE, TRANSALC \"LUN",
+      "confidence": 34.78,
+      "bbox": [
+        387,
+        1210,
+        675,
+        69
+      ]
+    },
+    {
+      "region": 13,
+      "text": "\"Cl STOMER COPY",
+      "confidence": 29.98,
+      "bbox": [
+        578,
+        1254,
+        275,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MAS[ERce ?4 Auth h Code: #*N64747 N64KAH",
+      "confidence": 49.41,
+      "bbox": [
+        323,
+        1315,
+        842,
+        100
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MYBe: ##84+4*21)13 CONTACTLESS TID: :+4*600Q $9.98",
+      "confidence": 52.42,
+      "bbox": [
+        324,
+        1376,
+        833,
+        108
+      ]
+    },
+    {
+      "region": 16,
+      "text": "TOTAL  PURCHASE",
+      "confidence": 64.08,
+      "bbox": [
+        333,
+        1451,
+        301,
+        66
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Please retain for yuur recorils",
+      "confidence": 83.35,
+      "bbox": [
+        457,
+        1537,
+        586,
+        87
+      ]
+    },
+    {
+      "region": 18,
+      "text": "N Natalie TILL TRANS {g-61-23 16:56 DATE",
+      "confidence": 74.31,
+      "bbox": [
+        348,
+        1714,
+        769,
+        79
+      ]
+    },
+    {
+      "region": 19,
+      "text": "'STORE 393512",
+      "confidence": 73.96,
+      "bbox": [
+        364,
+        1752,
+        456,
+        58
+      ]
+    },
+    {
+      "region": 20,
+      "text": "0193 YQU FCR SHOpping AT",
+      "confidence": 70.15,
+      "bbox": [
+        383,
+        1791,
+        603,
+        90
+      ]
+    },
+    {
+      "region": 21,
+      "text": "THAAK TRADER JOE \" S culli",
+      "confidence": 73.29,
+      "bbox": [
+        523,
+        1843,
+        402,
+        78
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Ni W tralerjoes _",
+      "confidence": 66.92,
+      "bbox": [
+        592,
+        1888,
+        268,
+        63
+      ]
+    }
+  ]
+}

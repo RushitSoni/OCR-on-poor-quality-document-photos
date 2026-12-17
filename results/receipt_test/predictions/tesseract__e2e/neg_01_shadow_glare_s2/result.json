@@ -1,0 +1,238 @@
+{
+  "image_id": "neg_01_shadow_glare_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET Pasadena PAS 626-351-5994\n\n3751 E Foothill Blvd\n\nPasadena, CA 91107 OPPY COTTON CANDY GRAPES ANNIE WHT CHDR MAC CHEESE ANNIE CLASSIC MAC CHEESE m TER SWEET APL CINNA CHIPS : | Subtotal: Hay Net Sales: ; Total: Sold Items: Paid: Chip Card:DEBIT MASTERCARD Chip Card AID:40000000041010 RETURNS: All returns require a receipt.\n\nMS returns on items purchased after",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nPasadena PAS 626-351-5994\n3751 E Foothill Blvd\nPasadena, CA 91107\nOPPY COTTON CANDY GRAPES\nANNIE WHT CHDR MAC CHEESE\nANNIE CLASSIC MAC CHEESE\nm TER SWEET APL CINNA CHIPS : |\nSubtotal: Hay\nNet Sales: ;\nTotal:\nSold Items:\nPaid:\nMasterCard *5562 $13.16\nChip Card:DEBIT MASTERCARD\nChip Card AID:40000000041010\nRETURNS: All returns require a receipt.\nMS returns on items purchased after",
+  "n_regions": 20,
+  "n_accepted": 19,
+  "n_rejected": 1,
+  "mean_conf": 88.43,
+  "ocr_time_s": 1.133,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        393,
+        111,
+        369,
+        126
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 96.0,
+      "bbox": [
+        800,
+        152,
+        342,
+        83
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 95.0,
+      "bbox": [
+        596,
+        257,
+        341,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pasadena PAS 626-351-5994",
+      "confidence": 96.0,
+      "bbox": [
+        494,
+        350,
+        502,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "3751 E Foothill Blvd",
+      "confidence": 76.25,
+      "bbox": [
+        554,
+        390,
+        398,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Pasadena, CA 91107",
+      "confidence": 95.33,
+      "bbox": [
+        573,
+        434,
+        360,
+        39
+      ]
+    },
+    {
+      "region": 7,
+      "text": "OPPY COTTON CANDY GRAPES",
+      "confidence": 94.75,
+      "bbox": [
+        334,
+        476,
+        476,
+        35
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ANNIE WHT CHDR MAC CHEESE",
+      "confidence": 94.4,
+      "bbox": [
+        332,
+        518,
+        498,
+        36
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ANNIE CLASSIC MAC CHEESE",
+      "confidence": 96.0,
+      "bbox": [
+        332,
+        560,
+        477,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "m TER SWEET APL CINNA CHIPS : |",
+      "confidence": 76.75,
+      "bbox": [
+        287,
+        602,
+        1053,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Subtotal: Hay",
+      "confidence": 54.0,
+      "bbox": [
+        528,
+        645,
+        823,
+        36
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Net Sales: ;",
+      "confidence": 63.67,
+      "bbox": [
+        530,
+        687,
+        516,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Total:",
+      "confidence": 96.0,
+      "bbox": [
+        609,
+        730,
+        113,
+        35
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Sold Items:",
+      "confidence": 96.0,
+      "bbox": [
+        607,
+        771,
+        217,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Paid:",
+      "confidence": 96.0,
+      "bbox": [
+        526,
+        804,
+        93,
+        55
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MasterCard *5562 $13.16",
+      "confidence": 38.0,
+      "bbox": [
+        525,
+        856,
+        587,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Chip Card:DEBIT MASTERCARD",
+      "confidence": 93.33,
+      "bbox": [
+        565,
+        898,
+        526,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Chip Card AID:40000000041010",
+      "confidence": 92.67,
+      "bbox": [
+        564,
+        940,
+        568,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RETURNS: All returns require a receipt.",
+      "confidence": 93.17,
+      "bbox": [
+        358,
+        1002,
+        785,
+        49
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MS returns on items purchased after",
+      "confidence": 78.83,
+      "bbox": [
+        399,
+        1045,
+        708,
+        71
+      ]
+    }
+  ]
+}

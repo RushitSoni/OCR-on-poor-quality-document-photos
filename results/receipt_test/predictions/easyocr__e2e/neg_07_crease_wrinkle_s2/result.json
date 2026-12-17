@@ -1,0 +1,304 @@
+{
+  "image_id": "neg_07_crease_wrinkle_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "20095 Hamburg\n\nUst _ '- Id. :DE 282311424 Rechnungsnummer: 164109 Rechnungsdatum; 20.02.2019 19:03:24 Ausrufnumjer : 295 Pagerqumer: Es bediente Sie Alisa # 9\n\n1 x Lachs Avocado Bow] 10,95\n\nRechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1,75 10,95 Wir danken fur Ihren Besuch!\n\nSTART YOuR 25% RABATT YEAR RIGHTV Dein Rabaucode: Ein Maliger Kemanleri-Raball 166 8d9ca178bebaf95925c 29527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg Enbh\nBa / ] indamm 40\n20095 Hamburg\n#*rrttt* ##rttttt\nUst _ '- Id. :DE 282311424\n#t+ RECHNUNG #tr+\nRechnungsnummer: 164109\nRechnungsdatum; 20.02.2019 19:03:24\nAusrufnumjer : 295\nPagerqumer:\nEs bediente Sie Alisa # 9\n1 x Lachs Avocado Bow] 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1,75 10,95\nWir danken fur  Ihren Besuch!\nSTART YOuR 25%\nRABATT\nYEAR RIGHTV Dein\nRabaucode:\nEin Maliger Kemanleri-Raball 166\nauf Ceine Saftkur be: Uns IT; Webshcp\ndeananadaviu.de/srop\nOnlir eshop eiqosbar, \"Gullig bis 30 C3.49 (ur d e ers'e Besralllng: nur im so !ang2 der Vorral reicht\n8d9ca178bebaf95925c 29527d6e6b655",
+  "n_regions": 26,
+  "n_accepted": 19,
+  "n_rejected": 7,
+  "mean_conf": 76.24,
+  "ocr_time_s": 18.167,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg Enbh",
+      "confidence": 41.45,
+      "bbox": [
+        469,
+        81,
+        718,
+        116
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ba / ] indamm 40",
+      "confidence": 33.82,
+      "bbox": [
+        686,
+        215,
+        260,
+        54
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 89.54,
+      "bbox": [
+        701,
+        261,
+        264,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "#*rrttt* ##rttttt",
+      "confidence": 3.59,
+      "bbox": [
+        492,
+        312,
+        485,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust _ '- Id. :DE 282311424",
+      "confidence": 59.21,
+      "bbox": [
+        603,
+        359,
+        415,
+        55
+      ]
+    },
+    {
+      "region": 6,
+      "text": "#t+ RECHNUNG #tr+",
+      "confidence": 35.11,
+      "bbox": [
+        641,
+        404,
+        357,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 88.89,
+      "bbox": [
+        405,
+        488,
+        458,
+        69
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum; 20.02.2019 19:03:24",
+      "confidence": 52.86,
+      "bbox": [
+        403,
+        538,
+        686,
+        67
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnumjer : 295",
+      "confidence": 77.72,
+      "bbox": [
+        405,
+        633,
+        466,
+        58
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagerqumer:",
+      "confidence": 53.74,
+      "bbox": [
+        391,
+        678,
+        266,
+        114
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie Alisa # 9",
+      "confidence": 73.14,
+      "bbox": [
+        403,
+        756,
+        773,
+        68
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 x Lachs Avocado Bow] 10,95",
+      "confidence": 56.02,
+      "bbox": [
+        447,
+        858,
+        763,
+        68
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 99.95,
+      "bbox": [
+        397,
+        944,
+        807,
+        75
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 77.56,
+      "bbox": [
+        398,
+        995,
+        808,
+        67
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 95.35,
+      "bbox": [
+        392,
+        1086,
+        813,
+        72
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19% Mwst 9,20 1,75 10,95",
+      "confidence": 84.57,
+      "bbox": [
+        416,
+        1136,
+        788,
+        72
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken fur  Ihren Besuch!",
+      "confidence": 67.44,
+      "bbox": [
+        523,
+        1229,
+        542,
+        66
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOuR 25%",
+      "confidence": 81.58,
+      "bbox": [
+        448,
+        1348,
+        644,
+        124
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RABATT",
+      "confidence": 99.42,
+      "bbox": [
+        905,
+        1416,
+        216,
+        115
+      ]
+    },
+    {
+      "region": 20,
+      "text": "YEAR RIGHTV Dein",
+      "confidence": 77.0,
+      "bbox": [
+        447,
+        1452,
+        585,
+        132
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Rabaucode:",
+      "confidence": 84.36,
+      "bbox": [
+        908,
+        1506,
+        160,
+        72
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Ein Maliger Kemanleri-Raball 166",
+      "confidence": 74.77,
+      "bbox": [
+        455,
+        1554,
+        562,
+        66
+      ]
+    },
+    {
+      "region": 23,
+      "text": "auf Ceine Saftkur be: Uns IT; Webshcp",
+      "confidence": 37.19,
+      "bbox": [
+        455,
+        1611,
+        470,
+        42
+      ]
+    },
+    {
+      "region": 24,
+      "text": "deananadaviu.de/srop",
+      "confidence": 48.56,
+      "bbox": [
+        451,
+        1633,
+        289,
+        51
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Onlir eshop eiqosbar, \"Gullig bis 30 C3.49 (ur d e ers'e Besralllng: nur im so !ang2 der Vorral reicht",
+      "confidence": 30.11,
+      "bbox": [
+        406,
+        1680,
+        622,
+        77
+      ]
+    },
+    {
+      "region": 26,
+      "text": "8d9ca178bebaf95925c 29527d6e6b655",
+      "confidence": 55.38,
+      "bbox": [
+        544,
+        1890,
+        466,
+        51
+      ]
+    }
+  ]
+}

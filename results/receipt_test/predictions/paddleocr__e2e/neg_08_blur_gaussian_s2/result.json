@@ -1,0 +1,370 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "STARBUCKS Jardan Road ColdBrew:v $44.0\n\n1 BlueberryMuffin\n\n$20.0\n\n1 NotHot $0.0\n\nDineIn $0.0 ...s..\n\n864.0\n\n[Page number: 2]\n\n$100.0 854.0 IRME: $36.0 Enjoy a 3-minute free csl fi service by entering below activatson code.\n\nNA SSID:StarbucksiKiF Activation Code: fxefd2 Activatson code 1s aniy valsd on 2019/07/10.\n\nVisit w.cslwifs.coe for are details.\n\n2019/0/10.\n\naFSAw.cslwsfs.com Please note that starting I May 2019.\n\nStartucks Card balances wsll eeire three years after the date of the last transaction.\n\nFor further infarnation. please visit card.starbucks.com.tk 019.\n\nRXZMUEETER afseiaat.ard.starbucks.com.t8 Coffee Concests Corg Kong) Linitec 0200622092019/07/1012:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJardan Road\nColdBrew:v $44.0\n1 BlueberryMuffin\n$20.0\n1 NotHot $0.0\nDineIn $0.0\n...s..\n864.0\n2\n$100.0 854.0\nIRME: $36.0\nEnjoy a 3-minute free csl fi service\nby entering below activatson code.\nNA\nSSID:StarbucksiKiF\nActivation Code: fxefd2\nActivatson code 1s aniy valsd on 2019/07/10.\nVisit w.cslwifs.coe for are details.\n2019/0/10.\naFSAw.cslwsfs.com\nPlease note that starting I May 2019.\nStartucks Card balances wsll eeire\nthree years after the date of the\nlast transaction.\nFor further infarnation. please visit\ncard.starbucks.com.tk\n019.\nRXZMUEETER\nafseiaat.ard.starbucks.com.t8\nCoffee Concests Corg Kong) Linitec\n0200622092019/07/1012:36 4422/1008852",
+  "n_regions": 32,
+  "n_accepted": 32,
+  "n_rejected": 0,
+  "mean_conf": 83.9,
+  "ocr_time_s": 5.915,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 99.48,
+      "bbox": [
+        676,
+        153,
+        422,
+        65
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jardan Road",
+      "confidence": 93.31,
+      "bbox": [
+        703,
+        250,
+        165,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 96.98,
+      "bbox": [
+        558,
+        318,
+        550,
+        72
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 BlueberryMuffin",
+      "confidence": 91.74,
+      "bbox": [
+        484,
+        422,
+        535,
+        65
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 99.77,
+      "bbox": [
+        951,
+        491,
+        157,
+        70
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 NotHot $0.0",
+      "confidence": 99.53,
+      "bbox": [
+        537,
+        559,
+        571,
+        72
+      ]
+    },
+    {
+      "region": 7,
+      "text": "DineIn $0.0",
+      "confidence": 99.79,
+      "bbox": [
+        606,
+        627,
+        500,
+        73
+      ]
+    },
+    {
+      "region": 8,
+      "text": "...s..",
+      "confidence": 58.18,
+      "bbox": [
+        692,
+        764,
+        196,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "864.0",
+      "confidence": 91.15,
+      "bbox": [
+        1023,
+        798,
+        81,
+        43
+      ]
+    },
+    {
+      "region": 10,
+      "text": "2",
+      "confidence": 84.49,
+      "bbox": [
+        1076,
+        868,
+        26,
+        41
+      ]
+    },
+    {
+      "region": 11,
+      "text": "$100.0 854.0",
+      "confidence": 79.44,
+      "bbox": [
+        482,
+        932,
+        622,
+        41
+      ]
+    },
+    {
+      "region": 12,
+      "text": "IRME: $36.0",
+      "confidence": 84.09,
+      "bbox": [
+        478,
+        969,
+        626,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Enjoy a 3-minute free csl fi service",
+      "confidence": 84.09,
+      "bbox": [
+        502,
+        1101,
+        567,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "by entering below activatson code.",
+      "confidence": 86.43,
+      "bbox": [
+        548,
+        1141,
+        473,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "NA",
+      "confidence": 64.36,
+      "bbox": [
+        511,
+        1169,
+        569,
+        36
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SSID:StarbucksiKiF",
+      "confidence": 81.4,
+      "bbox": [
+        633,
+        1235,
+        314,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activation Code: fxefd2",
+      "confidence": 85.96,
+      "bbox": [
+        622,
+        1271,
+        351,
+        37
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Activatson code 1s aniy valsd on 2019/07/10.",
+      "confidence": 82.22,
+      "bbox": [
+        482,
+        1335,
+        607,
+        37
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Visit w.cslwifs.coe for are details.",
+      "confidence": 82.06,
+      "bbox": [
+        508,
+        1374,
+        539,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "2019/0/10.",
+      "confidence": 65.88,
+      "bbox": [
+        508,
+        1402,
+        544,
+        38
+      ]
+    },
+    {
+      "region": 21,
+      "text": "aFSAw.cslwsfs.com",
+      "confidence": 64.14,
+      "bbox": [
+        606,
+        1434,
+        365,
+        38
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Please note that starting I May 2019.",
+      "confidence": 90.98,
+      "bbox": [
+        534,
+        1530,
+        513,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Startucks Card balances wsll eeire",
+      "confidence": 90.33,
+      "bbox": [
+        537,
+        1568,
+        488,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "three years after the date of the",
+      "confidence": 91.01,
+      "bbox": [
+        561,
+        1598,
+        462,
+        41
+      ]
+    },
+    {
+      "region": 25,
+      "text": "last transaction.",
+      "confidence": 94.28,
+      "bbox": [
+        672,
+        1630,
+        238,
+        38
+      ]
+    },
+    {
+      "region": 26,
+      "text": "For further infarnation. please visit",
+      "confidence": 85.85,
+      "bbox": [
+        535,
+        1664,
+        514,
+        36
+      ]
+    },
+    {
+      "region": 27,
+      "text": "card.starbucks.com.tk",
+      "confidence": 90.02,
+      "bbox": [
+        644,
+        1696,
+        296,
+        39
+      ]
+    },
+    {
+      "region": 28,
+      "text": "019.",
+      "confidence": 64.18,
+      "bbox": [
+        554,
+        1758,
+        465,
+        40
+      ]
+    },
+    {
+      "region": 29,
+      "text": "RXZMUEETER",
+      "confidence": 53.65,
+      "bbox": [
+        580,
+        1796,
+        393,
+        35
+      ]
+    },
+    {
+      "region": 30,
+      "text": "afseiaat.ard.starbucks.com.t8",
+      "confidence": 72.55,
+      "bbox": [
+        563,
+        1826,
+        428,
+        39
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Coffee Concests Corg Kong) Linitec",
+      "confidence": 80.69,
+      "bbox": [
+        532,
+        1888,
+        494,
+        38
+      ]
+    },
+    {
+      "region": 32,
+      "text": "0200622092019/07/1012:36 4422/1008852",
+      "confidence": 96.76,
+      "bbox": [
+        478,
+        1918,
+        611,
+        47
+      ]
+    }
+  ]
+}

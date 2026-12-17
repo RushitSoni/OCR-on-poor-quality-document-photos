@@ -1,0 +1,293 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TKAIJER JOE S Sania Cru? 0o Front Store #0193 CA Street (pen 8:€ JAM 831_ -425-012 95060 T0 9; UOPM 40 ALE DATL: Y CUT WRAP ORG Schl TRANSACT ION Items FRuItful THWEST MEDLeY CHICK MasterCard Ba lance in to Traris pay act icn;2 16 0 85. 99 PA YMENT CAFS ) 89.98 DEBIT Cl STOMER PURCHASE 89. 98 NyBe: MASTERCA CONTACT P0) COPY TRANSAC , ' ^(N TOTAL *#*++t*z PURCHASE 1 913 LESS Auth 4++44+++#*++47u2 TiD: Code : N64KAH Please :+*6000 retain for $9.98 Ns1o343 Natal ie yur recorils\n\n0193 TIL [\n\nTRANS THAAK 393512 DATE TRADER YUu FCIR ShoppinG 09-01-23 16:56 I w_ tradlerjoes _ JOE S AT",
+  "text_raw": "TKAIJER\nJOE S\nSania Cru? 0o Front\nStore #0193 CA Street\n(pen 8:€ JAM 831_ -425-012 95060\nT0 9; UOPM 40\nALE DATL: Y\nCUT WRAP ORG Schl TRANSACT ION\nItems FRuItful THWEST MEDLeY CHICK\nMasterCard Ba lance in to Traris pay act icn;2 16 0 85. 99\n43. gg\nPA YMENT CAFS ) 89.98\nDEBIT Cl STOMER PURCHASE 89. 98\nNyBe: MASTERCA CONTACT P0) COPY TRANSAC , ' ^(N\nTOTAL *#*++t*z PURCHASE 1 913 LESS Auth 4++44+++#*++47u2\nTiD: Code : N64KAH\nPlease :+*6000\nretain for $9.98\nNs1o343 Natal ie yur recorils\n0193 TIL [\nTRANS\nTHAAK 393512 DATE\nTRADER YUu FCIR ShoppinG 09-01-23 16:56\nI w_ tradlerjoes _ JOE S AT\nCiilfi",
+  "n_regions": 25,
+  "n_accepted": 23,
+  "n_rejected": 2,
+  "mean_conf": 72.83,
+  "ocr_time_s": 18.976,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKAIJER",
+      "confidence": 87.31,
+      "bbox": [
+        550,
+        129,
+        469,
+        222
+      ]
+    },
+    {
+      "region": 2,
+      "text": "JOE S",
+      "confidence": 75.46,
+      "bbox": [
+        999,
+        241,
+        351,
+        179
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru? 0o Front",
+      "confidence": 79.05,
+      "bbox": [
+        556,
+        417,
+        374,
+        106
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 CA Street",
+      "confidence": 96.55,
+      "bbox": [
+        613,
+        469,
+        452,
+        113
+      ]
+    },
+    {
+      "region": 5,
+      "text": "(pen 8:€ JAM 831_ -425-012 95060",
+      "confidence": 68.23,
+      "bbox": [
+        549,
+        533,
+        575,
+        114
+      ]
+    },
+    {
+      "region": 6,
+      "text": "T0 9; UOPM 40",
+      "confidence": 68.27,
+      "bbox": [
+        788,
+        600,
+        348,
+        97
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ALE DATL: Y",
+      "confidence": 69.68,
+      "bbox": [
+        690,
+        648,
+        395,
+        76
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT WRAP ORG Schl TRANSACT ION",
+      "confidence": 74.23,
+      "bbox": [
+        415,
+        676,
+        592,
+        143
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items FRuItful THWEST MEDLeY CHICK",
+      "confidence": 70.17,
+      "bbox": [
+        357,
+        768,
+        550,
+        130
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MasterCard Ba lance in to Traris pay act icn;2 16 0 85. 99",
+      "confidence": 84.61,
+      "bbox": [
+        336,
+        857,
+        874,
+        137
+      ]
+    },
+    {
+      "region": 11,
+      "text": "43. gg",
+      "confidence": 42.89,
+      "bbox": [
+        1087,
+        931,
+        114,
+        66
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PA YMENT CAFS ) 89.98",
+      "confidence": 75.8,
+      "bbox": [
+        370,
+        1026,
+        799,
+        101
+      ]
+    },
+    {
+      "region": 13,
+      "text": "DEBIT Cl STOMER PURCHASE 89. 98",
+      "confidence": 89.4,
+      "bbox": [
+        276,
+        1086,
+        882,
+        110
+      ]
+    },
+    {
+      "region": 14,
+      "text": "NyBe: MASTERCA CONTACT P0) COPY TRANSAC , ' ^(N",
+      "confidence": 60.52,
+      "bbox": [
+        249,
+        1130,
+        770,
+        149
+      ]
+    },
+    {
+      "region": 15,
+      "text": "TOTAL *#*++t*z PURCHASE 1 913 LESS Auth 4++44+++#*++47u2",
+      "confidence": 64.1,
+      "bbox": [
+        249,
+        1217,
+        853,
+        166
+      ]
+    },
+    {
+      "region": 16,
+      "text": "TiD: Code : N64KAH",
+      "confidence": 51.29,
+      "bbox": [
+        692,
+        1296,
+        402,
+        125
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Please :+*6000",
+      "confidence": 68.58,
+      "bbox": [
+        326,
+        1368,
+        754,
+        91
+      ]
+    },
+    {
+      "region": 18,
+      "text": "retain for $9.98",
+      "confidence": 72.84,
+      "bbox": [
+        460,
+        1409,
+        606,
+        102
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Ns1o343 Natal ie yur recorils",
+      "confidence": 50.85,
+      "bbox": [
+        149,
+        1478,
+        775,
+        165
+      ]
+    },
+    {
+      "region": 20,
+      "text": "0193 TIL [",
+      "confidence": 58.9,
+      "bbox": [
+        194,
+        1577,
+        242,
+        71
+      ]
+    },
+    {
+      "region": 21,
+      "text": "TRANS",
+      "confidence": 99.85,
+      "bbox": [
+        505,
+        1621,
+        125,
+        79
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK 393512 DATE",
+      "confidence": 69.83,
+      "bbox": [
+        303,
+        1660,
+        471,
+        105
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER YUu FCIR ShoppinG 09-01-23 16:56",
+      "confidence": 66.53,
+      "bbox": [
+        415,
+        1705,
+        544,
+        148
+      ]
+    },
+    {
+      "region": 24,
+      "text": "I w_ tradlerjoes _ JOE S AT",
+      "confidence": 73.04,
+      "bbox": [
+        356,
+        1794,
+        438,
+        113
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Ciilfi",
+      "confidence": 30.81,
+      "bbox": [
+        632,
+        1867,
+        81,
+        55
+      ]
+    }
+  ]
+}

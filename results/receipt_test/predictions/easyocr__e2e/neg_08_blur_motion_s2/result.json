@@ -1,0 +1,95 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Oim I0 0",
+  "text_raw": "#iannuca $\nhu4 Aa\nQhcpm( 0,0\nMiuaYrYyy Mintin\nC\nNt /nt 8 0\nOim I0 0",
+  "n_regions": 7,
+  "n_accepted": 1,
+  "n_rejected": 6,
+  "mean_conf": 51.45,
+  "ocr_time_s": 15.747,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "#iannuca $",
+      "confidence": 1.52,
+      "bbox": [
+        669,
+        151,
+        435,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "hu4 Aa",
+      "confidence": 0.36,
+      "bbox": [
+        698,
+        248,
+        176,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Qhcpm( 0,0",
+      "confidence": 12.9,
+      "bbox": [
+        553,
+        309,
+        560,
+        86
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MiuaYrYyy Mintin",
+      "confidence": 2.5,
+      "bbox": [
+        553,
+        411,
+        479,
+        88
+      ]
+    },
+    {
+      "region": 5,
+      "text": "C",
+      "confidence": 3.24,
+      "bbox": [
+        947,
+        483,
+        112,
+        88
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Nt /nt 8 0",
+      "confidence": 36.08,
+      "bbox": [
+        612,
+        548,
+        492,
+        155
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Oim I0 0",
+      "confidence": 51.45,
+      "bbox": [
+        610,
+        614,
+        493,
+        80
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRADER JOES AtSA",
+  "text_raw": "TRADER JOES\nAtSA",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 70.82,
+  "ocr_time_s": 2.487,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOES",
+      "confidence": 89.58,
+      "bbox": [
+        351,
+        141,
+        847,
+        100
+      ]
+    },
+    {
+      "region": 2,
+      "text": "AtSA",
+      "confidence": 52.06,
+      "bbox": [
+        586,
+        385,
+        355,
+        66
+      ]
+    }
+  ]
+}

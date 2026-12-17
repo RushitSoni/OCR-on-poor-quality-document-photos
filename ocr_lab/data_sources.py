@@ -7,6 +7,7 @@ Dataset loaders. The two datasets are kept completely separate:
 """
 from __future__ import annotations
 
+import csv
 import json
 import logging
 import random
@@ -177,9 +178,38 @@ def receipt_items(n: int, seed: int = config.RECEIPT_SEED) -> list[Item]:
     return items
 
 
+# ------------------------------------------------------------------
+# RECEIPT TEST SET (phone photos: originals + damaged copies)
+# ------------------------------------------------------------------
+def receipt_test_info() -> dict[str, dict]:
+    """image_id -> {file, condition, source}, read from manifest.csv.
+
+    In the manifest "negative" means a DAMAGED copy of a receipt. It still has
+    text, so for this pipeline it is a text image, grouped by defect type."""
+    manifest = config.RECEIPT_TEST_DIR / "manifest.csv"
+    if not manifest.exists():
+        raise FileNotFoundError(f"{manifest} not found - copy your receipt_testset_hf "
+                                f"folder contents into {config.RECEIPT_TEST_DIR}")
+    with open(manifest, newline="", encoding="utf-8-sig") as f:
+        return {r["id"]: {"file": r["file"], "condition": r["category"],
+                          "source": r["source_positive"]} for r in csv.DictReader(f)}
+
+
+def receipt_test_items() -> list[Item]:
+    items = []
+    for image_id, info in receipt_test_info().items():
+        path = config.RECEIPT_TEST_DIR / info["file"]
+        if not path.exists():
+            raise FileNotFoundError(f"Listed in manifest.csv but missing: {path}")
+        items.append(Item(image_id, path, "positive", "receipt_test"))
+    return items
+
+
 def get_items(dataset: str, n_receipts: int = config.RECEIPT_DEFAULT_N) -> list[Item]:
     if dataset == "study5":
         return study5_items()
     if dataset == "receipts":
         return receipt_items(n_receipts)
+    if dataset == "receipt_test":
+        return receipt_test_items()
     raise ValueError(f"Unknown dataset: {dataset}")

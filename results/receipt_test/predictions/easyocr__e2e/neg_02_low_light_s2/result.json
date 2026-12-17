@@ -1,0 +1,623 @@
+{
+  "image_id": "neg_02_low_light_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS: MARKET FrankIin FRK\n\n1765 Cal ifornia St\n\nSan FranciScO CA 94109 415-674-0500 0,78 Ib 58, 99 /Ib 67.01\n\n0.94 Ib 69.99 /1b 59,,39\n\nTare Weight 0.11 Ib Subtota] : 822,39 Net Sa les 522.39 Tax 8.508 80,80 SoId Items: 3 Paid; MasterCard 523. 19\n\n04 /08/2019 15453:20\n\nMID:001899898 TID : 201246 CREDIT CARD PURCHASE CARD #: XXXXXXXXXXXX2825 Chip Card: Debit MasterCard Chip Card AID: 40000000041010 ATC : 0206 TC: DES249DBADBDCAF T TSI E800 ARC ; NZUDIY INVOICE : 500100364 Approva Code ; NZUDIY Entry Method; Cntct less Mode : Issuer SALE AMOUNT 623.19 APPROVED BY ISSUER Go to; httpa/ ww . Wfm EXPERIENCE?\n\nGIFT CARD (2187757 ) 10044 351HZ2YVLH Thanks forshopping at Whole Who Foocls Market",
+  "text_raw": "WHOLE\nFOODS:\n09\nMARKET\nFrankIin FRK\n1765 Cal ifornia St\nSan FranciScO CA 94109\n415-674-0500\nDERRY  AND  MANGO\n0,78 Ib 58, 99 /Ib 67.01\nSCHG   SCONE  RSPBRY 055.99 F\nHot BAR\n0.94 Ib 69.99 /1b 59,,39\nTare Weight 0.11 Ib\nSubtota] : 822,39\nNet Sa les 522.39\nTax 8.508 80,80\nTota] 323.19\nSoId Items: 3\nPaid;\nMasterCard 523. 19\n04 /08/2019 15453:20\nMID:001899898 TID :\n201246\nCREDIT CARD\nPURCHASE\nCARD #: XXXXXXXXXXXX2825\nChip Card: Debit MasterCard\nChip Card AID: 40000000041010\nATC : 0206\nTC: DES249DBADBDCAF T\nTSI E800 ARC ; NZUDIY\nINVOICE : 500100364\nApprova Code ; NZUDIY\nEntry Method; Cntct less\nMode : Issuer\nSALE AMOUNT 623.19\nAPPROVED BY   ISSUER\n#ttththtttt\nSave S10onyour next'520 purchase Nhen\nyou sign-up for Teee Amazonrehage thea]\nat amazon com/wholefoodsT0 by'Aprij  90th\nEarn Sx Back at Khole Foods Harket\nNith the Anazon Prime Rewards Visa\nLearn more at)amazon.con/amazonvisa\nHows JtMas Your Shopping ExPERIEnc;\nGo to; httpa/ ww . Wfm EXPERIENCE?\nENTER FOR \"CHAREE to-Hin coazSaedkack C\nGIFT CARD\n(2187757 ) 10044\n201.8077,04/08/2019.03.53 PM\n629818825284984784082019\n351HZ2YVLH\nThanks forshopping at Whole Who Foocls Market\nleFoodskarket . com",
+  "n_regions": 55,
+  "n_accepted": 38,
+  "n_rejected": 17,
+  "mean_conf": 75.93,
+  "ocr_time_s": 20.095,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 77.61,
+      "bbox": [
+        627,
+        67,
+        304,
+        124
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS:",
+      "confidence": 69.69,
+      "bbox": [
+        635,
+        162,
+        290,
+        93
+      ]
+    },
+    {
+      "region": 3,
+      "text": "09",
+      "confidence": 5.65,
+      "bbox": [
+        902,
+        212,
+        24,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MARKET",
+      "confidence": 99.06,
+      "bbox": [
+        674,
+        246,
+        197,
+        43
+      ]
+    },
+    {
+      "region": 5,
+      "text": "FrankIin FRK",
+      "confidence": 51.5,
+      "bbox": [
+        701,
+        320,
+        143,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1765 Cal ifornia St",
+      "confidence": 64.7,
+      "bbox": [
+        670,
+        344,
+        204,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "San FranciScO CA 94109",
+      "confidence": 63.43,
+      "bbox": [
+        634,
+        368,
+        264,
+        33
+      ]
+    },
+    {
+      "region": 8,
+      "text": "415-674-0500",
+      "confidence": 99.87,
+      "bbox": [
+        700,
+        394,
+        142,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "DERRY  AND  MANGO",
+      "confidence": 44.07,
+      "bbox": [
+        536,
+        446,
+        172,
+        32
+      ]
+    },
+    {
+      "region": 10,
+      "text": "0,78 Ib 58, 99 /Ib 67.01",
+      "confidence": 63.82,
+      "bbox": [
+        558,
+        468,
+        402,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SCHG   SCONE  RSPBRY 055.99 F",
+      "confidence": 45.04,
+      "bbox": [
+        536,
+        492,
+        446,
+        34
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Hot BAR",
+      "confidence": 38.38,
+      "bbox": [
+        536,
+        522,
+        84,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "0.94 Ib 69.99 /1b 59,,39",
+      "confidence": 77.87,
+      "bbox": [
+        556,
+        542,
+        406,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Tare Weight 0.11 Ib",
+      "confidence": 92.02,
+      "bbox": [
+        556,
+        568,
+        216,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Subtota] : 822,39",
+      "confidence": 50.92,
+      "bbox": [
+        642,
+        590,
+        320,
+        30
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Net Sa les 522.39",
+      "confidence": 63.57,
+      "bbox": [
+        642,
+        616,
+        318,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Tax 8.508 80,80",
+      "confidence": 80.43,
+      "bbox": [
+        642,
+        640,
+        316,
+        30
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Tota] 323.19",
+      "confidence": 48.66,
+      "bbox": [
+        686,
+        666,
+        274,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "SoId Items: 3",
+      "confidence": 80.69,
+      "bbox": [
+        684,
+        689,
+        273,
+        31
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Paid;",
+      "confidence": 99.25,
+      "bbox": [
+        640,
+        716,
+        62,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MasterCard 523. 19",
+      "confidence": 60.13,
+      "bbox": [
+        639,
+        739,
+        319,
+        29
+      ]
+    },
+    {
+      "region": 22,
+      "text": "04 /08/2019 15453:20",
+      "confidence": 61.4,
+      "bbox": [
+        532,
+        764,
+        448,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "MID:001899898 TID :",
+      "confidence": 70.63,
+      "bbox": [
+        532,
+        788,
+        366,
+        30
+      ]
+    },
+    {
+      "region": 24,
+      "text": "201246",
+      "confidence": 99.99,
+      "bbox": [
+        532,
+        810,
+        72,
+        30
+      ]
+    },
+    {
+      "region": 25,
+      "text": "CREDIT CARD",
+      "confidence": 97.05,
+      "bbox": [
+        692,
+        860,
+        130,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "PURCHASE",
+      "confidence": 99.93,
+      "bbox": [
+        692,
+        908,
+        96,
+        30
+      ]
+    },
+    {
+      "region": 27,
+      "text": "CARD #: XXXXXXXXXXXX2825",
+      "confidence": 72.29,
+      "bbox": [
+        530,
+        956,
+        444,
+        32
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chip Card: Debit MasterCard",
+      "confidence": 85.92,
+      "bbox": [
+        530,
+        980,
+        444,
+        34
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Chip Card AID: 40000000041010",
+      "confidence": 80.99,
+      "bbox": [
+        530,
+        1004,
+        446,
+        34
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ATC : 0206",
+      "confidence": 75.65,
+      "bbox": [
+        530,
+        1028,
+        446,
+        36
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TC: DES249DBADBDCAF T",
+      "confidence": 60.44,
+      "bbox": [
+        530,
+        1052,
+        445,
+        39
+      ]
+    },
+    {
+      "region": 32,
+      "text": "TSI E800 ARC ; NZUDIY",
+      "confidence": 77.33,
+      "bbox": [
+        530,
+        1074,
+        444,
+        40
+      ]
+    },
+    {
+      "region": 33,
+      "text": "INVOICE : 500100364",
+      "confidence": 73.73,
+      "bbox": [
+        530,
+        1098,
+        444,
+        38
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Approva Code ; NZUDIY",
+      "confidence": 71.66,
+      "bbox": [
+        528,
+        1124,
+        446,
+        38
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Entry Method; Cntct less",
+      "confidence": 59.92,
+      "bbox": [
+        526,
+        1145,
+        447,
+        43
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Mode : Issuer",
+      "confidence": 70.64,
+      "bbox": [
+        526,
+        1170,
+        444,
+        38
+      ]
+    },
+    {
+      "region": 37,
+      "text": "SALE AMOUNT 623.19",
+      "confidence": 88.35,
+      "bbox": [
+        526,
+        1218,
+        446,
+        42
+      ]
+    },
+    {
+      "region": 38,
+      "text": "APPROVED BY   ISSUER",
+      "confidence": 60.29,
+      "bbox": [
+        633,
+        1245,
+        206,
+        36
+      ]
+    },
+    {
+      "region": 39,
+      "text": "#ttththtttt",
+      "confidence": 0.31,
+      "bbox": [
+        541,
+        1363,
+        175,
+        27
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Save S10onyour next'520 purchase Nhen",
+      "confidence": 18.35,
+      "bbox": [
+        542,
+        1373,
+        440,
+        55
+      ]
+    },
+    {
+      "region": 41,
+      "text": "you sign-up for Teee Amazonrehage thea]",
+      "confidence": 25.32,
+      "bbox": [
+        534,
+        1400,
+        454,
+        54
+      ]
+    },
+    {
+      "region": 42,
+      "text": "at amazon com/wholefoodsT0 by'Aprij  90th",
+      "confidence": 18.93,
+      "bbox": [
+        536,
+        1432,
+        450,
+        50
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Earn Sx Back at Khole Foods Harket",
+      "confidence": 35.81,
+      "bbox": [
+        562,
+        1477,
+        381,
+        50
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Nith the Anazon Prime Rewards Visa",
+      "confidence": 41.6,
+      "bbox": [
+        563,
+        1503,
+        381,
+        47
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Learn more at)amazon.con/amazonvisa",
+      "confidence": 47.75,
+      "bbox": [
+        562,
+        1526,
+        391,
+        49
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Hows JtMas Your Shopping ExPERIEnc;",
+      "confidence": 8.57,
+      "bbox": [
+        574,
+        1571,
+        347,
+        66
+      ]
+    },
+    {
+      "region": 47,
+      "text": "Go to; httpa/ ww . Wfm EXPERIENCE?",
+      "confidence": 60.79,
+      "bbox": [
+        568,
+        1607,
+        373,
+        49
+      ]
+    },
+    {
+      "region": 48,
+      "text": "ENTER FOR \"CHAREE to-Hin coazSaedkack C",
+      "confidence": 43.2,
+      "bbox": [
+        526,
+        1627,
+        422,
+        62
+      ]
+    },
+    {
+      "region": 49,
+      "text": "GIFT CARD",
+      "confidence": 93.71,
+      "bbox": [
+        882,
+        1660,
+        108,
+        32
+      ]
+    },
+    {
+      "region": 50,
+      "text": "(2187757 ) 10044",
+      "confidence": 80.51,
+      "bbox": [
+        663,
+        1692,
+        171,
+        36
+      ]
+    },
+    {
+      "region": 51,
+      "text": "201.8077,04/08/2019.03.53 PM",
+      "confidence": 32.44,
+      "bbox": [
+        598,
+        1712,
+        314,
+        48
+      ]
+    },
+    {
+      "region": 52,
+      "text": "629818825284984784082019",
+      "confidence": 7.34,
+      "bbox": [
+        616,
+        1777,
+        273,
+        50
+      ]
+    },
+    {
+      "region": 53,
+      "text": "351HZ2YVLH",
+      "confidence": 68.03,
+      "bbox": [
+        691,
+        1805,
+        123,
+        40
+      ]
+    },
+    {
+      "region": 54,
+      "text": "Thanks forshopping at Whole Who Foocls Market",
+      "confidence": 81.45,
+      "bbox": [
+        526,
+        1840,
+        453,
+        62
+      ]
+    },
+    {
+      "region": 55,
+      "text": "leFoodskarket . com",
+      "confidence": 19.95,
+      "bbox": [
+        671,
+        1874,
+        194,
+        43
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Huqendubeld E",
+  "text_raw": "Huqendubeld\nAa\n4\nE\nannaann\nAipan #M",
+  "n_regions": 6,
+  "n_accepted": 2,
+  "n_rejected": 4,
+  "mean_conf": 69.23,
+  "ocr_time_s": 15.971,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Huqendubeld",
+      "confidence": 65.77,
+      "bbox": [
+        597,
+        51,
+        389,
+        78
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Aa",
+      "confidence": 12.85,
+      "bbox": [
+        862,
+        406,
+        104,
+        72
+      ]
+    },
+    {
+      "region": 3,
+      "text": "4",
+      "confidence": 32.03,
+      "bbox": [
+        706,
+        742,
+        170,
+        172
+      ]
+    },
+    {
+      "region": 4,
+      "text": "E",
+      "confidence": 72.7,
+      "bbox": [
+        648,
+        898,
+        204,
+        196
+      ]
+    },
+    {
+      "region": 5,
+      "text": "annaann",
+      "confidence": 0.02,
+      "bbox": [
+        691,
+        1202,
+        211,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Aipan #M",
+      "confidence": 0.23,
+      "bbox": [
+        686,
+        1260,
+        182,
+        32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,612 @@
+{
+  "image_id": "neg_02_crease_wrinkle_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "FOODS MARKET Franklin FRK\n\n1765 California St\n\nSan FrarciSco CA 94109 415-674-0500 0,78 Ib 58 ,99 / 1b 57 .01 F SCHG' SCONE RSPBRY 55.99\n\n0.94 Ib 59.99 / 1b S9.39 T\n\nTare Weight 0.11 Ib Subtotal 822.39 Net Sales: 522.39 Tax 8.50x S0,80 Total: 923.19 Sold Items: 3 Paid; MasterCard 523.19 04/08/2019 15.53.20 MLD : 001899898 TID; 201246 CREDIT CARD PURCHASE CARD XXXXXXXXXXXX2825 Chip Card: Debit MasterCard Chip Card AID: A0000000041010 ATC: 0206 TC: DESZ490BAOBOCAFT TSI E800 ARC ; NZUdiY INVOICE= 500100364 Approva Code NZUDIY Eniry Method; Cntct Iess Mode: Issuer Save 810 Onvour rext 520 purchase when you sign-up for & ree Amazon Prime trial Earn Sx Back at Whole Foods Market with the Anazon Prime Rewa Irds Visa G0 to: \"httoil Loww PUNG. EXPERIENCER ENTER FOR ^\"CHARcE\" To`Wim conzsaedtack _ GIFT CARD (2187757) 10044\n\n6290 34201807 704882819\n\nThanks for shoppi ing at Whole Foods WhoTeFoodsMarket' Com Market",
+  "text_raw": "WHIOLE\nFOODS\nMARKET\nFranklin FRK\n1765 California St\nSan FrarciSco CA 94109\n415-674-0500\nBERRY AND MANGO\n0,78 Ib 58 ,99 / 1b 57 .01 F\nSCHG'  SCONE RSPBRY 55.99\nHOt BAR\n0.94 Ib 59.99 / 1b S9.39 T\nTare Weight 0.11 Ib\nSubtotal 822.39\nNet   Sales: 522.39\nTax 8.50x S0,80\nTotal: 923.19\nSold Items: 3\nPaid;\nMasterCard 523.19\n04/08/2019 15.53.20\nMLD : 001899898 TID;\n201246\nCREDIT CARD\nPURCHASE\nCARD XXXXXXXXXXXX2825\nChip Card: Debit MasterCard\nChip Card AID: A0000000041010\nATC: 0206\nTC: DESZ490BAOBOCAFT\nTSI E800 ARC ; NZUdiY\nINVOICE= 500100364\nApprova Code NZUDIY\nEniry Method; Cntct Iess\nMode: Issuer\nSALE AMOUNT 823. 19\napprOvED BY  ISSUER\nTt+ +{++++6++tt+\nSave 810 Onvour rext 520 purchase when\nyou sign-up for & ree Amazon Prime trial\nat alazon _ com/wholefoods1o by Aprtei %oth\nEarn Sx Back at Whole Foods Market\nwith the Anazon Prime Rewa Irds Visa\nLearn more at amazon. COm /amazanvisa\nHOw \"svourtsnoffing \"EXPERIENCe\nG0 to: \"httoil Loww PUNG. EXPERIENCER\nENTER FOR ^\"CHARcE\" To`Wim conzsaedtack _\nGIFT CARD\n(2187757) 10044\n201,8077,04/09/2019.03.53 Pw\n6290 34201807 704882819\n351HZ2YvLH\nThanks for shoppi ing at Whole Foods\nWhoTeFoodsMarket' Com Market",
+  "n_regions": 54,
+  "n_accepted": 43,
+  "n_rejected": 11,
+  "mean_conf": 80.81,
+  "ocr_time_s": 20.727,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHIOLE",
+      "confidence": 47.2,
+      "bbox": [
+        627,
+        66,
+        304,
+        123
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.84,
+      "bbox": [
+        637,
+        165,
+        300,
+        90
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 97.14,
+      "bbox": [
+        676,
+        249,
+        195,
+        40
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Franklin FRK",
+      "confidence": 71.66,
+      "bbox": [
+        697,
+        318,
+        146,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 California St",
+      "confidence": 79.21,
+      "bbox": [
+        668,
+        342,
+        208,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San FrarciSco CA 94109",
+      "confidence": 72.29,
+      "bbox": [
+        636,
+        368,
+        264,
+        30
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 99.76,
+      "bbox": [
+        699,
+        391,
+        146,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AND MANGO",
+      "confidence": 45.52,
+      "bbox": [
+        536,
+        446,
+        174,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0,78 Ib 58 ,99 / 1b 57 .01 F",
+      "confidence": 74.17,
+      "bbox": [
+        558,
+        468,
+        425,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SCHG'  SCONE RSPBRY 55.99",
+      "confidence": 88.21,
+      "bbox": [
+        535,
+        491,
+        425,
+        39
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HOt BAR",
+      "confidence": 38.23,
+      "bbox": [
+        536,
+        520,
+        84,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.94 Ib 59.99 / 1b S9.39 T",
+      "confidence": 72.69,
+      "bbox": [
+        562,
+        538,
+        416,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tare Weight 0.11 Ib",
+      "confidence": 93.3,
+      "bbox": [
+        562,
+        568,
+        210,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Subtotal 822.39",
+      "confidence": 71.73,
+      "bbox": [
+        640,
+        590,
+        320,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net   Sales: 522.39",
+      "confidence": 65.71,
+      "bbox": [
+        639,
+        613,
+        321,
+        36
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.50x S0,80",
+      "confidence": 66.9,
+      "bbox": [
+        639,
+        640,
+        321,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Total: 923.19",
+      "confidence": 60.58,
+      "bbox": [
+        684,
+        666,
+        272,
+        33
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold Items: 3",
+      "confidence": 98.42,
+      "bbox": [
+        684,
+        692,
+        271,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Paid;",
+      "confidence": 85.01,
+      "bbox": [
+        640,
+        716,
+        62,
+        26
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard 523.19",
+      "confidence": 73.9,
+      "bbox": [
+        640,
+        736,
+        320,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "04/08/2019 15.53.20",
+      "confidence": 85.15,
+      "bbox": [
+        527,
+        758,
+        455,
+        39
+      ]
+    },
+    {
+      "region": 22,
+      "text": "MLD : 001899898 TID;",
+      "confidence": 78.54,
+      "bbox": [
+        526,
+        785,
+        374,
+        33
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 99.98,
+      "bbox": [
+        525,
+        808,
+        82,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREDIT CARD",
+      "confidence": 81.54,
+      "bbox": [
+        692,
+        862,
+        128,
+        30
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PURCHASE",
+      "confidence": 99.97,
+      "bbox": [
+        691,
+        905,
+        97,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CARD XXXXXXXXXXXX2825",
+      "confidence": 83.66,
+      "bbox": [
+        528,
+        954,
+        453,
+        41
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Chip Card: Debit MasterCard",
+      "confidence": 95.74,
+      "bbox": [
+        528,
+        978,
+        452,
+        40
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chip Card AID: A0000000041010",
+      "confidence": 74.06,
+      "bbox": [
+        529,
+        1001,
+        451,
+        39
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ATC: 0206",
+      "confidence": 69.09,
+      "bbox": [
+        530,
+        1028,
+        448,
+        36
+      ]
+    },
+    {
+      "region": 30,
+      "text": "TC: DESZ490BAOBOCAFT",
+      "confidence": 62.57,
+      "bbox": [
+        530,
+        1051,
+        445,
+        39
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TSI E800 ARC ; NZUdiY",
+      "confidence": 61.37,
+      "bbox": [
+        528,
+        1076,
+        444,
+        38
+      ]
+    },
+    {
+      "region": 32,
+      "text": "INVOICE= 500100364",
+      "confidence": 90.13,
+      "bbox": [
+        530,
+        1098,
+        440,
+        42
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Approva Code NZUDIY",
+      "confidence": 80.61,
+      "bbox": [
+        530,
+        1122,
+        436,
+        38
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Eniry Method; Cntct Iess",
+      "confidence": 84.05,
+      "bbox": [
+        527,
+        1142,
+        441,
+        42
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Mode: Issuer",
+      "confidence": 99.19,
+      "bbox": [
+        524,
+        1170,
+        444,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALE AMOUNT 823. 19",
+      "confidence": 41.42,
+      "bbox": [
+        524,
+        1216,
+        450,
+        42
+      ]
+    },
+    {
+      "region": 37,
+      "text": "apprOvED BY  ISSUER",
+      "confidence": 24.12,
+      "bbox": [
+        633,
+        1239,
+        207,
+        44
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Tt+ +{++++6++tt+",
+      "confidence": 1.65,
+      "bbox": [
+        545,
+        1367,
+        432,
+        30
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Save 810 Onvour rext 520 purchase when",
+      "confidence": 69.82,
+      "bbox": [
+        542,
+        1382,
+        432,
+        46
+      ]
+    },
+    {
+      "region": 40,
+      "text": "you sign-up for & ree Amazon Prime trial",
+      "confidence": 78.58,
+      "bbox": [
+        534,
+        1406,
+        448,
+        47
+      ]
+    },
+    {
+      "region": 41,
+      "text": "at alazon _ com/wholefoods1o by Aprtei %oth",
+      "confidence": 30.45,
+      "bbox": [
+        538,
+        1430,
+        446,
+        54
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Earn Sx Back at Whole Foods Market",
+      "confidence": 91.44,
+      "bbox": [
+        561,
+        1476,
+        381,
+        48
+      ]
+    },
+    {
+      "region": 43,
+      "text": "with the Anazon Prime Rewa Irds Visa",
+      "confidence": 76.65,
+      "bbox": [
+        561,
+        1501,
+        381,
+        47
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Learn more at amazon. COm /amazanvisa",
+      "confidence": 44.19,
+      "bbox": [
+        563,
+        1529,
+        390,
+        44
+      ]
+    },
+    {
+      "region": 45,
+      "text": "HOw \"svourtsnoffing \"EXPERIENCe",
+      "confidence": 25.76,
+      "bbox": [
+        576,
+        1570,
+        346,
+        72
+      ]
+    },
+    {
+      "region": 46,
+      "text": "G0 to: \"httoil Loww PUNG. EXPERIENCER",
+      "confidence": 50.05,
+      "bbox": [
+        570,
+        1610,
+        372,
+        48
+      ]
+    },
+    {
+      "region": 47,
+      "text": "ENTER FOR ^\"CHARcE\" To`Wim conzsaedtack _",
+      "confidence": 67.28,
+      "bbox": [
+        522,
+        1634,
+        422,
+        54
+      ]
+    },
+    {
+      "region": 48,
+      "text": "GIFT CARD",
+      "confidence": 93.13,
+      "bbox": [
+        880,
+        1660,
+        110,
+        32
+      ]
+    },
+    {
+      "region": 49,
+      "text": "(2187757) 10044",
+      "confidence": 99.98,
+      "bbox": [
+        659,
+        1684,
+        180,
+        50
+      ]
+    },
+    {
+      "region": 50,
+      "text": "201,8077,04/09/2019.03.53 Pw",
+      "confidence": 15.09,
+      "bbox": [
+        598,
+        1714,
+        316,
+        48
+      ]
+    },
+    {
+      "region": 51,
+      "text": "6290 34201807 704882819",
+      "confidence": 63.86,
+      "bbox": [
+        624,
+        1785,
+        263,
+        38
+      ]
+    },
+    {
+      "region": 52,
+      "text": "351HZ2YvLH",
+      "confidence": 49.97,
+      "bbox": [
+        691,
+        1804,
+        124,
+        40
+      ]
+    },
+    {
+      "region": 53,
+      "text": "Thanks for shoppi ing at Whole Foods",
+      "confidence": 87.6,
+      "bbox": [
+        526,
+        1838,
+        378,
+        61
+      ]
+    },
+    {
+      "region": 54,
+      "text": "WhoTeFoodsMarket' Com Market",
+      "confidence": 80.48,
+      "bbox": [
+        637,
+        1871,
+        341,
+        48
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "image_id": "neg_05_low_contrast_bg_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JOES Senia Cru? 00 Front CA Street Store #0193 831 - -425 95060 -0140 ALE TRANSACT ION Items 43. 99 Ba Iance intTrareaction:2 to pciy MasterCard 89. 93\n\n89 . 98\n\nWBe: CONTACTLESS Auth Code: *4#+N64k47 N64KAH N 'STOREE Nata]ie TILL TRANS DATE\n\n0193 3933512 09-01-23 16:56",
+  "text_raw": "TRAIJER\nJOES\nSenia Cru? 00 Front CA Street\nStore #0193 831 - -425 95060 -0140\nOpEN 8:€ JAM TO 9:6oPM D4Tl\" Y\nALE TRANSACT ION\nCBAPEORG_SCL thWesi  CHICK\nCUT FrUitful ' MebieyCHBCK 85, 99\nItems 43. 99\nBa Iance intTrareaction:2 to pciy\nMasterCard 89. 93\n89 . 98\nPAyhEnT C4F)_PURCHASE , TRANSAC CL STOMER COPY 1(hN\nDEBIT MASTERCA ?0\nWBe: CONTACTLESS Auth Code: *4#+N64k47 N64KAH\n#URAl PURCHASEJt3 PURCHASE TID: :4*600O\n89.98\nPlease ratain for yuur recortls\nN 'STOREE Nata]ie\nTILL TRANS DATE\n0193 3933512 09-01-23 16:56\n0 THAAK   YOu FCR SHOPpinG AT TRADER  JOE 'S\nI w.trailerjoes.Culm",
+  "n_regions": 23,
+  "n_accepted": 12,
+  "n_rejected": 11,
+  "mean_conf": 77.36,
+  "ocr_time_s": 17.975,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIJER",
+      "confidence": 39.56,
+      "bbox": [
+        361,
+        98,
+        529,
+        188
+      ]
+    },
+    {
+      "region": 2,
+      "text": "JOES",
+      "confidence": 91.05,
+      "bbox": [
+        885,
+        163,
+        379,
+        169
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Senia Cru? 00 Front CA Street",
+      "confidence": 70.45,
+      "bbox": [
+        430,
+        414,
+        558,
+        104
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 831 - -425 95060 -0140",
+      "confidence": 83.26,
+      "bbox": [
+        504,
+        488,
+        575,
+        108
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OpEN 8:€ JAM TO 9:6oPM D4Tl\" Y",
+      "confidence": 42.4,
+      "bbox": [
+        447,
+        570,
+        595,
+        110
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACT ION",
+      "confidence": 94.37,
+      "bbox": [
+        632,
+        686,
+        339,
+        79
+      ]
+    },
+    {
+      "region": 7,
+      "text": "CBAPEORG_SCL thWesi  CHICK",
+      "confidence": 9.05,
+      "bbox": [
+        348,
+        786,
+        537,
+        98
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FrUitful ' MebieyCHBCK 85, 99",
+      "confidence": 31.0,
+      "bbox": [
+        348,
+        832,
+        860,
+        96
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items 43. 99",
+      "confidence": 68.27,
+      "bbox": [
+        302,
+        896,
+        902,
+        85
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba Iance intTrareaction:2 to pciy",
+      "confidence": 69.57,
+      "bbox": [
+        302,
+        930,
+        491,
+        109
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89. 93",
+      "confidence": 65.39,
+      "bbox": [
+        296,
+        1004,
+        896,
+        69
+      ]
+    },
+    {
+      "region": 12,
+      "text": "89 . 98",
+      "confidence": 85.35,
+      "bbox": [
+        1076,
+        1060,
+        112,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "PAyhEnT C4F)_PURCHASE , TRANSAC CL STOMER COPY 1(hN",
+      "confidence": 25.23,
+      "bbox": [
+        357,
+        1137,
+        703,
+        116
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA ?0",
+      "confidence": 36.88,
+      "bbox": [
+        286,
+        1260,
+        357,
+        65
+      ]
+    },
+    {
+      "region": 15,
+      "text": "WBe: CONTACTLESS Auth Code: *4#+N64k47 N64KAH",
+      "confidence": 52.77,
+      "bbox": [
+        273,
+        1290,
+        897,
+        118
+      ]
+    },
+    {
+      "region": 16,
+      "text": "#URAl PURCHASEJt3 PURCHASE TID: :4*600O",
+      "confidence": 32.41,
+      "bbox": [
+        279,
+        1348,
+        878,
+        99
+      ]
+    },
+    {
+      "region": 17,
+      "text": "89.98",
+      "confidence": 47.77,
+      "bbox": [
+        1042,
+        1420,
+        112,
+        48
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain for yuur recortls",
+      "confidence": 47.8,
+      "bbox": [
+        400,
+        1509,
+        630,
+        73
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N 'STOREE Nata]ie",
+      "confidence": 72.84,
+      "bbox": [
+        274,
+        1670,
+        216,
+        90
+      ]
+    },
+    {
+      "region": 20,
+      "text": "TILL TRANS DATE",
+      "confidence": 92.61,
+      "bbox": [
+        478,
+        1714,
+        433,
+        53
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 3933512 09-01-23 16:56",
+      "confidence": 82.33,
+      "bbox": [
+        306,
+        1750,
+        796,
+        60
+      ]
+    },
+    {
+      "region": 22,
+      "text": "0 THAAK   YOu FCR SHOPpinG AT TRADER  JOE 'S",
+      "confidence": 36.95,
+      "bbox": [
+        0,
+        1794,
+        958,
+        184
+      ]
+    },
+    {
+      "region": 23,
+      "text": "I w.trailerjoes.Culm",
+      "confidence": 20.45,
+      "bbox": [
+        513,
+        1915,
+        370,
+        44
+      ]
+    }
+  ]
+}

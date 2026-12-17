@@ -30,7 +30,7 @@ import pandas as pd
 
 from . import config
 from .config import RESULTS_DIR
-from .data_sources import classify
+from .data_sources import classify, receipt_test_info
 from .gold import load_gold
 from .metrics import negative_metrics, text_metrics
 
@@ -43,6 +43,7 @@ logger = logging.getLogger(__name__)
 def build_metrics(dataset: str) -> tuple[pd.DataFrame, dict]:
     pred_root = RESULTS_DIR / dataset / "predictions"
     rows, missing_gold = [], set()
+    test_info = receipt_test_info() if dataset == "receipt_test" else {}
     for result_file in sorted(pred_root.glob("*__*/*/result.json")):
         res = json.loads(result_file.read_text(encoding="utf-8"))
         gold = load_gold(dataset, res["image_id"])
@@ -57,6 +58,10 @@ def build_metrics(dataset: str) -> tuple[pd.DataFrame, dict]:
         # split/condition come from the NAME (ignores stale flags in old result files)
         split, condition = (classify(res["image_id"]) if dataset == "study5"
                             else (res["split"], "clean"))
+        if dataset == "receipt_test":
+            info = test_info.get(res["image_id"])
+            condition = info["condition"] if info else "no_text"
+            row["receipt"] = info["source"] if info else None
         row["split"], row["condition"] = split, condition
         row["total_time_s"] = ((row["ocr_time_s"] or 0) + (row["prep_time_s"] or 0)
                                if not res.get("error") else None)
@@ -256,7 +261,7 @@ def _md(df: pd.DataFrame, floats: int = 3) -> str:
 
 
 def write_report(dataset, df, summary, neg_summary, quality, info, path,
-                 cond_pivot=None) -> None:
+                 cond_pivot=None, receipt_pivot=None) -> None:
     gold_models = {}
     for meta in (config.GOLD_DIR / dataset).glob("*.json"):
         m = json.loads(meta.read_text(encoding="utf-8")).get("model")
@@ -284,6 +289,9 @@ def write_report(dataset, df, summary, neg_summary, quality, info, path,
     if cond_pivot is not None and not cond_pivot.empty:
         lines += ["## Clean vs degraded pages (mean CER)", "",
                   _md(cond_pivot.reset_index()), ""]
+    if receipt_pivot is not None:
+        lines += ["## Mean CER per receipt (all its versions)", "",
+                  _md(receipt_pivot.reset_index()), ""]
     if not neg_summary.empty:
         lines += ["## Negative (no-text) images", "", _md(neg_summary), ""]
     if not quality.empty:
@@ -332,6 +340,12 @@ def analyze(dataset: str) -> None:
         print("\n===== CER BY CONDITION (clean vs degraded) =====")
         print(pv.round(3).to_string())
 
+    # which receipts are hard by themselves (e.g. non-English text)?
+    rp = None
+    if "receipt" in df.columns and not text_all.empty:
+        rp = text_all.pivot_table(index="receipt", columns="engine", values="cer")
+        rp.to_csv(out / "cer_by_receipt.csv", encoding="utf-8-sig")
+
     quality = gold_quality(dataset)
     summary.to_csv(out / "summary_text.csv", index=False, encoding="utf-8-sig")
     neg_summary.to_csv(out / "summary_negatives.csv", index=False, encoding="utf-8-sig")
@@ -343,7 +357,7 @@ def analyze(dataset: str) -> None:
             .to_csv(out / "cer_pivot.csv", encoding="utf-8-sig")
     make_plots(df, summary, neg_summary, out / "plots")
     write_diffs(dataset, df, out / "diffs")
-    write_report(dataset, df, summary, neg_summary, quality, info, out / "REPORT.md", pv)
+    write_report(dataset, df, summary, neg_summary, quality, info, out / "REPORT.md", pv, rp)
     logger.info("Analysis written to %s", out)
     if not summary.empty:
         print(f"\n===== {dataset}: CLEAN TEXT IMAGES =====")

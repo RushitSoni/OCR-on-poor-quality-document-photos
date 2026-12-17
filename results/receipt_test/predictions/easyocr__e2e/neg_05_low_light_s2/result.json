@@ -1,0 +1,282 @@
+{
+  "image_id": "neg_05_low_light_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "00 Front Street\n\nSania Cru? CA 955060 Store #0193 831-425-0140 ALE TRANSACT IOM CUT FRUITFUL ' MEDLEY 16 0 43.99 Items in Traris act ion;2 Ba lance to pay 89 ,98 MasterCard 89, 98 PAYMENT CA6)_PURCHASE TRANSAC; ; _(N DEBIT MASTERCA ?0 444444++44+4702 WyBe: COnTACTLESS Auth Code: N64KAH Please retain for yuur recors N Natalie STORE TILL TRANS DAte\n\n0193 393512 09-01-23 16;56\n\nTRADER JOE '$",
+  "text_raw": "TRAIER JOE $\n00 Front Street\nSania Cru? CA 955060\nStore #0193 831-425-0140\ncpen 8:€ JAM TO 9;UOPM DATLY\nALE TRANSACT IOM\nWRAP _ ORG _ SCUL THWEST  CHICK 85 , 99\nCUT  FRUITFUL ' MEDLEY 16 0 43.99\nItems in Traris act ion;2\nBa lance to pay 89 ,98\nMasterCard 89, 98\nPAYMENT CA6)_PURCHASE   TRANSAC; ; _(N\nCLSTOMER COpY\nDEBIT MASTERCA ?0 444444++44+4702\nWyBe: COnTACTLESS Auth Code: N64KAH\n#8*+2iji3 TID: %4*6000\nTOTAL PURCHASE 89.98\nPlease retain for yuur recors\nN Natalie\nSTORE TILL TRANS DAte\n0193 393512 09-01-23 16;56\nTHAAk  YQu FQR SHOPPING AT\nTRADER  JOE '$\nKl W.tradlerjoes . Coll",
+  "n_regions": 24,
+  "n_accepted": 16,
+  "n_rejected": 8,
+  "mean_conf": 70.57,
+  "ocr_time_s": 20.453,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIER JOE $",
+      "confidence": 33.02,
+      "bbox": [
+        339,
+        129,
+        865,
+        126
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 66.42,
+      "bbox": [
+        608,
+        392,
+        332,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru? CA 955060",
+      "confidence": 64.22,
+      "bbox": [
+        403,
+        431,
+        613,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 831-425-0140",
+      "confidence": 73.51,
+      "bbox": [
+        478,
+        476,
+        568,
+        58
+      ]
+    },
+    {
+      "region": 5,
+      "text": "cpen 8:€ JAM TO 9;UOPM DATLY",
+      "confidence": 38.33,
+      "bbox": [
+        427,
+        559,
+        586,
+        64
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACT IOM",
+      "confidence": 72.06,
+      "bbox": [
+        604,
+        652,
+        334,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP _ ORG _ SCUL THWEST  CHICK 85 , 99",
+      "confidence": 25.55,
+      "bbox": [
+        337,
+        771,
+        865,
+        69
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT  FRUITFUL ' MEDLEY 16 0 43.99",
+      "confidence": 65.76,
+      "bbox": [
+        335,
+        813,
+        867,
+        73
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traris act ion;2",
+      "confidence": 68.26,
+      "bbox": [
+        292,
+        898,
+        478,
+        62
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lance to pay 89 ,98",
+      "confidence": 58.37,
+      "bbox": [
+        291,
+        941,
+        907,
+        73
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89, 98",
+      "confidence": 66.69,
+      "bbox": [
+        289,
+        984,
+        907,
+        72
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CA6)_PURCHASE   TRANSAC; ; _(N",
+      "confidence": 64.48,
+      "bbox": [
+        349,
+        1113,
+        716,
+        70
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COpY",
+      "confidence": 45.55,
+      "bbox": [
+        538,
+        1160,
+        290,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA ?0 444444++44+4702",
+      "confidence": 69.94,
+      "bbox": [
+        283,
+        1234,
+        905,
+        78
+      ]
+    },
+    {
+      "region": 15,
+      "text": "WyBe: COnTACTLESS Auth Code: N64KAH",
+      "confidence": 65.46,
+      "bbox": [
+        272,
+        1271,
+        916,
+        112
+      ]
+    },
+    {
+      "region": 16,
+      "text": "#8*+2iji3 TID: %4*6000",
+      "confidence": 39.44,
+      "bbox": [
+        387,
+        1327,
+        800,
+        70
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE 89.98",
+      "confidence": 47.46,
+      "bbox": [
+        281,
+        1360,
+        903,
+        78
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for yuur recors",
+      "confidence": 78.99,
+      "bbox": [
+        401,
+        1491,
+        651,
+        71
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 95.73,
+      "bbox": [
+        280,
+        1662,
+        214,
+        50
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL TRANS DAte",
+      "confidence": 76.85,
+      "bbox": [
+        292,
+        1695,
+        646,
+        73
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16;56",
+      "confidence": 89.47,
+      "bbox": [
+        314,
+        1742,
+        839,
+        79
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAk  YQu FQR SHOPPING AT",
+      "confidence": 26.84,
+      "bbox": [
+        455,
+        1828,
+        539,
+        72
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER  JOE '$",
+      "confidence": 52.9,
+      "bbox": [
+        589,
+        1874,
+        268,
+        61
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Kl W.tradlerjoes . Coll",
+      "confidence": 18.11,
+      "bbox": [
+        527,
+        1922,
+        393,
+        57
+      ]
+    }
+  ]
+}

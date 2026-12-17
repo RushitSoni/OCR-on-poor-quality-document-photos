@@ -1,0 +1,95 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "",
+  "text_raw": "TXADER JoES\n~a\nTa\nCAAN\nA\nReaae ae\n3a",
+  "n_regions": 7,
+  "n_accepted": 0,
+  "n_rejected": 7,
+  "mean_conf": null,
+  "ocr_time_s": 16.778,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TXADER JoES",
+      "confidence": 14.42,
+      "bbox": [
+        344,
+        126,
+        871,
+        129
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~a",
+      "confidence": 0.42,
+      "bbox": [
+        799,
+        396,
+        147,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ta",
+      "confidence": 1.0,
+      "bbox": [
+        825,
+        480,
+        214,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "CAAN",
+      "confidence": 1.51,
+      "bbox": [
+        759,
+        565,
+        271,
+        65
+      ]
+    },
+    {
+      "region": 5,
+      "text": "A",
+      "confidence": 3.45,
+      "bbox": [
+        861,
+        663,
+        74,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Reaae ae",
+      "confidence": 0.31,
+      "bbox": [
+        431,
+        1500,
+        245,
+        51
+      ]
+    },
+    {
+      "region": 7,
+      "text": "3a",
+      "confidence": 6.13,
+      "bbox": [
+        1037,
+        1772,
+        122,
+        48
+      ]
+    }
+  ]
+}

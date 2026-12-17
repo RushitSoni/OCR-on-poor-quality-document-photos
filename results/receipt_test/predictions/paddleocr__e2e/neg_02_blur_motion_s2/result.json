@@ -1,0 +1,150 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS NARKET San $7005 SS SN $3.9 NASRRR ERRROHSE S SNQ",
+  "text_raw": "WHOLE\nFOODS\nNARKET\nSan\n$7005\nSS\nSN\n$3.9\nNASRRR\nERRROHSE\nS\nSNQ",
+  "n_regions": 12,
+  "n_accepted": 12,
+  "n_rejected": 0,
+  "mean_conf": 67.15,
+  "ocr_time_s": 3.812,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.89,
+      "bbox": [
+        631,
+        88,
+        291,
+        92
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.75,
+      "bbox": [
+        645,
+        170,
+        279,
+        76
+      ]
+    },
+    {
+      "region": 3,
+      "text": "NARKET",
+      "confidence": 96.09,
+      "bbox": [
+        667,
+        247,
+        202,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "San",
+      "confidence": 50.83,
+      "bbox": [
+        698,
+        322,
+        142,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$7005",
+      "confidence": 53.91,
+      "bbox": [
+        899,
+        467,
+        89,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SS",
+      "confidence": 51.92,
+      "bbox": [
+        532,
+        497,
+        197,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "SN",
+      "confidence": 51.81,
+      "bbox": [
+        887,
+        635,
+        76,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "$3.9",
+      "confidence": 51.63,
+      "bbox": [
+        884,
+        666,
+        78,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "NASRRR",
+      "confidence": 55.19,
+      "bbox": [
+        639,
+        745,
+        118,
+        23
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ERRROHSE",
+      "confidence": 56.5,
+      "bbox": [
+        687,
+        904,
+        103,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "S",
+      "confidence": 79.49,
+      "bbox": [
+        521,
+        1216,
+        132,
+        35
+      ]
+    },
+    {
+      "region": 12,
+      "text": "SNQ",
+      "confidence": 58.74,
+      "bbox": [
+        691,
+        1806,
+        122,
+        38
+      ]
+    }
+  ]
+}

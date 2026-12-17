@@ -1,0 +1,73 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "hugendubolde io en a atnnn ane len cen aton",
+  "text_raw": "hugendubolde\nio en\na\natnnn ane\nlen cen aton",
+  "n_regions": 5,
+  "n_accepted": 5,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 13.605,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "hugendubolde",
+      "confidence": null,
+      "bbox": [
+        604,
+        58,
+        376,
+        62
+      ]
+    },
+    {
+      "region": 2,
+      "text": "io en",
+      "confidence": null,
+      "bbox": [
+        868,
+        412,
+        92,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "a",
+      "confidence": null,
+      "bbox": [
+        664,
+        916,
+        172,
+        162
+      ]
+    },
+    {
+      "region": 4,
+      "text": "atnnn ane",
+      "confidence": null,
+      "bbox": [
+        695,
+        1206,
+        202,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "len cen aton",
+      "confidence": null,
+      "bbox": [
+        688,
+        1262,
+        178,
+        28
+      ]
+    }
+  ]
+}

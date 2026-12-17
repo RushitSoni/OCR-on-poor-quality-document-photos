@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "0195",
+  "text_raw": "nits L “thy rey\nSAC ay\nNe Na Bari\n0195",
+  "n_regions": 4,
+  "n_accepted": 1,
+  "n_rejected": 3,
+  "mean_conf": 53.0,
+  "ocr_time_s": 0.783,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "nits L “thy rey",
+      "confidence": 33.25,
+      "bbox": [
+        618,
+        1096,
+        272,
+        113
+      ]
+    },
+    {
+      "region": 2,
+      "text": "SAC ay",
+      "confidence": 29.5,
+      "bbox": [
+        877,
+        1170,
+        129,
+        59
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ne Na Bari",
+      "confidence": 45.0,
+      "bbox": [
+        192,
+        1505,
+        185,
+        94
+      ]
+    },
+    {
+      "region": 4,
+      "text": "0195",
+      "confidence": 53.0,
+      "bbox": [
+        210,
+        1567,
+        87,
+        70
+      ]
+    }
+  ]
+}

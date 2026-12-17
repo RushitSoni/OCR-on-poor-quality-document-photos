@@ -1,0 +1,381 @@
+{
+  "image_id": "neg_08_perspective_tilt_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "STARBUCKS Jordan Road Co1dBrew:v $44.0 Blueberry Muffin\n\n1 Not Hot $20.0\n\n1 Dine In $0.0\n\n$0.0 $64.0\n\n1 2\n\n$100.0 $64.0 $36.0 E.njoy a 30-minute free cs1 Wi-Fi service by entering below activation code.\n\n30csi-F SSID:StarbucksHK WiF1 Activation Code: fx68fd82 Activation code 1s only valid on 2019/07/10.\n\nVisit www.cslwifi.com for more details.\n\n2019/07/10 www.cslwifi.com Please note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the.\n\nlast transaction.\n\nFor further information,please visit card.starbucks.com.hk 20195 icard.starbucks.com.hk Coffee Concepts (Hong Kong) Limited 4422/1008852\n\n0200622069 2019/07/10 12:36",
+  "text_raw": "STARBUCKS\nJordan Road\nCo1dBrew:v\n$44.0\nBlueberry Muffin\n1 Not Hot $20.0\n1 Dine In $0.0\n$0.0\n***\n$64.0\n1 2\n$100.0\n$64.0\n$36.0\nE.njoy a 30-minute free cs1 Wi-Fi service\nby entering below activation code.\n30csi-F\nSSID:StarbucksHK WiF1\nActivation Code: fx68fd82\nActivation code 1s only valid on 2019/07/10.\nVisit www.cslwifi.com for more details.\n2019/07/10\nwww.cslwifi.com\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the.\nlast transaction.\nFor further information,please visit\ncard.starbucks.com.hk\n20195\nicard.starbucks.com.hk\nCoffee Concepts (Hong Kong) Limited 4422/1008852\n0200622069 2019/07/10 12:36",
+  "n_regions": 33,
+  "n_accepted": 32,
+  "n_rejected": 1,
+  "mean_conf": 94.96,
+  "ocr_time_s": 5.691,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 99.18,
+      "bbox": [
+        713,
+        171,
+        344,
+        100
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.01,
+      "bbox": [
+        736,
+        244,
+        141,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Co1dBrew:v",
+      "confidence": 96.7,
+      "bbox": [
+        607,
+        275,
+        258,
+        88
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$44.0",
+      "confidence": 99.97,
+      "bbox": [
+        944,
+        333,
+        126,
+        64
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Blueberry Muffin",
+      "confidence": 99.16,
+      "bbox": [
+        602,
+        356,
+        403,
+        114
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Not Hot $20.0",
+      "confidence": 99.82,
+      "bbox": [
+        580,
+        465,
+        493,
+        88
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 99.66,
+      "bbox": [
+        578,
+        521,
+        496,
+        89
+      ]
+    },
+    {
+      "region": 8,
+      "text": "$0.0",
+      "confidence": 99.76,
+      "bbox": [
+        972,
+        577,
+        103,
+        58
+      ]
+    },
+    {
+      "region": 9,
+      "text": "***",
+      "confidence": 84.18,
+      "bbox": [
+        717,
+        660,
+        185,
+        54
+      ]
+    },
+    {
+      "region": 10,
+      "text": "$64.0",
+      "confidence": 99.78,
+      "bbox": [
+        1011,
+        717,
+        68,
+        42
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1 2",
+      "confidence": 87.4,
+      "bbox": [
+        512,
+        769,
+        570,
+        46
+      ]
+    },
+    {
+      "region": 12,
+      "text": "$100.0",
+      "confidence": 94.87,
+      "bbox": [
+        508,
+        801,
+        173,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "$64.0",
+      "confidence": 99.24,
+      "bbox": [
+        1014,
+        833,
+        69,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "$36.0",
+      "confidence": 99.82,
+      "bbox": [
+        1014,
+        863,
+        69,
+        40
+      ]
+    },
+    {
+      "region": 15,
+      "text": "E.njoy a 30-minute free cs1 Wi-Fi service",
+      "confidence": 94.52,
+      "bbox": [
+        525,
+        964,
+        538,
+        58
+      ]
+    },
+    {
+      "region": 16,
+      "text": "by entering below activation code.",
+      "confidence": 95.58,
+      "bbox": [
+        569,
+        1004,
+        450,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "30csi-F",
+      "confidence": 67.15,
+      "bbox": [
+        528,
+        1037,
+        544,
+        43
+      ]
+    },
+    {
+      "region": 18,
+      "text": "SSID:StarbucksHK WiF1",
+      "confidence": 91.34,
+      "bbox": [
+        652,
+        1105,
+        297,
+        34
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Activation Code: fx68fd82",
+      "confidence": 94.45,
+      "bbox": [
+        641,
+        1143,
+        334,
+        28
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Activation code 1s only valid on 2019/07/10.",
+      "confidence": 90.12,
+      "bbox": [
+        491,
+        1207,
+        591,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Visit www.cslwifi.com for more details.",
+      "confidence": 94.6,
+      "bbox": [
+        515,
+        1239,
+        532,
+        37
+      ]
+    },
+    {
+      "region": 22,
+      "text": "2019/07/10",
+      "confidence": 85.23,
+      "bbox": [
+        515,
+        1269,
+        539,
+        45
+      ]
+    },
+    {
+      "region": 23,
+      "text": "www.cslwifi.com",
+      "confidence": 92.23,
+      "bbox": [
+        619,
+        1303,
+        361,
+        46
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 95.85,
+      "bbox": [
+        536,
+        1399,
+        516,
+        63
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 97.16,
+      "bbox": [
+        538,
+        1437,
+        497,
+        59
+      ]
+    },
+    {
+      "region": 26,
+      "text": "three years after the date of the.",
+      "confidence": 94.45,
+      "bbox": [
+        566,
+        1469,
+        469,
+        66
+      ]
+    },
+    {
+      "region": 27,
+      "text": "last transaction.",
+      "confidence": 98.7,
+      "bbox": [
+        686,
+        1512,
+        242,
+        53
+      ]
+    },
+    {
+      "region": 28,
+      "text": "For further information,please visit",
+      "confidence": 95.56,
+      "bbox": [
+        531,
+        1539,
+        530,
+        72
+      ]
+    },
+    {
+      "region": 29,
+      "text": "card.starbucks.com.hk",
+      "confidence": 99.24,
+      "bbox": [
+        652,
+        1584,
+        304,
+        55
+      ]
+    },
+    {
+      "region": 30,
+      "text": "20195",
+      "confidence": 90.15,
+      "bbox": [
+        546,
+        1646,
+        489,
+        81
+      ]
+    },
+    {
+      "region": 31,
+      "text": "icard.starbucks.com.hk",
+      "confidence": 95.19,
+      "bbox": [
+        557,
+        1722,
+        457,
+        86
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Coffee Concepts (Hong Kong) Limited 4422/1008852",
+      "confidence": 98.17,
+      "bbox": [
+        520,
+        1791,
+        590,
+        101
+      ]
+    },
+    {
+      "region": 33,
+      "text": "0200622069 2019/07/10 12:36",
+      "confidence": 97.55,
+      "bbox": [
+        452,
+        1850,
+        427,
+        93
+      ]
+    }
+  ]
+}

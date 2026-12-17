@@ -1,0 +1,293 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Front Streer 425-0140 95060\" Santa Store Gru? 00193 TO 9 :UOPM ION ALE ScL THHEST MEDLEY ChICK 16 0 69 93 98 WRAP FRuITfUL ORG 19 CuT Trare actTon; 2 Items lance n to pay TRANSAC , 1(N Master Card Ba PURCHASE Q0 Auth Code: :44*6000 69 .98 DEBI T MAS[ERCA CONTe ACT LESS J13 TID: TOTALl your recoris retain for Please Natalie TRANS DATe 09-01 3 16 :56 N STORE TIL 393512\n\n0193 FOR ShOppinG AT\n\nTHAAK YQu. TRADER JOE ' 8",
+  "text_raw": "JOES\nTRADER\nFront Streer 425-0140 95060\"\n'00 Ce 831 ~DaTly\nSanta Store Gru? 00193 TO 9 :UOPM ION\n(pen B4( JAM TRANSACT . 05 99\nALE\nScL THHEST MEDLEY ChICK 16 0 69 93 98\nWRAP FRuITfUL ORG 19\nCuT Trare actTon; 2\nItems lance n to pay TRANSAC , 1(N\nMaster Card Ba PURCHASE\nPAYMENT CAR CC STOMER COpY 44+4+4++*++47uz N64KAHl\nQ0 Auth Code: :44*6000 69 .98\nDEBI T MAS[ERCA CONTe ACT LESS J13 TID:\nUde; #tki PURCHASE\nTOTALl your recoris\nretain for\nPlease\nNatalie TRANS DATe 09-01 3 16 :56\nN STORE TIL 393512\n0193 FOR ShOppinG AT\nTHAAK YQu. TRADER JOE ' 8\nW;tradlerjoes . Culi\nMU",
+  "n_regions": 25,
+  "n_accepted": 17,
+  "n_rejected": 8,
+  "mean_conf": 71.47,
+  "ocr_time_s": 19.152,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOES",
+      "confidence": 45.49,
+      "bbox": [
+        551,
+        74,
+        310,
+        218
+      ]
+    },
+    {
+      "region": 2,
+      "text": "TRADER",
+      "confidence": 48.98,
+      "bbox": [
+        205,
+        218,
+        360,
+        234
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Front Streer 425-0140 95060\"",
+      "confidence": 62.18,
+      "bbox": [
+        475,
+        355,
+        327,
+        124
+      ]
+    },
+    {
+      "region": 4,
+      "text": "'00 Ce 831 ~DaTly",
+      "confidence": 36.2,
+      "bbox": [
+        435,
+        446,
+        365,
+        88
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Santa Store Gru? 00193 TO 9 :UOPM ION",
+      "confidence": 57.13,
+      "bbox": [
+        293,
+        481,
+        462,
+        129
+      ]
+    },
+    {
+      "region": 6,
+      "text": "(pen B4( JAM TRANSACT . 05 99",
+      "confidence": 40.14,
+      "bbox": [
+        324,
+        554,
+        712,
+        130
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ALE",
+      "confidence": 95.81,
+      "bbox": [
+        469,
+        624,
+        80,
+        66
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ScL THHEST MEDLEY ChICK 16 0 69 93 98",
+      "confidence": 64.58,
+      "bbox": [
+        446,
+        668,
+        636,
+        152
+      ]
+    },
+    {
+      "region": 9,
+      "text": "WRAP FRuITfUL ORG 19",
+      "confidence": 59.02,
+      "bbox": [
+        294,
+        766,
+        727,
+        105
+      ]
+    },
+    {
+      "region": 10,
+      "text": "CuT Trare actTon; 2",
+      "confidence": 58.04,
+      "bbox": [
+        304,
+        803,
+        374,
+        117
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Items lance n to pay TRANSAC , 1(N",
+      "confidence": 68.08,
+      "bbox": [
+        291,
+        894,
+        711,
+        120
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Master Card Ba PURCHASE",
+      "confidence": 87.24,
+      "bbox": [
+        299,
+        940,
+        466,
+        127
+      ]
+    },
+    {
+      "region": 13,
+      "text": "PAYMENT CAR CC STOMER COpY 44+4+4++*++47uz N64KAHl",
+      "confidence": 45.34,
+      "bbox": [
+        365,
+        982,
+        822,
+        152
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Q0 Auth Code: :44*6000 69 .98",
+      "confidence": 73.2,
+      "bbox": [
+        591,
+        1063,
+        618,
+        124
+      ]
+    },
+    {
+      "region": 15,
+      "text": "DEBI T MAS[ERCA CONTe ACT LESS J13 TID:",
+      "confidence": 60.5,
+      "bbox": [
+        338,
+        1141,
+        532,
+        127
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Ude; #tki PURCHASE",
+      "confidence": 36.86,
+      "bbox": [
+        350,
+        1225,
+        284,
+        120
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTALl your recoris",
+      "confidence": 67.65,
+      "bbox": [
+        364,
+        1278,
+        756,
+        116
+      ]
+    },
+    {
+      "region": 18,
+      "text": "retain for",
+      "confidence": 99.16,
+      "bbox": [
+        621,
+        1353,
+        211,
+        84
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Please",
+      "confidence": 97.56,
+      "bbox": [
+        489,
+        1392,
+        133,
+        75
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Natalie TRANS DATe 09-01 3 16 :56",
+      "confidence": 63.81,
+      "bbox": [
+        469,
+        1531,
+        861,
+        119
+      ]
+    },
+    {
+      "region": 21,
+      "text": "N STORE TIL 393512",
+      "confidence": 87.52,
+      "bbox": [
+        424,
+        1592,
+        509,
+        107
+      ]
+    },
+    {
+      "region": 22,
+      "text": "0193 FOR ShOppinG AT",
+      "confidence": 63.23,
+      "bbox": [
+        469,
+        1671,
+        709,
+        111
+      ]
+    },
+    {
+      "region": 23,
+      "text": "THAAK YQu. TRADER JOE ' 8",
+      "confidence": 50.22,
+      "bbox": [
+        618,
+        1729,
+        419,
+        112
+      ]
+    },
+    {
+      "region": 24,
+      "text": "W;tradlerjoes . Culi",
+      "confidence": 38.45,
+      "bbox": [
+        747,
+        1793,
+        380,
+        99
+      ]
+    },
+    {
+      "region": 25,
+      "text": "MU",
+      "confidence": 17.03,
+      "bbox": [
+        711,
+        1853,
+        46,
+        40
+      ]
+    }
+  ]
+}

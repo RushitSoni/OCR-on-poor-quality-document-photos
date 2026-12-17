@@ -1,0 +1,282 @@
+{
+  "image_id": "neg_06_shadow_glare_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "30,60 Euro 4,80 Euro 0,77 Euro 25,80 Euro 1,69 Euro 30,60 Euro Feit: 30.06.2623 18:51:13 Bruttounsatz Nr.: 126779 | S/N: 2691712 Minn/Ende: 30.6.2023 18:16 | 30.6.2023 Transaktion: 126467 | Signaturzahler: 332145 28Hi+-uQBfL-TLz01-de/km-z90\n\n30.6.2023 3 Keil.3\n\nKasse 1 Yieien Danki Offn. Mo-So 11 Uhr-23 Uhr Thr Kellner: Kel1.3 Sie besuchten uns am 30.6.2023",
+  "text_raw": "30,60 Euro\n4,80 Euro\n0,77 Euro\n25,80 Euro\n1,69 Euro\n30,60 Euro\nFeit: 30.06.2623 18:51:13\nBruttounsatz\nNr.: 126779 | S/N: 2691712\nMinn/Ende: 30.6.2023 18:16 | 30.6.2023\n10:51\nTransaktion: 126467 | Signaturzahler:\n332145\nUGmY8-qA3uv-ndnkP-arM4y-7ZLFi- iXayZ-gqJHs-\nnAPnR-dTEbv-GVQG+-5LbEw-LZuKf -kKeLQ-NB4x/-\nq3Xie-Wt8Ie-ywkZa-dOxd j -q7Z25F-Bx2nc-4quUJ-\n28Hi+-uQBfL-TLz01-de/km-z90\n30.6.2023 3 Keil.3\nKasse 1\nYieien Danki\n4uf Wiedersehen\nOffn. Mo-So 11 Uhr-23 Uhr\nThr Kellner: Kel1.3\nSie besuchten uns am 30.6.2023",
+  "n_regions": 24,
+  "n_accepted": 19,
+  "n_rejected": 5,
+  "mean_conf": 81.53,
+  "ocr_time_s": 1.107,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "30,60 Euro",
+      "confidence": 69.5,
+      "bbox": [
+        912,
+        767,
+        230,
+        36
+      ]
+    },
+    {
+      "region": 2,
+      "text": "4,80 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        887,
+        854,
+        153,
+        35
+      ]
+    },
+    {
+      "region": 3,
+      "text": "0,77 Euro",
+      "confidence": 87.5,
+      "bbox": [
+        888,
+        897,
+        153,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "25,80 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        872,
+        939,
+        170,
+        34
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1,69 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        892,
+        981,
+        151,
+        35
+      ]
+    },
+    {
+      "region": 6,
+      "text": "30,60 Euro",
+      "confidence": 95.0,
+      "bbox": [
+        805,
+        1022,
+        340,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Feit: 30.06.2623 18:51:13",
+      "confidence": 72.0,
+      "bbox": [
+        601,
+        1106,
+        427,
+        35
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Bruttounsatz",
+      "confidence": 66.0,
+      "bbox": [
+        558,
+        1132,
+        194,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Nr.: 126779 | S/N: 2691712",
+      "confidence": 83.0,
+      "bbox": [
+        498,
+        1191,
+        462,
+        37
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Minn/Ende: 30.6.2023 18:16 | 30.6.2023",
+      "confidence": 74.0,
+      "bbox": [
+        471,
+        1232,
+        646,
+        39
+      ]
+    },
+    {
+      "region": 11,
+      "text": "10:51",
+      "confidence": 5.0,
+      "bbox": [
+        424,
+        1278,
+        93,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Transaktion: 126467 | Signaturzahler:",
+      "confidence": 84.0,
+      "bbox": [
+        439,
+        1317,
+        623,
+        35
+      ]
+    },
+    {
+      "region": 13,
+      "text": "332145",
+      "confidence": 96.0,
+      "bbox": [
+        440,
+        1362,
+        98,
+        29
+      ]
+    },
+    {
+      "region": 14,
+      "text": "UGmY8-qA3uv-ndnkP-arM4y-7ZLFi- iXayZ-gqJHs-",
+      "confidence": 12.5,
+      "bbox": [
+        440,
+        1402,
+        713,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "nAPnR-dTEbv-GVQG+-5LbEw-LZuKf -kKeLQ-NB4x/-",
+      "confidence": 26.0,
+      "bbox": [
+        441,
+        1444,
+        714,
+        35
+      ]
+    },
+    {
+      "region": 16,
+      "text": "q3Xie-Wt8Ie-ywkZa-dOxd j -q7Z25F-Bx2nc-4quUJ-",
+      "confidence": 32.67,
+      "bbox": [
+        441,
+        1482,
+        715,
+        43
+      ]
+    },
+    {
+      "region": 17,
+      "text": "28Hi+-uQBfL-TLz01-de/km-z90",
+      "confidence": 59.0,
+      "bbox": [
+        442,
+        1526,
+        455,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "30.6.2023 3 Keil.3",
+      "confidence": 82.67,
+      "bbox": [
+        442,
+        1611,
+        302,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Kasse 1",
+      "confidence": 86.0,
+      "bbox": [
+        443,
+        1652,
+        110,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Yieien Danki",
+      "confidence": 61.0,
+      "bbox": [
+        696,
+        1695,
+        199,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "4uf Wiedersehen",
+      "confidence": 44.5,
+      "bbox": [
+        663,
+        1737,
+        254,
+        34
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Offn. Mo-So 11 Uhr-23 Uhr",
+      "confidence": 84.6,
+      "bbox": [
+        578,
+        1779,
+        427,
+        36
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Thr Kellner: Kel1.3",
+      "confidence": 68.33,
+      "bbox": [
+        632,
+        1864,
+        322,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Sie besuchten uns am 30.6.2023",
+      "confidence": 92.4,
+      "bbox": [
+        545,
+        1905,
+        515,
+        39
+      ]
+    }
+  ]
+}

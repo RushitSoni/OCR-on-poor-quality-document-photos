@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_10_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "Serg. Com Potentia) * * ee * stony * Coy »",
+  "text_raw": "Serg. Com Potentia) *\n* ee *\nstony *\nCoy »",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 61.56,
+  "ocr_time_s": 0.852,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Serg. Com Potentia) *",
+      "confidence": 57.75,
+      "bbox": [
+        592,
+        1757,
+        256,
+        63
+      ]
+    },
+    {
+      "region": 2,
+      "text": "* ee *",
+      "confidence": 64.0,
+      "bbox": [
+        454,
+        1772,
+        388,
+        95
+      ]
+    },
+    {
+      "region": 3,
+      "text": "stony *",
+      "confidence": 61.0,
+      "bbox": [
+        478,
+        1808,
+        357,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Coy »",
+      "confidence": 63.5,
+      "bbox": [
+        593,
+        1841,
+        78,
+        55
+      ]
+    }
+  ]
+}

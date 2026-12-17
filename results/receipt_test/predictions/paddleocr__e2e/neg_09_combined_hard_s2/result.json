@@ -1,0 +1,304 @@
+{
+  "image_id": "neg_09_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "IOSEPH PUB Olaf Wink ler Josephstrase 44-46 04177Lleipig Gaststatte Rechnung-Nr.67461 1-2 Preis Es bediente Sie Kellner 2 31,80b Artikel\n\n90 88\n\n+ 101\n\n24 10,50 a\n\nGUINN\n\n0.331 555 ,30\n\n4C Divers 221,30 SUMME EUR 19.08 Summe BAR-Zahlung Cegeben: 221,30 Auf Wiedersehen!\n\ntaglich geoffnet FAS-Serwr 11104-01585 Betain: 20116 :28 .0002 latur KCC10Vs1oLPX47tCpYuczx IcKfOL 5sUidz CMMqf zD1dY04NPpN7HXr/0IdQq5TXu1W",
+  "text_raw": "IOSEPH PUB\nOlaf Wink ler Josephstrase 44-46\n04177Lleipig\nGaststatte\nRechnung-Nr.67461 1-2\nPreis\nEs bediente Sie Kellner 2 31,80b\nArtikel\n90 88\n+ 101\n24 10,50 a\nGUINN\n0.331 555 ,30\n4C\nDivers 221,30\nSUMME EUR\n19.08\nSumme\nBAR-Zahlung\nCegeben: 221,30\nAuf Wiedersehen!\ntaglich geoffnet\nFAS-Serwr 11104-01585\nBetain: 20116 :28 .0002\nlatur KCC10Vs1oLPX47tCpYuczx IcKfOL 5sUidz\nCMMqf zD1dY04NPpN7HXr/0IdQq5TXu1W",
+  "n_regions": 26,
+  "n_accepted": 26,
+  "n_rejected": 0,
+  "mean_conf": 87.42,
+  "ocr_time_s": 5.371,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "IOSEPH PUB",
+      "confidence": 84.89,
+      "bbox": [
+        283,
+        208,
+        147,
+        121
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Wink ler Josephstrase 44-46",
+      "confidence": 86.04,
+      "bbox": [
+        291,
+        256,
+        292,
+        186
+      ]
+    },
+    {
+      "region": 3,
+      "text": "04177Lleipig",
+      "confidence": 83.85,
+      "bbox": [
+        327,
+        364,
+        179,
+        118
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Gaststatte",
+      "confidence": 98.16,
+      "bbox": [
+        339,
+        424,
+        140,
+        89
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Rechnung-Nr.67461 1-2",
+      "confidence": 96.16,
+      "bbox": [
+        364,
+        459,
+        295,
+        132
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Preis",
+      "confidence": 99.57,
+      "bbox": [
+        757,
+        572,
+        92,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Es bediente Sie Kellner 2 31,80b",
+      "confidence": 92.56,
+      "bbox": [
+        398,
+        558,
+        490,
+        151
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Artikel",
+      "confidence": 99.62,
+      "bbox": [
+        425,
+        689,
+        82,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "90 88",
+      "confidence": 77.38,
+      "bbox": [
+        517,
+        662,
+        387,
+        167
+      ]
+    },
+    {
+      "region": 10,
+      "text": "+ 101",
+      "confidence": 77.31,
+      "bbox": [
+        447,
+        767,
+        408,
+        67
+      ]
+    },
+    {
+      "region": 11,
+      "text": "24 10,50 a",
+      "confidence": 81.57,
+      "bbox": [
+        585,
+        809,
+        354,
+        73
+      ]
+    },
+    {
+      "region": 12,
+      "text": "GUINN",
+      "confidence": 92.92,
+      "bbox": [
+        472,
+        854,
+        57,
+        41
+      ]
+    },
+    {
+      "region": 13,
+      "text": "0.331 555 ,30",
+      "confidence": 65.0,
+      "bbox": [
+        598,
+        865,
+        358,
+        80
+      ]
+    },
+    {
+      "region": 14,
+      "text": "4C",
+      "confidence": 73.69,
+      "bbox": [
+        670,
+        954,
+        28,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Divers 221,30",
+      "confidence": 99.24,
+      "bbox": [
+        580,
+        994,
+        376,
+        75
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SUMME EUR",
+      "confidence": 94.58,
+      "bbox": [
+        532,
+        1054,
+        118,
+        72
+      ]
+    },
+    {
+      "region": 17,
+      "text": "19.08",
+      "confidence": 81.96,
+      "bbox": [
+        556,
+        1122,
+        75,
+        71
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Summe",
+      "confidence": 99.7,
+      "bbox": [
+        574,
+        1175,
+        50,
+        26
+      ]
+    },
+    {
+      "region": 19,
+      "text": "BAR-Zahlung",
+      "confidence": 96.07,
+      "bbox": [
+        581,
+        1200,
+        123,
+        43
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Cegeben: 221,30",
+      "confidence": 70.2,
+      "bbox": [
+        590,
+        1231,
+        171,
+        76
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Auf Wiedersehen!",
+      "confidence": 95.61,
+      "bbox": [
+        760,
+        1270,
+        195,
+        54
+      ]
+    },
+    {
+      "region": 22,
+      "text": "taglich geoffnet",
+      "confidence": 97.71,
+      "bbox": [
+        822,
+        1307,
+        196,
+        46
+      ]
+    },
+    {
+      "region": 23,
+      "text": "FAS-Serwr 11104-01585",
+      "confidence": 83.74,
+      "bbox": [
+        636,
+        1388,
+        228,
+        61
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Betain: 20116 :28 .0002",
+      "confidence": 74.7,
+      "bbox": [
+        705,
+        1443,
+        341,
+        77
+      ]
+    },
+    {
+      "region": 25,
+      "text": "latur KCC10Vs1oLPX47tCpYuczx IcKfOL 5sUidz",
+      "confidence": 82.4,
+      "bbox": [
+        727,
+        1557,
+        393,
+        49
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CMMqf zD1dY04NPpN7HXr/0IdQq5TXu1W",
+      "confidence": 88.21,
+      "bbox": [
+        788,
+        1602,
+        342,
+        28
+      ]
+    }
+  ]
+}

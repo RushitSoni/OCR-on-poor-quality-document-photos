@@ -1,0 +1,216 @@
+{
+  "image_id": "neg_08_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "ColdBrew:v STARBUCKS Jordan Road\n\n7 Blueberry Muffin $44.0\n\nNot Hot Dine In $20.0 $0.0\n\n1 +42*** $0.0\n\n$100.0 $64.0 Enjoy a 30-minute free cs1 W1-Fi service $36.0 $64.0\n\n30 by entering below activation code\n\nActivation Code:fx68fd82 SSID:StarbucksHK WiF1 Activation code 1s only valid on 2019/07/10 2019/07/10 Visit www.cslwifi.com for more details.\n\nwww.cslwifi.com Starbucks Card balances will expire Please note that starting 1 May 2019 three years after the date of the last transaction.\n\nFor further information, please visit card.starbucks.com.hk\n\n20195 R\n\nicard.starbucks.com.hk\n\n0200622069 2019/07/10 12:36 Coffee Concepts (Hong Kong) Limited 4422/1008852",
+  "text_raw": "ColdBrew:v STARBUCKS Jordan Road\n7 Blueberry Muffin $44.0\nNot Hot\nDine In $20.0\n$0.0\n1 +42*** $0.0\n$100.0 $64.0\nEnjoy a 30-minute free cs1 W1-Fi service $36.0 $64.0\n30 by entering below activation code\nActivation Code:fx68fd82 SSID:StarbucksHK WiF1\nActivation code 1s only valid on 2019/07/10 2019/07/10 Visit www.cslwifi.com for more details.\nwww.cslwifi.com\nStarbucks Card balances will expire Please note that starting 1 May 2019\nthree years after the date of the last transaction.\nFor further information, please visit card.starbucks.com.hk\n20195 R\nicard.starbucks.com.hk\n0200622069 2019/07/10 12:36 Coffee Concepts (Hong Kong) Limited 4422/1008852",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 93.17,
+  "ocr_time_s": 5.997,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ColdBrew:v STARBUCKS Jordan Road",
+      "confidence": 95.66,
+      "bbox": [
+        794,
+        159,
+        451,
+        238
+      ]
+    },
+    {
+      "region": 2,
+      "text": "7 Blueberry Muffin $44.0",
+      "confidence": 83.27,
+      "bbox": [
+        733,
+        305,
+        491,
+        229
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Not Hot",
+      "confidence": 97.29,
+      "bbox": [
+        780,
+        428,
+        203,
+        136
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Dine In $20.0",
+      "confidence": 98.17,
+      "bbox": [
+        768,
+        489,
+        436,
+        130
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$0.0",
+      "confidence": 99.5,
+      "bbox": [
+        1074,
+        570,
+        117,
+        90
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 +42*** $0.0",
+      "confidence": 77.17,
+      "bbox": [
+        580,
+        625,
+        598,
+        126
+      ]
+    },
+    {
+      "region": 7,
+      "text": "$100.0 $64.0",
+      "confidence": 98.44,
+      "bbox": [
+        637,
+        726,
+        508,
+        94
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Enjoy a 30-minute free cs1 W1-Fi service $36.0 $64.0",
+      "confidence": 96.75,
+      "bbox": [
+        547,
+        867,
+        579,
+        199
+      ]
+    },
+    {
+      "region": 9,
+      "text": "30 by entering below activation code",
+      "confidence": 93.16,
+      "bbox": [
+        536,
+        913,
+        532,
+        215
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Activation Code:fx68fd82 SSID:StarbucksHK WiF1",
+      "confidence": 94.37,
+      "bbox": [
+        621,
+        1038,
+        337,
+        153
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Activation code 1s only valid on 2019/07/10 2019/07/10 Visit www.cslwifi.com for more details.",
+      "confidence": 94.08,
+      "bbox": [
+        452,
+        1100,
+        587,
+        238
+      ]
+    },
+    {
+      "region": 12,
+      "text": "www.cslwifi.com",
+      "confidence": 92.51,
+      "bbox": [
+        554,
+        1239,
+        369,
+        114
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Starbucks Card balances will expire Please note that starting 1 May 2019",
+      "confidence": 95.25,
+      "bbox": [
+        436,
+        1331,
+        525,
+        164
+      ]
+    },
+    {
+      "region": 14,
+      "text": "three years after the date of the last transaction.",
+      "confidence": 94.63,
+      "bbox": [
+        456,
+        1415,
+        474,
+        131
+      ]
+    },
+    {
+      "region": 15,
+      "text": "For further information, please visit card.starbucks.com.hk",
+      "confidence": 96.45,
+      "bbox": [
+        399,
+        1485,
+        537,
+        140
+      ]
+    },
+    {
+      "region": 16,
+      "text": "20195 R",
+      "confidence": 77.97,
+      "bbox": [
+        385,
+        1607,
+        498,
+        129
+      ]
+    },
+    {
+      "region": 17,
+      "text": "icard.starbucks.com.hk",
+      "confidence": 95.31,
+      "bbox": [
+        376,
+        1693,
+        470,
+        85
+      ]
+    },
+    {
+      "region": 18,
+      "text": "0200622069 2019/07/10 12:36 Coffee Concepts (Hong Kong) Limited 4422/1008852",
+      "confidence": 97.14,
+      "bbox": [
+        233,
+        1772,
+        678,
+        123
+      ]
+    }
+  ]
+}

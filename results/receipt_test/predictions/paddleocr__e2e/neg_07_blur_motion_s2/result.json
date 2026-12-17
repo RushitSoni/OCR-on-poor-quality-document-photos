@@ -1,0 +1,128 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "HSReF16A108 nda90.02019190394 #9 10,95 FUR 10.95 10.99 Brutte 9:00 179 10:95 WAr darken for thren Besueh 1496817866681954356195318662",
+  "text_raw": "HSReF16A108\nnda90.02019190394\n#9\n10,95\nFUR 10.95\n10.99\nBrutte\n9:00 179 10:95\nWAr darken for thren Besueh\n1496817866681954356195318662",
+  "n_regions": 10,
+  "n_accepted": 10,
+  "n_rejected": 0,
+  "mean_conf": 72.79,
+  "ocr_time_s": 4.284,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "HSReF16A108",
+      "confidence": 50.06,
+      "bbox": [
+        534,
+        499,
+        319,
+        49
+      ]
+    },
+    {
+      "region": 2,
+      "text": "nda90.02019190394",
+      "confidence": 67.58,
+      "bbox": [
+        528,
+        541,
+        552,
+        65
+      ]
+    },
+    {
+      "region": 3,
+      "text": "#9",
+      "confidence": 90.01,
+      "bbox": [
+        1106,
+        772,
+        72,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "10,95",
+      "confidence": 82.12,
+      "bbox": [
+        1108,
+        868,
+        101,
+        58
+      ]
+    },
+    {
+      "region": 5,
+      "text": "FUR 10.95",
+      "confidence": 80.55,
+      "bbox": [
+        817,
+        955,
+        386,
+        65
+      ]
+    },
+    {
+      "region": 6,
+      "text": "10.99",
+      "confidence": 87.16,
+      "bbox": [
+        1102,
+        1009,
+        100,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Brutte",
+      "confidence": 70.21,
+      "bbox": [
+        1080,
+        1105,
+        120,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "9:00 179 10:95",
+      "confidence": 80.3,
+      "bbox": [
+        700,
+        1143,
+        498,
+        64
+      ]
+    },
+    {
+      "region": 9,
+      "text": "WAr darken for thren Besueh",
+      "confidence": 57.72,
+      "bbox": [
+        528,
+        1228,
+        528,
+        65
+      ]
+    },
+    {
+      "region": 10,
+      "text": "1496817866681954356195318662",
+      "confidence": 62.2,
+      "bbox": [
+        560,
+        1890,
+        374,
+        47
+      ]
+    }
+  ]
+}

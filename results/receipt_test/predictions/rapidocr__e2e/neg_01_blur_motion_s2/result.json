@@ -1,0 +1,51 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET Thanka CBodearket",
+  "text_raw": "WHOLE FOODS\nMARKET\nThanka CBodearket",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 74.3,
+  "ocr_time_s": 1.731,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 85.81,
+      "bbox": [
+        383,
+        107,
+        780,
+        164
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 73.08,
+      "bbox": [
+        592,
+        248,
+        350,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Thanka CBodearket",
+      "confidence": 64.01,
+      "bbox": [
+        327,
+        1853,
+        837,
+        79
+      ]
+    }
+  ]
+}

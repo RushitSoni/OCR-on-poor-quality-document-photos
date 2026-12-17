@@ -1,0 +1,183 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "TKADER JOE'S OPEN 8:CJAM TO 9:UOPM DATLY ALE TRANSACTION $5.\n\nWRAP ORG SUL THWEST CHICK CUT FRUITFUL MEDLEY 160 98 .98 Items in Transact ion:2 Balance to pay MasterCard PAYMENT CAF PURCHASE TRANSACN CLSTOMER COPY ************4702 ***6000 N64K4H DEBIT MASTERCARD CONTACTLESS Auth Code: TID: $9.98 TOTAL PURCHASE Please retain for your records NNatalie TILI TRANS 393512 DATE 09-01-2316:56 STORE 0193 2.\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S Mw.traderjoes.con",
+  "text_raw": "TKADER JOE'S\nOPEN 8:CJAM TO 9:UOPM DATLY\nALE TRANSACTION $5.\nWRAP ORG SUL THWEST CHICK CUT FRUITFUL MEDLEY 160 98 .98\nItems in Transact ion:2\nBalance to pay MasterCard PAYMENT CAF PURCHASE TRANSACN\nCLSTOMER COPY ************4702 ***6000 N64K4H\nDEBIT MASTERCARD CONTACTLESS Auth Code: TID: $9.98\nTOTAL PURCHASE\nPlease retain for your records\nNNatalie TILI TRANS 393512 DATE 09-01-2316:56\nSTORE 0193 2.\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nMw.traderjoes.con",
+  "n_regions": 15,
+  "n_accepted": 15,
+  "n_rejected": 0,
+  "mean_conf": 93.13,
+  "ocr_time_s": 2.111,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 94.85,
+      "bbox": [
+        207,
+        83,
+        648,
+        359
+      ]
+    },
+    {
+      "region": 2,
+      "text": "OPEN 8:CJAM TO 9:UOPM DATLY",
+      "confidence": 86.07,
+      "bbox": [
+        325,
+        448,
+        474,
+        232
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ALE TRANSACTION $5.",
+      "confidence": 93.43,
+      "bbox": [
+        454,
+        540,
+        538,
+        157
+      ]
+    },
+    {
+      "region": 4,
+      "text": "WRAP ORG SUL THWEST CHICK CUT FRUITFUL MEDLEY 160 98 .98",
+      "confidence": 91.21,
+      "bbox": [
+        299,
+        667,
+        783,
+        227
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Items in Transact ion:2",
+      "confidence": 92.49,
+      "bbox": [
+        287,
+        799,
+        391,
+        177
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Balance to pay MasterCard PAYMENT CAF PURCHASE TRANSACN",
+      "confidence": 96.39,
+      "bbox": [
+        290,
+        885,
+        712,
+        250
+      ]
+    },
+    {
+      "region": 7,
+      "text": "CLSTOMER COPY ************4702 ***6000 N64K4H",
+      "confidence": 93.1,
+      "bbox": [
+        519,
+        986,
+        678,
+        168
+      ]
+    },
+    {
+      "region": 8,
+      "text": "DEBIT MASTERCARD CONTACTLESS Auth Code: TID: $9.98",
+      "confidence": 94.71,
+      "bbox": [
+        343,
+        1085,
+        869,
+        179
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TOTAL PURCHASE",
+      "confidence": 95.27,
+      "bbox": [
+        365,
+        1261,
+        265,
+        108
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Please retain for your records",
+      "confidence": 95.62,
+      "bbox": [
+        492,
+        1283,
+        624,
+        181
+      ]
+    },
+    {
+      "region": 11,
+      "text": "NNatalie TILI TRANS 393512 DATE 09-01-2316:56",
+      "confidence": 97.41,
+      "bbox": [
+        412,
+        1534,
+        914,
+        152
+      ]
+    },
+    {
+      "region": 12,
+      "text": "STORE 0193 2.",
+      "confidence": 88.0,
+      "bbox": [
+        436,
+        1630,
+        265,
+        111
+      ]
+    },
+    {
+      "region": 13,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 92.85,
+      "bbox": [
+        622,
+        1672,
+        551,
+        135
+      ]
+    },
+    {
+      "region": 14,
+      "text": "TRADER JOE'S",
+      "confidence": 96.11,
+      "bbox": [
+        762,
+        1745,
+        282,
+        92
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Mw.traderjoes.con",
+      "confidence": 89.5,
+      "bbox": [
+        713,
+        1792,
+        413,
+        102
+      ]
+    }
+  ]
+}

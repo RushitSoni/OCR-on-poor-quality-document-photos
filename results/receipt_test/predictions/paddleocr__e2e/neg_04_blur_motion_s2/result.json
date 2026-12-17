@@ -1,0 +1,117 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Hugendubel.de RECNNUNG ederee\n\n[Page number: 00]\n\ne eeer PA A WFFAN",
+  "text_raw": "Hugendubel.de\nRECNNUNG\nederee\n00\ne\neeer\nPA A\nWFFAN\n.",
+  "n_regions": 9,
+  "n_accepted": 8,
+  "n_rejected": 1,
+  "mean_conf": 64.11,
+  "ocr_time_s": 2.972,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 95.9,
+      "bbox": [
+        602,
+        53,
+        378,
+        62
+      ]
+    },
+    {
+      "region": 2,
+      "text": "RECNNUNG",
+      "confidence": 86.08,
+      "bbox": [
+        707,
+        326,
+        146,
+        45
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ederee",
+      "confidence": 53.32,
+      "bbox": [
+        742,
+        663,
+        115,
+        30
+      ]
+    },
+    {
+      "region": 4,
+      "text": "00",
+      "confidence": 54.87,
+      "bbox": [
+        663,
+        1088,
+        168,
+        26
+      ]
+    },
+    {
+      "region": 5,
+      "text": "e",
+      "confidence": 65.75,
+      "bbox": [
+        689,
+        1259,
+        214,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "eeer",
+      "confidence": 50.28,
+      "bbox": [
+        598,
+        1350,
+        124,
+        30
+      ]
+    },
+    {
+      "region": 7,
+      "text": "PA A",
+      "confidence": 54.19,
+      "bbox": [
+        598,
+        1372,
+        360,
+        32
+      ]
+    },
+    {
+      "region": 8,
+      "text": "WFFAN",
+      "confidence": 52.45,
+      "bbox": [
+        857,
+        1414,
+        101,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": ".",
+      "confidence": 66.0,
+      "bbox": [
+        591,
+        1647,
+        386,
+        28
+      ]
+    }
+  ]
+}

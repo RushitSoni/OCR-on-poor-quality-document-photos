@@ -1,0 +1,51 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET Thanka Fer ahepnng t iele Fooda Market",
+  "text_raw": "WHOLE FOODS\nMARKET\nThanka Fer ahepnng t iele Fooda Market",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 86.16,
+  "ocr_time_s": 0.592,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 98.07,
+      "bbox": [
+        399,
+        117,
+        751,
+        129
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 97.18,
+      "bbox": [
+        587,
+        245,
+        358,
+        62
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Thanka Fer ahepnng t iele Fooda Market",
+      "confidence": 63.24,
+      "bbox": [
+        322,
+        1845,
+        844,
+        91
+      ]
+    }
+  ]
+}

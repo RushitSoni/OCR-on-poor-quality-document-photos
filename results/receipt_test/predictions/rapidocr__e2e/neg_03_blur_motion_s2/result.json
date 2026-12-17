@@ -1,0 +1,51 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "12/09/202 OPA:12:37\n\n2.20 13,00%\n\n4.706",
+  "text_raw": "12/09/202 OPA:12:37\n2.20 13,00%\n4.706",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 73.77,
+  "ocr_time_s": 1.453,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "12/09/202 OPA:12:37",
+      "confidence": 73.39,
+      "bbox": [
+        365,
+        525,
+        744,
+        106
+      ]
+    },
+    {
+      "region": 2,
+      "text": "2.20 13,00%",
+      "confidence": 76.8,
+      "bbox": [
+        862,
+        732,
+        253,
+        75
+      ]
+    },
+    {
+      "region": 3,
+      "text": "4.706",
+      "confidence": 71.12,
+      "bbox": [
+        986,
+        794,
+        134,
+        86
+      ]
+    }
+  ]
+}

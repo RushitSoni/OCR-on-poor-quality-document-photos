@@ -1,0 +1,491 @@
+{
+  "image_id": "neg_09_crease_wrinkle_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "QJaf Hinkler Jusephstrasse 44 46 Gaststatte Rechnung-Nr , 67461 79sc7' 2034 22:02 1-2\n\n[Page number: 34]\n\nEs bediente Sie Kel Iner 2 Artikel Preis HH BRATKARTOFFELN 31,80 b 2x.15,90 JOSEPHSCHMAUS 11,90 GuINNESS 0 41 4 8 6x 16,90 FASSBRAUSE 0 . 331 10 50 3x 3,50 ABERLOUR 12 Y MILCH SHAKES 4cl 25,98 90 a 3x 8,50 KUCHE' Divers ,50 b SUHE EuR 221,30 19,03 MwSt (a 23,65 Netto 124,45 Summe MwSt 28 44 Netto 192,86 BAR-Zahlung Gegeben: 221 ,30 Zuruck 0,00 STN: Bis \"95362817 764830 Auf W iedersehen infol Joseph-pub. de taglich geoffnet Sic Itur: Mxbhwrev",
+  "text_raw": "JUSEPH PUB\nQJaf Hinkler\nJusephstrasse 44 46\n04177 Leipzig\nGaststatte\nRechnung-Nr , 67461\n79sc7' 2034 22:02 1-2\n34\nEs bediente Sie Kel Iner 2\nArtikel Preis\nHH BRATKARTOFFELN 31,80 b\n2x.15,90\nJOSEPHSCHMAUS 11,90\nS06zE45EschaerOSSR 19 E\nGuINNESS 0 41 4 8\nPifCHER Gui NNESS 101 ,_\n6x 16,90\nFASSBRAUSE 0 . 331 10 50\n3x 3,50\nABERLOUR 12 Y MILCH  SHAKES 4cl 25,98 90 a\n3x 8,50\nKUCHE' Divers ,50 b\nSUHE EuR 221,30\n19,03 MwSt (a 23,65 Netto 124,45\n7,03 MwSt (6) 419 Netto 68, 41\nSumme MwSt 28 44 Netto 192,86\nBAR-Zahlung\nGegeben: 221 ,30\nZuruck 0,00\nSTN: Bis \"95362817 764830 Auf W iedersehen\ninfol Joseph-pub. de taglich geoffnet\nE4S-SerNr : 14104-01585-001\nTSE-SerNr : 67255c89DFBEE488097OC7E4\nFF9350705024 4123E95104B3\n987107685130C370\nISF-Begin: 3021_47-20ij5:5i;28.0002\nISE-Start : 2023-15-20131 ;02'49.00oz\nIS+ ~Jeoer, 2073-12-2012i : 02.56 . Oo8z 236206\nTSE-SigNr : 492564\nSic Itur:\nE3|\nEesekpa1 r73b73645504376182383\nMxbhwrev",
+  "n_regions": 43,
+  "n_accepted": 28,
+  "n_rejected": 15,
+  "mean_conf": 76.85,
+  "ocr_time_s": 19.682,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JUSEPH PUB",
+      "confidence": 20.84,
+      "bbox": [
+        528,
+        69,
+        135,
+        61
+      ]
+    },
+    {
+      "region": 2,
+      "text": "QJaf Hinkler",
+      "confidence": 67.42,
+      "bbox": [
+        530,
+        116,
+        152,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Jusephstrasse 44 46",
+      "confidence": 69.12,
+      "bbox": [
+        525,
+        157,
+        262,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177 Leipzig",
+      "confidence": 39.78,
+      "bbox": [
+        527,
+        203,
+        169,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 100.0,
+      "bbox": [
+        534,
+        254,
+        122,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr , 67461",
+      "confidence": 61.88,
+      "bbox": [
+        530,
+        319,
+        216,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "79sc7' 2034 22:02 1-2",
+      "confidence": 55.38,
+      "bbox": [
+        526,
+        364,
+        288,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "34",
+      "confidence": 100.0,
+      "bbox": [
+        622,
+        388,
+        34,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kel Iner 2",
+      "confidence": 82.39,
+      "bbox": [
+        527,
+        433,
+        300,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel Preis",
+      "confidence": 99.57,
+      "bbox": [
+        524,
+        480,
+        432,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HH BRATKARTOFFELN 31,80 b",
+      "confidence": 92.79,
+      "bbox": [
+        525,
+        523,
+        453,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x.15,90",
+      "confidence": 56.47,
+      "bbox": [
+        538,
+        550,
+        96,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "JOSEPHSCHMAUS 11,90",
+      "confidence": 84.47,
+      "bbox": [
+        527,
+        567,
+        427,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "S06zE45EschaerOSSR 19 E",
+      "confidence": 36.56,
+      "bbox": [
+        521,
+        577,
+        456,
+        78
+      ]
+    },
+    {
+      "region": 15,
+      "text": "GuINNESS 0 41 4 8",
+      "confidence": 78.56,
+      "bbox": [
+        519,
+        599,
+        438,
+        98
+      ]
+    },
+    {
+      "region": 16,
+      "text": "PifCHER Gui NNESS 101 ,_",
+      "confidence": 39.82,
+      "bbox": [
+        519,
+        659,
+        397,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "6x 16,90",
+      "confidence": 88.39,
+      "bbox": [
+        532,
+        690,
+        104,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FASSBRAUSE 0 . 331 10 50",
+      "confidence": 83.63,
+      "bbox": [
+        523,
+        707,
+        433,
+        36
+      ]
+    },
+    {
+      "region": 19,
+      "text": "3x 3,50",
+      "confidence": 63.63,
+      "bbox": [
+        536,
+        736,
+        84,
+        26
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ABERLOUR 12 Y MILCH  SHAKES 4cl 25,98 90 a",
+      "confidence": 50.56,
+      "bbox": [
+        519,
+        755,
+        455,
+        63
+      ]
+    },
+    {
+      "region": 21,
+      "text": "3x 8,50",
+      "confidence": 95.79,
+      "bbox": [
+        532,
+        804,
+        90,
+        30
+      ]
+    },
+    {
+      "region": 22,
+      "text": "KUCHE' Divers ,50 b",
+      "confidence": 78.48,
+      "bbox": [
+        518,
+        828,
+        457,
+        39
+      ]
+    },
+    {
+      "region": 23,
+      "text": "SUHE EuR 221,30",
+      "confidence": 51.17,
+      "bbox": [
+        514,
+        872,
+        439,
+        67
+      ]
+    },
+    {
+      "region": 24,
+      "text": "19,03 MwSt (a 23,65 Netto 124,45",
+      "confidence": 82.9,
+      "bbox": [
+        515,
+        941,
+        420,
+        40
+      ]
+    },
+    {
+      "region": 25,
+      "text": "7,03 MwSt (6) 419 Netto 68, 41",
+      "confidence": 44.54,
+      "bbox": [
+        527,
+        967,
+        405,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Summe MwSt 28 44 Netto 192,86",
+      "confidence": 91.64,
+      "bbox": [
+        514,
+        991,
+        421,
+        36
+      ]
+    },
+    {
+      "region": 27,
+      "text": "BAR-Zahlung",
+      "confidence": 79.8,
+      "bbox": [
+        515,
+        1029,
+        139,
+        42
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Gegeben: 221 ,30",
+      "confidence": 83.27,
+      "bbox": [
+        513,
+        1083,
+        188,
+        38
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Zuruck 0,00",
+      "confidence": 99.91,
+      "bbox": [
+        513,
+        1109,
+        187,
+        33
+      ]
+    },
+    {
+      "region": 30,
+      "text": "STN: Bis \"95362817 764830 Auf W iedersehen",
+      "confidence": 67.14,
+      "bbox": [
+        512,
+        1155,
+        361,
+        60
+      ]
+    },
+    {
+      "region": 31,
+      "text": "infol Joseph-pub. de taglich geoffnet",
+      "confidence": 66.59,
+      "bbox": [
+        513,
+        1199,
+        432,
+        46
+      ]
+    },
+    {
+      "region": 32,
+      "text": "E4S-SerNr : 14104-01585-001",
+      "confidence": 24.3,
+      "bbox": [
+        508,
+        1266,
+        313,
+        44
+      ]
+    },
+    {
+      "region": 33,
+      "text": "TSE-SerNr : 67255c89DFBEE488097OC7E4",
+      "confidence": 43.6,
+      "bbox": [
+        509,
+        1293,
+        426,
+        44
+      ]
+    },
+    {
+      "region": 34,
+      "text": "FF9350705024 4123E95104B3",
+      "confidence": 15.82,
+      "bbox": [
+        637,
+        1321,
+        300,
+        43
+      ]
+    },
+    {
+      "region": 35,
+      "text": "987107685130C370",
+      "confidence": 16.88,
+      "bbox": [
+        636,
+        1342,
+        203,
+        42
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ISF-Begin: 3021_47-20ij5:5i;28.0002",
+      "confidence": 2.01,
+      "bbox": [
+        506,
+        1364,
+        426,
+        48
+      ]
+    },
+    {
+      "region": 37,
+      "text": "ISE-Start : 2023-15-20131 ;02'49.00oz",
+      "confidence": 22.98,
+      "bbox": [
+        508,
+        1390,
+        424,
+        45
+      ]
+    },
+    {
+      "region": 38,
+      "text": "IS+ ~Jeoer, 2073-12-2012i : 02.56 . Oo8z 236206",
+      "confidence": 27.65,
+      "bbox": [
+        506,
+        1409,
+        427,
+        63
+      ]
+    },
+    {
+      "region": 39,
+      "text": "TSE-SigNr : 492564",
+      "confidence": 29.66,
+      "bbox": [
+        506,
+        1456,
+        208,
+        42
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Sic Itur:",
+      "confidence": 53.11,
+      "bbox": [
+        506,
+        1484,
+        106,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "E3|",
+      "confidence": 2.35,
+      "bbox": [
+        491,
+        1470,
+        515,
+        139
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Eesekpa1 r73b73645504376182383",
+      "confidence": 0.0,
+      "bbox": [
+        497,
+        1528,
+        477,
+        84
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Mxbhwrev",
+      "confidence": 67.85,
+      "bbox": [
+        500,
+        1578,
+        106,
+        32
+      ]
+    }
+  ]
+}

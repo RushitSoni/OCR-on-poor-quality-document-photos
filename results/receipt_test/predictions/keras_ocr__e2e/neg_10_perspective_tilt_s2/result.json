@@ -1,0 +1,700 @@
+{
+  "image_id": "neg_10_perspective_tilt_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "xy purchase yx panda express huos las vegas\n\n17022 5691108 nv\n\n111212022 orders 61 128 48 pm 502320 to go l bi servera brenda m gger pl ate fried ricefinz 12 80 fried rice112 broccoli beef hny wlt shrimp ckn egg roll 11 25\n\n1 smal l entree\n\nckn egg roll 0 00\n\n1 small drink 2 00\n\nplate 25 80 fried ricel12 111 50 fried rices 112 orange ckn broccoli beef\n\n1 medium drink 3 10\n\nsubtotal 33 25 tax 2 78 total 56 o master card 56 o5 acct xxxxxxxxzo2 authcode d nglcci xcard detai ls below emv contactl ess apl debit mastercard aidi aooooo001010 ttx sn we d love to y hear from you x thoughts and recei ve t share your smal t a la carte entree plate k a free of a 2entree x wipurchase wi thin 2 days feedbacks go to x pandaexpress com k k survey code 181208 t 2922 023253300081 x required to k xemai l address coupon ijs code for k rece 1 ve the in the surveys x part i ci pating xexx s k k x kxxxx x x txxxx sn panda teamf potential t txatx join the wi th si0k xgeneral x manager pandacareers com xx k xxxtx copy x customer",
+  "text_raw": "xy purchase\nyx\npanda\nexpress\nhuos\nlas vegas\n17022 5691108 nv\n111212022\norders 61 128 48 pm\n502320\nto go\nl bi servera brenda m\ngger pl ate\nfried ricefinz 12 80\nfried rice112\nbroccoli beef\nhny wlt shrimp\nckn egg roll 11 25\n1 smal l entree\nckn egg roll 0 00\n1 small drink 2 00\nplate 25 80\nfried ricel12 111 50\nfried rices 112\norange ckn\nbroccoli beef\n1 medium drink 3 10\nsubtotal 33 25\ntax 2 78\ntotal 56 o\nmaster card 56 o5\nacct xxxxxxxxzo2\nauthcode d nglcci\nxcard detai ls below\nemv contactl ess\napl debit mastercard\naidi aooooo001010\nttx\nsn\nwe d love to\ny\nhear from you\nx thoughts and recei ve\nt share your smal t a la carte entree plate\nk a free of a 2entree\nx wipurchase wi thin 2 days feedbacks go to\nx pandaexpress com\nk\nk survey code 181208\nt 2922 023253300081\nx required to\nk xemai l address coupon ijs code for\nk rece 1 ve the in the surveys\nx part i ci pating xexx s\nk k x kxxxx x x txxxx\nsn panda teamf potential t\ntxatx join the wi th si0k\nxgeneral x manager pandacareers com\nxx\nk\nxxxtx copy x\ncustomer",
+  "n_regions": 62,
+  "n_accepted": 62,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 28.322,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "xy purchase",
+      "confidence": null,
+      "bbox": [
+        746,
+        139,
+        171,
+        79
+      ]
+    },
+    {
+      "region": 2,
+      "text": "yx",
+      "confidence": null,
+      "bbox": [
+        916,
+        182,
+        32,
+        34
+      ]
+    },
+    {
+      "region": 3,
+      "text": "panda",
+      "confidence": null,
+      "bbox": [
+        691,
+        223,
+        93,
+        65
+      ]
+    },
+    {
+      "region": 4,
+      "text": "express",
+      "confidence": null,
+      "bbox": [
+        778,
+        237,
+        120,
+        71
+      ]
+    },
+    {
+      "region": 5,
+      "text": "huos",
+      "confidence": null,
+      "bbox": [
+        891,
+        256,
+        85,
+        61
+      ]
+    },
+    {
+      "region": 6,
+      "text": "las vegas",
+      "confidence": null,
+      "bbox": [
+        742,
+        290,
+        136,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "17022 5691108 nv",
+      "confidence": null,
+      "bbox": [
+        742,
+        318,
+        199,
+        57
+      ]
+    },
+    {
+      "region": 8,
+      "text": "111212022",
+      "confidence": null,
+      "bbox": [
+        513,
+        347,
+        162,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "orders 61 128 48 pm",
+      "confidence": null,
+      "bbox": [
+        512,
+        374,
+        317,
+        49
+      ]
+    },
+    {
+      "region": 10,
+      "text": "502320",
+      "confidence": null,
+      "bbox": [
+        619,
+        393,
+        99,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "to go",
+      "confidence": null,
+      "bbox": [
+        994,
+        416,
+        80,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "l bi servera brenda m",
+      "confidence": null,
+      "bbox": [
+        566,
+        425,
+        508,
+        60
+      ]
+    },
+    {
+      "region": 13,
+      "text": "gger pl ate",
+      "confidence": null,
+      "bbox": [
+        620,
+        464,
+        150,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "fried ricefinz 12 80",
+      "confidence": null,
+      "bbox": [
+        633,
+        490,
+        438,
+        50
+      ]
+    },
+    {
+      "region": 15,
+      "text": "fried rice112",
+      "confidence": null,
+      "bbox": [
+        633,
+        520,
+        204,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "broccoli beef",
+      "confidence": null,
+      "bbox": [
+        633,
+        549,
+        190,
+        49
+      ]
+    },
+    {
+      "region": 17,
+      "text": "hny wlt shrimp",
+      "confidence": null,
+      "bbox": [
+        636,
+        582,
+        199,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ckn egg roll 11 25",
+      "confidence": null,
+      "bbox": [
+        631,
+        608,
+        432,
+        44
+      ]
+    },
+    {
+      "region": 19,
+      "text": "1 smal l entree",
+      "confidence": null,
+      "bbox": [
+        564,
+        634,
+        201,
+        43
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ckn egg roll 0 00",
+      "confidence": null,
+      "bbox": [
+        634,
+        668,
+        426,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "1 small drink 2 00",
+      "confidence": null,
+      "bbox": [
+        564,
+        691,
+        494,
+        40
+      ]
+    },
+    {
+      "region": 22,
+      "text": "plate 25 80",
+      "confidence": null,
+      "bbox": [
+        588,
+        722,
+        467,
+        34
+      ]
+    },
+    {
+      "region": 23,
+      "text": "fried ricel12 111 50",
+      "confidence": null,
+      "bbox": [
+        632,
+        750,
+        424,
+        42
+      ]
+    },
+    {
+      "region": 24,
+      "text": "fried rices 112",
+      "confidence": null,
+      "bbox": [
+        632,
+        784,
+        196,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "orange ckn",
+      "confidence": null,
+      "bbox": [
+        632,
+        812,
+        142,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "broccoli beef",
+      "confidence": null,
+      "bbox": [
+        631,
+        838,
+        178,
+        33
+      ]
+    },
+    {
+      "region": 27,
+      "text": "1 medium drink 3 10",
+      "confidence": null,
+      "bbox": [
+        562,
+        864,
+        484,
+        42
+      ]
+    },
+    {
+      "region": 28,
+      "text": "subtotal 33 25",
+      "confidence": null,
+      "bbox": [
+        740,
+        924,
+        304,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "tax 2 78",
+      "confidence": null,
+      "bbox": [
+        740,
+        950,
+        302,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "total 56 o",
+      "confidence": null,
+      "bbox": [
+        734,
+        979,
+        305,
+        45
+      ]
+    },
+    {
+      "region": 31,
+      "text": "master card 56 o5",
+      "confidence": null,
+      "bbox": [
+        732,
+        1054,
+        302,
+        44
+      ]
+    },
+    {
+      "region": 32,
+      "text": "acct xxxxxxxxzo2",
+      "confidence": null,
+      "bbox": [
+        734,
+        1098,
+        216,
+        28
+      ]
+    },
+    {
+      "region": 33,
+      "text": "authcode d nglcci",
+      "confidence": null,
+      "bbox": [
+        733,
+        1122,
+        190,
+        30
+      ]
+    },
+    {
+      "region": 34,
+      "text": "xcard detai ls below",
+      "confidence": null,
+      "bbox": [
+        732,
+        1148,
+        238,
+        26
+      ]
+    },
+    {
+      "region": 35,
+      "text": "emv contactl ess",
+      "confidence": null,
+      "bbox": [
+        518,
+        1203,
+        216,
+        30
+      ]
+    },
+    {
+      "region": 36,
+      "text": "apl debit mastercard",
+      "confidence": null,
+      "bbox": [
+        518,
+        1222,
+        281,
+        37
+      ]
+    },
+    {
+      "region": 37,
+      "text": "aidi aooooo001010",
+      "confidence": null,
+      "bbox": [
+        516,
+        1247,
+        256,
+        38
+      ]
+    },
+    {
+      "region": 38,
+      "text": "ttx",
+      "confidence": null,
+      "bbox": [
+        981,
+        1310,
+        34,
+        16
+      ]
+    },
+    {
+      "region": 39,
+      "text": "sn",
+      "confidence": null,
+      "bbox": [
+        559,
+        1311,
+        425,
+        43
+      ]
+    },
+    {
+      "region": 40,
+      "text": "we d love to",
+      "confidence": null,
+      "bbox": [
+        712,
+        1340,
+        154,
+        48
+      ]
+    },
+    {
+      "region": 41,
+      "text": "y",
+      "confidence": null,
+      "bbox": [
+        560,
+        1370,
+        12,
+        22
+      ]
+    },
+    {
+      "region": 42,
+      "text": "hear from you",
+      "confidence": null,
+      "bbox": [
+        698,
+        1384,
+        176,
+        50
+      ]
+    },
+    {
+      "region": 43,
+      "text": "x thoughts and recei ve",
+      "confidence": null,
+      "bbox": [
+        560,
+        1418,
+        416,
+        41
+      ]
+    },
+    {
+      "region": 44,
+      "text": "t share your smal t a la carte entree plate",
+      "confidence": null,
+      "bbox": [
+        558,
+        1436,
+        405,
+        50
+      ]
+    },
+    {
+      "region": 45,
+      "text": "k a free of a 2entree",
+      "confidence": null,
+      "bbox": [
+        560,
+        1468,
+        332,
+        34
+      ]
+    },
+    {
+      "region": 46,
+      "text": "x wipurchase wi thin 2 days feedbacks go to",
+      "confidence": null,
+      "bbox": [
+        560,
+        1479,
+        384,
+        56
+      ]
+    },
+    {
+      "region": 47,
+      "text": "x pandaexpress com",
+      "confidence": null,
+      "bbox": [
+        560,
+        1514,
+        287,
+        46
+      ]
+    },
+    {
+      "region": 48,
+      "text": "k",
+      "confidence": null,
+      "bbox": [
+        560,
+        1548,
+        12,
+        14
+      ]
+    },
+    {
+      "region": 49,
+      "text": "k survey code 181208",
+      "confidence": null,
+      "bbox": [
+        558,
+        1560,
+        388,
+        40
+      ]
+    },
+    {
+      "region": 50,
+      "text": "t 2922 023253300081",
+      "confidence": null,
+      "bbox": [
+        560,
+        1575,
+        294,
+        51
+      ]
+    },
+    {
+      "region": 51,
+      "text": "x required to",
+      "confidence": null,
+      "bbox": [
+        556,
+        1608,
+        396,
+        39
+      ]
+    },
+    {
+      "region": 52,
+      "text": "k xemai l address coupon ijs code for",
+      "confidence": null,
+      "bbox": [
+        558,
+        1628,
+        380,
+        45
+      ]
+    },
+    {
+      "region": 53,
+      "text": "k rece 1 ve the in the surveys",
+      "confidence": null,
+      "bbox": [
+        560,
+        1652,
+        377,
+        39
+      ]
+    },
+    {
+      "region": 54,
+      "text": "x part i ci pating xexx s",
+      "confidence": null,
+      "bbox": [
+        558,
+        1673,
+        312,
+        44
+      ]
+    },
+    {
+      "region": 55,
+      "text": "k k x kxxxx x x txxxx",
+      "confidence": null,
+      "bbox": [
+        558,
+        1701,
+        177,
+        38
+      ]
+    },
+    {
+      "region": 56,
+      "text": "sn panda teamf potential t",
+      "confidence": null,
+      "bbox": [
+        618,
+        1703,
+        377,
+        76
+      ]
+    },
+    {
+      "region": 57,
+      "text": "txatx join the wi th si0k",
+      "confidence": null,
+      "bbox": [
+        556,
+        1756,
+        324,
+        39
+      ]
+    },
+    {
+      "region": 58,
+      "text": "xgeneral x manager pandacareers com",
+      "confidence": null,
+      "bbox": [
+        553,
+        1780,
+        322,
+        50
+      ]
+    },
+    {
+      "region": 59,
+      "text": "xx",
+      "confidence": null,
+      "bbox": [
+        816,
+        1812,
+        26,
+        12
+      ]
+    },
+    {
+      "region": 60,
+      "text": "k",
+      "confidence": null,
+      "bbox": [
+        558,
+        1834,
+        12,
+        12
+      ]
+    },
+    {
+      "region": 61,
+      "text": "xxxtx copy x",
+      "confidence": null,
+      "bbox": [
+        556,
+        1846,
+        315,
+        37
+      ]
+    },
+    {
+      "region": 62,
+      "text": "customer",
+      "confidence": null,
+      "bbox": [
+        694,
+        1856,
+        105,
+        48
+      ]
+    }
+  ]
+}

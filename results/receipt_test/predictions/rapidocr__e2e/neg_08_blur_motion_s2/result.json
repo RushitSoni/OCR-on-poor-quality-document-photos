@@ -1,0 +1,84 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "STANEUCNS ColcErew:V $44.0 Bluay Mufrin $20.0 Not Hot so.0 Dine In so.0",
+  "text_raw": "STANEUCNS\nColcErew:V $44.0\nBluay Mufrin\n$20.0\nNot Hot so.0\nDine In so.0",
+  "n_regions": 6,
+  "n_accepted": 6,
+  "n_rejected": 0,
+  "mean_conf": 68.79,
+  "ocr_time_s": 2.587,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STANEUCNS",
+      "confidence": 73.49,
+      "bbox": [
+        677,
+        156,
+        418,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ColcErew:V $44.0",
+      "confidence": 66.12,
+      "bbox": [
+        558,
+        316,
+        548,
+        76
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Bluay Mufrin",
+      "confidence": 69.22,
+      "bbox": [
+        557,
+        417,
+        466,
+        78
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$20.0",
+      "confidence": 70.62,
+      "bbox": [
+        952,
+        488,
+        155,
+        74
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Not Hot so.0",
+      "confidence": 70.33,
+      "bbox": [
+        611,
+        554,
+        496,
+        76
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Dine In so.0",
+      "confidence": 62.96,
+      "bbox": [
+        614,
+        627,
+        492,
+        71
+      ]
+    }
+  ]
+}

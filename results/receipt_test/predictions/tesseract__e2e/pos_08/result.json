@@ -1,0 +1,370 @@
+{
+  "image_id": "pos_08",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:yv $44.0\n\n1 Blueberry Muffin\n\n$20.0\n\n1 Not Hot $0.0\n\n1 Dine In $0.0\n\n$64.0 Pe 2 ($100. Q $64.0 Pele: $36.0 Enjoy a 30-minute free cs] Wi-Fi service by entering below activation code.\n\nSSID: StarbucksHk WiF1 Activation Code: fx68fd82 Activation cade 1s only valid on 2019/07/10.\n\nVisit ww.cslwifi.com for more details.\n\nPlease note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:yv $44.0\n1 Blueberry Muffin\n$20.0\n1 Not Hot $0.0\n1 Dine In $0.0\n$64.0\npa gen spaeseeeeeeeeense2e\n;\nPe 2 ($100. Q $64.0\nPele: $36.0\nEnjoy a 30-minute free cs] Wi-Fi service\nby entering below activation code.\nA ALP Get i] $230 2 fe Fees] Wi -F UI\nSSID: StarbucksHk WiF1\nActivation Code: fx68fd82\nActivation cade 1s only valid on 2019/07/10.\nVisit ww.cslwifi.com for more details.\nEANS201S/O7/10H AIPA BES, GMA,\nSHZAGIE www.cslwifi.com\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard. starbucks. com. hk\nHIZ0194°5 1 ELE, BELGE PERRIS\nFSA REG =F EU AM.\n2e(Sia Gl Mcard. starbucks .com.hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 32,
+  "n_accepted": 23,
+  "n_rejected": 9,
+  "mean_conf": 86.99,
+  "ocr_time_s": 0.952,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        218,
+        83,
+        442,
+        47
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        249,
+        180,
+        160,
+        27
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:yv $44.0",
+      "confidence": 66.0,
+      "bbox": [
+        19,
+        250,
+        635,
+        55
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 90.0,
+      "bbox": [
+        19,
+        357,
+        548,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 96.0,
+      "bbox": [
+        514,
+        429,
+        140,
+        53
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Not Hot $0.0",
+      "confidence": 88.0,
+      "bbox": [
+        79,
+        499,
+        575,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 88.75,
+      "bbox": [
+        78,
+        570,
+        576,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "$64.0",
+      "confidence": 91.0,
+      "bbox": [
+        587,
+        747,
+        70,
+        27
+      ]
+    },
+    {
+      "region": 9,
+      "text": "pa gen spaeseeeeeeeeense2e",
+      "confidence": 6.33,
+      "bbox": [
+        236,
+        763,
+        362,
+        51
+      ]
+    },
+    {
+      "region": 10,
+      "text": ";",
+      "confidence": 27.0,
+      "bbox": [
+        644,
+        817,
+        13,
+        26
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Pe 2 ($100. Q $64.0",
+      "confidence": 51.8,
+      "bbox": [
+        18,
+        855,
+        639,
+        62
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Pele: $36.0",
+      "confidence": 63.5,
+      "bbox": [
+        18,
+        923,
+        639,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Enjoy a 30-minute free cs] Wi-Fi service",
+      "confidence": 91.57,
+      "bbox": [
+        45,
+        1064,
+        583,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "by entering below activation code.",
+      "confidence": 95.4,
+      "bbox": [
+        89,
+        1100,
+        491,
+        29
+      ]
+    },
+    {
+      "region": 15,
+      "text": "A ALP Get i] $230 2 fe Fees] Wi -F UI",
+      "confidence": 31.55,
+      "bbox": [
+        46,
+        1131,
+        597,
+        42
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SSID: StarbucksHk WiF1",
+      "confidence": 77.67,
+      "bbox": [
+        177,
+        1206,
+        317,
+        26
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activation Code: fx68fd82",
+      "confidence": 66.0,
+      "bbox": [
+        163,
+        1240,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Activation cade 1s only valid on 2019/07/10.",
+      "confidence": 88.86,
+      "bbox": [
+        17,
+        1312,
+        636,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Visit ww.cslwifi.com for more details.",
+      "confidence": 91.6,
+      "bbox": [
+        46,
+        1346,
+        564,
+        27
+      ]
+    },
+    {
+      "region": 20,
+      "text": "EANS201S/O7/10H AIPA BES, GMA,",
+      "confidence": 6.0,
+      "bbox": [
+        48,
+        1377,
+        567,
+        41
+      ]
+    },
+    {
+      "region": 21,
+      "text": "SHZAGIE www.cslwifi.com",
+      "confidence": 0.0,
+      "bbox": [
+        150,
+        1416,
+        378,
+        29
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 95.57,
+      "bbox": [
+        76,
+        1521,
+        534,
+        27
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 95.0,
+      "bbox": [
+        76,
+        1556,
+        509,
+        27
+      ]
+    },
+    {
+      "region": 24,
+      "text": "three years after the date of the",
+      "confidence": 95.86,
+      "bbox": [
+        105,
+        1591,
+        481,
+        28
+      ]
+    },
+    {
+      "region": 25,
+      "text": "last transaction.",
+      "confidence": 94.0,
+      "bbox": [
+        225,
+        1626,
+        239,
+        26
+      ]
+    },
+    {
+      "region": 26,
+      "text": "For further information, please visit",
+      "confidence": 95.8,
+      "bbox": [
+        75,
+        1661,
+        539,
+        27
+      ]
+    },
+    {
+      "region": 27,
+      "text": "card. starbucks. com. hk",
+      "confidence": 13.5,
+      "bbox": [
+        192,
+        1693,
+        310,
+        38
+      ]
+    },
+    {
+      "region": 28,
+      "text": "HIZ0194°5 1 ELE, BELGE PERRIS",
+      "confidence": 29.2,
+      "bbox": [
+        94,
+        1761,
+        489,
+        54
+      ]
+    },
+    {
+      "region": 29,
+      "text": "FSA REG =F EU AM.",
+      "confidence": 39.4,
+      "bbox": [
+        238,
+        1797,
+        299,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "2e(Sia Gl Mcard. starbucks .com.hk",
+      "confidence": 18.0,
+      "bbox": [
+        108,
+        1831,
+        448,
+        40
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 93.0,
+      "bbox": [
+        76,
+        1906,
+        510,
+        27
+      ]
+    },
+    {
+      "region": 32,
+      "text": "0200622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 94.5,
+      "bbox": [
+        17,
+        1940,
+        641,
+        27
+      ]
+    }
+  ]
+}

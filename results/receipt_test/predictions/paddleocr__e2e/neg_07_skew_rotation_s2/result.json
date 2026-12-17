@@ -1,0 +1,216 @@
+{
+  "image_id": "neg_07_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dean and david HH Jungfernstieg GmbH Bailindamm 40 20095 Hamburg ************************************ Ust.-Id.:DE 282311424 **** RECHNUNG **** Rechnungsnummer: 164109 : 20.02.2019 19:03:24 Rechnungsdatum: 295 # 9 Ausrufnummer: 6 Pagernummer: Es bediente Sie Alisa 10,95\n\n1 x Lachs Avocado Bowl EUR 10,95 10,95\n\nRechnungsbetrag MwSt Brutto 10,95 Master Netto 9,20 1,75 Steuersatz 19% Mwst Wir danken fur Ihren Besuch!\n\n25% START YOUR RABATT Rabattcode: Den YEAR RIGHT! 166 Einmaliger Kennenlern-Raball auf Deine Saftkur beuns Webshop Gullig bis 30.C3.19 tur de erse Besiallung.nur im deananddavid.de/snop 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg GmbH\nBailindamm 40 20095 Hamburg\n************************************ Ust.-Id.:DE 282311424\n**** RECHNUNG ****\nRechnungsnummer: 164109 : 20.02.2019 19:03:24\nRechnungsdatum: 295 # 9\nAusrufnummer: 6\nPagernummer: Es bediente Sie Alisa 10,95\n1 x Lachs Avocado Bowl EUR 10,95 10,95\nRechnungsbetrag MwSt Brutto 10,95\nMaster Netto 9,20 1,75\nSteuersatz 19% Mwst Wir danken fur Ihren Besuch!\n25%\nSTART YOUR RABATT Rabattcode: Den\nYEAR RIGHT! 166\nEinmaliger Kennenlern-Raball auf Deine Saftkur beuns  Webshop\nGullig bis 30.C3.19 tur de erse Besiallung.nur im deananddavid.de/snop\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 96.48,
+  "ocr_time_s": 5.202,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg GmbH",
+      "confidence": 97.0,
+      "bbox": [
+        269,
+        108,
+        640,
+        228
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bailindamm 40 20095 Hamburg",
+      "confidence": 96.38,
+      "bbox": [
+        483,
+        265,
+        275,
+        141
+      ]
+    },
+    {
+      "region": 3,
+      "text": "************************************ Ust.-Id.:DE 282311424",
+      "confidence": 99.28,
+      "bbox": [
+        320,
+        300,
+        634,
+        218
+      ]
+    },
+    {
+      "region": 4,
+      "text": "**** RECHNUNG ****",
+      "confidence": 92.1,
+      "bbox": [
+        493,
+        428,
+        329,
+        121
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Rechnungsnummer: 164109 : 20.02.2019 19:03:24",
+      "confidence": 99.29,
+      "bbox": [
+        312,
+        530,
+        632,
+        165
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnungsdatum: 295 # 9",
+      "confidence": 99.01,
+      "bbox": [
+        324,
+        624,
+        763,
+        139
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Ausrufnummer: 6",
+      "confidence": 78.29,
+      "bbox": [
+        350,
+        718,
+        416,
+        102
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Pagernummer: Es bediente Sie Alisa 10,95",
+      "confidence": 99.03,
+      "bbox": [
+        356,
+        775,
+        787,
+        157
+      ]
+    },
+    {
+      "region": 9,
+      "text": "1 x Lachs Avocado Bowl EUR 10,95 10,95",
+      "confidence": 99.15,
+      "bbox": [
+        434,
+        860,
+        742,
+        151
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Rechnungsbetrag MwSt Brutto 10,95",
+      "confidence": 99.11,
+      "bbox": [
+        425,
+        990,
+        786,
+        118
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Master Netto 9,20 1,75",
+      "confidence": 99.71,
+      "bbox": [
+        436,
+        1079,
+        553,
+        124
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Steuersatz 19% Mwst Wir danken fur Ihren Besuch!",
+      "confidence": 99.21,
+      "bbox": [
+        457,
+        1143,
+        653,
+        181
+      ]
+    },
+    {
+      "region": 13,
+      "text": "25%",
+      "confidence": 99.98,
+      "bbox": [
+        1058,
+        1289,
+        107,
+        57
+      ]
+    },
+    {
+      "region": 14,
+      "text": "START YOUR RABATT Rabattcode: Den",
+      "confidence": 98.96,
+      "bbox": [
+        581,
+        1320,
+        622,
+        185
+      ]
+    },
+    {
+      "region": 15,
+      "text": "YEAR RIGHT! 166",
+      "confidence": 98.07,
+      "bbox": [
+        608,
+        1412,
+        531,
+        184
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Einmaliger Kennenlern-Raball auf Deine Saftkur beuns  Webshop",
+      "confidence": 90.54,
+      "bbox": [
+        641,
+        1516,
+        440,
+        153
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Gullig bis 30.C3.19 tur de erse Besiallung.nur im deananddavid.de/snop",
+      "confidence": 92.2,
+      "bbox": [
+        629,
+        1567,
+        567,
+        183
+      ]
+    },
+    {
+      "region": 18,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 99.42,
+      "bbox": [
+        809,
+        1753,
+        421,
+        146
+      ]
+    }
+  ]
+}

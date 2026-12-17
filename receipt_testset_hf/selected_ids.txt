@@ -1,0 +1,117 @@
+# Source: https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K  (folder datasets/)
+# Pool analysed: 150 PDFs, seed 42. 10 distinct receipt-shaped originals picked (sharp, contrast, low skew, no same-vendor repeats).
+# Negatives: every original x 10 defect types x severities [2]
+
+## ORIGINALS / POSITIVES  (test id | dataset file id | score | url)
+pos_01 | datasets/receipt (1232).pdf | score=0.739 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(1232).pdf
+pos_02 | datasets/receipt (1237).pdf | score=0.709 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(1237).pdf
+pos_03 | datasets/receipt (321).pdf | score=0.705 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(321).pdf
+pos_04 | datasets/receipt (757).pdf | score=0.705 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(757).pdf
+pos_05 | datasets/receipt (1201).pdf | score=0.702 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(1201).pdf
+pos_06 | datasets/receipt (1019).pdf | score=0.659 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(1019).pdf
+pos_07 | datasets/receipt (584).pdf | score=0.656 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(584).pdf
+pos_08 | datasets/receipt (292).pdf | score=0.651 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(292).pdf
+pos_09 | datasets/receipt (811).pdf | score=0.642 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(811).pdf
+pos_10 | datasets/receipt (986).pdf | score=0.640 | https://huggingface.co/datasets/prithivMLmods/Openpdf-MultiReceipt-1K/blob/main/datasets/receipt%20(986).pdf
+
+## NEGATIVES  (test id | derived from | category | severity | dataset file id)
+neg_01_blur_gaussian_s2 | pos_01 | blur_gaussian | s2 | datasets/receipt (1232).pdf
+neg_01_blur_motion_s2 | pos_01 | blur_motion | s2 | datasets/receipt (1232).pdf
+neg_01_skew_rotation_s2 | pos_01 | skew_rotation | s2 | datasets/receipt (1232).pdf
+neg_01_perspective_tilt_s2 | pos_01 | perspective_tilt | s2 | datasets/receipt (1232).pdf
+neg_01_crease_wrinkle_s2 | pos_01 | crease_wrinkle | s2 | datasets/receipt (1232).pdf
+neg_01_low_light_s2 | pos_01 | low_light | s2 | datasets/receipt (1232).pdf
+neg_01_shadow_glare_s2 | pos_01 | shadow_glare | s2 | datasets/receipt (1232).pdf
+neg_01_noise_lowres_s2 | pos_01 | noise_lowres | s2 | datasets/receipt (1232).pdf
+neg_01_low_contrast_bg_s2 | pos_01 | low_contrast_bg | s2 | datasets/receipt (1232).pdf
+neg_01_combined_hard_s2 | pos_01 | combined_hard | s2 | datasets/receipt (1232).pdf
+neg_02_blur_gaussian_s2 | pos_02 | blur_gaussian | s2 | datasets/receipt (1237).pdf
+neg_02_blur_motion_s2 | pos_02 | blur_motion | s2 | datasets/receipt (1237).pdf
+neg_02_skew_rotation_s2 | pos_02 | skew_rotation | s2 | datasets/receipt (1237).pdf
+neg_02_perspective_tilt_s2 | pos_02 | perspective_tilt | s2 | datasets/receipt (1237).pdf
+neg_02_crease_wrinkle_s2 | pos_02 | crease_wrinkle | s2 | datasets/receipt (1237).pdf
+neg_02_low_light_s2 | pos_02 | low_light | s2 | datasets/receipt (1237).pdf
+neg_02_shadow_glare_s2 | pos_02 | shadow_glare | s2 | datasets/receipt (1237).pdf
+neg_02_noise_lowres_s2 | pos_02 | noise_lowres | s2 | datasets/receipt (1237).pdf
+neg_02_low_contrast_bg_s2 | pos_02 | low_contrast_bg | s2 | datasets/receipt (1237).pdf
+neg_02_combined_hard_s2 | pos_02 | combined_hard | s2 | datasets/receipt (1237).pdf
+neg_03_blur_gaussian_s2 | pos_03 | blur_gaussian | s2 | datasets/receipt (321).pdf
+neg_03_blur_motion_s2 | pos_03 | blur_motion | s2 | datasets/receipt (321).pdf
+neg_03_skew_rotation_s2 | pos_03 | skew_rotation | s2 | datasets/receipt (321).pdf
+neg_03_perspective_tilt_s2 | pos_03 | perspective_tilt | s2 | datasets/receipt (321).pdf
+neg_03_crease_wrinkle_s2 | pos_03 | crease_wrinkle | s2 | datasets/receipt (321).pdf
+neg_03_low_light_s2 | pos_03 | low_light | s2 | datasets/receipt (321).pdf
+neg_03_shadow_glare_s2 | pos_03 | shadow_glare | s2 | datasets/receipt (321).pdf
+neg_03_noise_lowres_s2 | pos_03 | noise_lowres | s2 | datasets/receipt (321).pdf
+neg_03_low_contrast_bg_s2 | pos_03 | low_contrast_bg | s2 | datasets/receipt (321).pdf
+neg_03_combined_hard_s2 | pos_03 | combined_hard | s2 | datasets/receipt (321).pdf
+neg_04_blur_gaussian_s2 | pos_04 | blur_gaussian | s2 | datasets/receipt (757).pdf
+neg_04_blur_motion_s2 | pos_04 | blur_motion | s2 | datasets/receipt (757).pdf
+neg_04_skew_rotation_s2 | pos_04 | skew_rotation | s2 | datasets/receipt (757).pdf
+neg_04_perspective_tilt_s2 | pos_04 | perspective_tilt | s2 | datasets/receipt (757).pdf
+neg_04_crease_wrinkle_s2 | pos_04 | crease_wrinkle | s2 | datasets/receipt (757).pdf
+neg_04_low_light_s2 | pos_04 | low_light | s2 | datasets/receipt (757).pdf
+neg_04_shadow_glare_s2 | pos_04 | shadow_glare | s2 | datasets/receipt (757).pdf
+neg_04_noise_lowres_s2 | pos_04 | noise_lowres | s2 | datasets/receipt (757).pdf
+neg_04_low_contrast_bg_s2 | pos_04 | low_contrast_bg | s2 | datasets/receipt (757).pdf
+neg_04_combined_hard_s2 | pos_04 | combined_hard | s2 | datasets/receipt (757).pdf
+neg_05_blur_gaussian_s2 | pos_05 | blur_gaussian | s2 | datasets/receipt (1201).pdf
+neg_05_blur_motion_s2 | pos_05 | blur_motion | s2 | datasets/receipt (1201).pdf
+neg_05_skew_rotation_s2 | pos_05 | skew_rotation | s2 | datasets/receipt (1201).pdf
+neg_05_perspective_tilt_s2 | pos_05 | perspective_tilt | s2 | datasets/receipt (1201).pdf
+neg_05_crease_wrinkle_s2 | pos_05 | crease_wrinkle | s2 | datasets/receipt (1201).pdf
+neg_05_low_light_s2 | pos_05 | low_light | s2 | datasets/receipt (1201).pdf
+neg_05_shadow_glare_s2 | pos_05 | shadow_glare | s2 | datasets/receipt (1201).pdf
+neg_05_noise_lowres_s2 | pos_05 | noise_lowres | s2 | datasets/receipt (1201).pdf
+neg_05_low_contrast_bg_s2 | pos_05 | low_contrast_bg | s2 | datasets/receipt (1201).pdf
+neg_05_combined_hard_s2 | pos_05 | combined_hard | s2 | datasets/receipt (1201).pdf
+neg_06_blur_gaussian_s2 | pos_06 | blur_gaussian | s2 | datasets/receipt (1019).pdf
+neg_06_blur_motion_s2 | pos_06 | blur_motion | s2 | datasets/receipt (1019).pdf
+neg_06_skew_rotation_s2 | pos_06 | skew_rotation | s2 | datasets/receipt (1019).pdf
+neg_06_perspective_tilt_s2 | pos_06 | perspective_tilt | s2 | datasets/receipt (1019).pdf
+neg_06_crease_wrinkle_s2 | pos_06 | crease_wrinkle | s2 | datasets/receipt (1019).pdf
+neg_06_low_light_s2 | pos_06 | low_light | s2 | datasets/receipt (1019).pdf
+neg_06_shadow_glare_s2 | pos_06 | shadow_glare | s2 | datasets/receipt (1019).pdf
+neg_06_noise_lowres_s2 | pos_06 | noise_lowres | s2 | datasets/receipt (1019).pdf
+neg_06_low_contrast_bg_s2 | pos_06 | low_contrast_bg | s2 | datasets/receipt (1019).pdf
+neg_06_combined_hard_s2 | pos_06 | combined_hard | s2 | datasets/receipt (1019).pdf
+neg_07_blur_gaussian_s2 | pos_07 | blur_gaussian | s2 | datasets/receipt (584).pdf
+neg_07_blur_motion_s2 | pos_07 | blur_motion | s2 | datasets/receipt (584).pdf
+neg_07_skew_rotation_s2 | pos_07 | skew_rotation | s2 | datasets/receipt (584).pdf
+neg_07_perspective_tilt_s2 | pos_07 | perspective_tilt | s2 | datasets/receipt (584).pdf
+neg_07_crease_wrinkle_s2 | pos_07 | crease_wrinkle | s2 | datasets/receipt (584).pdf
+neg_07_low_light_s2 | pos_07 | low_light | s2 | datasets/receipt (584).pdf
+neg_07_shadow_glare_s2 | pos_07 | shadow_glare | s2 | datasets/receipt (584).pdf
+neg_07_noise_lowres_s2 | pos_07 | noise_lowres | s2 | datasets/receipt (584).pdf
+neg_07_low_contrast_bg_s2 | pos_07 | low_contrast_bg | s2 | datasets/receipt (584).pdf
+neg_07_combined_hard_s2 | pos_07 | combined_hard | s2 | datasets/receipt (584).pdf
+neg_08_blur_gaussian_s2 | pos_08 | blur_gaussian | s2 | datasets/receipt (292).pdf
+neg_08_blur_motion_s2 | pos_08 | blur_motion | s2 | datasets/receipt (292).pdf
+neg_08_skew_rotation_s2 | pos_08 | skew_rotation | s2 | datasets/receipt (292).pdf
+neg_08_perspective_tilt_s2 | pos_08 | perspective_tilt | s2 | datasets/receipt (292).pdf
+neg_08_crease_wrinkle_s2 | pos_08 | crease_wrinkle | s2 | datasets/receipt (292).pdf
+neg_08_low_light_s2 | pos_08 | low_light | s2 | datasets/receipt (292).pdf
+neg_08_shadow_glare_s2 | pos_08 | shadow_glare | s2 | datasets/receipt (292).pdf
+neg_08_noise_lowres_s2 | pos_08 | noise_lowres | s2 | datasets/receipt (292).pdf
+neg_08_low_contrast_bg_s2 | pos_08 | low_contrast_bg | s2 | datasets/receipt (292).pdf
+neg_08_combined_hard_s2 | pos_08 | combined_hard | s2 | datasets/receipt (292).pdf
+neg_09_blur_gaussian_s2 | pos_09 | blur_gaussian | s2 | datasets/receipt (811).pdf
+neg_09_blur_motion_s2 | pos_09 | blur_motion | s2 | datasets/receipt (811).pdf
+neg_09_skew_rotation_s2 | pos_09 | skew_rotation | s2 | datasets/receipt (811).pdf
+neg_09_perspective_tilt_s2 | pos_09 | perspective_tilt | s2 | datasets/receipt (811).pdf
+neg_09_crease_wrinkle_s2 | pos_09 | crease_wrinkle | s2 | datasets/receipt (811).pdf
+neg_09_low_light_s2 | pos_09 | low_light | s2 | datasets/receipt (811).pdf
+neg_09_shadow_glare_s2 | pos_09 | shadow_glare | s2 | datasets/receipt (811).pdf
+neg_09_noise_lowres_s2 | pos_09 | noise_lowres | s2 | datasets/receipt (811).pdf
+neg_09_low_contrast_bg_s2 | pos_09 | low_contrast_bg | s2 | datasets/receipt (811).pdf
+neg_09_combined_hard_s2 | pos_09 | combined_hard | s2 | datasets/receipt (811).pdf
+neg_10_blur_gaussian_s2 | pos_10 | blur_gaussian | s2 | datasets/receipt (986).pdf
+neg_10_blur_motion_s2 | pos_10 | blur_motion | s2 | datasets/receipt (986).pdf
+neg_10_skew_rotation_s2 | pos_10 | skew_rotation | s2 | datasets/receipt (986).pdf
+neg_10_perspective_tilt_s2 | pos_10 | perspective_tilt | s2 | datasets/receipt (986).pdf
+neg_10_crease_wrinkle_s2 | pos_10 | crease_wrinkle | s2 | datasets/receipt (986).pdf
+neg_10_low_light_s2 | pos_10 | low_light | s2 | datasets/receipt (986).pdf
+neg_10_shadow_glare_s2 | pos_10 | shadow_glare | s2 | datasets/receipt (986).pdf
+neg_10_noise_lowres_s2 | pos_10 | noise_lowres | s2 | datasets/receipt (986).pdf
+neg_10_low_contrast_bg_s2 | pos_10 | low_contrast_bg | s2 | datasets/receipt (986).pdf
+neg_10_combined_hard_s2 | pos_10 | combined_hard | s2 | datasets/receipt (986).pdf

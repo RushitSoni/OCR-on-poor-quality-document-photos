@@ -22,7 +22,7 @@ import cv2
 import numpy as np
 
 from . import config
-from .data_sources import Item, classify
+from .data_sources import Item, classify, receipt_test_info
 
 logger = logging.getLogger(__name__)
 
@@ -123,6 +123,11 @@ def load_gold(dataset: str, image_id: str) -> str | None:
     """Gold text for evaluation, or None if no gold exists yet."""
     if dataset == "study5" and classify(image_id)[0] == "negative":
         return ""                       # true no-text image
+    if dataset == "receipt_test":
+        info = receipt_test_info().get(image_id)
+        if info is None:
+            return ""                   # not in manifest = no-text image
+        image_id = info["source"]       # damaged copy -> its original's text
     override = config.GOLD_OVERRIDE_DIR / f"{image_id}.txt"
     if override.exists():
         return override.read_text(encoding="utf-8")
@@ -135,6 +140,11 @@ def ensure_gold(dataset: str, items: list[Item], force: bool = False) -> dict:
     api_key = os.getenv("GROQ_API_KEY")
     client = None
     stats = {"cached": 0, "created": 0, "failed": 0, "stopped_daily_limit": False}
+
+    if dataset == "receipt_test":
+        # Only the originals are transcribed; damaged copies reuse that text.
+        info = receipt_test_info()
+        items = [i for i in items if i.id in info and info[i.id]["source"] == i.id]
 
     for item in items:
         txt_path, meta_path = gold_paths(dataset, item.id)

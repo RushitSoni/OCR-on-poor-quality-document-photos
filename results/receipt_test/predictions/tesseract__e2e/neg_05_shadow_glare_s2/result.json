@@ -1,0 +1,117 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "TRADER JOE'S -00 Frant ¢ Street Santa Cruz, CA 95060 Store #0199 - 831-425-0140 OPEN 8:C AM TO 9:00PM DATLY VALE TRANSACTION Items in Trangaetion:2 Balance to pay",
+  "text_raw": "TRADER JOE'S\n-00 Frant ¢ Street\nSanta Cruz, CA 95060\nStore #0199 - 831-425-0140\nOPEN 8:C AM TO 9:00PM DATLY\nVALE TRANSACTION\nItems in Trangaetion:2\nBalance to pay\nMasterCard",
+  "n_regions": 9,
+  "n_accepted": 8,
+  "n_rejected": 1,
+  "mean_conf": 78.45,
+  "ocr_time_s": 0.841,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 72.5,
+      "bbox": [
+        351,
+        143,
+        846,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "-00 Frant ¢ Street",
+      "confidence": 50.75,
+      "bbox": [
+        596,
+        399,
+        336,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz, CA 95060",
+      "confidence": 84.25,
+      "bbox": [
+        413,
+        430,
+        595,
+        54
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0199 - 831-425-0140",
+      "confidence": 92.75,
+      "bbox": [
+        486,
+        471,
+        554,
+        57
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C AM TO 9:00PM DATLY",
+      "confidence": 79.83,
+      "bbox": [
+        435,
+        567,
+        573,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "VALE TRANSACTION",
+      "confidence": 65.5,
+      "bbox": [
+        589,
+        658,
+        341,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Items in Trangaetion:2",
+      "confidence": 86.0,
+      "bbox": [
+        302,
+        907,
+        461,
+        48
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Balance to pay",
+      "confidence": 96.0,
+      "bbox": [
+        299,
+        948,
+        290,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "MasterCard",
+      "confidence": 0.0,
+      "bbox": [
+        298,
+        990,
+        270,
+        77
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "image_id": "neg_10_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "xx PURCHASE xx Panda Express #0833 Las Vegas..NV Order:502320 11/29/20226:12:48 PM 702369-1108\n\n1 Bigger Plate FRIED RICE-1/2 Server:Brenda M -TOGO-\n\nHNY WLT SHRIMP BROCCOLI BEEF FRIED RICE-1/2 12.80\n\n1 Smal1 Entree CKN EGG ROLL\n\n1 Plate 1 SMALLDRINK CKN EGG ROLL 1.25\n\nORANGE CKN FRIED RICE-1/2 FRIED RICE-1/2 11.30 2.80 2.00 0.00\n\n1 MEDIUM DRINK BROCCOLI BEEF\n\nSubTotal TAX 3.10 Total 33.25 2.78 Master Card 36.03 APL: EMV: Contactless *Card details below AuthCode:NGLCCI AcctXXXXxXxX4702 36.03 AID: A0000000041010 DEBIT MASTERCARD X ************** WE'D LOVE TO Share your thoughts and receive HEAR FROM YOU! X w/purchase of a 2-entree Plate. a Free Smal1 A La Carte Entree X pandaexpress.com/feedback. Within 2 days,go to 2922-0232-5330-0081-1812-03 Survey Code: participating in the survey. *Email address is required to receive the coupon code for *General ************************************** Join the Panda team!\n\n************************************** Manager with $100k potential* PandaCareers.com * Customer Copy x",
+  "text_raw": "xx PURCHASE xx\nPanda Express #0833 Las Vegas..NV\nOrder:502320 11/29/20226:12:48 PM 702369-1108\n1 Bigger Plate FRIED RICE-1/2 Server:Brenda M -TOGO-\nHNY WLT SHRIMP BROCCOLI BEEF FRIED RICE-1/2 12.80\n1 Smal1 Entree CKN EGG ROLL\n1 Plate 1 SMALLDRINK CKN EGG ROLL 1.25\nORANGE CKN FRIED RICE-1/2 FRIED RICE-1/2 11.30 2.80 2.00 0.00\n1 MEDIUM DRINK BROCCOLI BEEF\nSubTotal TAX 3.10\nTotal 33.25 2.78\nMaster Card 36.03\nAPL: EMV: Contactless *Card details below AuthCode:NGLCCI AcctXXXXxXxX4702 36.03\nAID: A0000000041010 DEBIT MASTERCARD\nX **************\nWE'D LOVE TO\nShare your thoughts and receive HEAR FROM YOU! X\nw/purchase of a 2-entree Plate. a Free Smal1 A La Carte Entree X\npandaexpress.com/feedback. Within 2 days,go to\n2922-0232-5330-0081-1812-03 Survey Code:\nparticipating in the survey. *Email address is required to receive the coupon code for\n*************************************\n*General ************************************** Join the Panda team!\n************************************** Manager with $100k potential* PandaCareers.com\n* Customer Copy x",
+  "n_regions": 25,
+  "n_accepted": 24,
+  "n_rejected": 1,
+  "mean_conf": 93.74,
+  "ocr_time_s": 6.985,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "xx PURCHASE xx",
+      "confidence": 99.37,
+      "bbox": [
+        919,
+        136,
+        204,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0833 Las Vegas..NV",
+      "confidence": 94.23,
+      "bbox": [
+        864,
+        197,
+        266,
+        132
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Order:502320 11/29/20226:12:48 PM 702369-1108",
+      "confidence": 96.11,
+      "bbox": [
+        687,
+        275,
+        384,
+        101
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Bigger Plate FRIED RICE-1/2 Server:Brenda M -TOGO-",
+      "confidence": 95.91,
+      "bbox": [
+        709,
+        360,
+        497,
+        114
+      ]
+    },
+    {
+      "region": 5,
+      "text": "HNY WLT SHRIMP BROCCOLI BEEF FRIED RICE-1/2 12.80",
+      "confidence": 96.44,
+      "bbox": [
+        743,
+        422,
+        448,
+        124
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Smal1 Entree CKN EGG ROLL",
+      "confidence": 92.07,
+      "bbox": [
+        667,
+        497,
+        233,
+        86
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Plate 1 SMALLDRINK CKN EGG ROLL 1.25",
+      "confidence": 94.99,
+      "bbox": [
+        649,
+        540,
+        514,
+        92
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ORANGE CKN FRIED RICE-1/2 FRIED RICE-1/2 11.30 2.80 2.00 0.00",
+      "confidence": 97.9,
+      "bbox": [
+        687,
+        608,
+        463,
+        126
+      ]
+    },
+    {
+      "region": 9,
+      "text": "1 MEDIUM DRINK BROCCOLI BEEF",
+      "confidence": 95.72,
+      "bbox": [
+        614,
+        686,
+        246,
+        91
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SubTotal TAX 3.10",
+      "confidence": 99.41,
+      "bbox": [
+        760,
+        789,
+        338,
+        68
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Total 33.25 2.78",
+      "confidence": 99.62,
+      "bbox": [
+        743,
+        842,
+        342,
+        88
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Master Card 36.03",
+      "confidence": 99.43,
+      "bbox": [
+        720,
+        900,
+        356,
+        102
+      ]
+    },
+    {
+      "region": 13,
+      "text": "APL: EMV: Contactless *Card details below AuthCode:NGLCCI AcctXXXXxXxX4702 36.03",
+      "confidence": 93.2,
+      "bbox": [
+        485,
+        960,
+        570,
+        145
+      ]
+    },
+    {
+      "region": 14,
+      "text": "AID: A0000000041010 DEBIT MASTERCARD",
+      "confidence": 97.5,
+      "bbox": [
+        480,
+        1045,
+        282,
+        103
+      ]
+    },
+    {
+      "region": 15,
+      "text": "X **************",
+      "confidence": 72.09,
+      "bbox": [
+        489,
+        1142,
+        190,
+        69
+      ]
+    },
+    {
+      "region": 16,
+      "text": "WE'D LOVE TO",
+      "confidence": 90.84,
+      "bbox": [
+        627,
+        1202,
+        182,
+        95
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Share your thoughts and receive HEAR FROM YOU! X",
+      "confidence": 82.22,
+      "bbox": [
+        492,
+        1246,
+        474,
+        167
+      ]
+    },
+    {
+      "region": 18,
+      "text": "w/purchase of a 2-entree Plate. a Free Smal1 A La Carte Entree X",
+      "confidence": 84.73,
+      "bbox": [
+        482,
+        1290,
+        467,
+        174
+      ]
+    },
+    {
+      "region": 19,
+      "text": "pandaexpress.com/feedback. Within 2 days,go to",
+      "confidence": 96.21,
+      "bbox": [
+        507,
+        1356,
+        339,
+        144
+      ]
+    },
+    {
+      "region": 20,
+      "text": "2922-0232-5330-0081-1812-03 Survey Code:",
+      "confidence": 96.53,
+      "bbox": [
+        474,
+        1445,
+        362,
+        133
+      ]
+    },
+    {
+      "region": 21,
+      "text": "participating in the survey. *Email address is required to receive the coupon code for",
+      "confidence": 95.93,
+      "bbox": [
+        434,
+        1493,
+        398,
+        184
+      ]
+    },
+    {
+      "region": 22,
+      "text": "*************************************",
+      "confidence": 89.35,
+      "bbox": [
+        378,
+        1555,
+        485,
+        165
+      ]
+    },
+    {
+      "region": 23,
+      "text": "*General ************************************** Join the Panda team!",
+      "confidence": 92.68,
+      "bbox": [
+        353,
+        1604,
+        509,
+        172
+      ]
+    },
+    {
+      "region": 24,
+      "text": "************************************** Manager with $100k potential* PandaCareers.com",
+      "confidence": 94.2,
+      "bbox": [
+        337,
+        1685,
+        512,
+        190
+      ]
+    },
+    {
+      "region": 25,
+      "text": "* Customer Copy x",
+      "confidence": 92.34,
+      "bbox": [
+        442,
+        1795,
+        241,
+        112
+      ]
+    }
+  ]
+}

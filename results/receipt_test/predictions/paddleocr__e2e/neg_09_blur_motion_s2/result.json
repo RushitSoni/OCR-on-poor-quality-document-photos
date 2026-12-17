@@ -1,0 +1,161 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "osehstrasse44-46 04172Lelpz1g Gstetatte Rechnung=Nf61461 Es bediente sie Keliner AFtike1 Prels TKARTOFFELN 31,80 COINNESS 10140 E0.931 1050 Avers 150 SUMME EUR 221,30 BAR=Lahiung 615etn-pude 1g116h g6ffnet 1",
+  "text_raw": "osehstrasse44-46\n04172Lelpz1g\nGstetatte\nRechnung=Nf61461\nEs bediente sie Keliner\nAFtike1 Prels\nTKARTOFFELN 31,80\nCOINNESS 10140\nE0.931 1050\nAvers 150\nSUMME EUR 221,30\nBAR=Lahiung\n615etn-pude 1g116h g6ffnet 1",
+  "n_regions": 13,
+  "n_accepted": 13,
+  "n_rejected": 0,
+  "mean_conf": 72.51,
+  "ocr_time_s": 3.106,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "osehstrasse44-46",
+      "confidence": 71.99,
+      "bbox": [
+        540,
+        155,
+        244,
+        66
+      ]
+    },
+    {
+      "region": 2,
+      "text": "04172Lelpz1g",
+      "confidence": 70.52,
+      "bbox": [
+        539,
+        213,
+        150,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Gstetatte",
+      "confidence": 52.67,
+      "bbox": [
+        535,
+        252,
+        120,
+        36
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Rechnung=Nf61461",
+      "confidence": 67.69,
+      "bbox": [
+        532,
+        318,
+        210,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Es bediente sie Keliner",
+      "confidence": 77.71,
+      "bbox": [
+        526,
+        429,
+        299,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AFtike1 Prels",
+      "confidence": 65.22,
+      "bbox": [
+        526,
+        471,
+        433,
+        46
+      ]
+    },
+    {
+      "region": 7,
+      "text": "TKARTOFFELN 31,80",
+      "confidence": 76.6,
+      "bbox": [
+        593,
+        521,
+        382,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "COINNESS 10140",
+      "confidence": 74.67,
+      "bbox": [
+        620,
+        659,
+        344,
+        41
+      ]
+    },
+    {
+      "region": 9,
+      "text": "E0.931 1050",
+      "confidence": 73.63,
+      "bbox": [
+        603,
+        694,
+        374,
+        56
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Avers 150",
+      "confidence": 90.02,
+      "bbox": [
+        599,
+        819,
+        377,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SUMME EUR 221,30",
+      "confidence": 89.22,
+      "bbox": [
+        519,
+        870,
+        434,
+        64
+      ]
+    },
+    {
+      "region": 12,
+      "text": "BAR=Lahiung",
+      "confidence": 73.19,
+      "bbox": [
+        514,
+        1028,
+        139,
+        48
+      ]
+    },
+    {
+      "region": 13,
+      "text": "615etn-pude 1g116h g6ffnet 1",
+      "confidence": 59.46,
+      "bbox": [
+        545,
+        1199,
+        424,
+        47
+      ]
+    }
+  ]
+}

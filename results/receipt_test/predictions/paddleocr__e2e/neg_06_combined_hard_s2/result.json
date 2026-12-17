@@ -1,0 +1,315 @@
+{
+  "image_id": "neg_06_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "Pho Viet UG & Co.KG Restaurant &Bar Katharinenstr.15\n\n04109 Leipzig\n\nTelefon:0341-99 39 1747 Fax.:0341-99 39 1748 St.Nr.231/161/23606 Rechnung Nr. 51854 Tisch #24 4,80 6,90 #916 Himbeere Limonade V9 Nem cuon chay dau phu 18,90 #9 #211 R11 Bo xao sa ot 30,60 Euro 28,14 Euro 4,80 Euro Total Nettoumsatz 25,80 Euro 0,77 Euro Verkaufe 19% ink1 30,60 Euro 1,69 Euro Mwst 19% Verkaufe 7% ink1 Mwst 7% EC Datum und Zeit30.06.2023 18:51:13 126779 Beginn/Ende: Seq. Transaktion:1264671 Signaturzahler: 18:51 -5LbEw -LZuKf 51854\n\n332145 -de/km- -z90\n\nVieien Dank! Uh Uhr .2023 offn MO ke kel Sie",
+  "text_raw": "Pho Viet UG & Co.KG\nRestaurant &Bar\nKatharinenstr.15\n04109 Leipzig\nTelefon:0341-99 39 1747\nFax.:0341-99 39 1748\nSt.Nr.231/161/23606\nRechnung Nr. 51854\nTisch #24 4,80\n6,90\n#916 Himbeere Limonade V9 Nem cuon chay dau phu 18,90\n#9 #211 R11 Bo xao sa ot 30,60 Euro\n28,14 Euro 4,80 Euro\nTotal Nettoumsatz 25,80 Euro 0,77 Euro\nVerkaufe 19% ink1 30,60 Euro 1,69 Euro\nMwst 19% Verkaufe 7% ink1\nMwst 7%\nEC Datum und Zeit30.06.2023 18:51:13\n126779\nBeginn/Ende: Seq. Transaktion:1264671 Signaturzahler:\n18:51 -5LbEw -LZuKf 51854\n332145 -de/km- -z90\nVieien Dank! Uh\nUhr .2023\noffn MO ke\nkel\nSie",
+  "n_regions": 27,
+  "n_accepted": 27,
+  "n_rejected": 0,
+  "mean_conf": 94.17,
+  "ocr_time_s": 14.961,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho Viet UG & Co.KG",
+      "confidence": 91.58,
+      "bbox": [
+        417,
+        178,
+        376,
+        84
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Restaurant &Bar",
+      "confidence": 97.02,
+      "bbox": [
+        470,
+        233,
+        298,
+        78
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Katharinenstr.15",
+      "confidence": 99.58,
+      "bbox": [
+        482,
+        280,
+        303,
+        82
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Leipzig",
+      "confidence": 98.25,
+      "bbox": [
+        517,
+        333,
+        249,
+        74
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Telefon:0341-99 39 1747",
+      "confidence": 94.06,
+      "bbox": [
+        438,
+        365,
+        416,
+        106
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax.:0341-99 39 1748",
+      "confidence": 92.52,
+      "bbox": [
+        468,
+        414,
+        384,
+        104
+      ]
+    },
+    {
+      "region": 7,
+      "text": "St.Nr.231/161/23606",
+      "confidence": 97.28,
+      "bbox": [
+        483,
+        461,
+        382,
+        106
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnung Nr. 51854",
+      "confidence": 94.99,
+      "bbox": [
+        342,
+        482,
+        640,
+        167
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Tisch #24 4,80",
+      "confidence": 96.7,
+      "bbox": [
+        334,
+        635,
+        748,
+        113
+      ]
+    },
+    {
+      "region": 10,
+      "text": "6,90",
+      "confidence": 94.2,
+      "bbox": [
+        1008,
+        716,
+        87,
+        63
+      ]
+    },
+    {
+      "region": 11,
+      "text": "#916 Himbeere Limonade V9 Nem cuon chay dau phu 18,90",
+      "confidence": 93.36,
+      "bbox": [
+        381,
+        748,
+        724,
+        159
+      ]
+    },
+    {
+      "region": 12,
+      "text": "#9 #211 R11 Bo xao sa ot 30,60 Euro",
+      "confidence": 94.72,
+      "bbox": [
+        404,
+        836,
+        714,
+        143
+      ]
+    },
+    {
+      "region": 13,
+      "text": "28,14 Euro 4,80 Euro",
+      "confidence": 91.91,
+      "bbox": [
+        874,
+        895,
+        178,
+        119
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Total Nettoumsatz 25,80 Euro 0,77 Euro",
+      "confidence": 96.26,
+      "bbox": [
+        436,
+        974,
+        634,
+        128
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Verkaufe 19% ink1 30,60 Euro 1,69 Euro",
+      "confidence": 92.98,
+      "bbox": [
+        459,
+        1018,
+        702,
+        172
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Mwst 19% Verkaufe 7% ink1",
+      "confidence": 93.58,
+      "bbox": [
+        472,
+        1099,
+        309,
+        134
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Mwst 7%",
+      "confidence": 95.94,
+      "bbox": [
+        498,
+        1186,
+        150,
+        87
+      ]
+    },
+    {
+      "region": 18,
+      "text": "EC Datum und Zeit30.06.2023 18:51:13",
+      "confidence": 97.16,
+      "bbox": [
+        519,
+        1152,
+        569,
+        237
+      ]
+    },
+    {
+      "region": 19,
+      "text": "126779",
+      "confidence": 92.87,
+      "bbox": [
+        713,
+        1312,
+        157,
+        88
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Beginn/Ende: Seq. Transaktion:1264671 Signaturzahler:",
+      "confidence": 93.39,
+      "bbox": [
+        568,
+        1310,
+        579,
+        264
+      ]
+    },
+    {
+      "region": 21,
+      "text": "18:51 -5LbEw -LZuKf 51854",
+      "confidence": 91.2,
+      "bbox": [
+        591,
+        1461,
+        661,
+        107
+      ]
+    },
+    {
+      "region": 22,
+      "text": "332145 -de/km- -z90",
+      "confidence": 92.13,
+      "bbox": [
+        609,
+        1523,
+        442,
+        96
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Vieien Dank! Uh",
+      "confidence": 97.26,
+      "bbox": [
+        909,
+        1653,
+        249,
+        105
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Uhr .2023",
+      "confidence": 93.61,
+      "bbox": [
+        1023,
+        1719,
+        196,
+        76
+      ]
+    },
+    {
+      "region": 25,
+      "text": "offn MO ke",
+      "confidence": 90.86,
+      "bbox": [
+        833,
+        1783,
+        264,
+        78
+      ]
+    },
+    {
+      "region": 26,
+      "text": "kel",
+      "confidence": 79.58,
+      "bbox": [
+        945,
+        1835,
+        50,
+        38
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Sie",
+      "confidence": 99.72,
+      "bbox": [
+        825,
+        1910,
+        77,
+        60
+      ]
+    }
+  ]
+}

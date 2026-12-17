@@ -1,0 +1,425 @@
+{
+  "image_id": "neg_06_crease_wrinkle_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "pho viet ug 4 co kg rest aurant 4 bar katharinenstr 15\n\n04 109 leipzig\n\ntelefon 034199 39 1747 faxs 0341gg 39 1748 st nr 2316123606 rechnung nr 51854 tisch h24 h916 himbeere limonade 45 80 h9 vg nem cuon chay dau phu 690\n\n1211 r11 bo xao sa ot 18 90\n\ntotal 30 60 euro nettoumsatz 28 14 euro verkaufe 19h inkl 480 euro mwst 194 o 77 euro verkaufe th inkl 2580 euro mwst 70 169 euro ec 80 60 euro datum und zeita jo j6zu3 18151113 umsatz bruttounsatz seq nr 12e779 sinh 269172 beginn endes 30 8 2023 181 16 30 6 2023 18151 transaktion 120467 signaturzahlera\n\n3321 45\n\nugmys osaaiil napnr sitivggulikilbl q3x entetadaitcn 28w i tubflalzoldenizn\n\n3062023 3 kell 5 51854\n\nkasse d vieien danki auf wiedersehen offn moso 11 uhrzz uhr ihr kel ineri kell3 sie besuchten uns am 30 62023",
+  "text_raw": "pho viet ug 4 co kg\nrest aurant 4 bar\nkatharinenstr 15\n04 109 leipzig\ntelefon 034199 39 1747\nfaxs 0341gg 39 1748\nst nr 2316123606\nrechnung nr 51854\ntisch h24\nh916 himbeere limonade 45 80\nh9 vg nem cuon chay dau phu 690\n1211 r11 bo xao sa ot 18 90\ntotal 30 60 euro\nnettoumsatz 28 14 euro\nverkaufe 19h inkl 480 euro\nmwst 194 o 77 euro\nverkaufe th inkl 2580 euro\nmwst 70 169 euro\nec 80 60 euro\ndatum und zeita jo j6zu3 18151113\numsatz bruttounsatz\nseq nr 12e779 sinh 269172\nbeginn endes 30 8 2023 181 16 30 6 2023\n18151\ntransaktion 120467 signaturzahlera\n3321 45\nugmys osaaiil\nnapnr sitivggulikilbl\nq3x entetadaitcn\n28w i tubflalzoldenizn\n3062023 3 kell 5 51854\nkasse d\nvieien danki\nauf wiedersehen\noffn moso 11 uhrzz uhr\nihr kel ineri kell3\nsie besuchten uns am 30 62023",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 23.125,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "pho viet ug 4 co kg",
+      "confidence": null,
+      "bbox": [
+        606,
+        108,
+        340,
+        52
+      ]
+    },
+    {
+      "region": 2,
+      "text": "rest aurant 4 bar",
+      "confidence": null,
+      "bbox": [
+        638,
+        154,
+        274,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "katharinenstr 15",
+      "confidence": null,
+      "bbox": [
+        636,
+        190,
+        275,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04 109 leipzig",
+      "confidence": null,
+      "bbox": [
+        654,
+        237,
+        220,
+        42
+      ]
+    },
+    {
+      "region": 5,
+      "text": "telefon 034199 39 1747",
+      "confidence": null,
+      "bbox": [
+        576,
+        272,
+        390,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "faxs 0341gg 39 1748",
+      "confidence": null,
+      "bbox": [
+        594,
+        312,
+        351,
+        49
+      ]
+    },
+    {
+      "region": 7,
+      "text": "st nr 2316123606",
+      "confidence": null,
+      "bbox": [
+        594,
+        350,
+        353,
+        51
+      ]
+    },
+    {
+      "region": 8,
+      "text": "rechnung nr 51854",
+      "confidence": null,
+      "bbox": [
+        461,
+        390,
+        604,
+        63
+      ]
+    },
+    {
+      "region": 9,
+      "text": "tisch h24",
+      "confidence": null,
+      "bbox": [
+        432,
+        486,
+        301,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "h916 himbeere limonade 45 80",
+      "confidence": null,
+      "bbox": [
+        430,
+        594,
+        712,
+        62
+      ]
+    },
+    {
+      "region": 11,
+      "text": "h9 vg nem cuon chay dau phu 690",
+      "confidence": null,
+      "bbox": [
+        430,
+        639,
+        711,
+        56
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1211 r11 bo xao sa ot 18 90",
+      "confidence": null,
+      "bbox": [
+        430,
+        682,
+        712,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "total 30 60 euro",
+      "confidence": null,
+      "bbox": [
+        434,
+        766,
+        710,
+        52
+      ]
+    },
+    {
+      "region": 14,
+      "text": "nettoumsatz 28 14 euro",
+      "confidence": null,
+      "bbox": [
+        436,
+        812,
+        608,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "verkaufe 19h inkl 480 euro",
+      "confidence": null,
+      "bbox": [
+        428,
+        851,
+        615,
+        50
+      ]
+    },
+    {
+      "region": 16,
+      "text": "mwst 194 o 77 euro",
+      "confidence": null,
+      "bbox": [
+        432,
+        894,
+        610,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "verkaufe th inkl 2580 euro",
+      "confidence": null,
+      "bbox": [
+        431,
+        933,
+        615,
+        52
+      ]
+    },
+    {
+      "region": 18,
+      "text": "mwst 70 169 euro",
+      "confidence": null,
+      "bbox": [
+        432,
+        971,
+        616,
+        54
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ec 80 60 euro",
+      "confidence": null,
+      "bbox": [
+        438,
+        1020,
+        710,
+        46
+      ]
+    },
+    {
+      "region": 20,
+      "text": "datum und zeita jo j6zu3 18151113",
+      "confidence": null,
+      "bbox": [
+        436,
+        1100,
+        598,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "umsatz bruttounsatz",
+      "confidence": null,
+      "bbox": [
+        436,
+        1151,
+        318,
+        39
+      ]
+    },
+    {
+      "region": 22,
+      "text": "seq nr 12e779 sinh 269172",
+      "confidence": null,
+      "bbox": [
+        428,
+        1184,
+        535,
+        49
+      ]
+    },
+    {
+      "region": 23,
+      "text": "beginn endes 30 8 2023 181 16 30 6 2023",
+      "confidence": null,
+      "bbox": [
+        433,
+        1228,
+        686,
+        45
+      ]
+    },
+    {
+      "region": 24,
+      "text": "18151",
+      "confidence": null,
+      "bbox": [
+        440,
+        1274,
+        80,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "transaktion 120467 signaturzahlera",
+      "confidence": null,
+      "bbox": [
+        436,
+        1311,
+        632,
+        43
+      ]
+    },
+    {
+      "region": 26,
+      "text": "3321 45",
+      "confidence": null,
+      "bbox": [
+        434,
+        1358,
+        112,
+        40
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ugmys osaaiil",
+      "confidence": null,
+      "bbox": [
+        436,
+        1395,
+        722,
+        47
+      ]
+    },
+    {
+      "region": 28,
+      "text": "napnr sitivggulikilbl",
+      "confidence": null,
+      "bbox": [
+        440,
+        1438,
+        718,
+        42
+      ]
+    },
+    {
+      "region": 29,
+      "text": "q3x entetadaitcn",
+      "confidence": null,
+      "bbox": [
+        438,
+        1482,
+        722,
+        42
+      ]
+    },
+    {
+      "region": 30,
+      "text": "28w i tubflalzoldenizn",
+      "confidence": null,
+      "bbox": [
+        438,
+        1524,
+        466,
+        38
+      ]
+    },
+    {
+      "region": 31,
+      "text": "3062023 3 kell 5 51854",
+      "confidence": null,
+      "bbox": [
+        437,
+        1604,
+        730,
+        43
+      ]
+    },
+    {
+      "region": 32,
+      "text": "kasse d",
+      "confidence": null,
+      "bbox": [
+        436,
+        1647,
+        121,
+        39
+      ]
+    },
+    {
+      "region": 33,
+      "text": "vieien danki",
+      "confidence": null,
+      "bbox": [
+        692,
+        1690,
+        206,
+        42
+      ]
+    },
+    {
+      "region": 34,
+      "text": "auf wiedersehen",
+      "confidence": null,
+      "bbox": [
+        658,
+        1734,
+        263,
+        40
+      ]
+    },
+    {
+      "region": 35,
+      "text": "offn moso 11 uhrzz uhr",
+      "confidence": null,
+      "bbox": [
+        574,
+        1776,
+        434,
+        43
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ihr kel ineri kell3",
+      "confidence": null,
+      "bbox": [
+        630,
+        1858,
+        328,
+        47
+      ]
+    },
+    {
+      "region": 37,
+      "text": "sie besuchten uns am 30 62023",
+      "confidence": null,
+      "bbox": [
+        542,
+        1902,
+        522,
+        46
+      ]
+    }
+  ]
+}

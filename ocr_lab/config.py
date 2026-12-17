@@ -91,6 +91,11 @@ DATASETS = {
     # Receipt PDFs rasterised at 200 DPI (~1650 px wide): params scale up.
     "receipts": DatasetConfig("receipts", scale_params=True, crop_upscale=2,
                               debug_stages=False, column_aware=True),
+    # Phone-photo test set: 10 originals + 10 defects of each (110 images).
+    # column_aware=False: one receipt per photo, so item names and their
+    # prices must stay on the same line.
+    "receipt_test": DatasetConfig("receipt_test", scale_params=True, crop_upscale=2,
+                                  debug_stages=False, column_aware=False),
 }
 
 # ---- Receipts dataset (Hugging Face) ----
@@ -99,6 +104,9 @@ RECEIPT_DPI = 200
 RECEIPT_SEED = 42
 RECEIPT_DEFAULT_N = 20
 RECEIPT_DIR = DATA_DIR / "receipts"
+
+# ---- Phone-photo test set (copy of your receipt_testset_hf folder) ----
+RECEIPT_TEST_DIR = DATA_DIR / "receipt_test"    # manifest.csv + images/
 
 # ---- Study-5 folders ----
 STUDY_INPUT_DIR = DATA_DIR / "input"            # your existing 5 images

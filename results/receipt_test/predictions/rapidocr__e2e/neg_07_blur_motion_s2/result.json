@@ -1,0 +1,84 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dananddavidJungfernstiegGmta 164109 20:02:201919108124 10，95\n\n[Page number: 10]\n\nwir danken fur Thren Besucht",
+  "text_raw": "dananddavidJungfernstiegGmta\n164109\n20:02:201919108124\n10，95\n10\nwir danken fur Thren Besucht",
+  "n_regions": 6,
+  "n_accepted": 6,
+  "n_rejected": 0,
+  "mean_conf": 64.05,
+  "ocr_time_s": 1.238,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dananddavidJungfernstiegGmta",
+      "confidence": 60.78,
+      "bbox": [
+        477,
+        76,
+        702,
+        126
+      ]
+    },
+    {
+      "region": 2,
+      "text": "164109",
+      "confidence": 66.17,
+      "bbox": [
+        732,
+        502,
+        121,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20:02:201919108124",
+      "confidence": 68.71,
+      "bbox": [
+        687,
+        545,
+        394,
+        64
+      ]
+    },
+    {
+      "region": 4,
+      "text": "10，95",
+      "confidence": 54.81,
+      "bbox": [
+        1108,
+        864,
+        101,
+        66
+      ]
+    },
+    {
+      "region": 5,
+      "text": "10",
+      "confidence": 55.25,
+      "bbox": [
+        1019,
+        960,
+        177,
+        84
+      ]
+    },
+    {
+      "region": 6,
+      "text": "wir danken fur Thren Besucht",
+      "confidence": 78.61,
+      "bbox": [
+        530,
+        1230,
+        527,
+        69
+      ]
+    }
+  ]
+}

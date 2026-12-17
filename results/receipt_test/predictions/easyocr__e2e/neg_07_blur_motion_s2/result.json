@@ -1,0 +1,106 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "M",
+  "text_raw": "(w MM MW MH HhKoM w UMH\n\"NN VA\nM\nVM\nMuA\nUUGU  Mw\nMi WhMo\nYH",
+  "n_regions": 8,
+  "n_accepted": 1,
+  "n_rejected": 7,
+  "mean_conf": 50.43,
+  "ocr_time_s": 15.329,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "(w MM MW MH HhKoM w UMH",
+      "confidence": 0.97,
+      "bbox": [
+        465,
+        81,
+        724,
+        116
+      ]
+    },
+    {
+      "region": 2,
+      "text": "\"NN VA",
+      "confidence": 11.45,
+      "bbox": [
+        760,
+        519,
+        336,
+        101
+      ]
+    },
+    {
+      "region": 3,
+      "text": "M",
+      "confidence": 50.43,
+      "bbox": [
+        401,
+        628,
+        80,
+        65
+      ]
+    },
+    {
+      "region": 4,
+      "text": "VM",
+      "confidence": 24.34,
+      "bbox": [
+        386,
+        681,
+        163,
+        110
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MuA",
+      "confidence": 7.09,
+      "bbox": [
+        704,
+        762,
+        112,
+        62
+      ]
+    },
+    {
+      "region": 6,
+      "text": "UUGU  Mw",
+      "confidence": 3.25,
+      "bbox": [
+        627,
+        858,
+        222,
+        63
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Mi WhMo",
+      "confidence": 27.65,
+      "bbox": [
+        524,
+        1228,
+        209,
+        63
+      ]
+    },
+    {
+      "region": 8,
+      "text": "YH",
+      "confidence": 47.24,
+      "bbox": [
+        437,
+        1339,
+        414,
+        252
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "image_id": "neg_08_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "STARBUCKS Jordan Road $44.0 Co1dBrew:v Blueberry Muffin $20.0 $0.0 Not Hot $0.0 Dine In **** $64.0 2 $64.0 $36.0\n\n1 $100.0\n\n: Enjoy a 30-minute free cs1 Wi-Fi service 30cs1i-F by entering below activation code.\n\nActivation Code:fx68fd82 SSID: StarbucksHK WiF1 Activation code 1s only valid on 2019/07/10. Visit www.cslwifi.com for more details. 2019/07/10 www.cslwifi.com Please note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the For further information please visit card.starbucks.com.hk last transaction.\n\n20195 Coffee Concepts (Hong Kong) Limited card.starbucks.com.hk 4422/1008852\n\n0200622069 2019/07/10 12:36",
+  "text_raw": "STARBUCKS\nJordan Road $44.0\nCo1dBrew:v\nBlueberry Muffin $20.0\n$0.0\nNot Hot $0.0\nDine In\n**** $64.0 2\n$64.0 $36.0\n1 $100.0\n: Enjoy a 30-minute free cs1 Wi-Fi service\n30cs1i-F by entering below activation code.\nActivation Code:fx68fd82 SSID: StarbucksHK WiF1\nActivation code 1s only valid on 2019/07/10. Visit www.cslwifi.com for more details. 2019/07/10 www.cslwifi.com\nPlease note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the\nFor further information please visit card.starbucks.com.hk last transaction.\n20195\nCoffee Concepts (Hong Kong) Limited card.starbucks.com.hk 4422/1008852\n0200622069 2019/07/10 12:36",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": 93.78,
+  "ocr_time_s": 5.467,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 99.33,
+      "bbox": [
+        467,
+        156,
+        399,
+        146
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road $44.0",
+      "confidence": 98.07,
+      "bbox": [
+        515,
+        294,
+        404,
+        101
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Co1dBrew:v",
+      "confidence": 98.67,
+      "bbox": [
+        403,
+        368,
+        280,
+        116
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Muffin $20.0",
+      "confidence": 99.57,
+      "bbox": [
+        425,
+        416,
+        533,
+        166
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$0.0",
+      "confidence": 99.93,
+      "bbox": [
+        849,
+        523,
+        124,
+        85
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 99.97,
+      "bbox": [
+        506,
+        583,
+        486,
+        115
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In",
+      "confidence": 99.99,
+      "bbox": [
+        525,
+        655,
+        211,
+        102
+      ]
+    },
+    {
+      "region": 8,
+      "text": "**** $64.0 2",
+      "confidence": 87.71,
+      "bbox": [
+        646,
+        740,
+        395,
+        99
+      ]
+    },
+    {
+      "region": 9,
+      "text": "$64.0 $36.0",
+      "confidence": 98.99,
+      "bbox": [
+        982,
+        864,
+        85,
+        81
+      ]
+    },
+    {
+      "region": 10,
+      "text": "1 $100.0",
+      "confidence": 83.1,
+      "bbox": [
+        474,
+        958,
+        177,
+        94
+      ]
+    },
+    {
+      "region": 11,
+      "text": ": Enjoy a 30-minute free cs1 Wi-Fi service",
+      "confidence": 74.34,
+      "bbox": [
+        489,
+        1023,
+        587,
+        179
+      ]
+    },
+    {
+      "region": 12,
+      "text": "30cs1i-F by entering below activation code.",
+      "confidence": 82.79,
+      "bbox": [
+        564,
+        1066,
+        538,
+        196
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Activation Code:fx68fd82 SSID: StarbucksHK WiF1",
+      "confidence": 96.38,
+      "bbox": [
+        693,
+        1179,
+        333,
+        146
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Activation code 1s only valid on 2019/07/10. Visit www.cslwifi.com for more details. 2019/07/10 www.cslwifi.com",
+      "confidence": 91.64,
+      "bbox": [
+        584,
+        1235,
+        564,
+        246
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Please note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the",
+      "confidence": 96.41,
+      "bbox": [
+        682,
+        1424,
+        478,
+        221
+      ]
+    },
+    {
+      "region": 16,
+      "text": "For further information please visit card.starbucks.com.hk last transaction.",
+      "confidence": 96.35,
+      "bbox": [
+        713,
+        1544,
+        483,
+        165
+      ]
+    },
+    {
+      "region": 17,
+      "text": "20195",
+      "confidence": 86.04,
+      "bbox": [
+        756,
+        1640,
+        440,
+        155
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Coffee Concepts (Hong Kong) Limited card.starbucks.com.hk 4422/1008852",
+      "confidence": 96.21,
+      "bbox": [
+        771,
+        1708,
+        524,
+        213
+      ]
+    },
+    {
+      "region": 19,
+      "text": "0200622069 2019/07/10 12:36",
+      "confidence": 96.33,
+      "bbox": [
+        731,
+        1834,
+        354,
+        125
+      ]
+    }
+  ]
+}

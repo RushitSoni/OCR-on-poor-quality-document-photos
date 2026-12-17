@@ -1,0 +1,304 @@
+{
+  "image_id": "neg_07_noise_lowres_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "dean and david HH Jungfernstieg GmbH Ba1lindamm 40\n\n20095 Hamburg\n\nUst.-Id.DE282311424 *** RECHNUNG **** Rechnungsnummer:164109 Rechnungsdatum20.02.201919:03:24 Ausrufnummer: 295 Pagernummer: 6 Es bediente Sie Alisa #9 1x Lachs Avocado Bow 10,95 Rechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19%Mwst 9,20 1,75 10,95 Wir danken fur Ihren Besuch START YOUR 25% RABATT YEAR RIGHT! Rabattcode Einmaliger Kennenlern-Raball 106 auf Deine Saltkur beuns n Webshe deansnocavid.de/snop Gullig bis 30.C3.19 fu3. ers Besrng.urim Dntireshop einosbar.soanga dr Vorrateicnt 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg GmbH\nBa1lindamm 40\n20095 Hamburg\n************************************\nUst.-Id.DE282311424\n*** RECHNUNG ****\nRechnungsnummer:164109\nRechnungsdatum20.02.201919:03:24\nAusrufnummer: 295\nPagernummer: 6\nEs bediente Sie Alisa #9\n1x Lachs Avocado Bow 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19%Mwst 9,20 1,75 10,95\nWir danken fur Ihren Besuch\nSTART YOUR 25%\nRABATT\nYEAR RIGHT! Rabattcode\nEinmaliger Kennenlern-Raball 106\nauf Deine Saltkur beuns n Webshe\ndeansnocavid.de/snop\nGullig bis 30.C3.19 fu3. ers Besrng.urim\nDntireshop einosbar.soanga dr Vorrateicnt\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 26,
+  "n_accepted": 25,
+  "n_rejected": 1,
+  "mean_conf": 92.6,
+  "ocr_time_s": 6.061,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg GmbH",
+      "confidence": 94.58,
+      "bbox": [
+        203,
+        38,
+        291,
+        39
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ba1lindamm 40",
+      "confidence": 86.87,
+      "bbox": [
+        288,
+        89,
+        111,
+        24
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 96.53,
+      "bbox": [
+        296,
+        109,
+        110,
+        27
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 96.66,
+      "bbox": [
+        200,
+        129,
+        293,
+        26
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.DE282311424",
+      "confidence": 94.26,
+      "bbox": [
+        254,
+        150,
+        175,
+        25
+      ]
+    },
+    {
+      "region": 6,
+      "text": "*** RECHNUNG ****",
+      "confidence": 85.28,
+      "bbox": [
+        272,
+        172,
+        147,
+        21
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer:164109",
+      "confidence": 97.45,
+      "bbox": [
+        173,
+        208,
+        190,
+        25
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum20.02.201919:03:24",
+      "confidence": 96.87,
+      "bbox": [
+        172,
+        228,
+        287,
+        28
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.27,
+      "bbox": [
+        171,
+        267,
+        198,
+        27
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer: 6",
+      "confidence": 82.44,
+      "bbox": [
+        169,
+        290,
+        186,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie Alisa #9",
+      "confidence": 94.65,
+      "bbox": [
+        172,
+        322,
+        326,
+        27
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1x Lachs Avocado Bow 10,95",
+      "confidence": 94.06,
+      "bbox": [
+        186,
+        362,
+        325,
+        28
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 95.92,
+      "bbox": [
+        168,
+        399,
+        341,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 96.99,
+      "bbox": [
+        167,
+        421,
+        342,
+        27
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 98.67,
+      "bbox": [
+        167,
+        460,
+        342,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19%Mwst 9,20 1,75 10,95",
+      "confidence": 91.46,
+      "bbox": [
+        174,
+        479,
+        334,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken fur Ihren Besuch",
+      "confidence": 94.31,
+      "bbox": [
+        222,
+        521,
+        226,
+        25
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 97.81,
+      "bbox": [
+        193,
+        572,
+        267,
+        46
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RABATT",
+      "confidence": 98.5,
+      "bbox": [
+        383,
+        600,
+        88,
+        46
+      ]
+    },
+    {
+      "region": 20,
+      "text": "YEAR RIGHT! Rabattcode",
+      "confidence": 94.24,
+      "bbox": [
+        192,
+        616,
+        259,
+        52
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Einmaliger Kennenlern-Raball 106",
+      "confidence": 91.0,
+      "bbox": [
+        190,
+        656,
+        242,
+        31
+      ]
+    },
+    {
+      "region": 22,
+      "text": "auf Deine Saltkur beuns n Webshe",
+      "confidence": 84.11,
+      "bbox": [
+        192,
+        679,
+        198,
+        20
+      ]
+    },
+    {
+      "region": 23,
+      "text": "deansnocavid.de/snop",
+      "confidence": 91.1,
+      "bbox": [
+        191,
+        692,
+        120,
+        18
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Gullig bis 30.C3.19 fu3. ers Besrng.urim",
+      "confidence": 75.92,
+      "bbox": [
+        173,
+        711,
+        261,
+        23
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Dntireshop einosbar.soanga dr Vorrateicnt",
+      "confidence": 85.65,
+      "bbox": [
+        162,
+        725,
+        252,
+        20
+      ]
+    },
+    {
+      "region": 26,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 97.04,
+      "bbox": [
+        231,
+        799,
+        194,
+        21
+      ]
+    }
+  ]
+}

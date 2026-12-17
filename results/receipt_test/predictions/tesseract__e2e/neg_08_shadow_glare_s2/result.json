@@ -1,0 +1,117 @@
+{
+  "image_id": "neg_08_shadow_glare_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:y $44.0\n\n1 Blueberry Muffin\n\n$20.0 Not Hot $0.0 Dine In $0.0 ing below activation code.",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:y $44.0\n1 Blueberry Muffin\n$20.0\nNot Hot $0.0\nDine In $0.0\ning below activation code.\nfi) 2305) Fa Ke HCS] Wi-Fi NRa¥",
+  "n_regions": 9,
+  "n_accepted": 8,
+  "n_rejected": 1,
+  "mean_conf": 91.14,
+  "ocr_time_s": 0.831,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 94.0,
+      "bbox": [
+        679,
+        163,
+        413,
+        48
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        709,
+        258,
+        153,
+        25
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:y $44.0",
+      "confidence": 77.0,
+      "bbox": [
+        487,
+        324,
+        609,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 87.33,
+      "bbox": [
+        487,
+        427,
+        525,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        961,
+        500,
+        133,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 94.0,
+      "bbox": [
+        623,
+        565,
+        471,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 95.33,
+      "bbox": [
+        623,
+        633,
+        471,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ing below activation code.",
+      "confidence": 90.5,
+      "bbox": [
+        668,
+        1134,
+        351,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "fi) 2305) Fa Ke HCS] Wi-Fi NRa¥",
+      "confidence": 24.57,
+      "bbox": [
+        707,
+        1168,
+        372,
+        41
+      ]
+    }
+  ]
+}

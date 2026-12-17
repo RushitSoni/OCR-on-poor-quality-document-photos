@@ -1,0 +1,282 @@
+{
+  "image_id": "neg_02_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET San 87.00 F $8.99/1b AND MANGO $9.39T RSPBRY $9.99/1b 1b 16 Tare Subtotal: 8.50% Tax Sold Items: Total: MasterCard Paid: TID: 04/08/2019 MID:001899898\n\n201246 CREDIT CARD\n\nPURCHASE xxxxxxxxxxxx2825 CARD# Debit MasterCard A0000000041010 0206 Chip Chip Card AID: Card DE52490BAD3DCAF1 ATC: NZUDIY E800 NZUDIY INVOICE: Cntctless Issuer $23.19 SALE AMOUNT APPROVED BY ISSUER trial HOW WAS SHOPPING EXPERIENCE?\n\n08/201903:5",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nSan 87.00 F\n$8.99/1b\nAND MANGO $9.39T\nRSPBRY $9.99/1b\n1b 16\nTare Subtotal: 8.50%\nTax Sold Items: Total:\nMasterCard Paid: TID:\n04/08/2019 MID:001899898\n201246 CREDIT CARD\nPURCHASE xxxxxxxxxxxx2825\nCARD# Debit MasterCard A0000000041010 0206\nChip Chip Card AID: Card DE52490BAD3DCAF1\nATC: NZUDIY\nE800 NZUDIY\nINVOICE: Cntctless Issuer\n$23.19\nSALE AMOUNT APPROVED BY ISSUER\ntrial\nHOW WAS SHOPPING EXPERIENCE?\n08/201903:5",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 95.27,
+  "ocr_time_s": 1.852,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.78,
+      "bbox": [
+        347,
+        72,
+        384,
+        282
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.78,
+      "bbox": [
+        411,
+        202,
+        315,
+        210
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 99.62,
+      "bbox": [
+        469,
+        310,
+        216,
+        131
+      ]
+    },
+    {
+      "region": 4,
+      "text": "San 87.00 F",
+      "confidence": 87.1,
+      "bbox": [
+        484,
+        509,
+        390,
+        116
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$8.99/1b",
+      "confidence": 92.66,
+      "bbox": [
+        614,
+        561,
+        128,
+        79
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AND MANGO $9.39T",
+      "confidence": 93.32,
+      "bbox": [
+        470,
+        593,
+        415,
+        76
+      ]
+    },
+    {
+      "region": 7,
+      "text": "RSPBRY $9.99/1b",
+      "confidence": 94.23,
+      "bbox": [
+        531,
+        632,
+        232,
+        87
+      ]
+    },
+    {
+      "region": 8,
+      "text": "1b 16",
+      "confidence": 70.5,
+      "bbox": [
+        530,
+        697,
+        149,
+        50
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Tare Subtotal: 8.50%",
+      "confidence": 98.69,
+      "bbox": [
+        476,
+        737,
+        307,
+        60
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Tax Sold Items: Total:",
+      "confidence": 97.35,
+      "bbox": [
+        576,
+        804,
+        175,
+        77
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard Paid: TID:",
+      "confidence": 98.28,
+      "bbox": [
+        589,
+        864,
+        268,
+        73
+      ]
+    },
+    {
+      "region": 12,
+      "text": "04/08/2019 MID:001899898",
+      "confidence": 98.07,
+      "bbox": [
+        513,
+        926,
+        144,
+        77
+      ]
+    },
+    {
+      "region": 13,
+      "text": "201246 CREDIT CARD",
+      "confidence": 97.82,
+      "bbox": [
+        524,
+        975,
+        286,
+        59
+      ]
+    },
+    {
+      "region": 14,
+      "text": "PURCHASE xxxxxxxxxxxx2825",
+      "confidence": 87.01,
+      "bbox": [
+        688,
+        1028,
+        300,
+        77
+      ]
+    },
+    {
+      "region": 15,
+      "text": "CARD# Debit MasterCard A0000000041010 0206",
+      "confidence": 98.33,
+      "bbox": [
+        569,
+        1067,
+        431,
+        81
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Chip Chip Card AID: Card DE52490BAD3DCAF1",
+      "confidence": 96.56,
+      "bbox": [
+        576,
+        1131,
+        429,
+        61
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ATC: NZUDIY",
+      "confidence": 97.42,
+      "bbox": [
+        589,
+        1164,
+        422,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "E800 NZUDIY",
+      "confidence": 96.67,
+      "bbox": [
+        659,
+        1207,
+        363,
+        33
+      ]
+    },
+    {
+      "region": 19,
+      "text": "INVOICE: Cntctless Issuer",
+      "confidence": 98.05,
+      "bbox": [
+        606,
+        1228,
+        424,
+        56
+      ]
+    },
+    {
+      "region": 20,
+      "text": "$23.19",
+      "confidence": 99.15,
+      "bbox": [
+        965,
+        1292,
+        83,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "SALE AMOUNT APPROVED BY ISSUER",
+      "confidence": 95.77,
+      "bbox": [
+        632,
+        1324,
+        290,
+        48
+      ]
+    },
+    {
+      "region": 22,
+      "text": "trial",
+      "confidence": 99.37,
+      "bbox": [
+        1042,
+        1461,
+        59,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "HOW WAS SHOPPING EXPERIENCE?",
+      "confidence": 94.54,
+      "bbox": [
+        772,
+        1621,
+        325,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "08/201903:5",
+      "confidence": 96.3,
+      "bbox": [
+        929,
+        1717,
+        120,
+        15
+      ]
+    }
+  ]
+}

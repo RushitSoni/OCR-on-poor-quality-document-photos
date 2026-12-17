@@ -1,0 +1,271 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "JOSEPH PUB Olaf Winkler Josephstrasse 44-46 04177Leizig Gaststatte Rechnung-Nr.57451 .20322:02 1-2 Es bedlente Sie Keliner 2 Artlkel Prets BRATKARTOFFELN 31,80b 15.90 OHMALS AFOU\n\n0.4 4.80 a\n\nCHER QUINNESS 101,40a\n\n[Page number: 010]\n\nFASSBRAUSE0.331 10,50a x.3.50 od-Bivers 1,50b SUME EUR 221,30 28.4 BAR-Zahlung info#joseph-pub.de taglich geoffnet",
+  "text_raw": "JOSEPH PUB\nOlaf Winkler\nJosephstrasse 44-46\n04177Leizig\nGaststatte\nRechnung-Nr.57451\n.20322:02 1-2\nEs bedlente Sie Keliner 2\nArtlkel Prets\nBRATKARTOFFELN 31,80b\n15.90\nOHMALS\nAFOU\n0.4 4.80 a\nCHER QUINNESS 101,40a\n010\nFASSBRAUSE0.331 10,50a\nx.3.50\nod-Bivers 1,50b\nSUME EUR 221,30\n28.4\nBAR-Zahlung\ninfo#joseph-pub.de taglich geoffnet",
+  "n_regions": 23,
+  "n_accepted": 23,
+  "n_rejected": 0,
+  "mean_conf": 85.43,
+  "ocr_time_s": 2.548,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 86.53,
+      "bbox": [
+        541,
+        68,
+        120,
+        58
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Winkler",
+      "confidence": 95.39,
+      "bbox": [
+        532,
+        115,
+        151,
+        54
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Josephstrasse 44-46",
+      "confidence": 87.59,
+      "bbox": [
+        536,
+        157,
+        248,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177Leizig",
+      "confidence": 95.7,
+      "bbox": [
+        530,
+        202,
+        164,
+        65
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 97.99,
+      "bbox": [
+        535,
+        254,
+        120,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr.57451",
+      "confidence": 86.96,
+      "bbox": [
+        530,
+        318,
+        212,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": ".20322:02 1-2",
+      "confidence": 85.94,
+      "bbox": [
+        523,
+        355,
+        289,
+        68
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Es bedlente Sie Keliner 2",
+      "confidence": 90.13,
+      "bbox": [
+        523,
+        429,
+        302,
+        41
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Artlkel Prets",
+      "confidence": 87.98,
+      "bbox": [
+        528,
+        475,
+        431,
+        38
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BRATKARTOFFELN 31,80b",
+      "confidence": 95.69,
+      "bbox": [
+        559,
+        525,
+        418,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "15.90",
+      "confidence": 88.43,
+      "bbox": [
+        569,
+        553,
+        66,
+        21
+      ]
+    },
+    {
+      "region": 12,
+      "text": "OHMALS",
+      "confidence": 79.1,
+      "bbox": [
+        607,
+        576,
+        72,
+        23
+      ]
+    },
+    {
+      "region": 13,
+      "text": "AFOU",
+      "confidence": 58.44,
+      "bbox": [
+        649,
+        614,
+        83,
+        35
+      ]
+    },
+    {
+      "region": 14,
+      "text": "0.4 4.80 a",
+      "confidence": 87.2,
+      "bbox": [
+        613,
+        642,
+        360,
+        28
+      ]
+    },
+    {
+      "region": 15,
+      "text": "CHER QUINNESS 101,40a",
+      "confidence": 83.87,
+      "bbox": [
+        559,
+        666,
+        418,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "010",
+      "confidence": 57.65,
+      "bbox": [
+        563,
+        698,
+        30,
+        15
+      ]
+    },
+    {
+      "region": 17,
+      "text": "FASSBRAUSE0.331 10,50a",
+      "confidence": 89.64,
+      "bbox": [
+        523,
+        704,
+        455,
+        45
+      ]
+    },
+    {
+      "region": 18,
+      "text": "x.3.50",
+      "confidence": 84.59,
+      "bbox": [
+        540,
+        731,
+        80,
+        33
+      ]
+    },
+    {
+      "region": 19,
+      "text": "od-Bivers 1,50b",
+      "confidence": 78.09,
+      "bbox": [
+        509,
+        790,
+        468,
+        82
+      ]
+    },
+    {
+      "region": 20,
+      "text": "SUME EUR 221,30",
+      "confidence": 91.67,
+      "bbox": [
+        515,
+        870,
+        441,
+        62
+      ]
+    },
+    {
+      "region": 21,
+      "text": "28.4",
+      "confidence": 69.09,
+      "bbox": [
+        696,
+        994,
+        55,
+        19
+      ]
+    },
+    {
+      "region": 22,
+      "text": "BAR-Zahlung",
+      "confidence": 95.74,
+      "bbox": [
+        512,
+        1027,
+        141,
+        51
+      ]
+    },
+    {
+      "region": 23,
+      "text": "info#joseph-pub.de taglich geoffnet",
+      "confidence": 91.55,
+      "bbox": [
+        517,
+        1199,
+        452,
+        45
+      ]
+    }
+  ]
+}

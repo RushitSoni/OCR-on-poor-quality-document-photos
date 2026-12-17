@@ -1,0 +1,128 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHQLE FOODS\n\n[Page number: 3]",
+  "text_raw": "WHQLE\nFOODS\nC4ST\nAe\nA\nAam 4a\n3\nAan\nAoeaa\nFhea Ceane Hen 3ea Ra",
+  "n_regions": 10,
+  "n_accepted": 3,
+  "n_rejected": 7,
+  "mean_conf": 70.63,
+  "ocr_time_s": 15.855,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHQLE",
+      "confidence": 51.43,
+      "bbox": [
+        625,
+        71,
+        309,
+        121
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.26,
+      "bbox": [
+        635,
+        165,
+        304,
+        88
+      ]
+    },
+    {
+      "region": 3,
+      "text": "C4ST",
+      "confidence": 6.37,
+      "bbox": [
+        670,
+        248,
+        205,
+        43
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Ae",
+      "confidence": 0.52,
+      "bbox": [
+        752,
+        470,
+        114,
+        30
+      ]
+    },
+    {
+      "region": 5,
+      "text": "A",
+      "confidence": 1.22,
+      "bbox": [
+        658,
+        496,
+        66,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Aam 4a",
+      "confidence": 1.63,
+      "bbox": [
+        749,
+        542,
+        211,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "3",
+      "confidence": 61.19,
+      "bbox": [
+        794,
+        923,
+        182,
+        310
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Aan",
+      "confidence": 0.08,
+      "bbox": [
+        526,
+        1218,
+        130,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Aoeaa",
+      "confidence": 0.33,
+      "bbox": [
+        632,
+        1243,
+        212,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Fhea Ceane Hen 3ea Ra",
+      "confidence": 1.47,
+      "bbox": [
+        536,
+        1848,
+        429,
+        49
+      ]
+    }
+  ]
+}

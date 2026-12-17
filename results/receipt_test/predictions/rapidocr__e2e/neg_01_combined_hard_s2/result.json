@@ -1,0 +1,216 @@
+{
+  "image_id": "neg_01_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLEFOODS MARKET Pasadena PAS 626-351-5994 3751 E Foothi1l Blvd Pasadena,CA 91107 $4.99F OPPY COTTON CANDY GRAPES ANNIE WHT CHDR MAC CHEESE $1.99F $2.19F $3.99F ANNIE CLASSIC MAC CHEESE TER SWEET APL CINNA CHIPS Subtotal: $13.16 $13.16 $13.16 Net Sales: Total: Sold Items: $13.16 Paid: MasterCard Chip Card:DEBIT MASTERCARD *5562 Chip Card AID:A0000000041010 RETURNS: All returns require a receipt No returns on itens purchased after\n\n90 days.For additional information please visit wfm.com/returns\n\nand get Free Shipping, Video, Music & more Prime members save at Whole Foods Market, Learn more at amazon.com/PrimeSavings Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa. Learn more at amazon.com/wfmvisa HOW WAS YOUR SHOPPING EXPERIENCE? Goto:http://www.wfm.com/feedback ENTER FOR A CHANCE TO WIN A $250 GIFT CARD 206 81017 11/27/202107:41PM\n\n6301101082068181 shopping at Whole Foocis Market 928PQAY1FS\n\nWholeFoodsMarket.com Thanks for s",
+  "text_raw": "WHOLEFOODS\nMARKET\nPasadena PAS 626-351-5994 3751 E Foothi1l Blvd Pasadena,CA 91107 $4.99F\nOPPY COTTON CANDY GRAPES ANNIE WHT CHDR MAC CHEESE $1.99F $2.19F $3.99F\nANNIE CLASSIC MAC CHEESE TER SWEET APL CINNA CHIPS Subtotal: $13.16 $13.16 $13.16\nNet Sales: Total: Sold Items: $13.16\nPaid: MasterCard Chip Card:DEBIT MASTERCARD *5562\nChip Card AID:A0000000041010\nRETURNS: All returns require a receipt No returns on itens purchased after\n90 days.For additional information please visit wfm.com/returns\nand get Free Shipping, Video, Music & more Prime members save at Whole Foods Market,\nLearn more at amazon.com/PrimeSavings Earn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa. Learn more at amazon.com/wfmvisa\nHOW WAS YOUR SHOPPING EXPERIENCE? Goto:http://www.wfm.com/feedback\nENTER FOR A CHANCE TO WIN A $250 GIFT CARD 206 81017 11/27/202107:41PM\n6301101082068181 shopping at Whole Foocis Market 928PQAY1FS\nWholeFoodsMarket.com\nThanks for s",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 86.61,
+  "ocr_time_s": 4.982,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLEFOODS",
+      "confidence": 87.11,
+      "bbox": [
+        246,
+        197,
+        626,
+        124
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 72.16,
+      "bbox": [
+        442,
+        288,
+        290,
+        63
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Pasadena PAS 626-351-5994 3751 E Foothi1l Blvd Pasadena,CA 91107 $4.99F",
+      "confidence": 82.14,
+      "bbox": [
+        370,
+        349,
+        566,
+        134
+      ]
+    },
+    {
+      "region": 4,
+      "text": "OPPY COTTON CANDY GRAPES ANNIE WHT CHDR MAC CHEESE $1.99F $2.19F $3.99F",
+      "confidence": 84.19,
+      "bbox": [
+        242,
+        453,
+        724,
+        124
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ANNIE CLASSIC MAC CHEESE TER SWEET APL CINNA CHIPS Subtotal: $13.16 $13.16 $13.16",
+      "confidence": 84.9,
+      "bbox": [
+        257,
+        519,
+        715,
+        147
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Net Sales: Total: Sold Items: $13.16",
+      "confidence": 83.67,
+      "bbox": [
+        468,
+        629,
+        549,
+        133
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Paid: MasterCard Chip Card:DEBIT MASTERCARD *5562",
+      "confidence": 82.13,
+      "bbox": [
+        494,
+        738,
+        520,
+        130
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Chip Card AID:A0000000041010",
+      "confidence": 88.82,
+      "bbox": [
+        559,
+        770,
+        497,
+        136
+      ]
+    },
+    {
+      "region": 9,
+      "text": "RETURNS: All returns require a receipt No returns on itens purchased after",
+      "confidence": 88.54,
+      "bbox": [
+        373,
+        821,
+        702,
+        217
+      ]
+    },
+    {
+      "region": 10,
+      "text": "90 days.For additional information please visit wfm.com/returns",
+      "confidence": 90.42,
+      "bbox": [
+        427,
+        892,
+        655,
+        214
+      ]
+    },
+    {
+      "region": 11,
+      "text": "and get Free Shipping, Video, Music & more Prime members save at Whole Foods Market,",
+      "confidence": 89.12,
+      "bbox": [
+        392,
+        995,
+        797,
+        285
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Learn more at amazon.com/PrimeSavings Earn 5% Back at Whole Foods Market",
+      "confidence": 92.07,
+      "bbox": [
+        454,
+        1075,
+        709,
+        282
+      ]
+    },
+    {
+      "region": 13,
+      "text": "with the Amazon Prime Rewards Visa. Learn more at amazon.com/wfmvisa",
+      "confidence": 90.27,
+      "bbox": [
+        499,
+        1168,
+        668,
+        273
+      ]
+    },
+    {
+      "region": 14,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE? Goto:http://www.wfm.com/feedback",
+      "confidence": 92.47,
+      "bbox": [
+        553,
+        1295,
+        674,
+        307
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ENTER FOR A CHANCE TO WIN A $250 GIFT CARD 206 81017 11/27/202107:41PM",
+      "confidence": 88.44,
+      "bbox": [
+        470,
+        1351,
+        837,
+        338
+      ]
+    },
+    {
+      "region": 16,
+      "text": "6301101082068181 shopping at Whole Foocis Market 928PQAY1FS",
+      "confidence": 86.91,
+      "bbox": [
+        683,
+        1581,
+        694,
+        288
+      ]
+    },
+    {
+      "region": 17,
+      "text": "WholeFoodsMarket.com",
+      "confidence": 89.26,
+      "bbox": [
+        787,
+        1707,
+        428,
+        216
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Thanks for s",
+      "confidence": 86.28,
+      "bbox": [
+        544,
+        1806,
+        285,
+        157
+      ]
+    }
+  ]
+}

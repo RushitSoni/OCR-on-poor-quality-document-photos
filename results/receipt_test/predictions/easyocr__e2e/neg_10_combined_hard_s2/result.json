@@ -1,0 +1,414 @@
+{
+  "image_id": "neg_10_combined_hard_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "X Panda F PURCHASE 502320\" 6; 12.48 (702)3 Wegas 1369 '40888 Bigger PM -1i08 Nv FRTED FRIED \" Plate RICE - Sert ~ver Smal CKN HNY BROCCOLI WLT RICE - BEEF 13 Brenda To Go - SMALL CKN Entree EGG ECG} ROLL. SHRIMP 12 80 Plate DRINK ROLL MEDIUM BROCCOLI ORANGE RICE- CkN 1/2 172 2 0 0o DRINK\" BEEF 11,30 ?.80 TaX SubTotal 3 Total Jo\n\n33 2*25 78\n\nHaster Acct Card 26,0 APL EMV : Contact ] xCard AuthCode: XXXXXXXX4702 :NGLC CCI 36,0 AID: DEBIT ess detai Is below A0000000041010 MASTERCARD Ed LOVE To",
+  "text_raw": "X\nPanda F PURCHASE\nOrder 11/29/2022 . 'Las Express X\n502320\" 6; 12.48 (702)3 Wegas 1369 '40888\nBigger PM -1i08 Nv\nFRTED FRIED \" Plate RICE - Sert ~ver\nSmal CKN HNY BROCCOLI WLT RICE - BEEF 13 Brenda To Go -\nSMALL CKN Entree EGG ECG} ROLL. SHRIMP 12 80\nPlate DRINK ROLL\nFRTED FRTED RICE- 1.25\nMEDIUM BROCCOLI ORANGE RICE- CkN 1/2 172 2 0 0o\nDRINK\" BEEF 11,30 ?.80\nTaX SubTotal 3\nTotal Jo\n33 2*25 78\nHaster Acct Card 26,0\nAPL EMV : Contact ] xCard AuthCode: XXXXXXXX4702 :NGLC CCI 36,0\nAID: DEBIT ess detai Is below\nA0000000041010 MASTERCARD\nMaa\nAea\nEd LOVE To\nL Share Feee\" oula HeRR FROH Vou\nMapulachase Smell 07 choughts Kla Carte end recei - Ve\nalolexoness\" L Ihin 0 cealvs Drentaee Entree Plate:\ncole Hreedpacke 90e10\n29224 02824 Suevey 75830 { Coder\nKEme l 0081 31812408\nneceive daless: che cotpon Js requil (redstt0\npenie eateing Inathe code Hror\nSnenlensenainis sucvel\nMGenaral Snenenelnust Join the Pander Aeeliia\nMalager adh Ss1ook\nPandaCareers; QJKk potential:\nXxrkrrrxkrkrassureneers Con_It\nQustomer Gopy K",
+  "n_regions": 36,
+  "n_accepted": 18,
+  "n_rejected": 18,
+  "mean_conf": 70.9,
+  "ocr_time_s": 28.611,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "X",
+      "confidence": 75.5,
+      "bbox": [
+        964,
+        140,
+        26,
+        28
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda F PURCHASE",
+      "confidence": 60.32,
+      "bbox": [
+        898,
+        138,
+        199,
+        103
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Order 11/29/2022 . 'Las Express X",
+      "confidence": 48.93,
+      "bbox": [
+        742,
+        179,
+        363,
+        107
+      ]
+    },
+    {
+      "region": 4,
+      "text": "502320\" 6; 12.48 (702)3 Wegas 1369 '40888",
+      "confidence": 53.83,
+      "bbox": [
+        820,
+        231,
+        311,
+        88
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Bigger PM -1i08 Nv",
+      "confidence": 75.48,
+      "bbox": [
+        785,
+        271,
+        302,
+        71
+      ]
+    },
+    {
+      "region": 6,
+      "text": "FRTED FRIED \" Plate RICE - Sert ~ver",
+      "confidence": 55.45,
+      "bbox": [
+        807,
+        310,
+        276,
+        94
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Smal CKN HNY BROCCOLI WLT RICE - BEEF 13 Brenda To Go -",
+      "confidence": 77.24,
+      "bbox": [
+        750,
+        352,
+        425,
+        104
+      ]
+    },
+    {
+      "region": 8,
+      "text": "SMALL CKN Entree EGG ECG} ROLL. SHRIMP 12 80",
+      "confidence": 77.94,
+      "bbox": [
+        736,
+        418,
+        429,
+        89
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Plate DRINK ROLL",
+      "confidence": 99.56,
+      "bbox": [
+        728,
+        464,
+        210,
+        73
+      ]
+    },
+    {
+      "region": 10,
+      "text": "FRTED FRTED RICE- 1.25",
+      "confidence": 49.95,
+      "bbox": [
+        750,
+        500,
+        404,
+        92
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MEDIUM BROCCOLI ORANGE RICE- CkN 1/2 172 2 0 0o",
+      "confidence": 70.38,
+      "bbox": [
+        694,
+        548,
+        446,
+        99
+      ]
+    },
+    {
+      "region": 12,
+      "text": "DRINK\" BEEF 11,30 ?.80",
+      "confidence": 54.39,
+      "bbox": [
+        780,
+        611,
+        350,
+        64
+      ]
+    },
+    {
+      "region": 13,
+      "text": "TaX SubTotal 3",
+      "confidence": 70.3,
+      "bbox": [
+        809,
+        681,
+        265,
+        77
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Total Jo",
+      "confidence": 71.17,
+      "bbox": [
+        792,
+        726,
+        309,
+        80
+      ]
+    },
+    {
+      "region": 15,
+      "text": "33 2*25 78",
+      "confidence": 69.54,
+      "bbox": [
+        1036,
+        774,
+        59,
+        62
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Haster Acct Card 26,0",
+      "confidence": 76.89,
+      "bbox": [
+        773,
+        796,
+        313,
+        101
+      ]
+    },
+    {
+      "region": 17,
+      "text": "APL EMV : Contact ] xCard AuthCode: XXXXXXXX4702 :NGLC CCI 36,0",
+      "confidence": 71.47,
+      "bbox": [
+        523,
+        859,
+        549,
+        106
+      ]
+    },
+    {
+      "region": 18,
+      "text": "AID: DEBIT ess detai Is below",
+      "confidence": 84.85,
+      "bbox": [
+        514,
+        918,
+        487,
+        82
+      ]
+    },
+    {
+      "region": 19,
+      "text": "A0000000041010 MASTERCARD",
+      "confidence": 69.5,
+      "bbox": [
+        585,
+        944,
+        239,
+        97
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Maa",
+      "confidence": 0.04,
+      "bbox": [
+        539,
+        1028,
+        105,
+        46
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Aea",
+      "confidence": 0.02,
+      "bbox": [
+        690,
+        1072,
+        150,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Ed LOVE To",
+      "confidence": 62.46,
+      "bbox": [
+        689,
+        1099,
+        170,
+        87
+      ]
+    },
+    {
+      "region": 23,
+      "text": "L Share Feee\" oula HeRR FROH Vou",
+      "confidence": 39.51,
+      "bbox": [
+        535,
+        1141,
+        331,
+        111
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Mapulachase Smell 07 choughts Kla Carte end recei - Ve",
+      "confidence": 25.97,
+      "bbox": [
+        518,
+        1203,
+        433,
+        101
+      ]
+    },
+    {
+      "region": 25,
+      "text": "alolexoness\" L Ihin 0 cealvs Drentaee Entree Plate:",
+      "confidence": 19.63,
+      "bbox": [
+        545,
+        1270,
+        396,
+        92
+      ]
+    },
+    {
+      "region": 26,
+      "text": "cole Hreedpacke 90e10",
+      "confidence": 12.75,
+      "bbox": [
+        730,
+        1324,
+        170,
+        74
+      ]
+    },
+    {
+      "region": 27,
+      "text": "29224 02824 Suevey 75830 { Coder",
+      "confidence": 30.8,
+      "bbox": [
+        506,
+        1367,
+        289,
+        81
+      ]
+    },
+    {
+      "region": 28,
+      "text": "KEme l 0081 31812408",
+      "confidence": 37.41,
+      "bbox": [
+        473,
+        1413,
+        419,
+        68
+      ]
+    },
+    {
+      "region": 29,
+      "text": "neceive daless: che cotpon Js requil (redstt0",
+      "confidence": 21.87,
+      "bbox": [
+        481,
+        1453,
+        404,
+        89
+      ]
+    },
+    {
+      "region": 30,
+      "text": "penie eateing Inathe code Hror",
+      "confidence": 27.42,
+      "bbox": [
+        453,
+        1493,
+        415,
+        77
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Snenlensenainis sucvel",
+      "confidence": 35.16,
+      "bbox": [
+        385,
+        1523,
+        494,
+        91
+      ]
+    },
+    {
+      "region": 32,
+      "text": "MGenaral Snenenelnust Join the Pander Aeeliia",
+      "confidence": 32.05,
+      "bbox": [
+        343,
+        1586,
+        572,
+        113
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Malager adh Ss1ook",
+      "confidence": 30.59,
+      "bbox": [
+        487,
+        1663,
+        276,
+        63
+      ]
+    },
+    {
+      "region": 34,
+      "text": "PandaCareers; QJKk potential:",
+      "confidence": 13.15,
+      "bbox": [
+        509,
+        1693,
+        399,
+        66
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Xxrkrrrxkrkrassureneers Con_It",
+      "confidence": 0.13,
+      "bbox": [
+        322,
+        1718,
+        571,
+        78
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Qustomer Gopy K",
+      "confidence": 43.79,
+      "bbox": [
+        489,
+        1799,
+        236,
+        85
+      ]
+    }
+  ]
+}

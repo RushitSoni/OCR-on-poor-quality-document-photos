@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "WHOLE FOODS MARKET 288757",
+  "text_raw": "WHOLE\nFOODS\nMARKET\n288757",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 75.28,
+  "ocr_time_s": 3.725,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 81.85,
+      "bbox": [
+        629,
+        93,
+        297,
+        92
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 82.65,
+      "bbox": [
+        637,
+        169,
+        288,
+        85
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 73.28,
+      "bbox": [
+        671,
+        251,
+        199,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "288757",
+      "confidence": 63.34,
+      "bbox": [
+        664,
+        1694,
+        108,
+        33
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_test",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "text": "THADER JOES Santa Cru?, CA .00 Front Street Store #0193 - 831-425-0140 95060 OPEN 8:C JAM TO 9:OOPM DAILY : ALE TRANSACTION CUY FRUITFUL. MEDL.FY 16 0 WRAP ORG SOLTHWEST CHICK MasterCard Balance to paiy Items in Trans action:2 $3.99 $5.99 PAYMENI CAF) PURCHASE TRANSACTIGN $9.98 $9.98 MID: Type: DEBIT MASTERCA RD CL STOMER COPY TOTAL. PURCHASE *******27313 CONTACTLESS Auth Code: ***********4702 TID: ****6000 N64K4H please ratain for your records $9.98 N, Natalie STORE\n\n0193 TRANS\n\n393512 DATE\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S 09-01-23 16:56 ww.traderjoes.com",
+  "text_raw": "THADER JOES\nSanta Cru?, CA .00 Front Street\nStore #0193 - 831-425-0140 95060\nOPEN 8:C JAM TO 9:OOPM DAILY\n: ALE TRANSACTION\nCUY FRUITFUL. MEDL.FY 16 0 WRAP ORG SOLTHWEST CHICK\nMasterCard Balance to paiy Items in Trans action:2 $3.99 $5.99\nPAYMENI CAF) PURCHASE TRANSACTIGN $9.98 $9.98\nMID: Type: DEBIT MASTERCA RD CL STOMER COPY\nTOTAL. PURCHASE *******27313 CONTACTLESS Auth Code: ***********4702\nTID: ****6000 N64K4H\nplease ratain for your records $9.98\nN, Natalie STORE\n0193 TRANS\n393512 DATE\nTHANK YOU FOR SHOPPING AT TRADER JOE'S 09-01-23 16:56\nww.traderjoes.com",
+  "n_regions": 17,
+  "n_accepted": 17,
+  "n_rejected": 0,
+  "mean_conf": 83.2,
+  "ocr_time_s": 2.629,
+  "prep_time_s": 0.0,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THADER JOES",
+      "confidence": 78.77,
+      "bbox": [
+        564,
+        144,
+        785,
+        283
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Santa Cru?, CA .00 Front Street",
+      "confidence": 87.34,
+      "bbox": [
+        567,
+        426,
+        492,
+        122
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Store #0193 - 831-425-0140 95060",
+      "confidence": 82.06,
+      "bbox": [
+        620,
+        478,
+        517,
+        171
+      ]
+    },
+    {
+      "region": 4,
+      "text": "OPEN 8:C JAM TO 9:OOPM DAILY",
+      "confidence": 88.89,
+      "bbox": [
+        562,
+        546,
+        527,
+        173
+      ]
+    },
+    {
+      "region": 5,
+      "text": ": ALE TRANSACTION",
+      "confidence": 83.83,
+      "bbox": [
+        677,
+        659,
+        322,
+        119
+      ]
+    },
+    {
+      "region": 6,
+      "text": "CUY FRUITFUL. MEDL.FY 16 0 WRAP ORG SOLTHWEST CHICK",
+      "confidence": 84.62,
+      "bbox": [
+        422,
+        716,
+        479,
+        201
+      ]
+    },
+    {
+      "region": 7,
+      "text": "MasterCard Balance to paiy Items in Trans action:2 $3.99 $5.99",
+      "confidence": 83.58,
+      "bbox": [
+        345,
+        820,
+        868,
+        179
+      ]
+    },
+    {
+      "region": 8,
+      "text": "PAYMENI CAF) PURCHASE TRANSACTIGN $9.98 $9.98",
+      "confidence": 83.44,
+      "bbox": [
+        372,
+        1026,
+        800,
+        208
+      ]
+    },
+    {
+      "region": 9,
+      "text": "MID: Type: DEBIT MASTERCA RD CL STOMER COPY",
+      "confidence": 83.12,
+      "bbox": [
+        263,
+        1111,
+        529,
+        146
+      ]
+    },
+    {
+      "region": 10,
+      "text": "TOTAL. PURCHASE *******27313 CONTACTLESS Auth Code: ***********4702",
+      "confidence": 83.37,
+      "bbox": [
+        258,
+        1197,
+        839,
+        180
+      ]
+    },
+    {
+      "region": 11,
+      "text": "TID: ****6000 N64K4H",
+      "confidence": 74.79,
+      "bbox": [
+        703,
+        1316,
+        385,
+        137
+      ]
+    },
+    {
+      "region": 12,
+      "text": "please ratain for your records $9.98",
+      "confidence": 85.27,
+      "bbox": [
+        334,
+        1377,
+        735,
+        201
+      ]
+    },
+    {
+      "region": 13,
+      "text": "N, Natalie STORE",
+      "confidence": 82.67,
+      "bbox": [
+        182,
+        1496,
+        206,
+        112
+      ]
+    },
+    {
+      "region": 14,
+      "text": "0193 TRANS",
+      "confidence": 79.64,
+      "bbox": [
+        197,
+        1580,
+        431,
+        115
+      ]
+    },
+    {
+      "region": 15,
+      "text": "393512 DATE",
+      "confidence": 80.25,
+      "bbox": [
+        500,
+        1664,
+        277,
+        74
+      ]
+    },
+    {
+      "region": 16,
+      "text": "THANK YOU FOR SHOPPING AT TRADER JOE'S 09-01-23 16:56",
+      "confidence": 87.83,
+      "bbox": [
+        311,
+        1691,
+        640,
+        175
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ww.traderjoes.com",
+      "confidence": 84.96,
+      "bbox": [
+        354,
+        1790,
+        357,
+        130
+      ]
+    }
+  ]
+}
