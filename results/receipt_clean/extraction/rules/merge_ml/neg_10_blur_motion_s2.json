@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "PRCHSE",
+    "confidence": 0.314,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "PRCHSE",
+      "paddleocr_ml": "EDNED",
+      "tesseract_ml": "WS Ws WW"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: paddleocr_ml='EDNED'; tesseract_ml='WS Ws WW'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 356.08,
+    "confidence": 0.202,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 356.08,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "only rapidocr_ml found a value (no confirmation)"
+    ]
+  }
+}

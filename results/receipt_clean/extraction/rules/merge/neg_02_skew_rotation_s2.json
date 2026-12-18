@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_02_skew_rotation_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "WHOLE FOODS",
+    "confidence": 0.621,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "WHOLE",
+      "paddleocr": "WHOLE FOODS",
+      "tesseract": "ec en re"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='ec en re'"
+    ]
+  },
+  "date": {
+    "value": "2019-04-08",
+    "confidence": 0.823,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2019-04-08",
+      "paddleocr": "2019-04-08",
+      "tesseract": "2019-04-08"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "1765 California St, San Francisco, CA 94109",
+    "confidence": 0.652,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "SanFrancisco, CA9410g",
+      "paddleocr": "1765 California St",
+      "tesseract": "1765 California St, San Francisco, CA 94109"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: rapidocr='SanFrancisco, CA9410g'"
+    ]
+  },
+  "total": {
+    "value": 23.19,
+    "confidence": 0.854,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 23.19,
+      "paddleocr": 23.19,
+      "tesseract": 23.19
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

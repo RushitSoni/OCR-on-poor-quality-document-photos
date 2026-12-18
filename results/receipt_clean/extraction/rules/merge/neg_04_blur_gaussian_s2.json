@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_04_blur_gaussian_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 0.9,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Hugendubel.de",
+      "paddleocr": "Hugendubel.de",
+      "tesseract": "Hugendubel.de"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-10-25",
+    "confidence": 0.71,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2023-10-25",
+      "paddleocr": "2023-10-25",
+      "tesseract": "2022-10-03"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='2022-10-03'"
+    ]
+  },
+  "address": {
+    "value": "04109 Letpz1g",
+    "confidence": 0.434,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "04109 Letot1o",
+      "paddleocr": "04109 Letpz1g",
+      "tesseract": "04109 Leter ig"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='04109 Leter ig'"
+    ]
+  },
+  "total": {
+    "value": 23.0,
+    "confidence": 0.615,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 23.0,
+      "paddleocr": 23.0,
+      "tesseract": 819.6
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract=819.6"
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_crease_wrinkle_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 968.5,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [],
+    "time_s": 0.216
+  },
+  "text": "TRADER JOE'S :00 Front Street Sania Uru?. CA 95060 store #g 831 -425-0140 JPEN 8:CJAN T0 9:00PM DAIIY :ACE TRANSACT 10F WRAP ORG SlI JHWEST CHiICK $5.99 CUT FWUtTFU. MEOLFY 16 0 $3.99 Items in Traris act i0:2 Balance to pay $9.98 MasterCard $9.98 PAYMENI CFF] PURCFiASE TRANSAI:T UN CL STOMER COPY DEBIT MASTERCARD ***********4702 Type: CONTACTLESS Authi Code: N64K4H MID*******13 TI0: **6000 TOTAL PURCHASE $9.98 Please [atainl for yuur Petords 二 Natalie STORE TILL. TRANS. DATE\n\n0193 393512 09-01-2316:56\n\nTHANK YOu! FOIR SHOPPING AI TRADER JOE'S w.tralerjoes.con",
+  "text_raw": "TRADER JOE'S\n:00 Front Street\nSania Uru?. CA 95060\nstore #g 831 -425-0140\nJPEN 8:CJAN T0 9:00PM DAIIY\n:ACE TRANSACT 10F\nWRAP ORG SlI JHWEST CHiICK $5.99\nCUT FWUtTFU. MEOLFY 16 0 $3.99\nItems in Traris act i0:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENI CFF] PURCFiASE TRANSAI:T UN\nCL STOMER COPY\nDEBIT MASTERCARD ***********4702\nType: CONTACTLESS Authi Code: N64K4H\nMID*******13 TI0: **6000\nTOTAL PURCHASE $9.98\nPlease [atainl for yuur Petords\n二 Natalie\nSTORE TILL. TRANS. DATE\n0193 393512 09-01-2316:56\nTHANK YOu! FOIR SHOPPING AI\nTRADER JOE'S\nw.tralerjoes.con",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 90.4,
+  "ocr_time_s": 3.571,
+  "prep_time_s": 0.216,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 93.37,
+      "bbox": [
+        73,
+        36,
+        842,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 96.11,
+      "bbox": [
+        318,
+        281,
+        350,
+        61
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Uru?. CA 95060",
+      "confidence": 95.93,
+      "bbox": [
+        136,
+        331,
+        605,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store #g 831 -425-0140",
+      "confidence": 84.04,
+      "bbox": [
+        208,
+        370,
+        566,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "JPEN 8:CJAN T0 9:00PM DAIIY",
+      "confidence": 81.54,
+      "bbox": [
+        157,
+        454,
+        592,
+        59
+      ]
+    },
+    {
+      "region": 6,
+      "text": ":ACE TRANSACT 10F",
+      "confidence": 80.72,
+      "bbox": [
+        318,
+        546,
+        348,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SlI JHWEST CHiICK $5.99",
+      "confidence": 88.27,
+      "bbox": [
+        77,
+        668,
+        863,
+        59
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FWUtTFU. MEOLFY 16 0 $3.99",
+      "confidence": 76.99,
+      "bbox": [
+        77,
+        715,
+        865,
+        55
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traris act i0:2",
+      "confidence": 91.53,
+      "bbox": [
+        33,
+        802,
+        475,
+        56
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 94.92,
+      "bbox": [
+        32,
+        843,
+        912,
+        52
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.84,
+      "bbox": [
+        30,
+        885,
+        914,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CFF] PURCFiASE TRANSAI:T UN",
+      "confidence": 82.76,
+      "bbox": [
+        101,
+        1021,
+        707,
+        48
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 93.14,
+      "bbox": [
+        290,
+        1067,
+        285,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 93.57,
+      "bbox": [
+        36,
+        1148,
+        904,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Authi Code: N64K4H",
+      "confidence": 93.38,
+      "bbox": [
+        34,
+        1188,
+        908,
+        53
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******13 TI0: **6000",
+      "confidence": 95.47,
+      "bbox": [
+        32,
+        1234,
+        906,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 97.5,
+      "bbox": [
+        32,
+        1274,
+        908,
+        46
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please [atainl for yuur Petords",
+      "confidence": 88.3,
+      "bbox": [
+        162,
+        1404,
+        646,
+        49
+      ]
+    },
+    {
+      "region": 19,
+      "text": "二 Natalie",
+      "confidence": 76.52,
+      "bbox": [
+        38,
+        1581,
+        215,
+        42
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL. TRANS. DATE",
+      "confidence": 94.97,
+      "bbox": [
+        48,
+        1612,
+        657,
+        55
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-2316:56",
+      "confidence": 98.85,
+      "bbox": [
+        73,
+        1658,
+        840,
+        49
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOu! FOIR SHOPPING AI",
+      "confidence": 88.65,
+      "bbox": [
+        229,
+        1745,
+        530,
+        49
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 96.81,
+      "bbox": [
+        360,
+        1788,
+        266,
+        46
+      ]
+    },
+    {
+      "region": 24,
+      "text": "w.tralerjoes.con",
+      "confidence": 86.42,
+      "bbox": [
+        300,
+        1840,
+        384,
+        34
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "image_id": "neg_01_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        317.4,
+        105.0
+      ],
+      [
+        1198.1,
+        94.7
+      ],
+      [
+        1193.0,
+        1994.2
+      ],
+      [
+        281.6,
+        1968.6
+      ]
+    ],
+    "quality": {
+      "blur": 790.1,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 921
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.217
+  },
+  "text": "WHOLE FOODS MARKET Pasadena PAS 626-351-5994\n\n3751 E Foothill Blvd\n\nPasadena, CA 91107 OPPY COTTON CANDY GRAPES $ ῃ ANNIE WHT CHDR MAC CHEESE $ ---- τοιο clit ANNIE CLASSIC MAC CHEESE ΓΡ. ; bate TER SWEET APL CINNA CHIPS - CD Subtotal: $ 1 CD Net Sales: $ 1 CD Total: $ 1 ζω Sold Items: Paid: MasterCard *5562 $13.16 Chip Card:DEBIT MASTERCARD Chip Card AID:A40000000041010 RETURNS: All returns require a receipt.\n\nNo returns on itens purchased after\n\n90 days. For additional information\n\nplease visit wfm.com/returns.\n\nPrime members save at Whole Foods Market, and get Free Shipping, Video, Music & more Learn more at amazon. com/Pr imeSav ings Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa.\n\nLearn more at amazon.com/wfmvisa HOW WAS YOUR SHOPPING EXPERIENCE?\n\nGo to: http://www.wfm.com/feedback ENTER A CARD Thanks for Foods Market WholeFoodsMarket .com",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nPasadena PAS 626-351-5994\n3751 E Foothill Blvd\nPasadena, CA 91107\nOPPY COTTON CANDY GRAPES $ ῃ\nANNIE WHT CHDR MAC CHEESE $ ---- τοιο clit\nANNIE CLASSIC MAC CHEESE ΓΡ. ; bate\nTER SWEET APL CINNA CHIPS - CD\nΡ.ὉιοιΟνιοιοιΟοιΏ\nSubtotal: $ 1 CD\nλαο\nNet Sales: $ 1 CD\nTotal: $ 1 ζω\nSold Items:\nPaid:\nMasterCard *5562 $13.16\nChip Card:DEBIT MASTERCARD\nChip Card AID:A40000000041010\nRETURNS: All returns require a receipt.\nNo returns on itens purchased after\n90 days. For additional information\nplease visit wfm.com/returns.\ncE RE AK\nPrime members save at Whole Foods Market,\nand get Free Shipping, Video, Music & more\nLearn more at amazon. com/Pr imeSav ings\nEarn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa.\nLearn more at amazon.com/wfmvisa\n煙 煙 林木 淋 水 永 林 煙 林 永 水 水 水 永 檔 永 永 林 未 水 未 永 水 水 對 林木 水\nHOW WAS YOUR SHOPPING EXPERIENCE?\nGo to: http://www.wfm.com/feedback\nENTER A CARD\nae ay τα, υπ ie at aa\na 吧\n| ση. he ac\nThanks for Foods Market\nWholeFoodsMarket .com",
+  "n_regions": 40,
+  "n_accepted": 33,
+  "n_rejected": 7,
+  "mean_conf": 90.37,
+  "ocr_time_s": 4.488,
+  "prep_time_s": 0.217,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        85,
+        20,
+        385,
+        131
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 96.0,
+      "bbox": [
+        509,
+        67,
+        350,
+        86
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 95.0,
+      "bbox": [
+        299,
+        174,
+        354,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pasadena PAS 626-351-5994",
+      "confidence": 96.0,
+      "bbox": [
+        195,
+        269,
+        516,
+        39
+      ]
+    },
+    {
+      "region": 5,
+      "text": "3751 E Foothill Blvd",
+      "confidence": 89.75,
+      "bbox": [
+        257,
+        311,
+        410,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Pasadena, CA 91107",
+      "confidence": 96.0,
+      "bbox": [
+        277,
+        356,
+        370,
+        41
+      ]
+    },
+    {
+      "region": 7,
+      "text": "OPPY COTTON CANDY GRAPES $ ῃ",
+      "confidence": 90.33,
+      "bbox": [
+        30,
+        399,
+        830,
+        42
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ANNIE WHT CHDR MAC CHEESE $ ---- τοιο clit",
+      "confidence": 68.78,
+      "bbox": [
+        29,
+        403,
+        831,
+        100
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ANNIE CLASSIC MAC CHEESE ΓΡ. ; bate",
+      "confidence": 71.14,
+      "bbox": [
+        29,
+        403,
+        823,
+        167
+      ]
+    },
+    {
+      "region": 10,
+      "text": "TER SWEET APL CINNA CHIPS - CD",
+      "confidence": 81.29,
+      "bbox": [
+        30,
+        489,
+        728,
+        83
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Ρ.ὉιοιΟνιοιοιΟοιΏ",
+      "confidence": 7.0,
+      "bbox": [
+        793,
+        403,
+        20,
+        338
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Subtotal: $ 1 CD",
+      "confidence": 87.75,
+      "bbox": [
+        235,
+        568,
+        523,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "λαο",
+      "confidence": 6.0,
+      "bbox": [
+        759,
+        534,
+        32,
+        165
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Net Sales: $ 1 CD",
+      "confidence": 89.4,
+      "bbox": [
+        237,
+        616,
+        521,
+        43
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Total: $ 1 ζω",
+      "confidence": 74.5,
+      "bbox": [
+        319,
+        660,
+        439,
+        42
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Sold Items:",
+      "confidence": 95.5,
+      "bbox": [
+        318,
+        703,
+        221,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Paid:",
+      "confidence": 96.0,
+      "bbox": [
+        235,
+        745,
+        95,
+        37
+      ]
+    },
+    {
+      "region": 18,
+      "text": "MasterCard *5562 $13.16",
+      "confidence": 89.67,
+      "bbox": [
+        235,
+        789,
+        596,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Chip Card:DEBIT MASTERCARD",
+      "confidence": 93.33,
+      "bbox": [
+        276,
+        832,
+        534,
+        42
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Chip Card AID:A40000000041010",
+      "confidence": 75.0,
+      "bbox": [
+        276,
+        874,
+        576,
+        43
+      ]
+    },
+    {
+      "region": 21,
+      "text": "RETURNS: All returns require a receipt.",
+      "confidence": 94.67,
+      "bbox": [
+        66,
+        939,
+        797,
+        43
+      ]
+    },
+    {
+      "region": 22,
+      "text": "No returns on itens purchased after",
+      "confidence": 92.5,
+      "bbox": [
+        109,
+        983,
+        718,
+        41
+      ]
+    },
+    {
+      "region": 23,
+      "text": "90 days. For additional information",
+      "confidence": 96.0,
+      "bbox": [
+        107,
+        1025,
+        720,
+        41
+      ]
+    },
+    {
+      "region": 24,
+      "text": "please visit wfm.com/returns.",
+      "confidence": 91.0,
+      "bbox": [
+        168,
+        1067,
+        593,
+        43
+      ]
+    },
+    {
+      "region": 25,
+      "text": "cE RE AK",
+      "confidence": 27.0,
+      "bbox": [
+        159,
+        1101,
+        621,
+        50
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Prime members save at Whole Foods Market,",
+      "confidence": 96.0,
+      "bbox": [
+        44,
+        1163,
+        840,
+        43
+      ]
+    },
+    {
+      "region": 27,
+      "text": "and get Free Shipping, Video, Music & more",
+      "confidence": 95.0,
+      "bbox": [
+        34,
+        1204,
+        866,
+        44
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Learn more at amazon. com/Pr imeSav ings",
+      "confidence": 85.0,
+      "bbox": [
+        88,
+        1234,
+        760,
+        58
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Earn 5% Back at Whole Foods Market",
+      "confidence": 95.86,
+      "bbox": [
+        108,
+        1301,
+        698,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "with the Amazon Prime Rewards Visa.",
+      "confidence": 95.83,
+      "bbox": [
+        107,
+        1345,
+        717,
+        38
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Learn more at amazon.com/wfmvisa",
+      "confidence": 93.25,
+      "bbox": [
+        139,
+        1389,
+        658,
+        41
+      ]
+    },
+    {
+      "region": 32,
+      "text": "煙 煙 林木 淋 水 永 林 煙 林 永 水 水 水 永 檔 永 永 林 未 水 未 永 水 水 對 林木 水",
+      "confidence": 33.0,
+      "bbox": [
+        169,
+        1432,
+        596,
+        50
+      ]
+    },
+    {
+      "region": 33,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 95.6,
+      "bbox": [
+        126,
+        1485,
+        680,
+        37
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Go to: http://www.wfm.com/feedback",
+      "confidence": 91.0,
+      "bbox": [
+        117,
+        1527,
+        699,
+        43
+      ]
+    },
+    {
+      "region": 35,
+      "text": "ENTER A CARD",
+      "confidence": 96.0,
+      "bbox": [
+        35,
+        1572,
+        865,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ae ay τα, υπ ie at aa",
+      "confidence": 19.29,
+      "bbox": [
+        158,
+        1572,
+        637,
+        82
+      ]
+    },
+    {
+      "region": 37,
+      "text": "a 吧",
+      "confidence": 39.0,
+      "bbox": [
+        158,
+        1615,
+        618,
+        129
+      ]
+    },
+    {
+      "region": 38,
+      "text": "| ση. he ac",
+      "confidence": 23.75,
+      "bbox": [
+        2,
+        1749,
+        618,
+        95
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Thanks for Foods Market",
+      "confidence": 92.5,
+      "bbox": [
+        48,
+        1784,
+        839,
+        57
+      ]
+    },
+    {
+      "region": 40,
+      "text": "WholeFoodsMarket .com",
+      "confidence": 90.5,
+      "bbox": [
+        261,
+        1845,
+        412,
+        38
+      ]
+    }
+  ]
+}

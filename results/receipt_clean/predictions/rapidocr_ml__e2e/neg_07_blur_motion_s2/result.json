@@ -1,0 +1,83 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        396.1,
+        57.7
+      ],
+      [
+        1254.8,
+        81.6
+      ],
+      [
+        1202.2,
+        1973.0
+      ],
+      [
+        343.6,
+        1949.2
+      ]
+    ],
+    "quality": {
+      "blur": 102.8,
+      "brightness": 255.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 868
+    },
+    "fixes": [],
+    "time_s": 0.265
+  },
+  "text": "2019 19108124\n\nchnungsbetrag WAF danken fOr Ihren Besucht",
+  "text_raw": "2019 19108124\nchnungsbetrag\nWAF danken fOr Ihren Besucht",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 86.6,
+  "ocr_time_s": 0.8,
+  "prep_time_s": 0.265,
+  "regions": [
+    {
+      "region": 1,
+      "text": "2019 19108124",
+      "confidence": 85.61,
+      "bbox": [
+        460,
+        484,
+        249,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "chnungsbetrag",
+      "confidence": 90.92,
+      "bbox": [
+        77,
+        893,
+        251,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "WAF danken fOr Ihren Besucht",
+      "confidence": 83.28,
+      "bbox": [
+        163,
+        1168,
+        543,
+        66
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "WHOLE FOODS",
+    "confidence": 0.689,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "MARKET",
+      "paddleocr_ml": "WHOLE FOODS",
+      "tesseract_ml": "WHOLE FOODS"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: rapidocr_ml='MARKET'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  }
+}

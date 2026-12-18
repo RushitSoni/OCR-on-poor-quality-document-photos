@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 0.703,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Hugendubelde",
+      "paddleocr": "Hugendubel.de",
+      "tesseract": "puagncubelde"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='puagncubelde'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  }
+}

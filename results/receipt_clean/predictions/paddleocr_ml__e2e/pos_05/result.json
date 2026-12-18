@@ -1,0 +1,296 @@
+{
+  "image_id": "pos_05",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 1877.3,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 855
+    },
+    "fixes": [],
+    "time_s": 0.131
+  },
+  "text": "TRADER JOE'S :00 Front Street Santa Cru?, CA 95060 Store #0193 - 831-425-0140 JPEN 8:CJAM T0 9:U0PM 0AIIY ALE RANSACT 10R WRAP 0RG Sill. THWEST CHICK $5.99 CUT FRUtTFUl. MEDLFY 16 $3.99 Items in Traris ictio:2 Balance to pay $9.98 MasterCard 98 PAYMENT CAF) PURCHASE TRANSACTAUN CL STOMER COPY DEB!T MASTERC:A 0 ***********4702 Type: CONTACTLESS Auth Code: N64K4H MID: *******T1313 TI0: **6000 TOTAL PURCHASE $9. .98 Please retain for your records N Natalie STORE TIL1. TRANS DATE\n\n0193 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S Nt w.traderjoes.com",
+  "text_raw": "TRADER JOE'S\n:00 Front Street\nSanta Cru?, CA 95060\nStore #0193 - 831-425-0140\nJPEN 8:CJAM T0 9:U0PM 0AIIY\nALE RANSACT 10R\nWRAP 0RG Sill. THWEST CHICK $5.99\nCUT FRUtTFUl. MEDLFY 16 $3.99\nItems in Traris ictio:2\nBalance to pay $9.98\nMasterCard 98\nPAYMENT CAF) PURCHASE TRANSACTAUN\nCL STOMER COPY\nDEB!T MASTERC:A 0 ***********4702\nType: CONTACTLESS Auth Code: N64K4H\nMID: *******T1313 TI0: **6000\nTOTAL PURCHASE $9. .98\nPlease retain for your records\nN Natalie\nSTORE TIL1. TRANS DATE\n0193 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nNt w.traderjoes.com",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 93.25,
+  "ocr_time_s": 4.2,
+  "prep_time_s": 0.131,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 90.99,
+      "bbox": [
+        57,
+        16,
+        752,
+        90
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 90.36,
+      "bbox": [
+        283,
+        246,
+        307,
+        46
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 99.36,
+      "bbox": [
+        117,
+        284,
+        539,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 99.03,
+      "bbox": [
+        182,
+        323,
+        500,
+        39
+      ]
+    },
+    {
+      "region": 5,
+      "text": "JPEN 8:CJAM T0 9:U0PM 0AIIY",
+      "confidence": 82.65,
+      "bbox": [
+        137,
+        397,
+        520,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE RANSACT 10R",
+      "confidence": 85.68,
+      "bbox": [
+        276,
+        477,
+        310,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP 0RG Sill. THWEST CHICK $5.99",
+      "confidence": 86.81,
+      "bbox": [
+        61,
+        591,
+        773,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUtTFUl. MEDLFY 16 $3.99",
+      "confidence": 85.15,
+      "bbox": [
+        61,
+        627,
+        773,
+        49
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traris ictio:2",
+      "confidence": 95.8,
+      "bbox": [
+        24,
+        706,
+        423,
+        49
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 99.76,
+      "bbox": [
+        23,
+        743,
+        809,
+        49
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 98",
+      "confidence": 98.16,
+      "bbox": [
+        23,
+        788,
+        805,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAF) PURCHASE TRANSACTAUN",
+      "confidence": 90.21,
+      "bbox": [
+        82,
+        902,
+        632,
+        35
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 95.5,
+      "bbox": [
+        249,
+        937,
+        255,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEB!T MASTERC:A 0 ***********4702",
+      "confidence": 88.33,
+      "bbox": [
+        23,
+        1015,
+        803,
+        38
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 98.92,
+      "bbox": [
+        27,
+        1049,
+        803,
+        43
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID: *******T1313 TI0: **6000",
+      "confidence": 92.22,
+      "bbox": [
+        25,
+        1092,
+        801,
+        39
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9. .98",
+      "confidence": 93.18,
+      "bbox": [
+        27,
+        1127,
+        803,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your records",
+      "confidence": 98.25,
+      "bbox": [
+        139,
+        1245,
+        570,
+        35
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 84.6,
+      "bbox": [
+        27,
+        1396,
+        194,
+        42
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TIL1. TRANS DATE",
+      "confidence": 96.54,
+      "bbox": [
+        39,
+        1431,
+        583,
+        42
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 98.17,
+      "bbox": [
+        57,
+        1472,
+        752,
+        40
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 97.8,
+      "bbox": [
+        196,
+        1549,
+        474,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 99.36,
+      "bbox": [
+        315,
+        1584,
+        234,
+        43
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Nt w.traderjoes.com",
+      "confidence": 91.17,
+      "bbox": [
+        256,
+        1626,
+        350,
+        39
+      ]
+    }
+  ]
+}

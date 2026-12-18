@@ -1,0 +1,173 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 39.7,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.43,
+      "width": 608
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.22
+  },
+  "text": "PRCHSE 2282051246PN 8.8 ESF 3.t0 356.08 Car 36.08 Caraatasreo EDLED HERFROMYOU 470in 2 00. 30 30",
+  "text_raw": "PRCHSE\n2282051246PN\n8.8\nESF\n3.t0\n356.08\nCar 36.08\nCaraatasreo\nEDLED\nHERFROMYOU\n470in 2 00. 30 30",
+  "n_regions": 11,
+  "n_accepted": 11,
+  "n_rejected": 0,
+  "mean_conf": 63.42,
+  "ocr_time_s": 2.372,
+  "prep_time_s": 0.22,
+  "regions": [
+    {
+      "region": 1,
+      "text": "PRCHSE",
+      "confidence": 68.21,
+      "bbox": [
+        221,
+        19,
+        222,
+        68
+      ]
+    },
+    {
+      "region": 2,
+      "text": "2282051246PN",
+      "confidence": 59.92,
+      "bbox": [
+        20,
+        230,
+        306,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "8.8",
+      "confidence": 57.29,
+      "bbox": [
+        500,
+        314,
+        87,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ESF",
+      "confidence": 54.84,
+      "bbox": [
+        245,
+        665,
+        76,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "3.t0",
+      "confidence": 59.92,
+      "bbox": [
+        509,
+        690,
+        77,
+        42
+      ]
+    },
+    {
+      "region": 6,
+      "text": "356.08",
+      "confidence": 72.23,
+      "bbox": [
+        500,
+        800,
+        84,
+        59
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Car 36.08",
+      "confidence": 67.11,
+      "bbox": [
+        235,
+        875,
+        353,
+        66
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Caraatasreo",
+      "confidence": 51.63,
+      "bbox": [
+        240,
+        987,
+        271,
+        31
+      ]
+    },
+    {
+      "region": 9,
+      "text": "EDLED",
+      "confidence": 80.38,
+      "bbox": [
+        217,
+        1196,
+        188,
+        64
+      ]
+    },
+    {
+      "region": 10,
+      "text": "HERFROMYOU",
+      "confidence": 69.17,
+      "bbox": [
+        204,
+        1249,
+        210,
+        60
+      ]
+    },
+    {
+      "region": 11,
+      "text": "470in 2 00. 30 30",
+      "confidence": 56.97,
+      "bbox": [
+        164,
+        1386,
+        292,
+        35
+      ]
+    }
+  ]
+}

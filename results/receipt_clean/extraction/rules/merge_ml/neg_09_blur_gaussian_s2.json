@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "JOSEPH PUB",
+    "confidence": 0.635,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "JOSEPH PUB",
+      "paddleocr_ml": "JOSEPH PLB",
+      "tesseract_ml": "SSH PR"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml='SSH PR'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": "Josephstrasse 44-45, 04177 Leipzig",
+    "confidence": 0.757,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "04177 Leipzig",
+      "paddleocr_ml": "Josephstrasse 44-45, 04177 Leipzig",
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 221.3,
+    "confidence": 0.717,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 221.3,
+      "paddleocr_ml": 221.3,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  }
+}

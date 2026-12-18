@@ -1,0 +1,206 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 106.1,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.261
+  },
+  "text": "loseohstrasse44-46 0417Lolpzig Gaststate Rechnung=N61461 Es bediente sie Keliner AFtAKe1 Preis WATVARTOFFELN 91,00 OINNESS 101,40\n\n033 10,50\n\nVME'Divers 1,50 SUMME EUR 221,30 BAR=lantung 310.9576Wederschen 1 @1oset-bde taa1i6h ge6ffnet",
+  "text_raw": "loseohstrasse44-46\n0417Lolpzig\nGaststate\nRechnung=N61461\nEs bediente sie Keliner\nAFtAKe1 Preis\nWATVARTOFFELN 91,00\nOINNESS 101,40\n033 10,50\nVME'Divers 1,50\nSUMME EUR 221,30\nBAR=lantung\n310.9576Wederschen 1\n@1oset-bde taa1i6h ge6ffnet",
+  "n_regions": 14,
+  "n_accepted": 14,
+  "n_rejected": 0,
+  "mean_conf": 72.2,
+  "ocr_time_s": 1.661,
+  "prep_time_s": 0.261,
+  "regions": [
+    {
+      "region": 1,
+      "text": "loseohstrasse44-46",
+      "confidence": 74.13,
+      "bbox": [
+        35,
+        122,
+        251,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0417Lolpzig",
+      "confidence": 72.98,
+      "bbox": [
+        30,
+        170,
+        162,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Gaststate",
+      "confidence": 71.96,
+      "bbox": [
+        29,
+        216,
+        124,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Rechnung=N61461",
+      "confidence": 76.88,
+      "bbox": [
+        25,
+        285,
+        222,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Es bediente sie Keliner",
+      "confidence": 78.68,
+      "bbox": [
+        27,
+        405,
+        305,
+        34
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AFtAKe1 Preis",
+      "confidence": 69.18,
+      "bbox": [
+        29,
+        453,
+        438,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WATVARTOFFELN 91,00",
+      "confidence": 75.06,
+      "bbox": [
+        71,
+        501,
+        419,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "OINNESS 101,40",
+      "confidence": 79.47,
+      "bbox": [
+        131,
+        641,
+        352,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "033 10,50",
+      "confidence": 70.79,
+      "bbox": [
+        114,
+        682,
+        381,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "VME'Divers 1,50",
+      "confidence": 70.75,
+      "bbox": [
+        28,
+        801,
+        464,
+        45
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SUMME EUR 221,30",
+      "confidence": 88.55,
+      "bbox": [
+        27,
+        856,
+        444,
+        64
+      ]
+    },
+    {
+      "region": 12,
+      "text": "BAR=lantung",
+      "confidence": 66.57,
+      "bbox": [
+        25,
+        1020,
+        143,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "310.9576Wederschen 1",
+      "confidence": 60.79,
+      "bbox": [
+        24,
+        1134,
+        398,
+        69
+      ]
+    },
+    {
+      "region": 14,
+      "text": "@1oset-bde taa1i6h ge6ffnet",
+      "confidence": 55.0,
+      "bbox": [
+        39,
+        1190,
+        446,
+        35
+      ]
+    }
+  ]
+}

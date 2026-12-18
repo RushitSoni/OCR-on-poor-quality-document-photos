@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        542.7,
+        112.6
+      ],
+      [
+        1392.6,
+        330.2
+      ],
+      [
+        934.4,
+        2007.0
+      ],
+      [
+        102.4,
+        1771.5
+      ]
+    ],
+    "quality": {
+      "blur": 1227.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 886
+    },
+    "fixes": [],
+    "time_s": 0.202
+  },
+  "text": "TRADER JOE'S\n\n0 Front Street\n\nSania Cru?. CA 95060 sture *198 8314?5-0140 JPEN 8:8JAM T0 9:U0PM DAILY ALE TRANSACTION WRAP 0RG Sl THWESI CFICK $5.99 CUT FRUI TFUl. MEOLFY 16 $3.99 Items in Traris :1Ct i0:2 Ba lantie? t peily $9.98 MasterCard 98 PAYMENI CAFJ PUFCHIASE TRANSAC: 1JN CL STOMER COPY DEBIT MASTERCARD ***********4702 Jxge: CONTAET lESS Auth Code: N64K4H yfD: 米*木米承承*i 13 TI0: **6000 TOTAL. PURCHASE $9.98 Please ratail for yuur reuords 二 Natalie STORE l TRANS. DATE\n\n0193 2 393512 09-01-2316:56\n\nTHAMK YOu! FOR SHOPPING AT TRADER JOE'S Ww.traijerjoes.cvi",
+  "text_raw": "TRADER JOE'S\n0 Front Street\nSania Cru?. CA 95060\nsture *198 8314?5-0140\nJPEN 8:8JAM T0 9:U0PM DAILY\nALE TRANSACTION\nWRAP 0RG Sl THWESI CFICK $5.99\nCUT FRUI TFUl. MEOLFY 16 $3.99\nItems in Traris :1Ct i0:2\nBa lantie? t peily $9.98\nMasterCard 98\nPAYMENI CAFJ PUFCHIASE TRANSAC: 1JN\nCL STOMER COPY\nDEBIT MASTERCARD ***********4702\nJxge: CONTAET lESS Auth Code: N64K4H\nyfD: 米*木米承承*i 13 TI0: **6000\nTOTAL. PURCHASE $9.98\nPlease ratail for yuur reuords\n二 Natalie\nSTORE l TRANS. DATE\n0193 2 393512 09-01-2316:56\nTHAMK YOu! FOR SHOPPING AT\nTRADER JOE'S\nWw.traijerjoes.cvi",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 89.4,
+  "ocr_time_s": 4.06,
+  "prep_time_s": 0.202,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 89.29,
+      "bbox": [
+        61,
+        26,
+        775,
+        86
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0 Front Street",
+      "confidence": 98.99,
+      "bbox": [
+        297,
+        259,
+        312,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru?. CA 95060",
+      "confidence": 95.48,
+      "bbox": [
+        118,
+        300,
+        561,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "sture *198 8314?5-0140",
+      "confidence": 78.1,
+      "bbox": [
+        186,
+        338,
+        523,
+        47
+      ]
+    },
+    {
+      "region": 5,
+      "text": "JPEN 8:8JAM T0 9:U0PM DAILY",
+      "confidence": 81.63,
+      "bbox": [
+        142,
+        418,
+        541,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 97.42,
+      "bbox": [
+        286,
+        499,
+        323,
+        41
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP 0RG Sl THWESI CFICK $5.99",
+      "confidence": 90.85,
+      "bbox": [
+        65,
+        618,
+        795,
+        42
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUI TFUl. MEOLFY 16 $3.99",
+      "confidence": 84.71,
+      "bbox": [
+        63,
+        652,
+        801,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traris :1Ct i0:2",
+      "confidence": 85.79,
+      "bbox": [
+        25,
+        736,
+        436,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lantie? t peily $9.98",
+      "confidence": 92.17,
+      "bbox": [
+        24,
+        773,
+        839,
+        52
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 98",
+      "confidence": 99.01,
+      "bbox": [
+        26,
+        812,
+        835,
+        47
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAFJ PUFCHIASE TRANSAC: 1JN",
+      "confidence": 75.26,
+      "bbox": [
+        87,
+        936,
+        655,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 93.81,
+      "bbox": [
+        258,
+        975,
+        265,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 82.99,
+      "bbox": [
+        28,
+        1055,
+        828,
+        37
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Jxge: CONTAET lESS Auth Code: N64K4H",
+      "confidence": 85.05,
+      "bbox": [
+        25,
+        1090,
+        835,
+        56
+      ]
+    },
+    {
+      "region": 16,
+      "text": "yfD: 米*木米承承*i 13 TI0: **6000",
+      "confidence": 83.4,
+      "bbox": [
+        30,
+        1130,
+        826,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL. PURCHASE $9.98",
+      "confidence": 96.32,
+      "bbox": [
+        30,
+        1169,
+        834,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratail for yuur reuords",
+      "confidence": 86.55,
+      "bbox": [
+        140,
+        1287,
+        600,
+        51
+      ]
+    },
+    {
+      "region": 19,
+      "text": "二 Natalie",
+      "confidence": 86.85,
+      "bbox": [
+        30,
+        1452,
+        195,
+        39
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE l TRANS. DATE",
+      "confidence": 96.84,
+      "bbox": [
+        41,
+        1481,
+        603,
+        52
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 393512 09-01-2316:56",
+      "confidence": 93.93,
+      "bbox": [
+        63,
+        1522,
+        775,
+        53
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAMK YOu! FOR SHOPPING AT",
+      "confidence": 88.39,
+      "bbox": [
+        207,
+        1606,
+        491,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 95.56,
+      "bbox": [
+        328,
+        1644,
+        243,
+        43
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Ww.traijerjoes.cvi",
+      "confidence": 87.26,
+      "bbox": [
+        266,
+        1688,
+        363,
+        41
+      ]
+    }
+  ]
+}

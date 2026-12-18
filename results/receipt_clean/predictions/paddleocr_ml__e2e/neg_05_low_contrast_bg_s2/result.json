@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_low_contrast_bg_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        327.7,
+        76.8
+      ],
+      [
+        1290.2,
+        202.2
+      ],
+      [
+        1116.2,
+        1973.8
+      ],
+      [
+        238.1,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 1177.3,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 980
+    },
+    "fixes": [],
+    "time_s": 0.21
+  },
+  "text": "TKADER JOE'S\n\n0 Front Street\n\nSanta Cru?, CA 95060 sture #198 8314?5-0140 JPEN 8:CJAM T0 9:J0PM DAIIY ALE TRANSACTION WRAP 0RG Sll. THWEST CHiICK $5.99 CUT FWUITFU. MEDLFY 16 $3.99 Items in Transaction:2 Ba Tant:e? to peiy $9.98 MasterCard 98 PAYMENI CAF:] PUFCFiASE TRANSat: !(N CLSTOMER COPY DEBIT MASTERCARD ***********4702 Type: CONTACTLESS Auth Code: N64K4H MID*******13 TID: **6000 TOTAL PURCHASE $9.98 Please ratainl for Yuur 'euords N Natalie STORE TILI. TRANS DATE\n\n0193 2. 393512 09-01-2316:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S Nw.traderjoes.con",
+  "text_raw": "TKADER JOE'S\n0 Front Street\nSanta Cru?, CA 95060\nsture #198 8314?5-0140\nJPEN 8:CJAM T0 9:J0PM DAIIY\nALE TRANSACTION\nWRAP 0RG Sll. THWEST CHiICK $5.99\nCUT FWUITFU. MEDLFY 16 $3.99\nItems in Transaction:2\nBa Tant:e? to peiy $9.98\nMasterCard 98\nPAYMENI CAF:] PUFCFiASE TRANSat: !(N\nCLSTOMER COPY\nDEBIT MASTERCARD ***********4702\nType: CONTACTLESS Auth Code: N64K4H\nMID*******13 TID: **6000\nTOTAL PURCHASE $9.98\nPlease ratainl for Yuur 'euords\nN Natalie\nSTORE TILI. TRANS DATE\n0193 2. 393512 09-01-2316:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nNw.traderjoes.con",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 91.18,
+  "ocr_time_s": 3.453,
+  "prep_time_s": 0.21,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 90.05,
+      "bbox": [
+        65,
+        28,
+        860,
+        93
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0 Front Street",
+      "confidence": 97.49,
+      "bbox": [
+        329,
+        282,
+        345,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 96.51,
+      "bbox": [
+        135,
+        328,
+        616,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "sture #198 8314?5-0140",
+      "confidence": 87.71,
+      "bbox": [
+        206,
+        368,
+        578,
+        50
+      ]
+    },
+    {
+      "region": 5,
+      "text": "JPEN 8:CJAM T0 9:J0PM DAIIY",
+      "confidence": 78.28,
+      "bbox": [
+        155,
+        455,
+        600,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 97.79,
+      "bbox": [
+        318,
+        547,
+        356,
+        39
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP 0RG Sll. THWEST CHiICK $5.99",
+      "confidence": 88.18,
+      "bbox": [
+        69,
+        665,
+        887,
+        58
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FWUITFU. MEDLFY 16 $3.99",
+      "confidence": 83.19,
+      "bbox": [
+        67,
+        709,
+        889,
+        59
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 96.28,
+      "bbox": [
+        31,
+        807,
+        479,
+        40
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba Tant:e? to peiy $9.98",
+      "confidence": 83.08,
+      "bbox": [
+        33,
+        845,
+        920,
+        54
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 98",
+      "confidence": 99.58,
+      "bbox": [
+        29,
+        892,
+        918,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAF:] PUFCFiASE TRANSat: !(N",
+      "confidence": 74.8,
+      "bbox": [
+        94,
+        1017,
+        729,
+        49
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 94.31,
+      "bbox": [
+        288,
+        1061,
+        290,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 86.26,
+      "bbox": [
+        29,
+        1149,
+        920,
+        40
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 95.76,
+      "bbox": [
+        31,
+        1189,
+        922,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******13 TID: **6000",
+      "confidence": 96.0,
+      "bbox": [
+        31,
+        1230,
+        920,
+        46
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 97.58,
+      "bbox": [
+        33,
+        1270,
+        925,
+        52
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratainl for Yuur 'euords",
+      "confidence": 87.51,
+      "bbox": [
+        152,
+        1398,
+        669,
+        64
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 86.4,
+      "bbox": [
+        31,
+        1578,
+        222,
+        48
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILI. TRANS DATE",
+      "confidence": 95.81,
+      "bbox": [
+        47,
+        1616,
+        668,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2. 393512 09-01-2316:56",
+      "confidence": 94.18,
+      "bbox": [
+        67,
+        1651,
+        862,
+        65
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 95.54,
+      "bbox": [
+        224,
+        1745,
+        546,
+        46
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 97.38,
+      "bbox": [
+        363,
+        1791,
+        266,
+        41
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Nw.traderjoes.con",
+      "confidence": 88.72,
+      "bbox": [
+        296,
+        1834,
+        402,
+        46
+      ]
+    }
+  ]
+}

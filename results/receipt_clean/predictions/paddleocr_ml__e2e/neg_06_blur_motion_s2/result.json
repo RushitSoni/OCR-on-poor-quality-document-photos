@@ -1,0 +1,96 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "quality": {
+      "blur": 49.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 791
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.268
+  },
+  "text": "WA to Weile Th w EC n. 100",
+  "text_raw": "WA to\nWeile Th w\nEC\nn. 100",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 64.64,
+  "ocr_time_s": 5.012,
+  "prep_time_s": 0.268,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WA to",
+      "confidence": 53.86,
+      "bbox": [
+        578,
+        706,
+        189,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Weile Th w",
+      "confidence": 57.2,
+      "bbox": [
+        29,
+        879,
+        299,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "EC",
+      "confidence": 71.38,
+      "bbox": [
+        31,
+        966,
+        78,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "n. 100",
+      "confidence": 76.14,
+      "bbox": [
+        167,
+        1720,
+        206,
+        54
+      ]
+    }
+  ]
+}

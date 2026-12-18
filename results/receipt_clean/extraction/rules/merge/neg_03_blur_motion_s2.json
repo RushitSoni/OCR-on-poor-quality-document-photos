@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "WINDER",
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": "WINDER"
+    },
+    "notes": [
+      "only tesseract found a value (no confirmation)"
+    ]
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.537,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "2022-09-12",
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "only rapidocr found a value (no confirmation)"
+    ]
+  },
+  "address": {
+    "value": "LMI IE VAG AL",
+    "confidence": 0.123,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": "LMI IE VAG AL"
+    },
+    "notes": [
+      "only tesseract found a value (no confirmation)"
+    ]
+  },
+  "total": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  }
+}

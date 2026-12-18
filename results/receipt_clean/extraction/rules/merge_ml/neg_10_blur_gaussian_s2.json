@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_10_blur_gaussian_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "Panda Express #0833",
+    "confidence": 0.577,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "Panda Express #0833",
+      "paddleocr_ml": "Panda Epress#0833",
+      "tesseract_ml": "ΙΕ) LOE 10"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml='ΙΕ) LOE 10'"
+    ]
+  },
+  "date": {
+    "value": "2022-11-29",
+    "confidence": 0.826,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "2022-11-29",
+      "paddleocr_ml": "2022-11-29",
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Las Vegas, NV",
+    "confidence": 0.385,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "Las Vegas, NV",
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "only rapidocr_ml found a value (no confirmation)"
+    ]
+  },
+  "total": {
+    "value": 36.03,
+    "confidence": 0.885,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 36.03,
+      "paddleocr_ml": 36.03,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  }
+}

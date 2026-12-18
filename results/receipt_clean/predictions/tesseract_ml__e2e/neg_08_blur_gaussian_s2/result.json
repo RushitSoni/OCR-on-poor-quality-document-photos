@@ -1,0 +1,393 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 662
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.187
+  },
+  "text": "STARBUCKS ColdBrew:v $44.0 Blueberry Muffin $20.0 Not Hot $0.0 Dine In $0.0\n\n4.08 2\n\nttm: $5.0 by entering below activetion cum.\n\nActivetion Code: fafd2 Activation code is only valid on 2019/07/10.\n\nStartecks Card Deleces will @oire tree years after the dite of Ue last transaction.\n\nFor fwtter information. cleave visit",
+  "text_raw": "STARBUCKS\nJoram oa\nColdBrew:v $44.0\nBlueberry Muffin\n$20.0\nNot Hot $0.0\nDine In $0.0\nPert) Ce\n4.08 2\nUBAK:\nmr «$100.0 μι ὐ\nttm: $5.0\n[aioy @ Ὁ ας free col Wifi service\nby entering below activetion cum.\nMAH FQ ο Ημ μι ΕΙΠΕ\nSSID: Startuckoee Wifi\nActivetion Code: fafd2\nActivation code is only valid on 2019/07/10.\nVisit νο ο ντ ο. for acre details.\nMPAA 10S APN. AeA\nMU νο ο ντ σα\nStartecks Card Deleces will @oire\ntree years after the dite of Ue\nlast transaction.\nFor fwtter information. cleave visit\nCard. star οκ οκ\nμώοφασηκ εσας\nae σμΙκη παπα\nπμ κο πο κκ οσα\nCoffee Concests org ο) ται ted\n0200622069 20IS/07/10 12:38 4422/1008?",
+  "n_regions": 31,
+  "n_accepted": 15,
+  "n_rejected": 16,
+  "mean_conf": 76.88,
+  "ocr_time_s": 5.542,
+  "prep_time_s": 0.187,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        211,
+        92,
+        414,
+        46
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Joram oa",
+      "confidence": 42.0,
+      "bbox": [
+        238,
+        182,
+        161,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 56.0,
+      "bbox": [
+        98,
+        252,
+        533,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Muffin",
+      "confidence": 95.5,
+      "bbox": [
+        99,
+        355,
+        449,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        494,
+        423,
+        137,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 95.0,
+      "bbox": [
+        155,
+        490,
+        476,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 95.33,
+      "bbox": [
+        155,
+        557,
+        477,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Pert) Ce",
+      "confidence": 14.0,
+      "bbox": [
+        229,
+        683,
+        246,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "4.08 2",
+      "confidence": 72.0,
+      "bbox": [
+        20,
+        794,
+        613,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "UBAK:",
+      "confidence": 49.0,
+      "bbox": [
+        20,
+        833,
+        126,
+        25
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mr «$100.0 μι ὐ",
+      "confidence": 27.0,
+      "bbox": [
+        21,
+        863,
+        613,
+        29
+      ]
+    },
+    {
+      "region": 12,
+      "text": "ttm: $5.0",
+      "confidence": 56.0,
+      "bbox": [
+        20,
+        896,
+        614,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "[aioy @ Ὁ ας free col Wifi service",
+      "confidence": 47.5,
+      "bbox": [
+        46,
+        1032,
+        560,
+        29
+      ]
+    },
+    {
+      "region": 14,
+      "text": "by entering below activetion cum.",
+      "confidence": 80.0,
+      "bbox": [
+        87,
+        1067,
+        472,
+        28
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MAH FQ ο Ημ μι ΕΙΠΕ",
+      "confidence": 47.33,
+      "bbox": [
+        48,
+        1099,
+        571,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SSID: Startuckoee Wifi",
+      "confidence": 30.33,
+      "bbox": [
+        172,
+        1166,
+        305,
+        27
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activetion Code: fafd2",
+      "confidence": 67.33,
+      "bbox": [
+        159,
+        1200,
+        350,
+        26
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Activation code is only valid on 2019/07/10.",
+      "confidence": 70.43,
+      "bbox": [
+        19,
+        1267,
+        611,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Visit νο ο ντ ο. for acre details.",
+      "confidence": 48.62,
+      "bbox": [
+        47,
+        1297,
+        541,
+        37
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MPAA 10S APN. AeA",
+      "confidence": 16.0,
+      "bbox": [
+        49,
+        1334,
+        528,
+        27
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MU νο ο ντ σα",
+      "confidence": 43.0,
+      "bbox": [
+        147,
+        1367,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Startecks Card Deleces will @oire",
+      "confidence": 55.0,
+      "bbox": [
+        77,
+        1501,
+        487,
+        25
+      ]
+    },
+    {
+      "region": 23,
+      "text": "tree years after the dite of Ue",
+      "confidence": 76.43,
+      "bbox": [
+        105,
+        1530,
+        457,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "last transaction.",
+      "confidence": 88.0,
+      "bbox": [
+        220,
+        1568,
+        228,
+        25
+      ]
+    },
+    {
+      "region": 25,
+      "text": "For fwtter information. cleave visit",
+      "confidence": 56.2,
+      "bbox": [
+        76,
+        1601,
+        515,
+        25
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Card. star οκ οκ",
+      "confidence": 29.0,
+      "bbox": [
+        187,
+        1629,
+        291,
+        39
+      ]
+    },
+    {
+      "region": 27,
+      "text": "μώοφασηκ εσας",
+      "confidence": 2.5,
+      "bbox": [
+        94,
+        1700,
+        466,
+        27
+      ]
+    },
+    {
+      "region": 28,
+      "text": "ae σμΙκη παπα",
+      "confidence": 23.33,
+      "bbox": [
+        122,
+        1734,
+        388,
+        26
+      ]
+    },
+    {
+      "region": 29,
+      "text": "πμ κο πο κκ οσα",
+      "confidence": 23.2,
+      "bbox": [
+        107,
+        1762,
+        389,
+        38
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Coffee Concests org ο) ται ted",
+      "confidence": 24.0,
+      "bbox": [
+        76,
+        1829,
+        494,
+        36
+      ]
+    },
+    {
+      "region": 31,
+      "text": "0200622069 20IS/07/10 12:38 4422/1008?",
+      "confidence": 29.5,
+      "bbox": [
+        21,
+        1865,
+        614,
+        26
+      ]
+    }
+  ]
+}

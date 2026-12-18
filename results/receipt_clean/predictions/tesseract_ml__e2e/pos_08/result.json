@@ -1,0 +1,373 @@
+{
+  "image_id": "pos_08",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 1722.0,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 684
+    },
+    "fixes": [],
+    "time_s": 0.106
+  },
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:yv $44.0\n\n1 Blueberry Muffin\n\n$20.0\n\n1 Not Hot $0.0\n\n1 Dine In $0.0\n\n$64.0 Pe 2 ($100. 0 $64.0 找 回 ; $36.0 Enjoy a 30-minute free cs] Wi-Fi service by entering below activation code.\n\n還 入 以 下 啟動 全 可 享 30 分 鐘 免 費 CS1 Wi -F UI SSID: StarbucksHk WiF1 Activation Code: fx68fd82 Activation cade 15 only valid on 2019/07/10.\n\nVisit ww.cslwifi.com for more details.\n\n請 於 2019/07/10 當 天 使用 啟動 碼 , 否則 無 效 , 詳情 請 瀏覽 www.CSIW1f1.C0fm Please note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit 由 2019 年 5 月 | 日 起 , 星巴克 PERRIS 詳情 請 瀏覽 ard.StarbuckSs,C0m,hk Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:yv $44.0\n1 Blueberry Muffin\n$20.0\n1 Not Hot $0.0\n1 Dine In $0.0\n$64.0\nER\nPe 2 ($100. 0 $64.0\n找 回 ; $36.0\nEnjoy a 30-minute free cs] Wi-Fi service\nby entering below activation code.\n還 入 以 下 啟動 全 可 享 30 分 鐘 免 費 CS1 Wi -F UI\nSSID: StarbucksHk WiF1\nActivation Code: fx68fd82\nActivation cade 15 only valid on 2019/07/10.\nVisit ww.cslwifi.com for more details.\n請 於 2019/07/10 當 天 使用 啟動 碼 , 否則 無 效 ,\n詳情 請 瀏覽 www.CSIW1f1.C0fm\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard. starbucks. com. hk\n由 2019 年 5 月 | 日 起 , 星巴克 PERRIS\n2550 REG =F EU AM.\n詳情 請 瀏覽 ard.StarbuckSs,C0m,hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 31,
+  "n_accepted": 28,
+  "n_rejected": 3,
+  "mean_conf": 87.26,
+  "ocr_time_s": 3.727,
+  "prep_time_s": 0.106,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        218,
+        83,
+        442,
+        47
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        249,
+        180,
+        160,
+        27
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:yv $44.0",
+      "confidence": 69.67,
+      "bbox": [
+        19,
+        250,
+        635,
+        55
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 90.0,
+      "bbox": [
+        19,
+        357,
+        548,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 96.0,
+      "bbox": [
+        514,
+        429,
+        140,
+        53
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Not Hot $0.0",
+      "confidence": 88.0,
+      "bbox": [
+        79,
+        499,
+        575,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 88.75,
+      "bbox": [
+        78,
+        570,
+        576,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "$64.0",
+      "confidence": 91.0,
+      "bbox": [
+        587,
+        747,
+        70,
+        27
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ER",
+      "confidence": 8.0,
+      "bbox": [
+        236,
+        799,
+        362,
+        3
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pe 2 ($100. 0 $64.0",
+      "confidence": 60.8,
+      "bbox": [
+        18,
+        855,
+        639,
+        62
+      ]
+    },
+    {
+      "region": 11,
+      "text": "找 回 ; $36.0",
+      "confidence": 91.25,
+      "bbox": [
+        18,
+        923,
+        639,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Enjoy a 30-minute free cs] Wi-Fi service",
+      "confidence": 91.57,
+      "bbox": [
+        45,
+        1064,
+        583,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "by entering below activation code.",
+      "confidence": 95.4,
+      "bbox": [
+        89,
+        1100,
+        491,
+        29
+      ]
+    },
+    {
+      "region": 14,
+      "text": "還 入 以 下 啟動 全 可 享 30 分 鐘 免 費 CS1 Wi -F UI",
+      "confidence": 61.0,
+      "bbox": [
+        46,
+        1131,
+        597,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SSID: StarbucksHk WiF1",
+      "confidence": 77.67,
+      "bbox": [
+        177,
+        1206,
+        317,
+        26
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Activation Code: fx68fd82",
+      "confidence": 79.67,
+      "bbox": [
+        163,
+        1240,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activation cade 15 only valid on 2019/07/10.",
+      "confidence": 90.29,
+      "bbox": [
+        17,
+        1312,
+        636,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Visit ww.cslwifi.com for more details.",
+      "confidence": 91.6,
+      "bbox": [
+        46,
+        1346,
+        564,
+        27
+      ]
+    },
+    {
+      "region": 19,
+      "text": "請 於 2019/07/10 當 天 使用 啟動 碼 , 否則 無 效 ,",
+      "confidence": 89.77,
+      "bbox": [
+        48,
+        1377,
+        567,
+        41
+      ]
+    },
+    {
+      "region": 20,
+      "text": "詳情 請 瀏覽 www.CSIW1f1.C0fm",
+      "confidence": 78.75,
+      "bbox": [
+        150,
+        1411,
+        378,
+        41
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 95.57,
+      "bbox": [
+        76,
+        1521,
+        534,
+        27
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 95.0,
+      "bbox": [
+        76,
+        1556,
+        509,
+        27
+      ]
+    },
+    {
+      "region": 23,
+      "text": "three years after the date of the",
+      "confidence": 95.86,
+      "bbox": [
+        105,
+        1591,
+        481,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "last transaction.",
+      "confidence": 94.0,
+      "bbox": [
+        225,
+        1626,
+        239,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "For further information, please visit",
+      "confidence": 95.8,
+      "bbox": [
+        75,
+        1661,
+        539,
+        27
+      ]
+    },
+    {
+      "region": 26,
+      "text": "card. starbucks. com. hk",
+      "confidence": 13.5,
+      "bbox": [
+        192,
+        1693,
+        310,
+        38
+      ]
+    },
+    {
+      "region": 27,
+      "text": "由 2019 年 5 月 | 日 起 , 星巴克 PERRIS",
+      "confidence": 79.91,
+      "bbox": [
+        94,
+        1761,
+        489,
+        54
+      ]
+    },
+    {
+      "region": 28,
+      "text": "2550 REG =F EU AM.",
+      "confidence": 40.8,
+      "bbox": [
+        238,
+        1797,
+        299,
+        39
+      ]
+    },
+    {
+      "region": 29,
+      "text": "詳情 請 瀏覽 ard.StarbuckSs,C0m,hk",
+      "confidence": 77.5,
+      "bbox": [
+        108,
+        1831,
+        448,
+        40
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 93.0,
+      "bbox": [
+        76,
+        1906,
+        510,
+        27
+      ]
+    },
+    {
+      "region": 31,
+      "text": "0200622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 94.5,
+      "bbox": [
+        17,
+        1940,
+        641,
+        27
+      ]
+    }
+  ]
+}

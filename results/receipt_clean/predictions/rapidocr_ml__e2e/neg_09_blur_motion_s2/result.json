@@ -1,0 +1,206 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 105.9,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": -2.49,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.199
+  },
+  "text": "44=46 ReGHAung=NF,67461 496/220 22102 1% Pre1号 31,80 9 IHHESS\n\n0.331 10,50 8\n\n24,461 VeFS 1,500 SUMME EUR 221,30 BAR=Zahiung 2；2b)8 WedeFehen 通g11eh g诗ffnet",
+  "text_raw": "44=46\nReGHAung=NF,67461\n496/220 22102 1%\nPre1号\n31,80 9\nIHHESS\n0.331 10,50 8\n24,461\nVeFS 1,500\nSUMME EUR 221,30\nBAR=Zahiung\n2；2b)8\nWedeFehen\n通g11eh g诗ffnet",
+  "n_regions": 14,
+  "n_accepted": 14,
+  "n_rejected": 0,
+  "mean_conf": 75.45,
+  "ocr_time_s": 1.321,
+  "prep_time_s": 0.199,
+  "regions": [
+    {
+      "region": 1,
+      "text": "44=46",
+      "confidence": 99.44,
+      "bbox": [
+        189,
+        119,
+        100,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ReGHAung=NF,67461",
+      "confidence": 73.77,
+      "bbox": [
+        22,
+        283,
+        226,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "496/220 22102 1%",
+      "confidence": 76.04,
+      "bbox": [
+        16,
+        321,
+        308,
+        83
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pre1号",
+      "confidence": 63.1,
+      "bbox": [
+        394,
+        450,
+        74,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "31,80 9",
+      "confidence": 70.67,
+      "bbox": [
+        395,
+        495,
+        96,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "IHHESS",
+      "confidence": 73.8,
+      "bbox": [
+        150,
+        638,
+        77,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "0.331 10,50 8",
+      "confidence": 82.96,
+      "bbox": [
+        126,
+        686,
+        368,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "24,461",
+      "confidence": 71.04,
+      "bbox": [
+        134,
+        756,
+        116,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "VeFS 1,500",
+      "confidence": 81.28,
+      "bbox": [
+        123,
+        808,
+        369,
+        43
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SUMME EUR 221,30",
+      "confidence": 98.6,
+      "bbox": [
+        22,
+        854,
+        449,
+        70
+      ]
+    },
+    {
+      "region": 11,
+      "text": "BAR=Zahiung",
+      "confidence": 83.2,
+      "bbox": [
+        21,
+        1019,
+        146,
+        45
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2；2b)8",
+      "confidence": 51.58,
+      "bbox": [
+        18,
+        1063,
+        202,
+        76
+      ]
+    },
+    {
+      "region": 13,
+      "text": "WedeFehen",
+      "confidence": 69.9,
+      "bbox": [
+        252,
+        1141,
+        166,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "通g11eh g诗ffnet",
+      "confidence": 60.91,
+      "bbox": [
+        264,
+        1187,
+        225,
+        43
+      ]
+    }
+  ]
+}

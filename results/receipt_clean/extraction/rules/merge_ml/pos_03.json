@@ -1,0 +1,64 @@
+{
+  "image_id": "pos_03",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "QOPONOFIKR ANODEIEH- ENAPEH KOINQOENHE ENIXEIPHEH",
+    "confidence": 0.358,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "QOPONOFIKR ANODEIEH- ENAPEH KOINQOENHE ENIXEIPHEH",
+      "paddleocr_ml": "00P000T TK! AIDOE1=H ENAP:H",
+      "tesseract_ml": "QOPONOTTKK ARUOEL=H - ENAPZH ."
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: paddleocr_ml='00P000T TK! AIDOE1=H ENAP:H'; tesseract_ml='QOPONOTTKK ARUOEL=H - ENAPZH .'"
+    ]
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.57,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "2022-09-12",
+      "paddleocr_ml": "2022-12-09",
+      "tesseract_ml": "2022-09-12"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: paddleocr_ml='2022-12-09'"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 0.401,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 4.7,
+      "paddleocr_ml": 4.7,
+      "tesseract_ml": 18.0
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml=18.0"
+    ]
+  }
+}

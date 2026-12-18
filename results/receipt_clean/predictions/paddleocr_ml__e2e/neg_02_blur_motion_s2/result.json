@@ -1,0 +1,162 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.213
+  },
+  "text": "WHOLE FOODS NARKET SESODEN F S DiR DRA SEAON BSSRR",
+  "text_raw": "WHOLE\nFOODS\nNARKET\nSESODEN F\nS\n日月\nDiR\nDRA\nSEAON\nBSSRR",
+  "n_regions": 10,
+  "n_accepted": 9,
+  "n_rejected": 1,
+  "mean_conf": 67.74,
+  "ocr_time_s": 4.511,
+  "prep_time_s": 0.213,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.83,
+      "bbox": [
+        117,
+        54,
+        292,
+        75
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.68,
+      "bbox": [
+        129,
+        122,
+        286,
+        77
+      ]
+    },
+    {
+      "region": 3,
+      "text": "NARKET",
+      "confidence": 86.86,
+      "bbox": [
+        165,
+        207,
+        195,
+        28
+      ]
+    },
+    {
+      "region": 4,
+      "text": "SESODEN F",
+      "confidence": 55.94,
+      "bbox": [
+        22,
+        440,
+        461,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "S",
+      "confidence": 51.27,
+      "bbox": [
+        290,
+        590,
+        65,
+        28
+      ]
+    },
+    {
+      "region": 6,
+      "text": "日月",
+      "confidence": 52.59,
+      "bbox": [
+        346,
+        734,
+        55,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "DiR",
+      "confidence": 58.75,
+      "bbox": [
+        22,
+        933,
+        55,
+        31
+      ]
+    },
+    {
+      "region": 8,
+      "text": "DRA",
+      "confidence": 50.15,
+      "bbox": [
+        368,
+        1108,
+        111,
+        28
+      ]
+    },
+    {
+      "region": 9,
+      "text": "SEAON",
+      "confidence": 56.71,
+      "bbox": [
+        18,
+        1180,
+        134,
+        28
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BSSRR",
+      "confidence": 50.48,
+      "bbox": [
+        67,
+        1572,
+        386,
+        30
+      ]
+    }
+  ]
+}

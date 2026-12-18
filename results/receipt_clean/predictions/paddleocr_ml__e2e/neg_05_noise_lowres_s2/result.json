@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "quality": {
+      "blur": 957.1,
+      "brightness": 253.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.122
+  },
+  "text": "TKADER JOE'S\n\n00 Front Street\n\nSanta Cru CA 95060 Store #0193831-425-0140 TPEN BASAT S:UOPN DSTE ALETRANSACTION WRAP ORG SOTHWEST CHICK $5.99 FRUF!I MEDEEY TE $3.99 Items inTransaction:2 Balance to pay $9.98 MasterCard $9.98 PAYMENE CAFDPURCHASE TRANSACON CLSTOMER COPY DEBIT MASTERCARD ***********4702 Type:CONTAC.ESS Auth Code N64K4H MID*******313 To? *6000 TOTAL PURCHASE $9.98 Tatam for you NNatalie STORE TILL TRANS. DATE\n\n0193 393512 09-01-2316:56\n\nTAANK FIF SHOPPING A TRADER JOE'S ww.traderjoes.com",
+  "text_raw": "TKADER JOE'S\n00 Front Street\nSanta Cru CA 95060\nStore #0193831-425-0140\nTPEN BASAT S:UOPN DSTE\nALETRANSACTION\nWRAP ORG SOTHWEST CHICK $5.99\nFRUF!I MEDEEY TE $3.99\nItems inTransaction:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENE CAFDPURCHASE TRANSACON\nCLSTOMER COPY\nDEBIT MASTERCARD ***********4702\nType:CONTAC.ESS Auth Code N64K4H\nMID*******313 To? *6000\nTOTAL PURCHASE $9.98\nTatam for you\nNNatalie\nSTORE TILL TRANS. DATE\n0193 393512 09-01-2316:56\nTAANK FIF SHOPPING A\nTRADER JOE'S\nww.traderjoes.com",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 90.96,
+  "ocr_time_s": 3.572,
+  "prep_time_s": 0.122,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 92.3,
+      "bbox": [
+        53,
+        22,
+        635,
+        71
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 86.1,
+      "bbox": [
+        240,
+        215,
+        263,
+        38
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru CA 95060",
+      "confidence": 94.42,
+      "bbox": [
+        104,
+        248,
+        456,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193831-425-0140",
+      "confidence": 94.82,
+      "bbox": [
+        159,
+        281,
+        421,
+        33
+      ]
+    },
+    {
+      "region": 5,
+      "text": "TPEN BASAT S:UOPN DSTE",
+      "confidence": 72.79,
+      "bbox": [
+        121,
+        344,
+        443,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALETRANSACTION",
+      "confidence": 94.21,
+      "bbox": [
+        240,
+        411,
+        262,
+        34
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOTHWEST CHICK $5.99",
+      "confidence": 89.99,
+      "bbox": [
+        58,
+        502,
+        654,
+        43
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRUF!I MEDEEY TE $3.99",
+      "confidence": 80.45,
+      "bbox": [
+        121,
+        537,
+        591,
+        41
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items inTransaction:2",
+      "confidence": 92.92,
+      "bbox": [
+        28,
+        608,
+        353,
+        31
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 96.11,
+      "bbox": [
+        24,
+        638,
+        684,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.46,
+      "bbox": [
+        26,
+        671,
+        682,
+        34
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENE CAFDPURCHASE TRANSACON",
+      "confidence": 87.44,
+      "bbox": [
+        75,
+        770,
+        532,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 94.56,
+      "bbox": [
+        214,
+        800,
+        214,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 89.02,
+      "bbox": [
+        26,
+        865,
+        679,
+        31
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type:CONTAC.ESS Auth Code N64K4H",
+      "confidence": 94.92,
+      "bbox": [
+        26,
+        896,
+        680,
+        35
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******313 To? *6000",
+      "confidence": 90.67,
+      "bbox": [
+        24,
+        926,
+        682,
+        39
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 93.93,
+      "bbox": [
+        26,
+        960,
+        685,
+        37
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Tatam for you",
+      "confidence": 80.73,
+      "bbox": [
+        234,
+        1057,
+        248,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "NNatalie",
+      "confidence": 97.07,
+      "bbox": [
+        23,
+        1185,
+        167,
+        37
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL TRANS. DATE",
+      "confidence": 94.69,
+      "bbox": [
+        38,
+        1215,
+        494,
+        39
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-2316:56",
+      "confidence": 98.41,
+      "bbox": [
+        55,
+        1251,
+        633,
+        35
+      ]
+    },
+    {
+      "region": 22,
+      "text": "TAANK FIF SHOPPING A",
+      "confidence": 82.07,
+      "bbox": [
+        171,
+        1316,
+        401,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 95.65,
+      "bbox": [
+        272,
+        1348,
+        198,
+        35
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderjoes.com",
+      "confidence": 90.31,
+      "bbox": [
+        222,
+        1384,
+        295,
+        31
+      ]
+    }
+  ]
+}

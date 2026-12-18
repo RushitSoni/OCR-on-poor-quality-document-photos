@@ -1,0 +1,72 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "quality": {
+      "blur": 189.4,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 0.286
+  },
+  "text": "MARKET Thanke for Foode Market",
+  "text_raw": "MARKET\nThanke for Foode Market",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 95.12,
+  "ocr_time_s": 0.816,
+  "prep_time_s": 0.286,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MARKET",
+      "confidence": 99.9,
+      "bbox": [
+        288,
+        157,
+        374,
+        78
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Thanke for Foode Market",
+      "confidence": 90.33,
+      "bbox": [
+        36,
+        1787,
+        850,
+        72
+      ]
+    }
+  ]
+}

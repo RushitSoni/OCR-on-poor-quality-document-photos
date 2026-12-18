@@ -1,0 +1,558 @@
+{
+  "image_id": "neg_10_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.987,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        89.6
+      ],
+      [
+        1047.0,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        496.6,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 8.8,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 610
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.191
+  },
+  "text": "n PURCHASE Panda Express #0833 Las Vegas,NV (702)369-1108 11/29/20226:12:48PM -TOGO- Order: 502320 Server:iBrendaM 12.80 FRIED RICE-1/2 FRIED RICE-1/2 BROCCOLI BEEF HY VT SRDP 1.25 CXN EGG ROLL 1Small Entree 0.00 CXN EGG ROLL 2.00\n\n1 SMALL DRINK 2.80\n\n1 Plate 11.30\n\nFRIED RICE-1/2 FRIED RICE-1/2 ORANGECKN BROCCOLI BEEF\n\n1 MEDIUM DRINK 3.10\n\nSubfotal 33.25 TAX 2.78 Total 36.03 Master Card 36.03 Acct:1000000014702 AuthCode:NCLCCI *Card detalls below EV: Contactless APL:DEBIT MASTERCARD AID:A0000000041010\n\n1 WE'D LOVE TO 1\n\n1 HEAR FROM YOU! 1\n\nShare your thoughtsandreceive aFreeSmall A La CarteEntree w/purchaseofa 2-entreePlate.\n\nWithin 2 days.go to pandaexpress.com/feecback.\n\n2922-0232-5330-0081-1812-03 *EmalladdressIs requtredto recelve the coupon code for partictpating In the survey.\n\nJointhe Panda team!\n\nGeneralManager with $10okpotential PandaCareers.com * Customer Copy*",
+  "text_raw": "n PURCHASE\nPanda Express #0833\nLas Vegas,NV\n(702)369-1108\n11/29/20226:12:48PM -TOGO-\nOrder: 502320 Server:iBrendaM\n12.80\nFRIED RICE-1/2\nFRIED RICE-1/2\nBROCCOLI BEEF\nHY VT SRDP 1.25\nCXN EGG ROLL\n1Small Entree 0.00\nCXN EGG ROLL 2.00\n1 SMALL DRINK 2.80\n1 Plate 11.30\nFRIED RICE-1/2\nFRIED RICE-1/2\nORANGECKN\nBROCCOLI BEEF\n1 MEDIUM DRINK 3.10\nSubfotal 33.25\nTAX 2.78\nTotal 36.03\nMaster Card 36.03\nAcct:1000000014702\nAuthCode:NCLCCI\n*Card detalls below\nEV: Contactless\nAPL:DEBIT MASTERCARD\nAID:A0000000041010\n1 WE'D LOVE TO 1\n1 HEAR FROM YOU! 1\nShare your thoughtsandreceive\naFreeSmall A La CarteEntree\nw/purchaseofa 2-entreePlate.\nWithin 2 days.go to\npandaexpress.com/feecback.\n2922-0232-5330-0081-1812-03\n*EmalladdressIs requtredto\nrecelve the coupon code for\npartictpating In the survey.\nJointhe Panda team!\nGeneralManager with $10okpotential\nPandaCareers.com\n* Customer Copy*",
+  "n_regions": 46,
+  "n_accepted": 46,
+  "n_rejected": 0,
+  "mean_conf": 95.55,
+  "ocr_time_s": 3.284,
+  "prep_time_s": 0.191,
+  "regions": [
+    {
+      "region": 1,
+      "text": "n PURCHASE",
+      "confidence": 96.46,
+      "bbox": [
+        230,
+        18,
+        209,
+        67
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0833",
+      "confidence": 98.3,
+      "bbox": [
+        185,
+        103,
+        276,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Las Vegas,NV",
+      "confidence": 92.08,
+      "bbox": [
+        227,
+        155,
+        204,
+        33
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(702)369-1108",
+      "confidence": 99.77,
+      "bbox": [
+        232,
+        183,
+        185,
+        31
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/20226:12:48PM -TOGO-",
+      "confidence": 93.9,
+      "bbox": [
+        24,
+        232,
+        559,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order: 502320 Server:iBrendaM",
+      "confidence": 96.09,
+      "bbox": [
+        25,
+        261,
+        559,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12.80",
+      "confidence": 99.95,
+      "bbox": [
+        504,
+        316,
+        79,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2",
+      "confidence": 97.74,
+      "bbox": [
+        131,
+        344,
+        203,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-1/2",
+      "confidence": 99.87,
+      "bbox": [
+        132,
+        369,
+        202,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLI BEEF",
+      "confidence": 98.13,
+      "bbox": [
+        133,
+        399,
+        185,
+        28
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HY VT SRDP 1.25",
+      "confidence": 92.93,
+      "bbox": [
+        131,
+        423,
+        452,
+        36
+      ]
+    },
+    {
+      "region": 12,
+      "text": "CXN EGG ROLL",
+      "confidence": 91.96,
+      "bbox": [
+        129,
+        449,
+        178,
+        34
+      ]
+    },
+    {
+      "region": 13,
+      "text": "1Small Entree 0.00",
+      "confidence": 94.81,
+      "bbox": [
+        63,
+        474,
+        521,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "CXN EGG ROLL 2.00",
+      "confidence": 97.3,
+      "bbox": [
+        130,
+        503,
+        454,
+        37
+      ]
+    },
+    {
+      "region": 15,
+      "text": "1 SMALL DRINK 2.80",
+      "confidence": 99.03,
+      "bbox": [
+        61,
+        528,
+        523,
+        39
+      ]
+    },
+    {
+      "region": 16,
+      "text": "1 Plate 11.30",
+      "confidence": 95.75,
+      "bbox": [
+        63,
+        557,
+        520,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "FRIED RICE-1/2",
+      "confidence": 96.7,
+      "bbox": [
+        129,
+        582,
+        206,
+        36
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FRIED RICE-1/2",
+      "confidence": 99.62,
+      "bbox": [
+        129,
+        609,
+        204,
+        36
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ORANGECKN",
+      "confidence": 95.22,
+      "bbox": [
+        130,
+        637,
+        150,
+        33
+      ]
+    },
+    {
+      "region": 20,
+      "text": "BROCCOLI BEEF",
+      "confidence": 99.18,
+      "bbox": [
+        130,
+        665,
+        187,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "1 MEDIUM DRINK 3.10",
+      "confidence": 97.55,
+      "bbox": [
+        63,
+        691,
+        520,
+        37
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Subfotal 33.25",
+      "confidence": 86.83,
+      "bbox": [
+        240,
+        743,
+        342,
+        39
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TAX 2.78",
+      "confidence": 99.22,
+      "bbox": [
+        240,
+        771,
+        343,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Total 36.03",
+      "confidence": 97.06,
+      "bbox": [
+        237,
+        796,
+        351,
+        65
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Master Card 36.03",
+      "confidence": 98.94,
+      "bbox": [
+        234,
+        874,
+        353,
+        64
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Acct:1000000014702",
+      "confidence": 94.31,
+      "bbox": [
+        241,
+        930,
+        243,
+        33
+      ]
+    },
+    {
+      "region": 27,
+      "text": "AuthCode:NCLCCI",
+      "confidence": 94.47,
+      "bbox": [
+        241,
+        957,
+        213,
+        31
+      ]
+    },
+    {
+      "region": 28,
+      "text": "*Card detalls below",
+      "confidence": 91.02,
+      "bbox": [
+        240,
+        983,
+        271,
+        35
+      ]
+    },
+    {
+      "region": 29,
+      "text": "EV: Contactless",
+      "confidence": 96.66,
+      "bbox": [
+        20,
+        1037,
+        230,
+        33
+      ]
+    },
+    {
+      "region": 30,
+      "text": "APL:DEBIT MASTERCARD",
+      "confidence": 96.15,
+      "bbox": [
+        20,
+        1064,
+        298,
+        33
+      ]
+    },
+    {
+      "region": 31,
+      "text": "AID:A0000000041010",
+      "confidence": 99.63,
+      "bbox": [
+        19,
+        1090,
+        273,
+        36
+      ]
+    },
+    {
+      "region": 32,
+      "text": "1 WE'D LOVE TO 1",
+      "confidence": 92.48,
+      "bbox": [
+        61,
+        1195,
+        518,
+        63
+      ]
+    },
+    {
+      "region": 33,
+      "text": "1 HEAR FROM YOU! 1",
+      "confidence": 86.7,
+      "bbox": [
+        61,
+        1251,
+        517,
+        56
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Share your thoughtsandreceive",
+      "confidence": 96.96,
+      "bbox": [
+        99,
+        1300,
+        440,
+        39
+      ]
+    },
+    {
+      "region": 35,
+      "text": "aFreeSmall A La CarteEntree",
+      "confidence": 93.98,
+      "bbox": [
+        99,
+        1329,
+        426,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "w/purchaseofa 2-entreePlate.",
+      "confidence": 97.5,
+      "bbox": [
+        99,
+        1357,
+        436,
+        34
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Within 2 days.go to",
+      "confidence": 93.97,
+      "bbox": [
+        167,
+        1384,
+        290,
+        36
+      ]
+    },
+    {
+      "region": 38,
+      "text": "pandaexpress.com/feecback.",
+      "confidence": 98.01,
+      "bbox": [
+        141,
+        1414,
+        366,
+        30
+      ]
+    },
+    {
+      "region": 39,
+      "text": "2922-0232-5330-0081-1812-03",
+      "confidence": 99.42,
+      "bbox": [
+        128,
+        1488,
+        381,
+        36
+      ]
+    },
+    {
+      "region": 40,
+      "text": "*EmalladdressIs requtredto",
+      "confidence": 86.26,
+      "bbox": [
+        113,
+        1540,
+        412,
+        38
+      ]
+    },
+    {
+      "region": 41,
+      "text": "recelve the coupon code for",
+      "confidence": 93.91,
+      "bbox": [
+        124,
+        1572,
+        383,
+        31
+      ]
+    },
+    {
+      "region": 42,
+      "text": "partictpating In the survey.",
+      "confidence": 91.32,
+      "bbox": [
+        111,
+        1596,
+        395,
+        37
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Jointhe Panda team!",
+      "confidence": 95.96,
+      "bbox": [
+        181,
+        1701,
+        285,
+        36
+      ]
+    },
+    {
+      "region": 44,
+      "text": "GeneralManager with $10okpotential",
+      "confidence": 92.22,
+      "bbox": [
+        58,
+        1726,
+        531,
+        40
+      ]
+    },
+    {
+      "region": 45,
+      "text": "PandaCareers.com",
+      "confidence": 97.88,
+      "bbox": [
+        207,
+        1757,
+        233,
+        34
+      ]
+    },
+    {
+      "region": 46,
+      "text": "* Customer Copy*",
+      "confidence": 91.88,
+      "bbox": [
+        189,
+        1833,
+        256,
+        63
+      ]
+    }
+  ]
+}

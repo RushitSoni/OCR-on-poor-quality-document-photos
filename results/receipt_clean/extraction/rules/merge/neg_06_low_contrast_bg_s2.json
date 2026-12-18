@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_06_low_contrast_bg_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Pho Viet UG & Co. KG",
+    "confidence": 0.9,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Pho Viet UG & Co. KG",
+      "paddleocr": "Pho Viet UG & CoKG",
+      "tesseract": "Pho Viet UG & Co. KG"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-06-30",
+    "confidence": 0.932,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2023-06-30",
+      "paddleocr": "2023-06-30",
+      "tesseract": "2023-06-30"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Katharinenstr.15, 04109 Leipzig",
+    "confidence": 0.89,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Katharinenstr.15, 04109 Leipzig",
+      "paddleocr": "Katharinenstr.15, 04109 Leipzig",
+      "tesseract": "Katharinenstr.15, 04109 Leipzig"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 30.6,
+    "confidence": 0.867,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 30.6,
+      "paddleocr": 30.6,
+      "tesseract": 30.6
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

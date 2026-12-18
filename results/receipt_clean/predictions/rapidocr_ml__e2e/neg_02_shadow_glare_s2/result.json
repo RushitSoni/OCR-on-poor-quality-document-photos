@@ -1,0 +1,646 @@
+{
+  "image_id": "neg_02_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.959,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        66.6
+      ],
+      [
+        1029.1,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 409.9,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 518
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.199
+  },
+  "text": "WHOLE FOODS MARKET Franklin FRK\n\n1765 California St\n\nSan Francisco, CA 94109 415-674-0500 BERRY AND MANGO\n\n0.78 1b @ $8.99 /1b $7.01 F\n\nSCHG SCONE RSPBRY $5.99 F HOT BAR\n\n0.94 1b @ $9.99 /1b $9.39 T\n\nTare Weight 0.11 1b Subtotal: $22.39 Net Sales: $22.39 Tax 8.50% $0.80 Total: $23.19 Sold Items: 3 Paid: MasterCard $23.19 04/08/2019 15:53:20 MID:001899898 TID: 1 201246 CREDIT CARD PURCHASE CARD #: XXXXXXXXXXXX2825 Chip Card: Debit MasterCard Chip Card AID: A0000000041010 ATC: 0206 TC: DE5249DBAD3DCAF1 TSI:E800 ARC: NZUDIY INVOICE: 500100364 Approval Code: NZUDIY Entry Method: Cntctless Modde: Issuer SALE AMOUNT $23.19 APPROVED BY ISSUER Save $10 on your next $20 purchase when you sign-up for a free Amazon Prime trial at amazon.com/wholefoods10 by April 30th Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa.\n\nLearn more at amazon.com/amazonvisa HOW WAS YOUR SHOPPING EXPERIENCE?\n\nGo to: http://www.wfm.com/feedback ENTER FOR A CHANCE TO WIN A $250 GIFT CARD (2187757) 10044\n\n201 8077 04/08/2019 03:53 PM\n\n629010044201807704082019 351HZ2YVLH Thanks for shopping at Whole Foods Market WholeFoodsMarket.com",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nFranklin FRK\n1765 California St\nSan Francisco, CA 94109\n415-674-0500\nBERRY AND MANGO\n0.78 1b @ $8.99 /1b $7.01 F\nSCHG SCONE RSPBRY $5.99 F\nHOT BAR\n0.94 1b @ $9.99 /1b $9.39 T\nTare Weight 0.11 1b\nSubtotal: $22.39\nNet Sales: $22.39\nTax 8.50% $0.80\nTotal: $23.19\nSold Items: 3\nPaid:\nMasterCard $23.19\n04/08/2019 15:53:20\nMID:001899898 TID: 1\n201246\nCREDIT CARD\nPURCHASE\nCARD #: XXXXXXXXXXXX2825\nChip Card: Debit MasterCard\nChip Card AID: A0000000041010\nATC: 0206\nTC: DE5249DBAD3DCAF1\nTSI:E800 ARC: NZUDIY\nINVOICE: 500100364\nApproval Code: NZUDIY\nEntry Method: Cntctless\nModde: Issuer\nSALE AMOUNT $23.19\nAPPROVED BY ISSUER\n****************************************\nSave $10 on your next $20 purchase when\nyou sign-up for a free Amazon Prime trial\nat amazon.com/wholefoods10 by April 30th\nEarn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa.\nLearn more at amazon.com/amazonvisa\n****************************\nHOW WAS YOUR SHOPPING EXPERIENCE?\nGo to: http://www.wfm.com/feedback\nENTER FOR A CHANCE TO WIN A $250 GIFT CARD\n(2187757) 10044\n201 8077 04/08/2019 03:53 PM\n629010044201807704082019\n351HZ2YVLH\nThanks for shopping at Whole Foods Market\nWholeFoodsMarket.com",
+  "n_regions": 54,
+  "n_accepted": 52,
+  "n_rejected": 2,
+  "mean_conf": 99.09,
+  "ocr_time_s": 3.957,
+  "prep_time_s": 0.199,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.59,
+      "bbox": [
+        102,
+        12,
+        327,
+        134
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.98,
+      "bbox": [
+        127,
+        120,
+        286,
+        87
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 99.98,
+      "bbox": [
+        164,
+        204,
+        198,
+        36
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Franklin FRK",
+      "confidence": 98.0,
+      "bbox": [
+        192,
+        272,
+        145,
+        33
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 California St",
+      "confidence": 99.21,
+      "bbox": [
+        162,
+        296,
+        206,
+        33
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San Francisco, CA 94109",
+      "confidence": 98.5,
+      "bbox": [
+        126,
+        322,
+        265,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 100.0,
+      "bbox": [
+        194,
+        349,
+        141,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AND MANGO",
+      "confidence": 99.87,
+      "bbox": [
+        25,
+        395,
+        176,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0.78 1b @ $8.99 /1b $7.01 F",
+      "confidence": 96.73,
+      "bbox": [
+        47,
+        420,
+        434,
+        35
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SCHG SCONE RSPBRY $5.99 F",
+      "confidence": 99.04,
+      "bbox": [
+        25,
+        444,
+        456,
+        36
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HOT BAR",
+      "confidence": 99.99,
+      "bbox": [
+        25,
+        470,
+        88,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.94 1b @ $9.99 /1b $9.39 T",
+      "confidence": 94.6,
+      "bbox": [
+        47,
+        493,
+        433,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tare Weight 0.11 1b",
+      "confidence": 99.03,
+      "bbox": [
+        48,
+        518,
+        220,
+        33
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Subtotal: $22.39",
+      "confidence": 99.96,
+      "bbox": [
+        137,
+        544,
+        320,
+        34
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net Sales: $22.39",
+      "confidence": 99.98,
+      "bbox": [
+        137,
+        569,
+        320,
+        33
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.50% $0.80",
+      "confidence": 99.99,
+      "bbox": [
+        137,
+        594,
+        320,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Total: $23.19",
+      "confidence": 99.93,
+      "bbox": [
+        182,
+        618,
+        276,
+        35
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold Items: 3",
+      "confidence": 99.98,
+      "bbox": [
+        180,
+        643,
+        277,
+        33
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Paid:",
+      "confidence": 99.98,
+      "bbox": [
+        134,
+        667,
+        65,
+        34
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard $23.19",
+      "confidence": 99.96,
+      "bbox": [
+        135,
+        693,
+        322,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "04/08/2019 15:53:20",
+      "confidence": 100.0,
+      "bbox": [
+        24,
+        715,
+        455,
+        34
+      ]
+    },
+    {
+      "region": 22,
+      "text": "MID:001899898 TID: 1",
+      "confidence": 99.94,
+      "bbox": [
+        25,
+        742,
+        454,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 100.0,
+      "bbox": [
+        25,
+        767,
+        75,
+        29
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREDIT CARD",
+      "confidence": 99.99,
+      "bbox": [
+        193,
+        817,
+        129,
+        29
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PURCHASE",
+      "confidence": 99.99,
+      "bbox": [
+        190,
+        863,
+        99,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CARD #: XXXXXXXXXXXX2825",
+      "confidence": 98.56,
+      "bbox": [
+        23,
+        912,
+        456,
+        35
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Chip Card: Debit MasterCard",
+      "confidence": 99.97,
+      "bbox": [
+        25,
+        939,
+        454,
+        33
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chip Card AID: A0000000041010",
+      "confidence": 98.85,
+      "bbox": [
+        25,
+        964,
+        454,
+        31
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ATC: 0206",
+      "confidence": 99.88,
+      "bbox": [
+        24,
+        987,
+        455,
+        35
+      ]
+    },
+    {
+      "region": 30,
+      "text": "TC: DE5249DBAD3DCAF1",
+      "confidence": 99.64,
+      "bbox": [
+        25,
+        1012,
+        454,
+        34
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TSI:E800 ARC: NZUDIY",
+      "confidence": 98.03,
+      "bbox": [
+        24,
+        1036,
+        455,
+        35
+      ]
+    },
+    {
+      "region": 32,
+      "text": "INVOICE: 500100364",
+      "confidence": 99.87,
+      "bbox": [
+        25,
+        1062,
+        454,
+        32
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Approval Code: NZUDIY",
+      "confidence": 98.97,
+      "bbox": [
+        25,
+        1087,
+        454,
+        32
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Entry Method: Cntctless",
+      "confidence": 98.42,
+      "bbox": [
+        25,
+        1112,
+        454,
+        33
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Modde: Issuer",
+      "confidence": 91.46,
+      "bbox": [
+        22,
+        1135,
+        456,
+        34
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALE AMOUNT $23.19",
+      "confidence": 99.99,
+      "bbox": [
+        24,
+        1185,
+        455,
+        33
+      ]
+    },
+    {
+      "region": 37,
+      "text": "APPROVED BY ISSUER",
+      "confidence": 99.71,
+      "bbox": [
+        136,
+        1211,
+        208,
+        30
+      ]
+    },
+    {
+      "region": 38,
+      "text": "****************************************",
+      "confidence": 95.45,
+      "bbox": [
+        40,
+        1336,
+        451,
+        26
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Save $10 on your next $20 purchase when",
+      "confidence": 97.5,
+      "bbox": [
+        44,
+        1358,
+        444,
+        33
+      ]
+    },
+    {
+      "region": 40,
+      "text": "you sign-up for a free Amazon Prime trial",
+      "confidence": 99.64,
+      "bbox": [
+        33,
+        1384,
+        464,
+        31
+      ]
+    },
+    {
+      "region": 41,
+      "text": "at amazon.com/wholefoods10 by April 30th",
+      "confidence": 98.86,
+      "bbox": [
+        37,
+        1407,
+        456,
+        35
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Earn 5% Back at Whole Foods Market",
+      "confidence": 99.77,
+      "bbox": [
+        67,
+        1456,
+        387,
+        33
+      ]
+    },
+    {
+      "region": 43,
+      "text": "with the Amazon Prime Rewards Visa.",
+      "confidence": 98.39,
+      "bbox": [
+        67,
+        1481,
+        397,
+        33
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Learn more at amazon.com/amazonvisa",
+      "confidence": 99.91,
+      "bbox": [
+        67,
+        1506,
+        398,
+        32
+      ]
+    },
+    {
+      "region": 45,
+      "text": "****************************",
+      "confidence": 89.53,
+      "bbox": [
+        101,
+        1557,
+        330,
+        24
+      ]
+    },
+    {
+      "region": 46,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 99.96,
+      "bbox": [
+        77,
+        1578,
+        376,
+        31
+      ]
+    },
+    {
+      "region": 47,
+      "text": "Go to: http://www.wfm.com/feedback",
+      "confidence": 98.25,
+      "bbox": [
+        72,
+        1603,
+        386,
+        31
+      ]
+    },
+    {
+      "region": 48,
+      "text": "ENTER FOR A CHANCE TO WIN A $250 GIFT CARD",
+      "confidence": 97.17,
+      "bbox": [
+        28,
+        1627,
+        475,
+        30
+      ]
+    },
+    {
+      "region": 49,
+      "text": "(2187757) 10044",
+      "confidence": 98.58,
+      "bbox": [
+        174,
+        1674,
+        175,
+        33
+      ]
+    },
+    {
+      "region": 50,
+      "text": "201 8077 04/08/2019 03:53 PM",
+      "confidence": 98.86,
+      "bbox": [
+        106,
+        1699,
+        321,
+        31
+      ]
+    },
+    {
+      "region": 51,
+      "text": "629010044201807704082019",
+      "confidence": 100.0,
+      "bbox": [
+        129,
+        1772,
+        274,
+        27
+      ]
+    },
+    {
+      "region": 52,
+      "text": "351HZ2YVLH",
+      "confidence": 99.8,
+      "bbox": [
+        205,
+        1793,
+        122,
+        31
+      ]
+    },
+    {
+      "region": 53,
+      "text": "Thanks for shopping at Whole Foods Market",
+      "confidence": 99.71,
+      "bbox": [
+        34,
+        1841,
+        464,
+        33
+      ]
+    },
+    {
+      "region": 54,
+      "text": "WholeFoodsMarket.com",
+      "confidence": 98.59,
+      "bbox": [
+        151,
+        1867,
+        231,
+        29
+      ]
+    }
+  ]
+}

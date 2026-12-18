@@ -1,0 +1,305 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.176
+  },
+  "text": "TRADER JOE'S @ Front Street Store #012) - 631-425-0140 Cul FRUITFUL MEDLEY 10 0 te pe» ρε ο ) Αα [RAC ON Please Με for yaw records TRANS. ATE πα YOR) FOR MOPPIN Al",
+  "text_raw": "TRADER JOE'S\n@ Front Street\nSeva Crus, CA Fi\nStore #012) - 631-425-0140\nPte G:C μμ TO 9:00PM DALY\n‘ALE TRACI ION\nwar ORG Sa Tees! Ole\nCul FRUITFUL MEDLEY 10 0\nin σεν τω: 2\nμα.\nte pe»\nmesterCa\nρε ο ) Αα [RAC ON\nαι σαν COPY\nτη αι σελ ΤΟ yD\n* ο.\niA ARO\nPlease Με for yaw records\nTRANS. ATE\n‘ πι ο 6:5\nπα YOR) FOR MOPPIN Al\nπο JOE'S\nΜα. Ἱτα ος ὃς",
+  "n_regions": 23,
+  "n_accepted": 9,
+  "n_rejected": 14,
+  "mean_conf": 61.33,
+  "ocr_time_s": 4.691,
+  "prep_time_s": 0.176,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 50.5,
+      "bbox": [
+        70,
+        34,
+        844,
+        96
+      ]
+    },
+    {
+      "region": 2,
+      "text": "@ Front Street",
+      "confidence": 63.0,
+      "bbox": [
+        341,
+        293,
+        317,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Seva Crus, CA Fi",
+      "confidence": 42.25,
+      "bbox": [
+        138,
+        336,
+        600,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #012) - 631-425-0140",
+      "confidence": 60.0,
+      "bbox": [
+        213,
+        363,
+        558,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Pte G:C μμ TO 9:00PM DALY",
+      "confidence": 40.67,
+      "bbox": [
+        162,
+        464,
+        577,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "‘ALE TRACI ION",
+      "confidence": 31.0,
+      "bbox": [
+        321,
+        546,
+        346,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "war ORG Sa Tees! Ole",
+      "confidence": 36.6,
+      "bbox": [
+        77,
+        680,
+        511,
+        40
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Cul FRUITFUL MEDLEY 10 0",
+      "confidence": 69.6,
+      "bbox": [
+        77,
+        722,
+        516,
+        40
+      ]
+    },
+    {
+      "region": 9,
+      "text": "in σεν τω: 2",
+      "confidence": 20.5,
+      "bbox": [
+        173,
+        806,
+        333,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "μα.",
+      "confidence": 28.0,
+      "bbox": [
+        34,
+        810,
+        188,
+        82
+      ]
+    },
+    {
+      "region": 11,
+      "text": "te pe»",
+      "confidence": 71.5,
+      "bbox": [
+        209,
+        849,
+        121,
+        84
+      ]
+    },
+    {
+      "region": 12,
+      "text": "mesterCa",
+      "confidence": 24.0,
+      "bbox": [
+        34,
+        890,
+        174,
+        75
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ρε ο ) Αα [RAC ON",
+      "confidence": 51.5,
+      "bbox": [
+        99,
+        1016,
+        711,
+        55
+      ]
+    },
+    {
+      "region": 14,
+      "text": "αι σαν COPY",
+      "confidence": 48.67,
+      "bbox": [
+        292,
+        1066,
+        278,
+        39
+      ]
+    },
+    {
+      "region": 15,
+      "text": "τη αι σελ ΤΟ yD",
+      "confidence": 21.6,
+      "bbox": [
+        35,
+        1143,
+        901,
+        49
+      ]
+    },
+    {
+      "region": 16,
+      "text": "* ο.",
+      "confidence": 32.5,
+      "bbox": [
+        35,
+        1237,
+        366,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "iA ARO",
+      "confidence": 31.0,
+      "bbox": [
+        40,
+        1279,
+        287,
+        40
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please Με for yaw records",
+      "confidence": 81.8,
+      "bbox": [
+        164,
+        1408,
+        643,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "TRANS. ATE",
+      "confidence": 51.5,
+      "bbox": [
+        426,
+        1621,
+        269,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "‘ πι ο 6:5",
+      "confidence": 35.25,
+      "bbox": [
+        293,
+        1664,
+        622,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "πα YOR) FOR MOPPIN Al",
+      "confidence": 52.6,
+      "bbox": [
+        230,
+        1748,
+        526,
+        40
+      ]
+    },
+    {
+      "region": 22,
+      "text": "πο JOE'S",
+      "confidence": 47.5,
+      "bbox": [
+        367,
+        1790,
+        254,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Μα. Ἱτα ος ὃς",
+      "confidence": 23.0,
+      "bbox": [
+        300,
+        1834,
+        388,
+        49
+      ]
+    }
+  ]
+}

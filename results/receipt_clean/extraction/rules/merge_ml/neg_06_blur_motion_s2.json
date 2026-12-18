@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "WA to",
+    "confidence": 0.21,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "Pho M1st 6o a l, ko",
+      "paddleocr_ml": "WA to",
+      "tesseract_ml": "“oa oh ah 4 LA 6"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr_ml='Pho M1st 6o a l, ko'; tesseract_ml='“oa oh ah 4 LA 6'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 30.8,
+    "confidence": 0.258,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 30.8,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "only rapidocr_ml found a value (no confirmation)"
+    ]
+  }
+}

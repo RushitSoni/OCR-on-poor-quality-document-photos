@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "CTARRUCNS",
+    "confidence": 0.384,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "Bluearyy Mufrin",
+      "paddleocr": "CTARRUCNS",
+      "tesseract": "& STARBUCKS"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='Bluearyy Mufrin'; tesseract='& STARBUCKS'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 0.0,
+    "confidence": 0.163,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 20.0,
+      "paddleocr": 0.0,
+      "tesseract": null
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr=20.0"
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.88,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.234
+  },
+  "text": "STARBUCKS $44.0 Blueberry Muffin $20.0 1N N0 H0t $0.0 一 Dine In $0.0 804.0 (8800.0 8 SSWw. StarwckSh NHA Phease pote Hat shartino Nay 2018 wwee vewrs owr we date or we Pest wansection For frtner iworatwon please Vistt W019W9 4688/1808852",
+  "text_raw": "STARBUCKS\n$44.0\nBlueberry Muffin\n$20.0\n1N N0 H0t $0.0\n一 Dine In $0.0\n804.0\n(8800.0 8\nSSWw. StarwckSh NHA\nPhease pote Hat shartino Nay 2018\nwwee vewrs owr we date or we Pest wansection\nFor frtner iworatwon please Vistt\nW019W9\n4688/1808852",
+  "n_regions": 14,
+  "n_accepted": 14,
+  "n_rejected": 0,
+  "mean_conf": 76.88,
+  "ocr_time_s": 2.394,
+  "prep_time_s": 0.234,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 99.98,
+      "bbox": [
+        205,
+        75,
+        432,
+        71
+      ]
+    },
+    {
+      "region": 2,
+      "text": "$44.0",
+      "confidence": 99.53,
+      "bbox": [
+        484,
+        232,
+        165,
+        83
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Blueberry Muffin",
+      "confidence": 97.49,
+      "bbox": [
+        89,
+        337,
+        478,
+        83
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$20.0",
+      "confidence": 98.36,
+      "bbox": [
+        488,
+        407,
+        161,
+        75
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1N N0 H0t $0.0",
+      "confidence": 80.55,
+      "bbox": [
+        63,
+        471,
+        586,
+        82
+      ]
+    },
+    {
+      "region": 6,
+      "text": "一 Dine In $0.0",
+      "confidence": 95.82,
+      "bbox": [
+        71,
+        538,
+        580,
+        82
+      ]
+    },
+    {
+      "region": 7,
+      "text": "804.0",
+      "confidence": 79.12,
+      "bbox": [
+        559,
+        709,
+        89,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "(8800.0 8",
+      "confidence": 69.7,
+      "bbox": [
+        15,
+        835,
+        645,
+        104
+      ]
+    },
+    {
+      "region": 9,
+      "text": "SSWw. StarwckSh NHA",
+      "confidence": 51.98,
+      "bbox": [
+        164,
+        1149,
+        325,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Phease pote Hat shartino Nay 2018",
+      "confidence": 68.05,
+      "bbox": [
+        67,
+        1450,
+        532,
+        52
+      ]
+    },
+    {
+      "region": 11,
+      "text": "wwee vewrs owr we date or we Pest wansection",
+      "confidence": 62.11,
+      "bbox": [
+        99,
+        1521,
+        475,
+        78
+      ]
+    },
+    {
+      "region": 12,
+      "text": "For frtner iworatwon please Vistt",
+      "confidence": 55.21,
+      "bbox": [
+        70,
+        1585,
+        532,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "W019W9",
+      "confidence": 54.62,
+      "bbox": [
+        85,
+        1681,
+        490,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "4688/1808852",
+      "confidence": 63.85,
+      "bbox": [
+        461,
+        1846,
+        185,
+        54
+      ]
+    }
+  ]
+}

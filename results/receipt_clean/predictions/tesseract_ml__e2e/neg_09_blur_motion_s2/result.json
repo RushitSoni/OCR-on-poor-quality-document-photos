@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 105.9,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": -2.49,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.382
+  },
+  "text": "mi ] 4,94) WW a WGH / Wi 1 ΕΜ Ημ.",
+  "text_raw": "LLL, a\nHilf ή “ή Nd\nαλ ΕΠΕ Μα.\nAV hal viele\n條 ή OFFELW ΠΠ]\n;\nWA\nmi ]\n!\nMEM) ή! VA\n4,94) WW a\n/\nHy Nl ry if\nναί τη\nWME ή)\noll A Mi\nHate LAW\nha\nWGH /\nή η 1\nWi 1 ΕΜ Ημ.\ni\n~\nme",
+  "n_regions": 24,
+  "n_accepted": 4,
+  "n_rejected": 20,
+  "mean_conf": 57.46,
+  "ocr_time_s": 2.827,
+  "prep_time_s": 0.382,
+  "regions": [
+    {
+      "region": 1,
+      "text": "LLL, a",
+      "confidence": 23.5,
+      "bbox": [
+        29,
+        292,
+        213,
+        29
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Hilf ή “ή Nd",
+      "confidence": 32.5,
+      "bbox": [
+        30,
+        335,
+        287,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "αλ ΕΠΕ Μα.",
+      "confidence": 20.33,
+      "bbox": [
+        30,
+        410,
+        299,
+        27
+      ]
+    },
+    {
+      "region": 4,
+      "text": "AV hal viele",
+      "confidence": 45.0,
+      "bbox": [
+        29,
+        457,
+        433,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "條 ή OFFELW ΠΠ]",
+      "confidence": 23.0,
+      "bbox": [
+        29,
+        505,
+        458,
+        49
+      ]
+    },
+    {
+      "region": 6,
+      "text": ";",
+      "confidence": 44.0,
+      "bbox": [
+        35,
+        554,
+        4,
+        26
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WA",
+      "confidence": 42.0,
+      "bbox": [
+        407,
+        555,
+        79,
+        73
+      ]
+    },
+    {
+      "region": 8,
+      "text": "mi ]",
+      "confidence": 62.0,
+      "bbox": [
+        126,
+        554,
+        333,
+        121
+      ]
+    },
+    {
+      "region": 9,
+      "text": "!",
+      "confidence": 90.0,
+      "bbox": [
+        475,
+        611,
+        11,
+        45
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEM) ή! VA",
+      "confidence": 34.67,
+      "bbox": [
+        144,
+        626,
+        341,
+        52
+      ]
+    },
+    {
+      "region": 11,
+      "text": "4,94) WW a",
+      "confidence": 58.33,
+      "bbox": [
+        161,
+        693,
+        328,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "/",
+      "confidence": 86.0,
+      "bbox": [
+        93,
+        735,
+        4,
+        12
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Hy Nl ry if",
+      "confidence": 38.0,
+      "bbox": [
+        141,
+        744,
+        344,
+        53
+      ]
+    },
+    {
+      "region": 14,
+      "text": "ναί τη",
+      "confidence": 27.5,
+      "bbox": [
+        93,
+        806,
+        393,
+        38
+      ]
+    },
+    {
+      "region": 15,
+      "text": "WME ή)",
+      "confidence": 17.5,
+      "bbox": [
+        29,
+        862,
+        433,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "oll A Mi",
+      "confidence": 30.33,
+      "bbox": [
+        29,
+        932,
+        421,
+        79
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Hate LAW",
+      "confidence": 29.5,
+      "bbox": [
+        29,
+        1028,
+        132,
+        29
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ha",
+      "confidence": 36.0,
+      "bbox": [
+        29,
+        1076,
+        92,
+        50
+      ]
+    },
+    {
+      "region": 19,
+      "text": "WGH /",
+      "confidence": 56.5,
+      "bbox": [
+        241,
+        1149,
+        169,
+        47
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ή η 1",
+      "confidence": 44.0,
+      "bbox": [
+        29,
+        1148,
+        188,
+        76
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Wi 1 ΕΜ Ημ.",
+      "confidence": 53.0,
+      "bbox": [
+        48,
+        1193,
+        434,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "i",
+      "confidence": 20.0,
+      "bbox": [
+        30,
+        1265,
+        33,
+        50
+      ]
+    },
+    {
+      "region": 23,
+      "text": "~",
+      "confidence": 26.0,
+      "bbox": [
+        359,
+        1292,
+        91,
+        144
+      ]
+    },
+    {
+      "region": 24,
+      "text": "me",
+      "confidence": 46.0,
+      "bbox": [
+        475,
+        1505,
+        35,
+        71
+      ]
+    }
+  ]
+}

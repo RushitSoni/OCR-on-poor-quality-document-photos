@@ -1,0 +1,206 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.177
+  },
+  "text": "WHOLE Taek & KW ors Ξ",
+  "text_raw": "WHOLE\nTaek &\nSn SVS Bsr\nLOS WW\nAA\nRV ντο ο ο We = >=\nRm RRA N Hae Ras Keel\nsm as St SANT VAAN! SS\nRSH See RDS TN ESOS EN OD\n2 RIF ATS) SLITS W TOSS 3w\nKW ors Ξ\nνα ας\nThan hr Sasi 六 ο. ο ο\nWOSERVSSA",
+  "n_regions": 14,
+  "n_accepted": 3,
+  "n_rejected": 11,
+  "mean_conf": 72.56,
+  "ocr_time_s": 3.276,
+  "prep_time_s": 0.177,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        118,
+        30,
+        289,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Taek &",
+      "confidence": 60.0,
+      "bbox": [
+        163,
+        295,
+        206,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sn SVS Bsr",
+      "confidence": 31.33,
+      "bbox": [
+        127,
+        313,
+        262,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "LOS WW",
+      "confidence": 0.0,
+      "bbox": [
+        194,
+        343,
+        140,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "AA",
+      "confidence": 46.0,
+      "bbox": [
+        30,
+        1362,
+        157,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "RV ντο ο ο We = >=",
+      "confidence": 40.43,
+      "bbox": [
+        35,
+        1381,
+        459,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rm RRA N Hae Ras Keel",
+      "confidence": 38.17,
+      "bbox": [
+        64,
+        1452,
+        391,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "sm as St SANT VAAN! SS",
+      "confidence": 36.17,
+      "bbox": [
+        64,
+        1500,
+        403,
+        39
+      ]
+    },
+    {
+      "region": 9,
+      "text": "RSH See RDS TN ESOS EN OD",
+      "confidence": 40.14,
+      "bbox": [
+        57,
+        1604,
+        444,
+        58
+      ]
+    },
+    {
+      "region": 10,
+      "text": "2 RIF ATS) SLITS W TOSS 3w",
+      "confidence": 25.86,
+      "bbox": [
+        101,
+        1662,
+        322,
+        82
+      ]
+    },
+    {
+      "region": 11,
+      "text": "KW ors Ξ",
+      "confidence": 61.67,
+      "bbox": [
+        125,
+        1766,
+        274,
+        27
+      ]
+    },
+    {
+      "region": 12,
+      "text": "να ας",
+      "confidence": 15.5,
+      "bbox": [
+        245,
+        1791,
+        79,
+        34
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Than hr Sasi 六 ο. ο ο",
+      "confidence": 33.71,
+      "bbox": [
+        28,
+        1843,
+        467,
+        26
+      ]
+    },
+    {
+      "region": 14,
+      "text": "WOSERVSSA",
+      "confidence": 19.0,
+      "bbox": [
+        147,
+        1867,
+        231,
+        24
+      ]
+    }
+  ]
+}

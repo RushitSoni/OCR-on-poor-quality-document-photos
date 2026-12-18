@@ -1,0 +1,382 @@
+{
+  "image_id": "neg_08_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        258.0,
+        39.7
+      ],
+      [
+        623.7,
+        46.8
+      ],
+      [
+        613.8,
+        1092.9
+      ],
+      [
+        256.6,
+        1094.3
+      ]
+    ],
+    "quality": {
+      "blur": 794.6,
+      "brightness": 253.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 369
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.14
+  },
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:v $44.0\n\n1 Blueberry Muffin\n\n$20.0 Not Hot $0.0 Dine In $0.0 更 人 ($100.0 Enjoy a 30-minute free cs! Wi-Fi service by entering below activation code.\n\nSSIG: StarbucksHK WiFi Activation Code: fx68fd82 Activation code is only valid on 2019/07/10.\n\nVisit wew.cslwifi.com for more details.\n\nPlease note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit 出 2019 年 5 月 1 日 起 , 11 RNG 詳情 請 瀏覽 rard.StarbuckS.COm.hk Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:v $44.0\n1 Blueberry Muffin\n$20.0\nNot Hot $0.0\nDine In $0.0\nia 84\n付款 方式 +\n更 人 ($100.0\nEnjoy a 30-minute free cs! Wi-Fi service\nby entering below activation code.\nHi AJP Glatt a $30 57 FG ες] 全 -FI 服务\nSSIG: StarbucksHK WiFi\nActivation Code: fx68fd82\nActivation code is only valid on 2019/07/10.\nVisit wew.cslwifi.com for more details.\nWARS2019/07 / LOBE AHI MRS, GHAR\nΜΕΙΑΕΛΦΝΑ Www.CSslwlfi.com\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard. starbucks. com. hk\n出 2019 年 5 月 1 日 起 , 11 RNG\n過 後 一 次 交易 日 起 計 三 年 徐 到 期\n詳情 請 瀏覽 rard.StarbuckS.COm.hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 30,
+  "n_accepted": 23,
+  "n_rejected": 7,
+  "mean_conf": 88.81,
+  "ocr_time_s": 3.904,
+  "prep_time_s": 0.14,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        238,
+        102,
+        457,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 93.5,
+      "bbox": [
+        271,
+        201,
+        175,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:v $44.0",
+      "confidence": 71.33,
+      "bbox": [
+        27,
+        278,
+        674,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 92.67,
+      "bbox": [
+        27,
+        392,
+        581,
+        59
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        552,
+        467,
+        149,
+        57
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 95.33,
+      "bbox": [
+        177,
+        541,
+        524,
+        58
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 95.0,
+      "bbox": [
+        177,
+        616,
+        524,
+        57
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ia 84",
+      "confidence": 21.0,
+      "bbox": [
+        27,
+        881,
+        119,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "付款 方式 +",
+      "confidence": 66.0,
+      "bbox": [
+        27,
+        914,
+        139,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "更 人 ($100.0",
+      "confidence": 64.67,
+      "bbox": [
+        28,
+        955,
+        180,
+        43
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Enjoy a 30-minute free cs! Wi-Fi service",
+      "confidence": 87.14,
+      "bbox": [
+        55,
+        1139,
+        620,
+        33
+      ]
+    },
+    {
+      "region": 12,
+      "text": "by entering below activation code.",
+      "confidence": 95.4,
+      "bbox": [
+        102,
+        1177,
+        521,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Hi AJP Glatt a $30 57 FG ες] 全 -FI 服务",
+      "confidence": 34.45,
+      "bbox": [
+        57,
+        1214,
+        633,
+        33
+      ]
+    },
+    {
+      "region": 14,
+      "text": "SSIG: StarbucksHK WiFi",
+      "confidence": 83.0,
+      "bbox": [
+        195,
+        1288,
+        336,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Activation Code: fx68fd82",
+      "confidence": 87.67,
+      "bbox": [
+        180,
+        1325,
+        386,
+        30
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Activation code is only valid on 2019/07/10.",
+      "confidence": 91.57,
+      "bbox": [
+        25,
+        1399,
+        676,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Visit wew.cslwifi.com for more details.",
+      "confidence": 84.2,
+      "bbox": [
+        56,
+        1436,
+        599,
+        31
+      ]
+    },
+    {
+      "region": 18,
+      "text": "WARS2019/07 / LOBE AHI MRS, GHAR",
+      "confidence": 18.67,
+      "bbox": [
+        59,
+        1469,
+        584,
+        44
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ΜΕΙΑΕΛΦΝΑ Www.CSslwlfi.com",
+      "confidence": 20.5,
+      "bbox": [
+        167,
+        1510,
+        401,
+        32
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 92.0,
+      "bbox": [
+        88,
+        1620,
+        567,
+        31
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 94.2,
+      "bbox": [
+        88,
+        1657,
+        540,
+        31
+      ]
+    },
+    {
+      "region": 22,
+      "text": "three years after the date of the",
+      "confidence": 95.86,
+      "bbox": [
+        121,
+        1694,
+        507,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "last transaction.",
+      "confidence": 87.5,
+      "bbox": [
+        247,
+        1732,
+        253,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "For further information, please visit",
+      "confidence": 95.6,
+      "bbox": [
+        88,
+        1769,
+        570,
+        29
+      ]
+    },
+    {
+      "region": 25,
+      "text": "card. starbucks. com. hk",
+      "confidence": 15.5,
+      "bbox": [
+        212,
+        1802,
+        328,
+        41
+      ]
+    },
+    {
+      "region": 26,
+      "text": "出 2019 年 5 月 1 日 起 , 11 RNG",
+      "confidence": 75.64,
+      "bbox": [
+        107,
+        1874,
+        516,
+        45
+      ]
+    },
+    {
+      "region": 27,
+      "text": "過 後 一 次 交易 日 起 計 三 年 徐 到 期",
+      "confidence": 64.31,
+      "bbox": [
+        138,
+        1910,
+        430,
+        44
+      ]
+    },
+    {
+      "region": 28,
+      "text": "詳情 請 瀏覽 rard.StarbuckS.COm.hk",
+      "confidence": 82.75,
+      "bbox": [
+        122,
+        1953,
+        475,
+        31
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 93.8,
+      "bbox": [
+        88,
+        2027,
+        542,
+        29
+      ]
+    },
+    {
+      "region": 30,
+      "text": "0200622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 93.75,
+      "bbox": [
+        26,
+        2061,
+        680,
+        32
+      ]
+    }
+  ]
+}

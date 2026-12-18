@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "WHOLE",
+    "confidence": 0.862,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "WHOLE FOODS",
+      "paddleocr": "WHOLE FOODS",
+      "tesseract": "WHOLE"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": "Qaarh RS St SANT VAAN! SS",
+    "confidence": 0.091,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": "Qaarh RS St SANT VAAN! SS"
+    },
+    "notes": [
+      "only tesseract found a value (no confirmation)"
+    ]
+  },
+  "total": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  }
+}

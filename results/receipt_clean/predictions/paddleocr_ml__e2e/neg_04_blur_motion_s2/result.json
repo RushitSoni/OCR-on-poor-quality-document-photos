@@ -1,0 +1,174 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.382
+  },
+  "text": "Hugendubel.de N st?\n\nRECNNUNG MN.\n\nM Naster NN Wwiek MM NAN MN Nr",
+  "text_raw": "Hugendubel.de\nN st?\nRECNNUNG\nMN.\nM\nNaster NN\nWwiek\nMM\nNAN\nMN\nNr",
+  "n_regions": 11,
+  "n_accepted": 11,
+  "n_rejected": 0,
+  "mean_conf": 66.91,
+  "ocr_time_s": 4.632,
+  "prep_time_s": 0.382,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 92.24,
+      "bbox": [
+        56,
+        56,
+        743,
+        117
+      ]
+    },
+    {
+      "region": 2,
+      "text": "N st?",
+      "confidence": 54.97,
+      "bbox": [
+        151,
+        464,
+        202,
+        70
+      ]
+    },
+    {
+      "region": 3,
+      "text": "RECNNUNG",
+      "confidence": 76.01,
+      "bbox": [
+        257,
+        592,
+        293,
+        98
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MN.",
+      "confidence": 58.75,
+      "bbox": [
+        587,
+        758,
+        151,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "M",
+      "confidence": 72.98,
+      "bbox": [
+        53,
+        802,
+        117,
+        100
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Naster NN",
+      "confidence": 58.9,
+      "bbox": [
+        49,
+        914,
+        648,
+        64
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Wwiek",
+      "confidence": 51.48,
+      "bbox": [
+        49,
+        1010,
+        140,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "MM",
+      "confidence": 53.79,
+      "bbox": [
+        356,
+        1355,
+        155,
+        56
+      ]
+    },
+    {
+      "region": 9,
+      "text": "NAN",
+      "confidence": 75.75,
+      "bbox": [
+        375,
+        1988,
+        136,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MN",
+      "confidence": 89.9,
+      "bbox": [
+        428,
+        2257,
+        83,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Nr",
+      "confidence": 51.24,
+      "bbox": [
+        110,
+        2918,
+        113,
+        56
+      ]
+    }
+  ]
+}

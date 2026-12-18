@@ -1,0 +1,162 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.206
+  },
+  "text": "SR Suis BPO ~ WIRD ~ AS",
+  "text_raw": "SR\nου SAW x δν. | 六 Rs >>\nSuis BPO ~ WIRD\nδν bp ες σαι ον\nRSs\nκα\n~ AS\n~\nTOL BRS\nο ον ih Mr Wat Saws",
+  "n_regions": 10,
+  "n_accepted": 3,
+  "n_rejected": 7,
+  "mean_conf": 56.42,
+  "ocr_time_s": 2.471,
+  "prep_time_s": 0.206,
+  "regions": [
+    {
+      "region": 1,
+      "text": "SR",
+      "confidence": 53.0,
+      "bbox": [
+        321,
+        290,
+        369,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ου SAW x δν. | 六 Rs >>",
+      "confidence": 49.12,
+      "bbox": [
+        139,
+        335,
+        607,
+        51
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Suis BPO ~ WIRD",
+      "confidence": 53.75,
+      "bbox": [
+        214,
+        356,
+        568,
+        75
+      ]
+    },
+    {
+      "region": 4,
+      "text": "δν bp ες σαι ον",
+      "confidence": 38.8,
+      "bbox": [
+        38,
+        802,
+        486,
+        57
+      ]
+    },
+    {
+      "region": 5,
+      "text": "RSs",
+      "confidence": 0.0,
+      "bbox": [
+        36,
+        899,
+        226,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "κα",
+      "confidence": 55.0,
+      "bbox": [
+        324,
+        1025,
+        44,
+        16
+      ]
+    },
+    {
+      "region": 7,
+      "text": "~ AS",
+      "confidence": 62.5,
+      "bbox": [
+        306,
+        1083,
+        204,
+        25
+      ]
+    },
+    {
+      "region": 8,
+      "text": "~",
+      "confidence": 73.0,
+      "bbox": [
+        758,
+        1113,
+        31,
+        14
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TOL BRS",
+      "confidence": 49.5,
+      "bbox": [
+        35,
+        1279,
+        309,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ο ον ih Mr Wat Saws",
+      "confidence": 43.5,
+      "bbox": [
+        164,
+        1401,
+        655,
+        56
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "WA to",
+    "confidence": 0.248,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": "WA to",
+      "tesseract": "“oa oh ah 4 LA Mu"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: tesseract='“oa oh ah 4 LA Mu'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  }
+}

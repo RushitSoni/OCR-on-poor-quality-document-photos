@@ -1,0 +1,118 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.266
+  },
+  "text": "THADER JOE'S 0Fait S SAETRUSTION THH",
+  "text_raw": "THADER JOE'S\n0Fait S\nSAETRUSTION\n福\n订进\nTHH",
+  "n_regions": 6,
+  "n_accepted": 4,
+  "n_rejected": 2,
+  "mean_conf": 66.45,
+  "ocr_time_s": 1.723,
+  "prep_time_s": 0.266,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THADER JOE'S",
+      "confidence": 99.26,
+      "bbox": [
+        65,
+        21,
+        871,
+        122
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0Fait S",
+      "confidence": 51.58,
+      "bbox": [
+        312,
+        281,
+        366,
+        64
+      ]
+    },
+    {
+      "region": 3,
+      "text": "SAETRUSTION",
+      "confidence": 58.1,
+      "bbox": [
+        313,
+        541,
+        372,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "福",
+      "confidence": 55.76,
+      "bbox": [
+        814,
+        830,
+        152,
+        120
+      ]
+    },
+    {
+      "region": 5,
+      "text": "订进",
+      "confidence": 57.14,
+      "bbox": [
+        30,
+        1145,
+        253,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "THH",
+      "confidence": 56.88,
+      "bbox": [
+        220,
+        1737,
+        556,
+        63
+      ]
+    }
+  ]
+}

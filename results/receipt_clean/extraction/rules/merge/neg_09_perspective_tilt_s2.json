@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_09_perspective_tilt_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "JOSEPH PUB",
+    "confidence": 0.806,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "JOSEPH PUB",
+      "paddleocr": "JOSEPH PUB",
+      "tesseract": "JOSEPH PLB"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-12-20",
+    "confidence": 0.885,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2023-12-20",
+      "paddleocr": "2023-12-20",
+      "tesseract": "2023-12-20"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Josephstrasse 44 - 46, 04177 Leipzig",
+    "confidence": 0.861,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Josephstrasse 44 - 46, 04177 Leipzig",
+      "paddleocr": "Josephstrasse 44 - 46, 04177 Leipzig",
+      "tesseract": "Josephstrasse 44 - 46, O4177 Leipzig"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 221.3,
+    "confidence": 0.79,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 221.3,
+      "paddleocr": 221.3,
+      "tesseract": 221.3
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

@@ -4,6 +4,8 @@ import logging
 import shutil
 from pathlib import Path
 
+from .. import config
+from . import languages
 from .base import OCREngine, Token
 
 logger = logging.getLogger(__name__)
@@ -22,10 +24,23 @@ class TesseractEngine(OCREngine):
             else:
                 raise RuntimeError("Tesseract executable not found (install it / add to PATH).")
         self.pt = pytesseract
+        # all requested languages go into ONE tesseract call: "eng+ell+chi_tra+chi_sim"
+        wanted = languages.codes("tesseract", config.OCR_LANGS)
+        try:
+            have = set(pytesseract.get_languages(config=""))
+        except Exception:  # noqa: BLE001
+            have = set(wanted)
+        missing = [c for c in wanted if c not in have]
+        if missing:
+            logger.warning("Tesseract language data missing: %s -> skipped. Install the traineddata "
+                           "(e.g. Windows installer 'Additional language data', Linux: "
+                           "apt install tesseract-ocr-<code>)", missing)
+        use = [c for c in wanted if c in have] or ["eng"]
+        self.lang = "+".join(use)
         logger.info("Tesseract version: %s", pytesseract.get_tesseract_version())
 
     def _words(self, img, config):
-        data = self.pt.image_to_data(img, lang="eng", config=config,
+        data = self.pt.image_to_data(img, lang=self.lang, config=config,
                                      output_type=self.pt.Output.DICT)
         for i, word in enumerate(data["text"]):
             word = word.strip()

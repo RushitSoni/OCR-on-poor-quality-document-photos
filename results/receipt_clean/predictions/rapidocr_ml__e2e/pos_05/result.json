@@ -1,0 +1,296 @@
+{
+  "image_id": "pos_05",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 1877.3,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 855
+    },
+    "fixes": [],
+    "time_s": 0.115
+  },
+  "text": "TRADER JOE'S :00 Front Street Santa Cru?, CA 95060 Store #0193-831-425-0140 OPEN 8:CJAM TO 9:OOPM DAILY ALE TRANSACTION WRAP ORG SOLTHWEST CHICK $5.99 CUT FRUITFUL MEDLEY 16 0 $3.99 Items in Transaction:2 Balance to pay $9.98 MasterCard $9.98 PAYMENT CAFO PURCHASE TRANSACIIUN CLSTOMER COPY DEBIT MASTERCARD ***********4702 Type: CONTACTLESS Auth Code: N64K4H MID:*******21J13 TID: ***6000 TOTAL PURCHASE $9.98 Please retain for your records N, Natalie STORE TILL TRANS. DATE\n\n0193 C√ 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S wiw.traderjoes.com",
+  "text_raw": "TRADER JOE'S\n:00 Front Street\nSanta Cru?, CA 95060\nStore #0193-831-425-0140\nOPEN 8:CJAM TO 9:OOPM DAILY\nALE TRANSACTION\nWRAP ORG SOLTHWEST CHICK $5.99\nCUT FRUITFUL MEDLEY 16 0 $3.99\nItems in Transaction:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENT CAFO PURCHASE TRANSACIIUN\nCLSTOMER COPY\nDEBIT MASTERCARD ***********4702\nType: CONTACTLESS Auth Code: N64K4H\nMID:*******21J13 TID: ***6000\nTOTAL PURCHASE $9.98\nPlease retain for your records\nN, Natalie\nSTORE TILL TRANS. DATE\n0193 C√ 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nwiw.traderjoes.com",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 97.18,
+  "ocr_time_s": 2.445,
+  "prep_time_s": 0.115,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 94.83,
+      "bbox": [
+        37,
+        0,
+        793,
+        134
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 98.96,
+      "bbox": [
+        277,
+        244,
+        315,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 99.89,
+      "bbox": [
+        112,
+        281,
+        547,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193-831-425-0140",
+      "confidence": 99.87,
+      "bbox": [
+        179,
+        320,
+        507,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO 9:OOPM DAILY",
+      "confidence": 96.1,
+      "bbox": [
+        135,
+        395,
+        526,
+        49
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 98.19,
+      "bbox": [
+        275,
+        475,
+        318,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHWEST CHICK $5.99",
+      "confidence": 99.33,
+      "bbox": [
+        58,
+        588,
+        777,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0 $3.99",
+      "confidence": 99.56,
+      "bbox": [
+        57,
+        625,
+        778,
+        55
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 99.47,
+      "bbox": [
+        21,
+        705,
+        430,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 98.05,
+      "bbox": [
+        19,
+        741,
+        816,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.98,
+      "bbox": [
+        20,
+        778,
+        815,
+        54
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAFO PURCHASE TRANSACIIUN",
+      "confidence": 92.45,
+      "bbox": [
+        76,
+        897,
+        643,
+        46
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 96.71,
+      "bbox": [
+        249,
+        935,
+        261,
+        46
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 95.13,
+      "bbox": [
+        21,
+        1009,
+        811,
+        47
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 98.85,
+      "bbox": [
+        21,
+        1047,
+        813,
+        49
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID:*******21J13 TID: ***6000",
+      "confidence": 94.18,
+      "bbox": [
+        19,
+        1085,
+        815,
+        49
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 99.95,
+      "bbox": [
+        24,
+        1123,
+        811,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your records",
+      "confidence": 98.83,
+      "bbox": [
+        132,
+        1237,
+        587,
+        51
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 96.99,
+      "bbox": [
+        17,
+        1392,
+        204,
+        48
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL TRANS. DATE",
+      "confidence": 96.27,
+      "bbox": [
+        35,
+        1426,
+        589,
+        54
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 C√ 393512 09-01-23 16:56",
+      "confidence": 88.07,
+      "bbox": [
+        52,
+        1466,
+        759,
+        51
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 99.52,
+      "bbox": [
+        189,
+        1543,
+        486,
+        49
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 99.33,
+      "bbox": [
+        313,
+        1581,
+        241,
+        49
+      ]
+    },
+    {
+      "region": 24,
+      "text": "wiw.traderjoes.com",
+      "confidence": 91.9,
+      "bbox": [
+        253,
+        1624,
+        357,
+        43
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_05_low_contrast_bg_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "TKADER JOE'S",
+    "confidence": 0.803,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "THADER JOES",
+      "paddleocr": "TKADER JOE'S",
+      "tesseract": "TRADER JOE'S"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.645,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "2023-09-01",
+      "paddleocr": null,
+      "tesseract": "2023-09-01"
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": ":00 Front Street, Santa Cru?, CA 95060",
+    "confidence": 0.872,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": ": 00 Front Street, Santa Cru?, CA 95060",
+      "paddleocr": ":00 Front Street, Santa Cru?, CA 95060",
+      "tesseract": "~00 Front Street, Santa Cruz, CA 95060"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.834,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 9.98,
+      "paddleocr": 9.98,
+      "tesseract": 9.98
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

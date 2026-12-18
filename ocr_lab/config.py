@@ -171,5 +171,12 @@ ALL_MODES = ["classical", "e2e"]
 # e2e       = the engine's own detector + recognizer on the full page.
 
 USE_GPU = os.getenv("OCR_USE_GPU", "0") == "1"
+
+# OCR languages. ["en"] = old behaviour. More than one (e.g. ["en", "el", "zh"]) = multilingual run;
+# the engines then save to their own folders (rapidocr_ml__e2e, ...). Set with
+# `run_experiment.py ocr --langs en el zh` or the env var OCR_LANGS="en el zh". See engines/languages.py.
+from .engines.languages import parse_langs  # noqa: E402
+
+OCR_LANGS = parse_langs(None)
 KERAS_CROP_STRATEGY = "pipeline"   # "pipeline" (detector+recognizer) | "recognizer"
 PADDLE_REC_MODEL = None            # e.g. "en_PP-OCRv5_mobile_rec" (paddleocr 3.x)

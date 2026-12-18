@@ -1,0 +1,295 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.272
+  },
+  "text": "Hugendubel.de 2Sn oe www.Pgensakel.e RECHNUNG 3.00\n\n1 23.00 ER\n\n23.00 ER\n\n0.00 ER\n\nNOSt R0.008 1.80 8.80 2.00 ••Mundevketed• .MA MM PANMPO 0681F M4316080 美主家 MN autor stenrg erfolst 26.86.206310:16148 MJ2N\n\n[Page number: 000]\n\nSAH 3.10.2093 18:14\n\n20.16.2003 1\n\nM dawom Emkant matten Ste",
+  "text_raw": "Hugendubel.de\n2Sn   oe\nwww.Pgensakel.e\nRECHNUNG\n3.00\n1 23.00 ER\n23.00 ER\n0.00 ER\nNOSt\nR0.008 1.80 8.80 2.00\n••Mundevketed•\n.MA\nMM\nPANMPO\n0681F M4316080\n美主家 MN\nautor stenrg erfolst\n26.86.206310:16148 MJ2N\n000\nSAH 3.10.2093 18:14\n20.16.2003 1\nM dawom Emkant matten Ste",
+  "n_regions": 22,
+  "n_accepted": 22,
+  "n_rejected": 0,
+  "mean_conf": 63.96,
+  "ocr_time_s": 2.886,
+  "prep_time_s": 0.272,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 99.78,
+      "bbox": [
+        34,
+        32,
+        783,
+        155
+      ]
+    },
+    {
+      "region": 2,
+      "text": "2Sn   oe",
+      "confidence": 51.25,
+      "bbox": [
+        151,
+        467,
+        518,
+        62
+      ]
+    },
+    {
+      "region": 3,
+      "text": "www.Pgensakel.e",
+      "confidence": 50.04,
+      "bbox": [
+        242,
+        521,
+        319,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "RECHNUNG",
+      "confidence": 96.61,
+      "bbox": [
+        253,
+        593,
+        299,
+        100
+      ]
+    },
+    {
+      "region": 5,
+      "text": "3.00",
+      "confidence": 62.62,
+      "bbox": [
+        579,
+        750,
+        206,
+        67
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 23.00 ER",
+      "confidence": 83.18,
+      "bbox": [
+        287,
+        793,
+        482,
+        108
+      ]
+    },
+    {
+      "region": 7,
+      "text": "23.00 ER",
+      "confidence": 70.98,
+      "bbox": [
+        581,
+        907,
+        185,
+        69
+      ]
+    },
+    {
+      "region": 8,
+      "text": "0.00 ER",
+      "confidence": 66.73,
+      "bbox": [
+        598,
+        994,
+        168,
+        71
+      ]
+    },
+    {
+      "region": 9,
+      "text": "NOSt",
+      "confidence": 54.59,
+      "bbox": [
+        297,
+        1090,
+        94,
+        65
+      ]
+    },
+    {
+      "region": 10,
+      "text": "R0.008 1.80 8.80 2.00",
+      "confidence": 66.87,
+      "bbox": [
+        45,
+        1130,
+        723,
+        73
+      ]
+    },
+    {
+      "region": 11,
+      "text": "••Mundevketed•",
+      "confidence": 55.17,
+      "bbox": [
+        246,
+        1268,
+        391,
+        62
+      ]
+    },
+    {
+      "region": 12,
+      "text": ".MA",
+      "confidence": 51.47,
+      "bbox": [
+        353,
+        1353,
+        159,
+        58
+      ]
+    },
+    {
+      "region": 13,
+      "text": "MM",
+      "confidence": 92.53,
+      "bbox": [
+        331,
+        1400,
+        181,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "PANMPO",
+      "confidence": 51.9,
+      "bbox": [
+        346,
+        1576,
+        189,
+        69
+      ]
+    },
+    {
+      "region": 15,
+      "text": "0681F M4316080",
+      "confidence": 51.11,
+      "bbox": [
+        287,
+        1669,
+        306,
+        62
+      ]
+    },
+    {
+      "region": 16,
+      "text": "美主家 MN",
+      "confidence": 66.98,
+      "bbox": [
+        168,
+        2245,
+        348,
+        65
+      ]
+    },
+    {
+      "region": 17,
+      "text": "autor stenrg erfolst",
+      "confidence": 64.54,
+      "bbox": [
+        238,
+        2337,
+        405,
+        108
+      ]
+    },
+    {
+      "region": 18,
+      "text": "26.86.206310:16148 MJ2N",
+      "confidence": 54.37,
+      "bbox": [
+        41,
+        2777,
+        726,
+        64
+      ]
+    },
+    {
+      "region": 19,
+      "text": "000",
+      "confidence": 51.14,
+      "bbox": [
+        670,
+        2821,
+        100,
+        65
+      ]
+    },
+    {
+      "region": 20,
+      "text": "SAH 3.10.2093 18:14",
+      "confidence": 56.13,
+      "bbox": [
+        35,
+        3004,
+        730,
+        65
+      ]
+    },
+    {
+      "region": 21,
+      "text": "20.16.2003 1",
+      "confidence": 57.14,
+      "bbox": [
+        399,
+        3048,
+        367,
+        65
+      ]
+    },
+    {
+      "region": 22,
+      "text": "M dawom Emkant matten Ste",
+      "confidence": 51.93,
+      "bbox": [
+        111,
+        3731,
+        547,
+        67
+      ]
+    }
+  ]
+}

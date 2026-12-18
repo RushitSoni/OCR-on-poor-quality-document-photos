@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_05_low_light_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "TKADER JOE'S",
+    "confidence": 0.814,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "TRADER JOE'S",
+      "paddleocr": "TKADER JOE'S",
+      "tesseract": "TRADER JOE'S"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.36,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": "2023-09-01"
+    },
+    "notes": [
+      "only tesseract found a value (no confirmation)"
+    ]
+  },
+  "address": {
+    "value": "00 Front Street, Sania Cru?CA 95060",
+    "confidence": 0.704,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": ".00 Front Street, Santa Cru?, CA 95060",
+      "paddleocr": "00 Front Street, Sania Cru?CA 95060",
+      "tesseract": "Santa Cruz, CA 5060"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='Santa Cruz, CA 5060'"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.866,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 9.98,
+      "paddleocr": 9.98,
+      "tesseract": 9.98
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

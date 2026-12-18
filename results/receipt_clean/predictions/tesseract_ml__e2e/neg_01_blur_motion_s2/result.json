@@ -1,0 +1,160 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "quality": {
+      "blur": 189.4,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 0.246
+  },
+  "text": "WHOLE FOODS MARKET",
+  "text_raw": "WHOLE FOODS\nMARKET\ni, ent NN a\naL 同\nMAN\nτα Ri MN W MR ή eat 让\nνι ην AW, ο wi = Ν aM i\nτν 生 KI\nnia nf\nHanna Fal hi Nay hal",
+  "n_regions": 10,
+  "n_accepted": 2,
+  "n_rejected": 8,
+  "mean_conf": 95.0,
+  "ocr_time_s": 3.608,
+  "prep_time_s": 0.246,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 96.0,
+      "bbox": [
+        87,
+        0,
+        771,
+        160
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 94.0,
+      "bbox": [
+        297,
+        168,
+        354,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "i, ent NN a",
+      "confidence": 37.75,
+      "bbox": [
+        193,
+        260,
+        604,
+        184
+      ]
+    },
+    {
+      "region": 4,
+      "text": "aL 同",
+      "confidence": 27.5,
+      "bbox": [
+        27,
+        314,
+        510,
+        430
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MAN",
+      "confidence": 42.0,
+      "bbox": [
+        273,
+        784,
+        576,
+        136
+      ]
+    },
+    {
+      "region": 6,
+      "text": "τα Ri MN W MR ή eat 让",
+      "confidence": 48.88,
+      "bbox": [
+        62,
+        874,
+        777,
+        275
+      ]
+    },
+    {
+      "region": 7,
+      "text": "νι ην AW, ο wi = Ν aM i",
+      "confidence": 13.11,
+      "bbox": [
+        31,
+        1072,
+        855,
+        360
+      ]
+    },
+    {
+      "region": 8,
+      "text": "τν 生 KI",
+      "confidence": 24.67,
+      "bbox": [
+        103,
+        1207,
+        451,
+        450
+      ]
+    },
+    {
+      "region": 9,
+      "text": "nia nf",
+      "confidence": 17.5,
+      "bbox": [
+        154,
+        1569,
+        515,
+        321
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Hanna Fal hi Nay hal",
+      "confidence": 38.0,
+      "bbox": [
+        45,
+        1796,
+        833,
+        64
+      ]
+    }
+  ]
+}

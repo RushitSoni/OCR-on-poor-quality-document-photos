@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "STARBUCKS",
+    "confidence": 0.655,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "STARBUCKS",
+      "paddleocr_ml": "CTARRUCNS",
+      "tesseract_ml": "δν STARBUCKS"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: paddleocr_ml='CTARRUCNS'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": "1 Coleirersy MA",
+    "confidence": 0.212,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": null,
+      "paddleocr_ml": null,
+      "tesseract_ml": "1 Coleirersy MA"
+    },
+    "notes": [
+      "only tesseract_ml found a value (no confirmation)"
+    ]
+  },
+  "total": {
+    "value": 0.0,
+    "confidence": 0.163,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 8800.0,
+      "paddleocr_ml": 0.0,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr_ml=8800.0"
+    ]
+  }
+}

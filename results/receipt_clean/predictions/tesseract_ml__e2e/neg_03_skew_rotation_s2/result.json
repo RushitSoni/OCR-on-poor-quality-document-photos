@@ -1,0 +1,270 @@
+{
+  "image_id": "neg_03_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        145.9,
+        294.4
+      ],
+      [
+        890.9,
+        64.0
+      ],
+      [
+        1354.2,
+        1802.2
+      ],
+      [
+        591.4,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 784.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 789
+    },
+    "fixes": [],
+    "time_s": 0.218
+  },
+  "text": "12/09/e0ee QPA: Ie: MEPIKO £YNONO noon pp nt 上 FUN 00066525 fPIBMUK MATPOOY. CCH 19001341 b0POAOFIRH H - MHzH EYHAPTZTOYME - THANK YOU",
+  "text_raw": "QOPONOFIKN ANUOEL=H ~ ENAPZH .\n~ -ROTNQOENHE ΕΠΙΗΕ ΙΡΗΣΗ\nQHMOY KATZAPIANHE\nYMA 03.KRAOnOYAR ANAYYRTHPIU .\nEAPA:OINAQENOEIAZ & BPYUYNQN 129\nAOM: 090069706 ACY: BYPQNA\n12/09/e0ee QPA: Ie:\nQIAOPA\n0IRbOPR\nMEPIKO £YNONO\nTn κε\nαμ £470\nHEP AP. AMO ΕΙΝ: 00021\nnoon pp nt 上 FUN 00066525\nfPIBMUK MATPOOY. CCH 19001341\nο 166495460\n960B8CEB458159f2F6D\nhhnhEI:\nb0POAOFIRH H - MHzH\nEYHAPTZTOYME - THANK YOU",
+  "n_regions": 20,
+  "n_accepted": 6,
+  "n_rejected": 14,
+  "mean_conf": 66.75,
+  "ocr_time_s": 3.519,
+  "prep_time_s": 0.218,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QOPONOFIKN ANUOEL=H ~ ENAPZH .",
+      "confidence": 44.0,
+      "bbox": [
+        89,
+        47,
+        655,
+        49
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ -ROTNQOENHE ΕΠΙΗΕ ΙΡΗΣΗ",
+      "confidence": 37.0,
+      "bbox": [
+        109,
+        112,
+        503,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KATZAPIANHE",
+      "confidence": 43.5,
+      "bbox": [
+        199,
+        175,
+        369,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YMA 03.KRAOnOYAR ANAYYRTHPIU .",
+      "confidence": 45.5,
+      "bbox": [
+        68,
+        234,
+        681,
+        68
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINAQENOEIAZ & BPYUYNQN 129",
+      "confidence": 38.5,
+      "bbox": [
+        46,
+        301,
+        699,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 ACY: BYPQNA",
+      "confidence": 19.25,
+      "bbox": [
+        134,
+        365,
+        523,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/e0ee QPA: Ie:",
+      "confidence": 68.33,
+      "bbox": [
+        49,
+        447,
+        645,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAOPA",
+      "confidence": 27.0,
+      "bbox": [
+        46,
+        579,
+        151,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0IRbOPR",
+      "confidence": 33.0,
+      "bbox": [
+        46,
+        643,
+        151,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO £YNONO",
+      "confidence": 75.0,
+      "bbox": [
+        46,
+        706,
+        283,
+        46
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Tn κε",
+      "confidence": 15.5,
+      "bbox": [
+        46,
+        789,
+        701,
+        127
+      ]
+    },
+    {
+      "region": 12,
+      "text": "αμ £470",
+      "confidence": 42.5,
+      "bbox": [
+        46,
+        925,
+        701,
+        85
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HEP AP. AMO ΕΙΝ: 00021",
+      "confidence": 43.2,
+      "bbox": [
+        46,
+        1018,
+        700,
+        47
+      ]
+    },
+    {
+      "region": 14,
+      "text": "noon pp nt 上 FUN 00066525",
+      "confidence": 50.17,
+      "bbox": [
+        47,
+        1081,
+        700,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "fPIBMUK MATPOOY. CCH 19001341",
+      "confidence": 66.0,
+      "bbox": [
+        68,
+        1143,
+        630,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "ο 166495460",
+      "confidence": 17.5,
+      "bbox": [
+        47,
+        1208,
+        590,
+        47
+      ]
+    },
+    {
+      "region": 17,
+      "text": "960B8CEB458159f2F6D",
+      "confidence": 37.0,
+      "bbox": [
+        200,
+        1271,
+        437,
+        46
+      ]
+    },
+    {
+      "region": 18,
+      "text": "hhnhEI:",
+      "confidence": 36.0,
+      "bbox": [
+        353,
+        1622,
+        152,
+        92
+      ]
+    },
+    {
+      "region": 19,
+      "text": "b0POAOFIRH H - MHzH",
+      "confidence": 65.5,
+      "bbox": [
+        113,
+        1671,
+        568,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "EYHAPTZTOYME - THANK YOU",
+      "confidence": 75.5,
+      "bbox": [
+        135,
+        1727,
+        524,
+        68
+      ]
+    }
+  ]
+}

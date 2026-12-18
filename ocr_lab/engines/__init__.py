@@ -5,6 +5,7 @@ from __future__ import annotations
 import importlib
 import logging
 
+from .. import config
 from .base import OCREngine, Token, group_into_lines  # noqa: F401
 
 logger = logging.getLogger(__name__)
@@ -25,6 +26,9 @@ def load_engine(name: str) -> OCREngine | None:
         module = importlib.import_module(f".{module_name}", __name__)
         engine = getattr(module, class_name)()
         engine.load()
+        if config.OCR_LANGS != ["en"]:
+            engine.name = f"{engine.name}_ml"       # own result folders: English results stay untouched
+            logger.info("%s runs with languages %s", engine.name, config.OCR_LANGS)
         logger.info("Engine ready: %s", name)
         return engine
     except Exception as exc:  # noqa: BLE001

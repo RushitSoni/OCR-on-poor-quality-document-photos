@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "dJue",
+    "confidence": 0.231,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "dJue",
+      "paddleocr": "REULLO",
+      "tesseract": "Cn nd cv dnt ga"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: paddleocr='REULLO'; tesseract='Cn nd cv dnt ga'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 10.99,
+    "confidence": 0.146,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 90.0,
+      "paddleocr": 10.99,
+      "tesseract": null
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr=90.0"
+    ]
+  }
+}

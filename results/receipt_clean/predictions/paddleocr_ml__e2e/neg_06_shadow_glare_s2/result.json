@@ -1,0 +1,459 @@
+{
+  "image_id": "neg_06_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        112.6
+      ],
+      [
+        1157.1,
+        71.7
+      ],
+      [
+        1195.5,
+        1978.9
+      ],
+      [
+        417.3,
+        1961.0
+      ]
+    ],
+    "quality": {
+      "blur": 544.0,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 786
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.204
+  },
+  "text": "Pho Viet UG & Co.KG Restaurant & Bar Katharinenstr.15\n\n04109 leipzig\n\nTelefon:0341-99 39 1747 Fax.: 0341-99 39 1748 St.Nr.: 231 /161723606 Rechnurig Nr 5 1854 Tisch #24 #916 Himbeere Limonade 4,80 #9 Vg Nem cuon chay dau phu 6,90 芯211 RI! Bo xa sa ot 18,90 Total 30,60 Euro Nettoumsatz 28,14 Euro Verkaufe 19% inkl. 4,80 Euro Mwst 19% 0,77 Euro Verkaufe 7% inkI. 25,80 Euro Mwst 7% 1,69 Euro EC 30 60 Euro Datum und Zeit! 30. .06 .22g 18:51:13 Umsatz Bruttousatz Seq. -Nr.: 126779 S/N: 2691712 Beginn/Ende: 30.6. 2023 18:16 30.6.2023 18:51 Transaktion: 126467 Signaturzahler: 332145 UGmY8-qA3uw-nJnkP-arM4y-72LFi-iXayZ-gqJWS- nAPnR-dTEbv-GVQG+-5LbEw-LZuKf-kKeLQ-NB4x/- q3Xie-Wt8Ie-ywKZa-d0xJj-q7z5F-Bx2nc-4gwUJ- 28wi+-uQBfL-TLzo1 -de/km-z9o\n\n30.6.2023 3 Ke11.3 51854\n\nKasse Vieien Dank!\n\nAuf Wiedersehen iffn. Mo-So 11 Uhr-23 Uh?\n\nIhr Kel Tner: Kel1.3 Sie besuchten uns aml 30.6.2023",
+  "text_raw": "Pho Viet UG & Co.KG\nRestaurant & Bar\nKatharinenstr.15\n04109 leipzig\nTelefon:0341-99 39 1747\nFax.: 0341-99 39 1748\nSt.Nr.: 231 /161723606\nRechnurig Nr 5 1854\nTisch #24\n#916 Himbeere Limonade 4,80\n#9 Vg Nem cuon chay dau phu 6,90\n芯211 RI! Bo xa sa ot 18,90\nTotal 30,60 Euro\nNettoumsatz 28,14 Euro\nVerkaufe 19% inkl. 4,80 Euro\nMwst 19% 0,77 Euro\nVerkaufe 7% inkI. 25,80 Euro\nMwst 7% 1,69 Euro\nEC 30 60 Euro\nDatum und Zeit! 30. .06 .22g 18:51:13\nUmsatz Bruttousatz\nSeq. -Nr.: 126779 S/N: 2691712\nBeginn/Ende: 30.6. 2023 18:16 30.6.2023\n18:51\nTransaktion: 126467 Signaturzahler:\n332145\nUGmY8-qA3uw-nJnkP-arM4y-72LFi-iXayZ-gqJWS-\nnAPnR-dTEbv-GVQG+-5LbEw-LZuKf-kKeLQ-NB4x/-\nq3Xie-Wt8Ie-ywKZa-d0xJj-q7z5F-Bx2nc-4gwUJ-\n28wi+-uQBfL-TLzo1 -de/km-z9o\n30.6.2023 3 Ke11.3 51854\nKasse\nVieien Dank!\nAuf Wiedersehen\niffn. Mo-So 11 Uhr-23 Uh?\nIhr Kel Tner: Kel1.3\nSie besuchten uns aml 30.6.2023",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": 96.07,
+  "ocr_time_s": 5.049,
+  "prep_time_s": 0.204,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho Viet UG & Co.KG",
+      "confidence": 91.29,
+      "bbox": [
+        223,
+        36,
+        342,
+        34
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Restaurant & Bar",
+      "confidence": 91.03,
+      "bbox": [
+        256,
+        80,
+        272,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Katharinenstr.15",
+      "confidence": 99.61,
+      "bbox": [
+        256,
+        122,
+        276,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 leipzig",
+      "confidence": 96.8,
+      "bbox": [
+        270,
+        162,
+        226,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Telefon:0341-99 39 1747",
+      "confidence": 98.71,
+      "bbox": [
+        188,
+        203,
+        393,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax.: 0341-99 39 1748",
+      "confidence": 98.62,
+      "bbox": [
+        199,
+        242,
+        366,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "St.Nr.: 231 /161723606",
+      "confidence": 96.91,
+      "bbox": [
+        201,
+        287,
+        364,
+        42
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnurig Nr 5 1854",
+      "confidence": 91.96,
+      "bbox": [
+        67,
+        327,
+        619,
+        45
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Tisch #24",
+      "confidence": 94.36,
+      "bbox": [
+        37,
+        416,
+        301,
+        38
+      ]
+    },
+    {
+      "region": 10,
+      "text": "#916 Himbeere Limonade 4,80",
+      "confidence": 97.77,
+      "bbox": [
+        31,
+        538,
+        730,
+        49
+      ]
+    },
+    {
+      "region": 11,
+      "text": "#9 Vg Nem cuon chay dau phu 6,90",
+      "confidence": 99.35,
+      "bbox": [
+        29,
+        575,
+        729,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "芯211 RI! Bo xa sa ot 18,90",
+      "confidence": 92.22,
+      "bbox": [
+        31,
+        624,
+        726,
+        44
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Total 30,60 Euro",
+      "confidence": 97.07,
+      "bbox": [
+        29,
+        709,
+        726,
+        44
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Nettoumsatz 28,14 Euro",
+      "confidence": 97.97,
+      "bbox": [
+        31,
+        749,
+        622,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Verkaufe 19% inkl. 4,80 Euro",
+      "confidence": 97.55,
+      "bbox": [
+        35,
+        792,
+        616,
+        46
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Mwst 19% 0,77 Euro",
+      "confidence": 99.11,
+      "bbox": [
+        33,
+        834,
+        618,
+        46
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Verkaufe 7% inkI. 25,80 Euro",
+      "confidence": 96.41,
+      "bbox": [
+        30,
+        877,
+        623,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Mwst 7% 1,69 Euro",
+      "confidence": 95.73,
+      "bbox": [
+        31,
+        921,
+        622,
+        45
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EC 30 60 Euro",
+      "confidence": 99.72,
+      "bbox": [
+        26,
+        961,
+        726,
+        52
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Datum und Zeit! 30. .06 .22g 18:51:13",
+      "confidence": 92.5,
+      "bbox": [
+        26,
+        1047,
+        611,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Umsatz Bruttousatz",
+      "confidence": 94.42,
+      "bbox": [
+        31,
+        1090,
+        330,
+        46
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Seq. -Nr.: 126779 S/N: 2691712",
+      "confidence": 92.45,
+      "bbox": [
+        29,
+        1130,
+        540,
+        50
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Beginn/Ende: 30.6. 2023 18:16 30.6.2023",
+      "confidence": 99.02,
+      "bbox": [
+        31,
+        1172,
+        694,
+        48
+      ]
+    },
+    {
+      "region": 24,
+      "text": "18:51",
+      "confidence": 99.92,
+      "bbox": [
+        35,
+        1222,
+        84,
+        39
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Transaktion: 126467 Signaturzahler:",
+      "confidence": 98.36,
+      "bbox": [
+        35,
+        1263,
+        628,
+        40
+      ]
+    },
+    {
+      "region": 26,
+      "text": "332145",
+      "confidence": 99.97,
+      "bbox": [
+        31,
+        1303,
+        108,
+        42
+      ]
+    },
+    {
+      "region": 27,
+      "text": "UGmY8-qA3uw-nJnkP-arM4y-72LFi-iXayZ-gqJWS-",
+      "confidence": 94.74,
+      "bbox": [
+        33,
+        1349,
+        716,
+        34
+      ]
+    },
+    {
+      "region": 28,
+      "text": "nAPnR-dTEbv-GVQG+-5LbEw-LZuKf-kKeLQ-NB4x/-",
+      "confidence": 98.04,
+      "bbox": [
+        29,
+        1389,
+        722,
+        36
+      ]
+    },
+    {
+      "region": 29,
+      "text": "q3Xie-Wt8Ie-ywKZa-d0xJj-q7z5F-Bx2nc-4gwUJ-",
+      "confidence": 96.27,
+      "bbox": [
+        33,
+        1433,
+        718,
+        34
+      ]
+    },
+    {
+      "region": 30,
+      "text": "28wi+-uQBfL-TLzo1 -de/km-z9o",
+      "confidence": 93.76,
+      "bbox": [
+        31,
+        1471,
+        470,
+        42
+      ]
+    },
+    {
+      "region": 31,
+      "text": "30.6.2023 3 Ke11.3 51854",
+      "confidence": 96.67,
+      "bbox": [
+        29,
+        1556,
+        732,
+        42
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Kasse",
+      "confidence": 99.96,
+      "bbox": [
+        26,
+        1599,
+        97,
+        42
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Vieien Dank!",
+      "confidence": 98.2,
+      "bbox": [
+        285,
+        1640,
+        208,
+        42
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Auf Wiedersehen",
+      "confidence": 90.18,
+      "bbox": [
+        254,
+        1678,
+        268,
+        50
+      ]
+    },
+    {
+      "region": 35,
+      "text": "iffn. Mo-So 11 Uhr-23 Uh?",
+      "confidence": 95.33,
+      "bbox": [
+        164,
+        1722,
+        438,
+        49
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Ihr Kel Tner: Kel1.3",
+      "confidence": 94.96,
+      "bbox": [
+        219,
+        1804,
+        336,
+        51
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Sie besuchten uns aml 30.6.2023",
+      "confidence": 87.82,
+      "bbox": [
+        127,
+        1847,
+        528,
+        50
+      ]
+    }
+  ]
+}

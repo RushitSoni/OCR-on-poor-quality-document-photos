@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "COPOnOrIK ANOOEIH-ENAPH",
+    "confidence": 0.278,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "COPONOTIKIIAIIOOEIEHENRP=H KOINOCENEENIXEIPHEH",
+      "paddleocr": "COPOnOrIK ANOOEIH-ENAPH",
+      "tesseract": "GUPONOTThit ANUOEL:H - CNAP:H"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='COPONOTIKIIAIIOOEIEHENRP=H KOINOCENEENIXEIPHEH'; tesseract='GUPONOTThit ANUOEL:H - CNAP:H'"
+    ]
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.745,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2022-09-12",
+      "paddleocr": "2022-09-12",
+      "tesseract": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 0.481,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 4.7,
+      "paddleocr": 4.7,
+      "tesseract": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  }
+}

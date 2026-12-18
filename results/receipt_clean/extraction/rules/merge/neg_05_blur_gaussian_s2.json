@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 0.591,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "TKADERJOE'S",
+      "paddleocr": "TRADER JOE'S",
+      "tesseract": "TRADER JOE'S"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: rapidocr=\"TKADERJOE'S\""
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": "00 Frant Street",
+    "confidence": 0.276,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "\"oo Front Street",
+      "paddleocr": "00 Frant Street",
+      "tesseract": "Seva Crus, CA Fi"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='\"oo Front Street'; tesseract='Seva Crus, CA Fi'"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.404,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 9.9,
+      "paddleocr": 9.98,
+      "tesseract": null
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr=9.9"
+    ]
+  }
+}

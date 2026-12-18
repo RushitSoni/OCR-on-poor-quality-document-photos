@@ -1,0 +1,151 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.05,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.228
+  },
+  "text": "CTARRUCNS $44.0 Buabar Mrfin $0.0 Not Hot $0.0 Dine In $0.0 00410 M Seweso?",
+  "text_raw": "CTARRUCNS\n$44.0\nBuabar Mrfin\n$0.0\nNot Hot $0.0\nDine In $0.0\n00410\nM\nSeweso?",
+  "n_regions": 9,
+  "n_accepted": 9,
+  "n_rejected": 0,
+  "mean_conf": 72.13,
+  "ocr_time_s": 4.538,
+  "prep_time_s": 0.228,
+  "regions": [
+    {
+      "region": 1,
+      "text": "CTARRUCNS",
+      "confidence": 83.36,
+      "bbox": [
+        214,
+        80,
+        416,
+        59
+      ]
+    },
+    {
+      "region": 2,
+      "text": "$44.0",
+      "confidence": 86.89,
+      "bbox": [
+        490,
+        237,
+        154,
+        74
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Buabar Mrfin",
+      "confidence": 58.07,
+      "bbox": [
+        98,
+        345,
+        461,
+        71
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$0.0",
+      "confidence": 82.47,
+      "bbox": [
+        487,
+        404,
+        158,
+        76
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Not Hot $0.0",
+      "confidence": 93.0,
+      "bbox": [
+        143,
+        473,
+        502,
+        76
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Dine In $0.0",
+      "confidence": 84.05,
+      "bbox": [
+        146,
+        541,
+        501,
+        76
+      ]
+    },
+    {
+      "region": 7,
+      "text": "00410",
+      "confidence": 51.1,
+      "bbox": [
+        563,
+        712,
+        83,
+        46
+      ]
+    },
+    {
+      "region": 8,
+      "text": "M",
+      "confidence": 52.75,
+      "bbox": [
+        19,
+        790,
+        116,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Seweso?",
+      "confidence": 57.48,
+      "bbox": [
+        252,
+        1153,
+        167,
+        47
+      ]
+    }
+  ]
+}

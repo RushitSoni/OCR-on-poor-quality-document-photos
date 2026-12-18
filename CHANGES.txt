@@ -1,20 +1,64 @@
-Field extraction update  (extract this zip into the project root, overwrite when asked)
+Extraction update 2  (extract this zip into the project root, overwrite when asked)
 
-ADDED
-  run_extraction.py
-  ocr_lab/extract_rules.py        approach A: rules + layout position on OCR lines
-  ocr_lab/extract_vlm.py          approach B: Groq VLM prompted for JSON
-  ocr_lab/extract_eval.py         compares every image to the original pos image of its set
-  results/receipt_clean/extraction/rules/<engine>/<image_id>.json
-        rules output for the 5 engines on the flattened + cleaned images (110 each)
+WHAT CHANGED
+  Rules (ocr_lab/extract_rules.py)
+    total    cash - change = total cross-check (also when "Cash"/"Change" can't be read: the
+             "<handed over> <paid>" + "<change>" pattern); amounts followed by % are rejected
+             (the Greek 13,00% tax rate); cash handed over is never picked as the total any more
+    address  searches the whole header block, not only "number + street suffix": "City, ST",
+             "Jordan Road", fuzzy city names, Chinese / Greek street words; glued OCR text is
+             repaired ("SanFrancisco,CA94109" -> "San Francisco, CA 94109")
+    digits   O->0, l/I/|->1 inside otherwise numeric tokens ("2O23-1O-25" -> 2023-10-25)
+    dates    day/month order is taken from an unambiguous date on the same receipt (13/05 on the
+             receipt means 05/04 is day-first too); US zip needs a real state code; promo dates
+             ("starting 1 May 2019") are skipped
+  Merge (ocr_lab/extract_merge.py, NEW)   vote between rapidocr + paddleocr + tesseract per field
+  Multilingual (ocr_lab/engines/languages.py NEW + all engines)   --langs en el zh
+  Not done on purpose: cascade to the VLM, blur gate.
 
-UPDATED
-  nothing in your existing files
+MEASURED on your saved OCR output (agreement with the VLM reading of the original, 440 fields each)
+                      accuracy before -> after     silent errors before -> after
+  rules/rapidocr         0.702 -> 0.800                 11 -> 7
+  rules/paddleocr        0.698 -> 0.773                 18 -> 16
+  rules/tesseract        0.607 -> 0.680                  3 -> 3
+  rules/merge (NEW)            0.836                          3      (unflagged accuracy 0.99, 34.5 % flagged)
+  vlm                          0.948                         16
+  Tried and dropped: lowering date confidence for low-confidence date lines (DATE_LOWCONF_FACTOR).
+  It flagged correct dates and caught no extra wrong ones; the digit errors only show up by
+  comparing engines, which is what the merge does.
+  The multilingual OCR part could not be run here (no OCR models in my environment); it is
+  written to skip any language an engine cannot load, with a warning.
 
-DELETED
-  ocr_lab/extract_merge.py        delete it if you copied an earlier version (no merging)
-  data/gold_fields/               delete it if you created it earlier (no separate gold run any more)
+FILES  (updated)  run_extraction.py  run_experiment.py  ocr_lab/config.py  ocr_lab/extract_rules.py
+                  ocr_lab/engines/{__init__,base,easyocr_engine,keras_engine,paddle_engine,
+                  rapid_engine,tesseract_engine}.py
+       (new)      ocr_lab/extract_merge.py  ocr_lab/engines/languages.py
+       (results)  results/receipt_clean/extraction/{rules/*,rules/merge,REPORT.md,summary.csv,by_set.csv}
+                  already regenerated, so you can open REPORT.md right away
 
-THEN RUN (activate your main venv; Groq is needed for the first command only):
-  python run_extraction.py vlm        # 110 Groq calls, cached; pos_01..pos_10 are done first
-  python run_extraction.py evaluate   # -> results/receipt_clean/extraction/REPORT.md
+STEPS
+  A) English results, rules + merge  (no OCR, no Groq, seconds)
+       python run_extraction.py rules merge evaluate
+       -> results/receipt_clean/extraction/REPORT.md   (rows: rules/<engine>, rules/merge, vlm)
+     Merge other engines:   python run_extraction.py merge --engines rapidocr paddleocr tesseract easyocr
+
+  B) Multilingual OCR  (re-runs OCR, slow; English results are NOT overwritten)
+     1. Language data
+          Tesseract : install traineddata  ell  chi_tra  chi_sim
+                      (Windows installer: tick "Additional language data"; Linux: apt install
+                       tesseract-ocr-ell tesseract-ocr-chi-tra tesseract-ocr-chi-sim)
+          PaddleOCR : pip install -U paddleocr        (3.x; downloads el / chinese_cht models on first use)
+          RapidOCR  : pip install -U rapidocr onnxruntime   (the NEW package; the old
+                      rapidocr-onnxruntime only has Chinese/English)
+          EasyOCR   : nothing to do (unsupported languages are skipped with a warning)
+     2. Run
+          python run_experiment.py ocr --dataset receipt_clean --engines rapidocr paddleocr tesseract --modes e2e --langs en el zh
+        -> results/receipt_clean/predictions/<engine>_ml__e2e/...   (use --limit 5 first as a smoke test)
+     3. Extract + merge + compare
+          python run_extraction.py rules
+          python run_extraction.py merge --engines rapidocr_ml paddleocr_ml tesseract_ml
+          python run_extraction.py evaluate
+        -> REPORT.md now also has rules/<engine>_ml and rules/merge_ml next to the English rows.
+     Check in the logs that every language model loaded ("language model loaded" / warnings).
+
+  The VLM command (python run_extraction.py vlm) is unchanged and its cached results are reused.

@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_06_blur_gaussian_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Pho Viet LG s Co.KG",
+    "confidence": 0.377,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "Pho VietUGsCo,KG",
+      "paddleocr": "Pho Viet LG s Co.KG",
+      "tesseract": "Pro Viet UG 4 Co."
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='Pho VietUGsCo,KG'; tesseract='Pro Viet UG 4 Co.'"
+    ]
+  },
+  "date": {
+    "value": "2023-06-30",
+    "confidence": 0.66,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "2023-06-30",
+      "paddleocr": "2023-06-30",
+      "tesseract": "2025-06-30"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='2025-06-30'"
+    ]
+  },
+  "address": {
+    "value": "Katherinenstr.15, 04109 Leipzig",
+    "confidence": 0.449,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "04109 Lelpz1g",
+      "paddleocr": "Katherinenstr.15, 04109 Leipzig",
+      "tesseract": "Kather inenstr. 15, 04109 Letozig"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='04109 Lelpz1g'; tesseract='Kather inenstr. 15, 04109 Letozig'"
+    ]
+  },
+  "total": {
+    "value": 30.6,
+    "confidence": 0.744,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 30.6,
+      "paddleocr": 30.6,
+      "tesseract": 30.6
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

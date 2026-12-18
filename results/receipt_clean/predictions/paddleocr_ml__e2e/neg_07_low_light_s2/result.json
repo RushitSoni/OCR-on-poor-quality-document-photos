@@ -1,0 +1,347 @@
+{
+  "image_id": "neg_07_low_light_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "colour",
+    "corners": [
+      [
+        399.4,
+        64.0
+      ],
+      [
+        1251.8,
+        92.2
+      ],
+      [
+        1193.0,
+        1961.0
+      ],
+      [
+        355.8,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 136.6,
+      "brightness": 74.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 861
+    },
+    "fixes": [],
+    "time_s": 0.213
+  },
+  "text": "dean and david Junfernstieg Balindamm 40\n\n20095 Hamburg\n\nUst.-Id. :0E 28231 1424 **** RECHNUNG **** Rechnungsnummer: 164109 Rechnungsdatun: 20.02. .2019 19:03:24 Ausrufnummer 295 Pagernummer: 6 bedi erte sie Alisa #9\n\n1 x Lachs Avocado Bow 10,95\n\nRechnungsbetrag EUR 10，95 Master 10,95 Steuersatz Netto MwSt Brutto 19%Mwst 9,20 1,75 10,95 Wir danken fur Thren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT! Rabaltcode\n\n[Page number: 166]\n\nEinmatige! Kenrenleri Rabal auf Deine Saftkur beuns Webshop deananddavid.de/snop Gullig bis 30.C3.19 tur de erse Besiallung.nur im Dnlit.eshop Toftal reien 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david Junfernstieg\nBalindamm 40\n20095 Hamburg\n************************************\nUst.-Id. :0E 28231 1424\n**** RECHNUNG ****\nRechnungsnummer: 164109\nRechnungsdatun: 20.02. .2019 19:03:24\nAusrufnummer 295\nPagernummer: 6\nbedi erte sie Alisa #9\n1 x Lachs Avocado Bow 10,95\nRechnungsbetrag EUR 10，95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19%Mwst 9,20 1,75 10,95\nWir danken fur Thren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT! Rabaltcode\n166\nEinmatige! Kenrenleri Rabal\nauf Deine Saftkur beuns  Webshop\ndeananddavid.de/snop\nGullig bis 30.C3.19 tur de erse Besiallung.nur im\nDnlit.eshop Toftal reien\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 27,
+  "n_accepted": 26,
+  "n_rejected": 1,
+  "mean_conf": 94.06,
+  "ocr_time_s": 4.209,
+  "prep_time_s": 0.213,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david Junfernstieg",
+      "confidence": 96.14,
+      "bbox": [
+        79,
+        24,
+        607,
+        87
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Balindamm 40",
+      "confidence": 98.43,
+      "bbox": [
+        296,
+        150,
+        256,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 99.17,
+      "bbox": [
+        317,
+        193,
+        251,
+        51
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 96.26,
+      "bbox": [
+        86,
+        245,
+        689,
+        35
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id. :0E 28231 1424",
+      "confidence": 92.48,
+      "bbox": [
+        215,
+        290,
+        408,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "**** RECHNUNG ****",
+      "confidence": 92.49,
+      "bbox": [
+        257,
+        336,
+        349,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 98.97,
+      "bbox": [
+        29,
+        426,
+        442,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatun: 20.02. .2019 19:03:24",
+      "confidence": 94.05,
+      "bbox": [
+        29,
+        480,
+        671,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer 295",
+      "confidence": 99.9,
+      "bbox": [
+        33,
+        569,
+        461,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer: 6",
+      "confidence": 80.54,
+      "bbox": [
+        24,
+        622,
+        433,
+        80
+      ]
+    },
+    {
+      "region": 11,
+      "text": "bedi erte sie Alisa #9",
+      "confidence": 93.07,
+      "bbox": [
+        86,
+        688,
+        716,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 x Lachs Avocado Bow 10,95",
+      "confidence": 95.19,
+      "bbox": [
+        65,
+        788,
+        771,
+        50
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10，95",
+      "confidence": 96.65,
+      "bbox": [
+        29,
+        881,
+        803,
+        49
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.74,
+      "bbox": [
+        27,
+        928,
+        809,
+        48
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.38,
+      "bbox": [
+        29,
+        1023,
+        805,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19%Mwst 9,20 1,75 10,95",
+      "confidence": 96.76,
+      "bbox": [
+        50,
+        1066,
+        786,
+        57
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken fur Thren Besuch!",
+      "confidence": 98.52,
+      "bbox": [
+        160,
+        1165,
+        536,
+        48
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 96.64,
+      "bbox": [
+        96,
+        1290,
+        634,
+        106
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RABATT",
+      "confidence": 99.54,
+      "bbox": [
+        555,
+        1346,
+        204,
+        95
+      ]
+    },
+    {
+      "region": 20,
+      "text": "YEAR RIGHT! Rabaltcode",
+      "confidence": 93.34,
+      "bbox": [
+        96,
+        1394,
+        611,
+        109
+      ]
+    },
+    {
+      "region": 21,
+      "text": "166",
+      "confidence": 94.11,
+      "bbox": [
+        608,
+        1476,
+        56,
+        38
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Einmatige! Kenrenleri Rabal",
+      "confidence": 91.11,
+      "bbox": [
+        100,
+        1513,
+        386,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "auf Deine Saftkur beuns  Webshop",
+      "confidence": 86.61,
+      "bbox": [
+        96,
+        1542,
+        471,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "deananddavid.de/snop",
+      "confidence": 99.32,
+      "bbox": [
+        96,
+        1574,
+        285,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Gullig bis 30.C3.19 tur de erse Besiallung.nur im",
+      "confidence": 86.92,
+      "bbox": [
+        56,
+        1627,
+        620,
+        28
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Dnlit.eshop Toftal reien",
+      "confidence": 67.32,
+      "bbox": [
+        51,
+        1653,
+        577,
+        34
+      ]
+    },
+    {
+      "region": 27,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 99.25,
+      "bbox": [
+        202,
+        1831,
+        459,
+        35
+      ]
+    }
+  ]
+}

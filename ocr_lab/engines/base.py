@@ -60,6 +60,34 @@ def group_into_lines(tokens: list[Token]) -> list[dict]:
     return out
 
 
+def _overlap(a: Token, b: Token) -> float:
+    """intersection area / area of the SMALLER box (so a word inside a line counts as overlapping)."""
+    w = min(a.x2, b.x2) - max(a.x1, b.x1)
+    h = min(a.y2, b.y2) - max(a.y1, b.y1)
+    if w <= 0 or h <= 0:
+        return 0.0
+    small = min((a.x2 - a.x1) * (a.y2 - a.y1), (b.x2 - b.x1) * (b.y2 - b.y1))
+    return (w * h) / max(small, 1e-6)
+
+
+def merge_token_sets(token_sets: list[list[Token]], script_re=None, threshold: float = 0.5,
+                     script_bonus: float = 8.0) -> list[Token]:
+    """Union of what several language models read from the SAME page. Where two models read the
+    same spot, the better reading wins (higher confidence; a line really written in a requested
+    non-Latin script gets +script_bonus, because an English model reads Greek / Chinese as
+    confident Latin-lookalike garbage)."""
+    def rank(t: Token) -> float:
+        c = 0.0 if t.conf is None else t.conf
+        return c + (script_bonus if script_re is not None and script_re.search(t.text) else 0.0)
+
+    kept: list[Token] = []
+    for t in sorted((t for ts in token_sets for t in ts if t.text and t.text.strip()),
+                    key=rank, reverse=True):
+        if all(_overlap(t, k) < threshold for k in kept):
+            kept.append(t)
+    return kept
+
+
 class OCREngine:
     name = "base"
 

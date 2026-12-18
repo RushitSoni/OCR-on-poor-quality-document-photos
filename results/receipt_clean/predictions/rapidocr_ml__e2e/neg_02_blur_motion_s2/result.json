@@ -1,0 +1,404 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.19
+  },
+  "text": "WHOLE FOODS.\n\nHARKET SS BERYAD MA46G2D S70F SI46SINERSRBY $.99F HITGAER\n\n[Page number: 168]\n\nS 6.5% E $5.9 155520 m 2026 GE G80 PRDASE CAD wzss Q52488036 CWOIY SLEANTINT $23.19 AEPPRTEEDBYLSSEER See s0 o wun mret si puhs ran yoauswnan toar a fr uaom Pre tial Gam S suß atwmiteFutssurest wimtue icm Prie HeasrsWss.\n\n18m002 6 800m.2m000mis2 HINNSR S4G RBIPC ENIER HIR ZANCETWONSDEFT CAD (218757)144 2087408009853 mahsfia srgajitgatwmle Futiswaskst",
+  "text_raw": "WHOLE\nFOODS.\nHARKET\nSS\nBERYAD MA46G2D\nS70F\nSI46SINERSRBY $.99F\nHITGAER\n168\nS\n6.5%\nE $5.9\n155520\nm\n2026\nGE G80\nPRDASE\nCAD wzss\nQ52488036\nCWOIY\nSLEANTINT $23.19\nAEPPRTEEDBYLSSEER\nSee s0 o wun mret si puhs ran\nyoauswnan toar a fr uaom Pre tial\nGam S suß atwmiteFutssurest\nwimtue icm Prie HeasrsWss.\n18m002 6 800m.2m000mis2\nHINNSR S4G RBIPC\nENIER HIR ZANCETWONSDEFT CAD\n(218757)144\n2087408009853\nmahsfia srgajitgatwmle Futiswaskst",
+  "n_regions": 32,
+  "n_accepted": 32,
+  "n_rejected": 0,
+  "mean_conf": 66.83,
+  "ocr_time_s": 3.986,
+  "prep_time_s": 0.19,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.34,
+      "bbox": [
+        109,
+        41,
+        313,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 97.49,
+      "bbox": [
+        122,
+        119,
+        296,
+        84
+      ]
+    },
+    {
+      "region": 3,
+      "text": "HARKET",
+      "confidence": 94.39,
+      "bbox": [
+        161,
+        203,
+        202,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "SS",
+      "confidence": 65.17,
+      "bbox": [
+        160,
+        295,
+        210,
+        30
+      ]
+    },
+    {
+      "region": 5,
+      "text": "BERYAD MA46G2D",
+      "confidence": 50.88,
+      "bbox": [
+        22,
+        394,
+        180,
+        28
+      ]
+    },
+    {
+      "region": 6,
+      "text": "S70F",
+      "confidence": 71.5,
+      "bbox": [
+        388,
+        416,
+        97,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "SI46SINERSRBY $.99F",
+      "confidence": 61.35,
+      "bbox": [
+        21,
+        441,
+        464,
+        34
+      ]
+    },
+    {
+      "region": 8,
+      "text": "HITGAER",
+      "confidence": 75.0,
+      "bbox": [
+        20,
+        466,
+        95,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "168",
+      "confidence": 73.89,
+      "bbox": [
+        388,
+        490,
+        95,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "S",
+      "confidence": 53.18,
+      "bbox": [
+        134,
+        565,
+        123,
+        31
+      ]
+    },
+    {
+      "region": 11,
+      "text": "6.5%",
+      "confidence": 77.07,
+      "bbox": [
+        288,
+        587,
+        72,
+        33
+      ]
+    },
+    {
+      "region": 12,
+      "text": "E $5.9",
+      "confidence": 66.41,
+      "bbox": [
+        176,
+        610,
+        285,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "155520",
+      "confidence": 82.1,
+      "bbox": [
+        380,
+        711,
+        102,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "m",
+      "confidence": 71.19,
+      "bbox": [
+        343,
+        734,
+        61,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "2026",
+      "confidence": 69.73,
+      "bbox": [
+        18,
+        759,
+        83,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "GE G80",
+      "confidence": 58.25,
+      "bbox": [
+        186,
+        808,
+        138,
+        31
+      ]
+    },
+    {
+      "region": 17,
+      "text": "PRDASE",
+      "confidence": 69.99,
+      "bbox": [
+        185,
+        857,
+        106,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "CAD wzss",
+      "confidence": 59.15,
+      "bbox": [
+        16,
+        904,
+        462,
+        39
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Q52488036",
+      "confidence": 60.62,
+      "bbox": [
+        288,
+        1007,
+        191,
+        29
+      ]
+    },
+    {
+      "region": 20,
+      "text": "CWOIY",
+      "confidence": 52.17,
+      "bbox": [
+        342,
+        1029,
+        139,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "SLEANTINT $23.19",
+      "confidence": 64.61,
+      "bbox": [
+        17,
+        1179,
+        464,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "AEPPRTEEDBYLSSEER",
+      "confidence": 78.18,
+      "bbox": [
+        129,
+        1204,
+        216,
+        29
+      ]
+    },
+    {
+      "region": 23,
+      "text": "See s0 o wun mret si puhs ran",
+      "confidence": 56.15,
+      "bbox": [
+        35,
+        1350,
+        458,
+        34
+      ]
+    },
+    {
+      "region": 24,
+      "text": "yoauswnan toar a fr uaom Pre tial",
+      "confidence": 50.59,
+      "bbox": [
+        25,
+        1379,
+        474,
+        29
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Gam S suß atwmiteFutssurest",
+      "confidence": 53.66,
+      "bbox": [
+        58,
+        1451,
+        398,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "wimtue icm Prie HeasrsWss.",
+      "confidence": 53.28,
+      "bbox": [
+        57,
+        1475,
+        408,
+        33
+      ]
+    },
+    {
+      "region": 27,
+      "text": "18m002 6 800m.2m000mis2",
+      "confidence": 50.75,
+      "bbox": [
+        59,
+        1503,
+        407,
+        27
+      ]
+    },
+    {
+      "region": 28,
+      "text": "HINNSR S4G RBIPC",
+      "confidence": 58.75,
+      "bbox": [
+        68,
+        1573,
+        387,
+        30
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ENIER HIR ZANCETWONSDEFT CAD",
+      "confidence": 60.63,
+      "bbox": [
+        18,
+        1622,
+        487,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "(218757)144",
+      "confidence": 78.29,
+      "bbox": [
+        165,
+        1670,
+        184,
+        33
+      ]
+    },
+    {
+      "region": 31,
+      "text": "2087408009853",
+      "confidence": 67.07,
+      "bbox": [
+        97,
+        1696,
+        330,
+        31
+      ]
+    },
+    {
+      "region": 32,
+      "text": "mahsfia srgajitgatwmle Futiswaskst",
+      "confidence": 57.87,
+      "bbox": [
+        25,
+        1839,
+        476,
+        32
+      ]
+    }
+  ]
+}

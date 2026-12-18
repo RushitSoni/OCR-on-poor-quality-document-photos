@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_perspective_tilt_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        240.6,
+        97.3
+      ],
+      [
+        1262.1,
+        217.6
+      ],
+      [
+        1136.6,
+        1904.6
+      ],
+      [
+        330.2,
+        1999.4
+      ]
+    ],
+    "quality": {
+      "blur": 1298.8,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 1039
+    },
+    "fixes": [],
+    "time_s": 0.23
+  },
+  "text": "TKADER JOE'S :00 Front Street Sania Cru?. CA 95060 Store #0193 - 831-425-0140 UFEN 8:CJAN T0 9:U0PM DAIIY ALE IRANSACTION WRAP ORG Sl THWEST CHiCK $5.99 ff FRUITFUl. MEDLFY 16 *3 99 Items in Transaction:2 Ba l antee? to peiy $9.98 MasterCard 98 PAYMENT CAF] PURCFiASE TRANSAt:(N CL STOMER COPY UEBIT MASTERC:A 0 **********4702 Type: CONTACTLESS Auth Code: N64K4H MID*******13 T0: **6000 TOTAL PURCHASE $9.98 Please r3tainl for Yuur eiords N Natalie STORE TIL1. TRANS DATE\n\n0193 2 393512 09-01-2316:56\n\nTHANK YOu! FOR SHOPPING AI TRADER JOE'S w.tralerjoes.con",
+  "text_raw": "TKADER JOE'S\n:00 Front Street\nSania Cru?. CA 95060\nStore #0193 - 831-425-0140\nUFEN 8:CJAN T0 9:U0PM DAIIY\nALE IRANSACTION\nWRAP ORG Sl THWEST CHiCK $5.99\nff FRUITFUl. MEDLFY 16 *3 99\nItems in Transaction:2\nBa l antee? to peiy $9.98\nMasterCard 98\nPAYMENT CAF] PURCFiASE TRANSAt:(N\nCL STOMER COPY\nUEBIT MASTERC:A 0 **********4702\nType: CONTACTLESS Auth Code: N64K4H\nMID*******13 T0: **6000\nTOTAL PURCHASE $9.98\nPlease r3tainl for Yuur eiords\nN Natalie\nSTORE TIL1. TRANS DATE\n0193 2 393512 09-01-2316:56\nTHANK YOu! FOR SHOPPING AI\nTRADER JOE'S\nw.tralerjoes.con",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 92.32,
+  "ocr_time_s": 4.575,
+  "prep_time_s": 0.23,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 87.66,
+      "bbox": [
+        79,
+        34,
+        895,
+        88
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 95.39,
+      "bbox": [
+        343,
+        284,
+        371,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru?. CA 95060",
+      "confidence": 92.5,
+      "bbox": [
+        141,
+        328,
+        652,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 92.73,
+      "bbox": [
+        225,
+        374,
+        599,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "UFEN 8:CJAN T0 9:U0PM DAIIY",
+      "confidence": 80.24,
+      "bbox": [
+        175,
+        460,
+        620,
+        49
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE IRANSACTION",
+      "confidence": 92.89,
+      "bbox": [
+        341,
+        549,
+        369,
+        40
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG Sl THWEST CHiCK $5.99",
+      "confidence": 90.36,
+      "bbox": [
+        78,
+        676,
+        924,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ff FRUITFUl. MEDLFY 16 *3 99",
+      "confidence": 82.0,
+      "bbox": [
+        81,
+        719,
+        917,
+        55
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 97.61,
+      "bbox": [
+        36,
+        809,
+        504,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba l antee? to peiy $9.98",
+      "confidence": 90.53,
+      "bbox": [
+        37,
+        845,
+        966,
+        61
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 98",
+      "confidence": 99.85,
+      "bbox": [
+        37,
+        895,
+        961,
+        46
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAF] PURCFiASE TRANSAt:(N",
+      "confidence": 87.56,
+      "bbox": [
+        108,
+        1021,
+        759,
+        57
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 96.28,
+      "bbox": [
+        306,
+        1067,
+        307,
+        47
+      ]
+    },
+    {
+      "region": 14,
+      "text": "UEBIT MASTERC:A 0 **********4702",
+      "confidence": 83.73,
+      "bbox": [
+        37,
+        1153,
+        959,
+        49
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 96.28,
+      "bbox": [
+        36,
+        1196,
+        966,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******13 T0: **6000",
+      "confidence": 96.36,
+      "bbox": [
+        41,
+        1238,
+        961,
+        46
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 98.4,
+      "bbox": [
+        39,
+        1278,
+        966,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please r3tainl for Yuur eiords",
+      "confidence": 92.41,
+      "bbox": [
+        172,
+        1408,
+        691,
+        55
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 92.59,
+      "bbox": [
+        41,
+        1590,
+        229,
+        43
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TIL1. TRANS DATE",
+      "confidence": 96.49,
+      "bbox": [
+        56,
+        1623,
+        695,
+        54
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 393512 09-01-2316:56",
+      "confidence": 97.65,
+      "bbox": [
+        79,
+        1666,
+        897,
+        53
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOu! FOR SHOPPING AI",
+      "confidence": 89.0,
+      "bbox": [
+        244,
+        1753,
+        568,
+        50
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 98.33,
+      "bbox": [
+        387,
+        1794,
+        279,
+        51
+      ]
+    },
+    {
+      "region": 24,
+      "text": "w.tralerjoes.con",
+      "confidence": 88.9,
+      "bbox": [
+        316,
+        1843,
+        419,
+        44
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_01_low_contrast_bg_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "WHOLE FOODS",
+    "confidence": 0.835,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "WHOLE FOODS",
+      "paddleocr_ml": "WHOLE FOODS",
+      "tesseract_ml": "WHOLE"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2021-11-27",
+    "confidence": 0.922,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "2021-11-27",
+      "paddleocr_ml": "2021-11-27",
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "3751 E Foothil1 Blvd, Pasadena, CA 91107",
+    "confidence": 0.87,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "3751 E Foothil1 Blvd, Pasadena, CA 91107",
+      "paddleocr_ml": "3751 Foothil1 Blvd, Pasadena CA 91107",
+      "tesseract_ml": "3751 Ε Foothill Blvd, Pasadena, CA 91107"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 13.16,
+    "confidence": 0.792,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 13.16,
+      "paddleocr_ml": 13.16,
+      "tesseract_ml": 13.16
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

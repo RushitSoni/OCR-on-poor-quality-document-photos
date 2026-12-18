@@ -1,0 +1,62 @@
+{
+  "image_id": "pos_05",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 0.661,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "THADEK JOES",
+      "paddleocr": "TRADER JOE'S",
+      "tesseract": "TRADER JOE'S"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: rapidocr='THADEK JOES'"
+    ]
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.766,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2023-09-01",
+      "paddleocr": "2023-09-01",
+      "tesseract": "2023-09-01"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": ":00 Front Street, Santa Cru?, CA 95060",
+    "confidence": 0.837,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": ": 00 Front Street, Santa Cru?, CA 95060",
+      "paddleocr": ":00 Front Street, Santa Cru?, CA 95060",
+      "tesseract": "Santa Cruz, CA 95060"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.881,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 9.98,
+      "paddleocr": 9.98,
+      "tesseract": 9.98
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "quality": {
+      "blur": 49.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 791
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.277
+  },
+  "text": "Pho M1st 6o a l, ko Postou ent o Ber 1815199831-991747 Reohiunnig Nr, 51854 T48sh #24\n\n4916 Wompsere Lhmopsse\n\n0211 11 30 180 80 6%\n\nB0 80 EANO fottoumsst 28,14 2340 Ven/804g 19% wwl, 480 140\n\n0.17 t6O\n\nVenaode T% wkl, 2580E64O Vust Th EC 30,80 Euro Dot6m 649d 1e11 39/65/2623 18/51113 0261892001712 38590/68681306/282018/16396/2823 Tresektton 126467 18tootorzsher 28M4-6684-1201-68/m-290 29.6/282331811/3 SNOSA AssseT Weisn Bons 6119, Wo-30 11 Cw-23 ow thr Kelmners Kell3",
+  "text_raw": "Pho M1st 6o a l, ko\nPostou ent o Ber\n1815199831-991747\nReohiunnig Nr, 51854\nT48sh #24\n4916 Wompsere Lhmopsse\n0211 11 30 180 80 6%\nB0 80 EANO\nfottoumsst 28,14 2340\nVen/804g 19% wwl, 480 140\n0.17 t6O\nVenaode T% wkl, 2580E64O\nVust Th\nEC 30,80 Euro\nDot6m 649d 1e11 39/65/2623 18/51113\n0261892001712\n38590/68681306/282018/16396/2823\nTresektton 126467 18tootorzsher\n28M4-6684-1201-68/m-290\n29.6/282331811/3 SNOSA\nAssseT\nWeisn Bons\n6119, Wo-30 11 Cw-23 ow\nthr Kelmners Kell3",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 65.22,
+  "ocr_time_s": 2.633,
+  "prep_time_s": 0.277,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho M1st 6o a l, ko",
+      "confidence": 63.04,
+      "bbox": [
+        212,
+        24,
+        365,
+        59
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Postou ent o Ber",
+      "confidence": 75.55,
+      "bbox": [
+        249,
+        75,
+        291,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1815199831-991747",
+      "confidence": 60.0,
+      "bbox": [
+        182,
+        197,
+        412,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Reohiunnig Nr, 51854",
+      "confidence": 81.28,
+      "bbox": [
+        58,
+        323,
+        638,
+        60
+      ]
+    },
+    {
+      "region": 5,
+      "text": "T48sh #24",
+      "confidence": 81.2,
+      "bbox": [
+        26,
+        405,
+        324,
+        61
+      ]
+    },
+    {
+      "region": 6,
+      "text": "4916 Wompsere Lhmopsse",
+      "confidence": 61.9,
+      "bbox": [
+        27,
+        538,
+        415,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "0211 11 30 180 80 6%",
+      "confidence": 72.68,
+      "bbox": [
+        26,
+        622,
+        397,
+        59
+      ]
+    },
+    {
+      "region": 8,
+      "text": "B0 80 EANO",
+      "confidence": 59.51,
+      "bbox": [
+        574,
+        707,
+        195,
+        58
+      ]
+    },
+    {
+      "region": 9,
+      "text": "fottoumsst 28,14 2340",
+      "confidence": 58.86,
+      "bbox": [
+        26,
+        748,
+        642,
+        59
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ven/804g 19% wwl, 480 140",
+      "confidence": 57.46,
+      "bbox": [
+        29,
+        792,
+        637,
+        59
+      ]
+    },
+    {
+      "region": 11,
+      "text": "0.17 t6O",
+      "confidence": 52.44,
+      "bbox": [
+        483,
+        831,
+        185,
+        68
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Venaode T% wkl, 2580E64O",
+      "confidence": 54.23,
+      "bbox": [
+        28,
+        877,
+        638,
+        58
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Vust Th",
+      "confidence": 54.94,
+      "bbox": [
+        25,
+        920,
+        146,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "EC 30,80 Euro",
+      "confidence": 91.93,
+      "bbox": [
+        30,
+        961,
+        737,
+        60
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Dot6m 649d 1e11 39/65/2623 18/51113",
+      "confidence": 64.18,
+      "bbox": [
+        26,
+        1043,
+        624,
+        60
+      ]
+    },
+    {
+      "region": 16,
+      "text": "0261892001712",
+      "confidence": 55.16,
+      "bbox": [
+        24,
+        1124,
+        560,
+        66
+      ]
+    },
+    {
+      "region": 17,
+      "text": "38590/68681306/282018/16396/2823",
+      "confidence": 68.24,
+      "bbox": [
+        25,
+        1173,
+        708,
+        59
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Tresektton 126467 18tootorzsher",
+      "confidence": 61.84,
+      "bbox": [
+        28,
+        1255,
+        650,
+        60
+      ]
+    },
+    {
+      "region": 19,
+      "text": "28M4-6684-1201-68/m-290",
+      "confidence": 66.07,
+      "bbox": [
+        29,
+        1471,
+        481,
+        53
+      ]
+    },
+    {
+      "region": 20,
+      "text": "29.6/282331811/3 SNOSA",
+      "confidence": 72.69,
+      "bbox": [
+        31,
+        1553,
+        740,
+        58
+      ]
+    },
+    {
+      "region": 21,
+      "text": "AssseT",
+      "confidence": 54.08,
+      "bbox": [
+        27,
+        1600,
+        142,
+        48
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Weisn Bons",
+      "confidence": 61.93,
+      "bbox": [
+        284,
+        1636,
+        224,
+        55
+      ]
+    },
+    {
+      "region": 23,
+      "text": "6119, Wo-30 11 Cw-23 ow",
+      "confidence": 65.08,
+      "bbox": [
+        165,
+        1718,
+        446,
+        59
+      ]
+    },
+    {
+      "region": 24,
+      "text": "thr Kelmners Kell3",
+      "confidence": 70.95,
+      "bbox": [
+        218,
+        1802,
+        348,
+        57
+      ]
+    }
+  ]
+}

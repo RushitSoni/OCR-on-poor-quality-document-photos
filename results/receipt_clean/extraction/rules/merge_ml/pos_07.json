@@ -1,0 +1,62 @@
+{
+  "image_id": "pos_07",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "dean and david HH Jungfernstieg GmbH",
+    "confidence": 0.898,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "dean and david HH Jungfernstieg GmbH",
+      "paddleocr_ml": "dean and david 王 Jungfernstieg",
+      "tesseract_ml": "dean and david HH Jungfernstieg Gabi"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2019-02-20",
+    "confidence": 0.949,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "2019-02-20",
+      "paddleocr_ml": null,
+      "tesseract_ml": "2019-02-20"
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Ballindamm 40, 20095 Hamburg",
+    "confidence": 0.953,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "Ballindamm 40, 20095 Hamburg",
+      "paddleocr_ml": "Bal1indamm 40, 20095 Hamburg",
+      "tesseract_ml": "Ballindamm 40, 20095 Hamburg"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 10.95,
+    "confidence": 0.763,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 10.95,
+      "paddleocr_ml": 10.95,
+      "tesseract_ml": 30.03
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml=30.03"
+    ]
+  }
+}

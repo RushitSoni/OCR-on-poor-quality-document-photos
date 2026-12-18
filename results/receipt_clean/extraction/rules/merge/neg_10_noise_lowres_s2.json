@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_10_noise_lowres_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Panda Express #0833",
+    "confidence": 0.574,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "Panda Express #0833",
+      "paddleocr": "Panda Express #0833",
+      "tesseract": "Panda Exoress F635"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract='Panda Exoress F635'"
+    ]
+  },
+  "date": {
+    "value": "2022-11-29",
+    "confidence": 0.838,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2022-11-29",
+      "paddleocr": "2022-11-29",
+      "tesseract": "2022-11-29"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "total": {
+    "value": 36.03,
+    "confidence": 0.681,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 36.03,
+      "paddleocr": 36.03,
+      "tesseract": 6.08
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract=6.08"
+    ]
+  }
+}

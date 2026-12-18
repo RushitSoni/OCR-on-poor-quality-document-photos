@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_04_combined_hard_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 0.913,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Hugendubel.de",
+      "paddleocr": "Hugendubel.de",
+      "tesseract": "Hugendubel.de"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2016-10-25",
+    "confidence": 0.422,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": "2016-10-25",
+      "tesseract": "2023-10-25"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: tesseract='2023-10-25'"
+    ]
+  },
+  "address": {
+    "value": "Hugendubel in Leipzig, Petersstrasse 12-14, 04109 Leipzig",
+    "confidence": 0.841,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "Petersstrasse 1214",
+      "paddleocr": "Hugendubel in Leipzig, Petersstrasse12-14",
+      "tesseract": "Hugendubel in Leipzig, Petersstrasse 12-14, 04109 Leipzig"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 23.0,
+    "confidence": 0.793,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": 23.0,
+      "paddleocr": 23.0,
+      "tesseract": 23.0
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

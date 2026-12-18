@@ -1,0 +1,360 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 15.7,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 515
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.224
+  },
+  "text": "WHOLE FOODS.\n\nMARKET\n\n1785 Californie St\n\nSan Frarctsco, Ca $4109 415-674-0600 ϱ 0 1ο BHT CHO 8: ορ Card: ορ Card ald: arc: Save $10 on your next $20 purchese when you sigrwe for a free Amazon Prime trial at emazon.con/wholefoads 10 by dort! Joth fern SS Beck at ole foods Merket Ly ire ron A OUNCE το win A 8750 GIFT CRO (2187757) 10044 Wo lef codwurtet .cos",
+  "text_raw": "WHOLE\nFOODS.\nMARKET\nFrarklio FRx\n1785 Californie St\nSan Frarctsco, Ca $4109\n415-674-0600\nαλ...\n94Η\nϱ 0 1ο BHT\nCHO 8:\nορ Card:\nορ Card ald:\narc:\nολλ ΙΤ\nSave $10 on your next $20 purchese when\nyou sigrwe for a free Amazon Prime trial\nat emazon.con/wholefoads 10 by dort! Joth\nfern SS Beck at ole foods Merket\nSOOT EREEEEE EERE RRR Eee ....\nμα YOR ος Εφ]\nLy\nGo to: ο ιν ο πο\nire ron A OUNCE το win A 8750 GIFT CRO\n(2187757) 10044\nΥΛΝ\nha for steeping at Mole Foods Market\nWo lef codwurtet .cos",
+  "n_regions": 28,
+  "n_accepted": 19,
+  "n_rejected": 9,
+  "mean_conf": 68.44,
+  "ocr_time_s": 4.332,
+  "prep_time_s": 0.224,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        121,
+        29,
+        284,
+        98
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 95.0,
+      "bbox": [
+        137,
+        132,
+        278,
+        72
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 96.0,
+      "bbox": [
+        168,
+        210,
+        190,
+        27
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Frarklio FRx",
+      "confidence": 26.5,
+      "bbox": [
+        198,
+        277,
+        133,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1785 Californie St",
+      "confidence": 50.67,
+      "bbox": [
+        168,
+        303,
+        194,
+        23
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San Frarctsco, Ca $4109",
+      "confidence": 78.0,
+      "bbox": [
+        131,
+        327,
+        256,
+        24
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0600",
+      "confidence": 84.0,
+      "bbox": [
+        198,
+        353,
+        133,
+        22
+      ]
+    },
+    {
+      "region": 8,
+      "text": "αλ...",
+      "confidence": 19.0,
+      "bbox": [
+        208,
+        429,
+        265,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "94Η",
+      "confidence": 28.0,
+      "bbox": [
+        398,
+        455,
+        75,
+        21
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ϱ 0 1ο BHT",
+      "confidence": 55.75,
+      "bbox": [
+        253,
+        503,
+        220,
+        23
+      ]
+    },
+    {
+      "region": 11,
+      "text": "CHO 8:",
+      "confidence": 61.5,
+      "bbox": [
+        29,
+        920,
+        74,
+        21
+      ]
+    },
+    {
+      "region": 12,
+      "text": "ορ Card:",
+      "confidence": 58.5,
+      "bbox": [
+        29,
+        945,
+        107,
+        22
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ορ Card ald:",
+      "confidence": 61.67,
+      "bbox": [
+        29,
+        970,
+        152,
+        21
+      ]
+    },
+    {
+      "region": 14,
+      "text": "arc:",
+      "confidence": 58.0,
+      "bbox": [
+        29,
+        995,
+        41,
+        20
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ολλ ΙΤ",
+      "confidence": 7.5,
+      "bbox": [
+        44,
+        1340,
+        446,
+        25
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Save $10 on your next $20 purchese when",
+      "confidence": 74.12,
+      "bbox": [
+        45,
+        1360,
+        438,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "you sigrwe for a free Amazon Prime trial",
+      "confidence": 76.0,
+      "bbox": [
+        39,
+        1390,
+        451,
+        23
+      ]
+    },
+    {
+      "region": 18,
+      "text": "at emazon.con/wholefoads 10 by dort! Joth",
+      "confidence": 50.67,
+      "bbox": [
+        43,
+        1410,
+        444,
+        36
+      ]
+    },
+    {
+      "region": 19,
+      "text": "fern SS Beck at ole foods Merket",
+      "confidence": 60.0,
+      "bbox": [
+        67,
+        1460,
+        383,
+        35
+      ]
+    },
+    {
+      "region": 20,
+      "text": "SOOT EREEEEE EERE RRR Eee ....",
+      "confidence": 0.0,
+      "bbox": [
+        105,
+        1560,
+        320,
+        24
+      ]
+    },
+    {
+      "region": 21,
+      "text": "μα YOR ος Εφ]",
+      "confidence": 44.0,
+      "bbox": [
+        78,
+        1581,
+        369,
+        33
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Ly",
+      "confidence": 63.0,
+      "bbox": [
+        122,
+        1585,
+        37,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Go to: ο ιν ο πο",
+      "confidence": 43.67,
+      "bbox": [
+        77,
+        1605,
+        375,
+        33
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ire ron A OUNCE το win A 8750 GIFT CRO",
+      "confidence": 56.4,
+      "bbox": [
+        33,
+        1610,
+        465,
+        51
+      ]
+    },
+    {
+      "region": 25,
+      "text": "(2187757) 10044",
+      "confidence": 74.0,
+      "bbox": [
+        178,
+        1682,
+        165,
+        21
+      ]
+    },
+    {
+      "region": 26,
+      "text": "ΥΛΝ",
+      "confidence": 37.0,
+      "bbox": [
+        266,
+        1800,
+        55,
+        20
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ha for steeping at Mole Foods Market",
+      "confidence": 49.86,
+      "bbox": [
+        40,
+        1846,
+        449,
+        24
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Wo lef codwurtet .cos",
+      "confidence": 51.0,
+      "bbox": [
+        150,
+        1866,
+        228,
+        36
+      ]
+    }
+  ]
+}

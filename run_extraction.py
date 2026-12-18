@@ -7,8 +7,11 @@ Two approaches, kept separate so they can be compared:
   B  prompting the Groq VLM for JSON
 
   python run_extraction.py rules       # A for every engine (receipt_clean = flattened + cleaned)
+  python run_extraction.py merge       # A+ : vote between engines (rapidocr + paddleocr + tesseract)
   python run_extraction.py vlm         # B on the 110 receipt_clean images (Groq, cached, pos_XX first)
   python run_extraction.py evaluate    # every image vs the VLM reading of its set's original pos image
+  python run_extraction.py rules merge evaluate     # several commands in one go, in this order
+  python run_extraction.py merge --engines rapidocr_ml paddleocr_ml tesseract_ml    # multilingual OCR runs
 
 Output: results/<dataset>/extraction/rules/<engine>/<image_id>.json
         results/<dataset>/extraction/vlm/<image_id>.json
@@ -23,6 +26,7 @@ import logging
 from ocr_lab import config
 from ocr_lab.data_sources import receipt_test_info
 from ocr_lab.extract_eval import evaluate, load_json_dir, write_report
+from ocr_lab.extract_merge import DEFAULT_ENGINES, merge_images
 from ocr_lab.extract_rules import FIELDS, Line, extract_fields
 from ocr_lab.extract_vlm import REVIEW_THRESHOLD, vlm_extract
 from ocr_lab.gold import DailyLimitReached
@@ -63,6 +67,12 @@ def run_rules(info: dict, threshold: float) -> None:
             logger.info("rules %s / %s done", ds, engine)
 
 
+def run_merge(engines: list[str], threshold: float) -> None:
+    root = config.RESULTS_DIR / DATASET / "extraction" / "rules"
+    ml = all(e.endswith("_ml") for e in engines)         # multilingual runs get their own folder
+    merge_images(root, engines, threshold, out_name="merge_ml" if ml else "merge")
+
+
 def run_vlm(dataset: str, info: dict) -> None:
     out = config.RESULTS_DIR / dataset / "extraction" / "vlm"
     for image_id in info:
@@ -89,17 +99,22 @@ def run_evaluate(dataset: str, info: dict, threshold: float) -> None:
 def main() -> None:
     config.setup_logging()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["rules", "vlm", "evaluate"])
+    ap.add_argument("command", nargs="+", choices=["rules", "vlm", "merge", "evaluate"])
     ap.add_argument("--threshold", type=float, default=REVIEW_THRESHOLD)
+    ap.add_argument("--engines", nargs="+", default=list(DEFAULT_ENGINES),
+                    help="engines to vote between in `merge` (folder names under extraction/rules/)")
     a = ap.parse_args()
     info = receipt_test_info()
 
-    if a.command == "rules":
-        run_rules(info, a.threshold)
-    elif a.command == "vlm":
-        run_vlm(DATASET, info)
-    else:
-        run_evaluate(DATASET, info, a.threshold)
+    for command in a.command:
+        if command == "rules":
+            run_rules(info, a.threshold)
+        elif command == "vlm":
+            run_vlm(DATASET, info)
+        elif command == "merge":
+            run_merge(a.engines, a.threshold)
+        else:
+            run_evaluate(DATASET, info, a.threshold)
 
 
 if __name__ == "__main__":

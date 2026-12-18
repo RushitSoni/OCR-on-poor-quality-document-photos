@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 0.837,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "TRADER JOE'S",
+      "paddleocr_ml": "TKADER JOE'S",
+      "tesseract_ml": "TRADER JOE'S"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.338,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "2023-09-01",
+      "paddleocr_ml": null,
+      "tesseract_ml": "2023-01-19"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: tesseract_ml='2023-01-19'"
+    ]
+  },
+  "address": {
+    "value": "00 Front Street, Santa Cru?, CA 95060",
+    "confidence": 0.913,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "00 Front Street, Santa Cru?, CA 95060",
+      "paddleocr_ml": "00 Front Street, Santa Cru CA 95060",
+      "tesseract_ml": "“00 Front Street, Senta Cruz, CA 95060"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.773,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 9.98,
+      "paddleocr_ml": 9.98,
+      "tesseract_ml": 9.98
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

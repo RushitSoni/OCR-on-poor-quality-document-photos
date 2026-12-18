@@ -1,0 +1,118 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 39.8,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 608
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.383
+  },
+  "text": "[Page number: 22]\n\nM EDNED SN",
+  "text_raw": "22\n蕭\nM\nEDNED\n三\nSN",
+  "n_regions": 6,
+  "n_accepted": 4,
+  "n_rejected": 2,
+  "mean_conf": 60.14,
+  "ocr_time_s": 4.901,
+  "prep_time_s": 0.383,
+  "regions": [
+    {
+      "region": 1,
+      "text": "22",
+      "confidence": 61.14,
+      "bbox": [
+        513,
+        693,
+        68,
+        38
+      ]
+    },
+    {
+      "region": 2,
+      "text": "蕭",
+      "confidence": 55.58,
+      "bbox": [
+        485,
+        730,
+        108,
+        142
+      ]
+    },
+    {
+      "region": 3,
+      "text": "M",
+      "confidence": 53.22,
+      "bbox": [
+        498,
+        881,
+        80,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "EDNED",
+      "confidence": 69.39,
+      "bbox": [
+        224,
+        1202,
+        177,
+        50
+      ]
+    },
+    {
+      "region": 5,
+      "text": "三",
+      "confidence": 53.15,
+      "bbox": [
+        96,
+        1334,
+        30,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SN",
+      "confidence": 56.82,
+      "bbox": [
+        188,
+        1835,
+        249,
+        62
+      ]
+    }
+  ]
+}

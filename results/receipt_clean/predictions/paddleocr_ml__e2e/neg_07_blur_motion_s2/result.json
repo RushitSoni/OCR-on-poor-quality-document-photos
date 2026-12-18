@@ -1,0 +1,138 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        396.1,
+        57.7
+      ],
+      [
+        1254.8,
+        81.6
+      ],
+      [
+        1202.2,
+        1973.0
+      ],
+      [
+        343.6,
+        1949.2
+      ]
+    ],
+    "quality": {
+      "blur": 102.9,
+      "brightness": 255.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 868
+    },
+    "fixes": [],
+    "time_s": 0.231
+  },
+  "text": "10010 A2020191903 10.99\n\n[Page number: 109]\n\nREULLO 9:00 119 10.99 W",
+  "text_raw": "10010\nA2020191903\n10.99\n109\nREULLO\n9:00 119 10.99\n三\nW",
+  "n_regions": 8,
+  "n_accepted": 7,
+  "n_rejected": 1,
+  "mean_conf": 67.52,
+  "ocr_time_s": 1.827,
+  "prep_time_s": 0.231,
+  "regions": [
+    {
+      "region": 1,
+      "text": "10010",
+      "confidence": 65.75,
+      "bbox": [
+        360,
+        440,
+        117,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "A2020191903",
+      "confidence": 66.17,
+      "bbox": [
+        186,
+        492,
+        515,
+        45
+      ]
+    },
+    {
+      "region": 3,
+      "text": "10.99",
+      "confidence": 69.33,
+      "bbox": [
+        653,
+        895,
+        179,
+        47
+      ]
+    },
+    {
+      "region": 4,
+      "text": "109",
+      "confidence": 64.43,
+      "bbox": [
+        748,
+        944,
+        83,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "REULLO",
+      "confidence": 51.85,
+      "bbox": [
+        719,
+        1041,
+        114,
+        42
+      ]
+    },
+    {
+      "region": 6,
+      "text": "9:00 119 10.99",
+      "confidence": 83.37,
+      "bbox": [
+        337,
+        1084,
+        497,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "三",
+      "confidence": 83.6,
+      "bbox": [
+        167,
+        1174,
+        64,
+        60
+      ]
+    },
+    {
+      "region": 8,
+      "text": "W",
+      "confidence": 71.76,
+      "bbox": [
+        95,
+        1292,
+        192,
+        237
+      ]
+    }
+  ]
+}

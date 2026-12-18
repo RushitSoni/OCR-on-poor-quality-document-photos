@@ -1,0 +1,261 @@
+{
+  "image_id": "neg_03_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        125.4
+      ],
+      [
+        1134.1,
+        69.1
+      ],
+      [
+        1182.7,
+        1976.3
+      ],
+      [
+        358.4,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 477.3,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 835
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.209
+  },
+  "text": "QOPONOFIKH ANODEIEH- ENAPEH KOINQOENHE ENIXEIPHEH OHMOY KAIΣAPIANHE YN/MA 03.KANONOYNA ANAYYKTHPIO EOPA:ΦINADENΦEIAE & BPYOYNON 125 AOM:090069706 0OY:BYPONA 1/9/0/02 OPA: 12:37 QIAQOPA 2.50 13.00% QIAQOPA 2.20 13.00% MEPIKO ΣYNONO 4.70€ OVONA3 € 4,70 METPHTA € 4,70 HMEP AP. ANOD EEOOON: 120000 P09000 N0033 0005 0005 API8MOE MHTPOOY. CCH 19001341 NAH4E:202F2559FE166495E460 960B8CEB42B159A2F6DA OOPONORIKH ANOAEIEH - NHEH EYXAPIETOYME - THANK YOU",
+  "text_raw": "QOPONOFIKH ANODEIEH- ENAPEH\nKOINQOENHE ENIXEIPHEH\nOHMOY KAIΣAPIANHE\nYN/MA 03.KANONOYNA ANAYYKTHPIO\nEOPA:ΦINADENΦEIAE & BPYOYNON 125\nAOM:090069706 0OY:BYPONA\n1/9/0/02 OPA: 12:37\nQIAQOPA 2.50 13.00%\nQIAQOPA 2.20 13.00%\nMEPIKO ΣYNONO 4.70€\nOVONA3 € 4,70\nMETPHTA € 4,70\nHMEP AP. ANOD EEOOON: 120000\nP09000 N0033 0005  0005\nAPI8MOE MHTPOOY. CCH 19001341\nNAH4E:202F2559FE166495E460\n960B8CEB42B159A2F6DA\nOOPONORIKH ANOAEIEH - NHEH\nEYXAPIETOYME - THANK YOU",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": 91.65,
+  "ocr_time_s": 1.677,
+  "prep_time_s": 0.209,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QOPONOFIKH ANODEIEH- ENAPEH",
+      "confidence": 88.04,
+      "bbox": [
+        87,
+        38,
+        669,
+        69
+      ]
+    },
+    {
+      "region": 2,
+      "text": "KOINQOENHE ENIXEIPHEH",
+      "confidence": 96.33,
+      "bbox": [
+        154,
+        105,
+        507,
+        70
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHMOY KAIΣAPIANHE",
+      "confidence": 95.77,
+      "bbox": [
+        202,
+        172,
+        409,
+        70
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YN/MA 03.KANONOYNA ANAYYKTHPIO",
+      "confidence": 96.15,
+      "bbox": [
+        65,
+        243,
+        717,
+        63
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EOPA:ΦINADENΦEIAE & BPYOYNON 125",
+      "confidence": 93.51,
+      "bbox": [
+        39,
+        308,
+        759,
+        66
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM:090069706 0OY:BYPONA",
+      "confidence": 92.92,
+      "bbox": [
+        132,
+        375,
+        576,
+        67
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1/9/0/02 OPA: 12:37",
+      "confidence": 77.16,
+      "bbox": [
+        40,
+        460,
+        759,
+        73
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAQOPA 2.50 13.00%",
+      "confidence": 92.66,
+      "bbox": [
+        35,
+        595,
+        766,
+        74
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QIAQOPA 2.20 13.00%",
+      "confidence": 93.15,
+      "bbox": [
+        36,
+        663,
+        766,
+        78
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO ΣYNONO 4.70€",
+      "confidence": 93.33,
+      "bbox": [
+        39,
+        731,
+        764,
+        77
+      ]
+    },
+    {
+      "region": 11,
+      "text": "OVONA3 € 4,70",
+      "confidence": 93.7,
+      "bbox": [
+        34,
+        860,
+        777,
+        120
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTA € 4,70",
+      "confidence": 95.11,
+      "bbox": [
+        33,
+        961,
+        779,
+        119
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. ANOD EEOOON: 120000",
+      "confidence": 91.78,
+      "bbox": [
+        35,
+        1065,
+        764,
+        70
+      ]
+    },
+    {
+      "region": 14,
+      "text": "P09000 N0033 0005  0005",
+      "confidence": 67.39,
+      "bbox": [
+        35,
+        1130,
+        765,
+        71
+      ]
+    },
+    {
+      "region": 15,
+      "text": "API8MOE MHTPOOY. CCH 19001341",
+      "confidence": 93.18,
+      "bbox": [
+        59,
+        1199,
+        690,
+        70
+      ]
+    },
+    {
+      "region": 16,
+      "text": "NAH4E:202F2559FE166495E460",
+      "confidence": 96.68,
+      "bbox": [
+        37,
+        1269,
+        645,
+        66
+      ]
+    },
+    {
+      "region": 17,
+      "text": "960B8CEB42B159A2F6DA",
+      "confidence": 99.45,
+      "bbox": [
+        200,
+        1334,
+        482,
+        68
+      ]
+    },
+    {
+      "region": 18,
+      "text": "OOPONORIKH ANOAEIEH - NHEH",
+      "confidence": 89.77,
+      "bbox": [
+        105,
+        1757,
+        624,
+        69
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EYXAPIETOYME - THANK YOU",
+      "confidence": 95.19,
+      "bbox": [
+        126,
+        1823,
+        581,
+        69
+      ]
+    }
+  ]
+}

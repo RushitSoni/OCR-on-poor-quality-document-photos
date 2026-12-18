@@ -1,0 +1,547 @@
+{
+  "image_id": "neg_09_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.771,
+    "method": "colour",
+    "corners": [
+      [
+        268.8,
+        284.2
+      ],
+      [
+        778.2,
+        0.0
+      ],
+      [
+        1198.1,
+        1876.5
+      ],
+      [
+        765.4,
+        1848.3
+      ]
+    ],
+    "quality": {
+      "blur": 112.1,
+      "brightness": 73.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 589
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.181
+  },
+  "text": "JOSEPH PUB Olaf Winkler Joseohstrasse 44 - 46 [ΤΙ Leipzig Gaststdtte Rechnung-Nr. 67461\n\n20.12.2023 22:02 Vee\n\nTisch 34 Es bediente Sie Kellner 2 Artikel Preis HH BRATKARTOFFELN 31,80 0.\n\nJOSEPHSCHMAUS 11,90 b WORZFLETSCH GROSS 10,50 b SCHNITZEL AU FOUR 17,50 b GUINNESS 0.4] 4,80 a PITCHER GUINNESS 101,40 a x 2 FASSBRAUSE 0.33] 10,50 a 3x 3,50 MILCH SHAKES 5,90 a ABERLOUR 12 Y. 4ο] 25,50 a Rist Divers 1,50 b SUMME EUR 221,90 18,05 23,65 Netto 124,45 7,0: Ὃ linet t(b) (a) 4,79 Netto 68,41 leat Must 28,44 Netto 192,86 BAR-Zahiung Gegeben: 221,30 lurtick : 0,00 了 ) Wiedersehen { Sth: κο 的 /287/04830 info@joseph-pub.de taglich ge6ffnet !\n\nEAS-SerNr: 11104-01585-001 TSE-SerNr: 67255CB9DFBEEABSD970C7EA TSE-Begin: 2023- ie -20T16; re eS 0002 yee ote : 2023- 0007 t: 236206 rDE6UR+sL+hfMB 有 FWEAPUUDsx5",
+  "text_raw": "JOSEPH PUB\nOlaf Winkler\nJoseohstrasse 44 - 46\n[ΤΙ Leipzig\nGaststdtte\nRechnung-Nr. 67461\n20.12.2023 22:02 Vee\nTisch 34\nEs bediente Sie Kellner 2\nArtikel Preis\nHH BRATKARTOFFELN 31,80 0.\nJOSEPHSCHMAUS 11,90 b\nWORZFLETSCH GROSS 10,50 b\nSCHNITZEL AU FOUR 17,50 b\nGUINNESS 0.4] 4,80 a\nPITCHER GUINNESS 101,40 a\nx 2\nFASSBRAUSE 0.33] 10,50 a\n3x 3,50\nMILCH SHAKES 5,90 a\nABERLOUR 12 Y. 4ο] 25,50 a\nRist Divers 1,50 b\nSUMME EUR 221,90\n18,05 23,65 Netto 124,45\n7,0: Ὃ linet t(b) (a) 4,79 Netto 68,41\nleat Must 28,44 Netto 192,86\nBAR-Zahiung\nGegeben: 221,30\nlurtick : 0,00\n了 ) Wiedersehen {\nSth: κο 的 /287/04830\ninfo@joseph-pub.de taglich ge6ffnet !\nEAS-SerNr: 11104-01585-001\nTSE-SerNr: 67255CB9DFBEEABSD970C7EA\n有\nTSE-Begin: 2023- ie -20T16; re eS 0002\nTSE-Start: 2023-12-20121 ας :02:49 00; 人: 0007\nyee ote : 2023- 0007\nt: 236206\n(SE-Sighr: 492564\nEstey yy 他 9 eer Yuczx5suid bsx\nrDE6UR+sL+hfMB 有 FWEAPUUDsx5\na2 cVO4NEDN Hxe/O1dQq5TXulW\nἘν\nΝ",
+  "n_regions": 45,
+  "n_accepted": 38,
+  "n_rejected": 7,
+  "mean_conf": 73.74,
+  "ocr_time_s": 4.708,
+  "prep_time_s": 0.181,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 90.0,
+      "bbox": [
+        32,
+        8,
+        137,
+        65
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Winkler",
+      "confidence": 84.5,
+      "bbox": [
+        31,
+        60,
+        159,
+        43
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Joseohstrasse 44 - 46",
+      "confidence": 78.5,
+      "bbox": [
+        31,
+        107,
+        281,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "[ΤΙ Leipzig",
+      "confidence": 54.0,
+      "bbox": [
+        31,
+        156,
+        174,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststdtte",
+      "confidence": 66.0,
+      "bbox": [
+        31,
+        204,
+        133,
+        21
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr. 67461",
+      "confidence": 92.0,
+      "bbox": [
+        31,
+        276,
+        237,
+        25
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20.12.2023 22:02 Vee",
+      "confidence": 54.33,
+      "bbox": [
+        31,
+        324,
+        322,
+        21
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Tisch 34",
+      "confidence": 81.0,
+      "bbox": [
+        32,
+        347,
+        133,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kellner 2",
+      "confidence": 91.0,
+      "bbox": [
+        32,
+        394,
+        334,
+        23
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel Preis",
+      "confidence": 94.0,
+      "bbox": [
+        31,
+        443,
+        484,
+        23
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HH BRATKARTOFFELN 31,80 0.",
+      "confidence": 82.5,
+      "bbox": [
+        31,
+        491,
+        512,
+        26
+      ]
+    },
+    {
+      "region": 12,
+      "text": "JOSEPHSCHMAUS 11,90 b",
+      "confidence": 87.0,
+      "bbox": [
+        31,
+        528,
+        511,
+        43
+      ]
+    },
+    {
+      "region": 13,
+      "text": "WORZFLETSCH GROSS 10,50 b",
+      "confidence": 72.5,
+      "bbox": [
+        31,
+        562,
+        512,
+        27
+      ]
+    },
+    {
+      "region": 14,
+      "text": "SCHNITZEL AU FOUR 17,50 b",
+      "confidence": 86.6,
+      "bbox": [
+        31,
+        587,
+        512,
+        26
+      ]
+    },
+    {
+      "region": 15,
+      "text": "GUINNESS 0.4] 4,80 a",
+      "confidence": 79.5,
+      "bbox": [
+        31,
+        611,
+        510,
+        27
+      ]
+    },
+    {
+      "region": 16,
+      "text": "PITCHER GUINNESS 101,40 a",
+      "confidence": 91.5,
+      "bbox": [
+        31,
+        636,
+        511,
+        25
+      ]
+    },
+    {
+      "region": 17,
+      "text": "x 2",
+      "confidence": 50.5,
+      "bbox": [
+        58,
+        665,
+        426,
+        19
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FASSBRAUSE 0.33] 10,50 a",
+      "confidence": 90.75,
+      "bbox": [
+        32,
+        677,
+        510,
+        33
+      ]
+    },
+    {
+      "region": 19,
+      "text": "3x 3,50",
+      "confidence": 70.5,
+      "bbox": [
+        45,
+        708,
+        93,
+        25
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MILCH SHAKES 5,90 a",
+      "confidence": 78.5,
+      "bbox": [
+        31,
+        725,
+        512,
+        53
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ABERLOUR 12 Y. 4ο] 25,50 a",
+      "confidence": 78.17,
+      "bbox": [
+        27,
+        746,
+        516,
+        63
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Rist Divers 1,50 b",
+      "confidence": 77.75,
+      "bbox": [
+        31,
+        777,
+        513,
+        58
+      ]
+    },
+    {
+      "region": 23,
+      "text": "SUMME EUR 221,90",
+      "confidence": 70.0,
+      "bbox": [
+        31,
+        855,
+        486,
+        49
+      ]
+    },
+    {
+      "region": 24,
+      "text": "18,05 23,65 Netto 124,45",
+      "confidence": 79.25,
+      "bbox": [
+        34,
+        926,
+        469,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "7,0: Ὃ linet t(b) (a) 4,79 Netto 68,41",
+      "confidence": 55.12,
+      "bbox": [
+        45,
+        921,
+        456,
+        63
+      ]
+    },
+    {
+      "region": 26,
+      "text": "leat Must 28,44 Netto 192,86",
+      "confidence": 67.6,
+      "bbox": [
+        31,
+        951,
+        473,
+        58
+      ]
+    },
+    {
+      "region": 27,
+      "text": "BAR-Zahiung",
+      "confidence": 81.0,
+      "bbox": [
+        31,
+        1023,
+        148,
+        26
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Gegeben: 221,30",
+      "confidence": 94.0,
+      "bbox": [
+        31,
+        1072,
+        202,
+        26
+      ]
+    },
+    {
+      "region": 29,
+      "text": "lurtick : 0,00",
+      "confidence": 57.67,
+      "bbox": [
+        32,
+        1086,
+        201,
+        45
+      ]
+    },
+    {
+      "region": 30,
+      "text": "了 ) Wiedersehen {",
+      "confidence": 64.5,
+      "bbox": [
+        99,
+        1146,
+        361,
+        23
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Sth: κο 的 /287/04830",
+      "confidence": 51.75,
+      "bbox": [
+        31,
+        1146,
+        243,
+        69
+      ]
+    },
+    {
+      "region": 32,
+      "text": "info@joseph-pub.de taglich ge6ffnet !",
+      "confidence": 81.75,
+      "bbox": [
+        34,
+        1187,
+        508,
+        34
+      ]
+    },
+    {
+      "region": 33,
+      "text": "EAS-SerNr: 11104-01585-001",
+      "confidence": 65.0,
+      "bbox": [
+        32,
+        1266,
+        347,
+        24
+      ]
+    },
+    {
+      "region": 34,
+      "text": "TSE-SerNr: 67255CB9DFBEEABSD970C7EA",
+      "confidence": 55.5,
+      "bbox": [
+        31,
+        1284,
+        474,
+        31
+      ]
+    },
+    {
+      "region": 35,
+      "text": "有",
+      "confidence": 0.0,
+      "bbox": [
+        180,
+        1315,
+        325,
+        48
+      ]
+    },
+    {
+      "region": 36,
+      "text": "TSE-Begin: 2023- ie -20T16; re eS 0002",
+      "confidence": 57.0,
+      "bbox": [
+        32,
+        1360,
+        471,
+        52
+      ]
+    },
+    {
+      "region": 37,
+      "text": "TSE-Start: 2023-12-20121 ας :02:49 00; 人: 0007",
+      "confidence": 45.43,
+      "bbox": [
+        32,
+        1384,
+        472,
+        53
+      ]
+    },
+    {
+      "region": 38,
+      "text": "yee ote : 2023- 0007",
+      "confidence": 56.2,
+      "bbox": [
+        32,
+        1410,
+        472,
+        49
+      ]
+    },
+    {
+      "region": 39,
+      "text": "t: 236206",
+      "confidence": 84.5,
+      "bbox": [
+        142,
+        1437,
+        119,
+        22
+      ]
+    },
+    {
+      "region": 40,
+      "text": "(SE-Sighr: 492564",
+      "confidence": 45.0,
+      "bbox": [
+        31,
+        1453,
+        231,
+        54
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Estey yy 他 9 eer Yuczx5suid bsx",
+      "confidence": 31.57,
+      "bbox": [
+        32,
+        1485,
+        541,
+        71
+      ]
+    },
+    {
+      "region": 42,
+      "text": "rDE6UR+sL+hfMB 有 FWEAPUUDsx5",
+      "confidence": 50.33,
+      "bbox": [
+        33,
+        1515,
+        541,
+        43
+      ]
+    },
+    {
+      "region": 43,
+      "text": "a2 cVO4NEDN Hxe/O1dQq5TXulW",
+      "confidence": 11.33,
+      "bbox": [
+        167,
+        1529,
+        408,
+        63
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Ἐν",
+      "confidence": 26.0,
+      "bbox": [
+        27,
+        1552,
+        16,
+        56
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Ν",
+      "confidence": 31.0,
+      "bbox": [
+        31,
+        1582,
+        13,
+        21
+      ]
+    }
+  ]
+}

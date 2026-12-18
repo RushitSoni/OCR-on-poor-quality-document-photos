@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        542.7,
+        112.6
+      ],
+      [
+        1392.6,
+        330.2
+      ],
+      [
+        934.4,
+        2007.0
+      ],
+      [
+        102.4,
+        1771.5
+      ]
+    ],
+    "quality": {
+      "blur": 1227.3,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 886
+    },
+    "fixes": [],
+    "time_s": 0.198
+  },
+  "text": "TRADER JOE'S :00 Front Street Santa Cru?, CA 95060 Store #0193-831-425-0140 OPEN 8:CJAM TO 9:OOPM DAILY ALE TRANSACTION WRAP ORG SOLTHWEST CHICK $5.99 CUT FRUITFUL MEDLEY 16 0 $3.99 Items in Transaction:2 Balance to pay $9.98 MasterCard $9.98 PAYMENT CARO PURCHASE TRANSACTIUN CLSTOMER COPY DEBIT MASTERCARD *******本***4702 Type: CONTACTLESS Auth Code: N64K4H MID:*******21313 TID: ****6000 TOTAL PURCHASE $9.98 Please retain for your records N, Natalie STORE TILL TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S ww.traderjoes.com",
+  "text_raw": "TRADER JOE'S\n:00 Front Street\nSanta Cru?, CA 95060\nStore #0193-831-425-0140\nOPEN 8:CJAM TO 9:OOPM DAILY\nALE TRANSACTION\nWRAP ORG SOLTHWEST CHICK $5.99\nCUT FRUITFUL MEDLEY 16 0 $3.99\nItems in Transaction:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENT CARO PURCHASE TRANSACTIUN\nCLSTOMER COPY\nDEBIT MASTERCARD *******本***4702\nType: CONTACTLESS Auth Code: N64K4H\nMID:*******21313 TID: ****6000\nTOTAL PURCHASE $9.98\nPlease retain for your records\nN, Natalie\nSTORE TILL TRANS. DATE\n0193 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nww.traderjoes.com",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 98.19,
+  "ocr_time_s": 2.034,
+  "prep_time_s": 0.198,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 98.97,
+      "bbox": [
+        37,
+        1,
+        821,
+        140
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 98.67,
+      "bbox": [
+        285,
+        256,
+        328,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 99.68,
+      "bbox": [
+        115,
+        294,
+        567,
+        54
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193-831-425-0140",
+      "confidence": 99.77,
+      "bbox": [
+        183,
+        335,
+        528,
+        51
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO 9:OOPM DAILY",
+      "confidence": 96.07,
+      "bbox": [
+        140,
+        415,
+        544,
+        49
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 99.71,
+      "bbox": [
+        286,
+        497,
+        327,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHWEST CHICK $5.99",
+      "confidence": 99.89,
+      "bbox": [
+        61,
+        614,
+        803,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0 $3.99",
+      "confidence": 98.79,
+      "bbox": [
+        60,
+        653,
+        804,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 99.44,
+      "bbox": [
+        24,
+        734,
+        443,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 97.8,
+      "bbox": [
+        20,
+        770,
+        846,
+        59
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.98,
+      "bbox": [
+        21,
+        811,
+        844,
+        54
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CARO PURCHASE TRANSACTIUN",
+      "confidence": 94.45,
+      "bbox": [
+        79,
+        931,
+        668,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 99.95,
+      "bbox": [
+        260,
+        973,
+        267,
+        47
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD *******本***4702",
+      "confidence": 92.75,
+      "bbox": [
+        22,
+        1051,
+        840,
+        47
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 99.4,
+      "bbox": [
+        23,
+        1088,
+        842,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID:*******21313 TID: ****6000",
+      "confidence": 94.44,
+      "bbox": [
+        21,
+        1126,
+        844,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 98.99,
+      "bbox": [
+        25,
+        1167,
+        839,
+        51
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your records",
+      "confidence": 98.88,
+      "bbox": [
+        137,
+        1285,
+        609,
+        52
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 96.11,
+      "bbox": [
+        19,
+        1445,
+        211,
+        51
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL TRANS. DATE",
+      "confidence": 97.2,
+      "bbox": [
+        37,
+        1483,
+        611,
+        53
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 99.15,
+      "bbox": [
+        58,
+        1523,
+        784,
+        51
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 98.76,
+      "bbox": [
+        198,
+        1599,
+        501,
+        54
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 99.83,
+      "bbox": [
+        326,
+        1640,
+        250,
+        51
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderjoes.com",
+      "confidence": 97.83,
+      "bbox": [
+        264,
+        1684,
+        369,
+        47
+      ]
+    }
+  ]
+}

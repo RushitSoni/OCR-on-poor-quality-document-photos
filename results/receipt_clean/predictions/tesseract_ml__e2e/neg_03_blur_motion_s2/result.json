@@ -1,0 +1,248 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        312.3,
+        120.3
+      ],
+      [
+        1134.1,
+        64.0
+      ],
+      [
+        1180.2,
+        1981.4
+      ],
+      [
+        355.8,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 138.3,
+      "brightness": 255.0,
+      "shade": 10.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [],
+    "time_s": 0.224
+  },
+  "text": "4 /\\",
+  "text_raw": "(ΙΙ ΠΕ ΙΙΙ ΙΕ ΗΝ\nΠΕ ETN ME PME\n(MMI NLT A\nVIVA ΓΗ ΗΕ ΠΡΙ\nΕΙ ΠΕ μμ.\n[Η/Μ ΕΕ ΙΙΙ\nLAN / Mi Wh) η\nπμ αμ...\n多 所 中 HHA) 14, (1\nαμ πι.\n0 和)\n4 /\\\nWME AW YM) FROIN\nΠΠ AMI PLN Hy\nΠΜ\nΙΛ\nή!\nΓΗ \"ΙΙΙ YE",
+  "n_regions": 18,
+  "n_accepted": 1,
+  "n_rejected": 17,
+  "mean_conf": 74.0,
+  "ocr_time_s": 4.119,
+  "prep_time_s": 0.224,
+  "regions": [
+    {
+      "region": 1,
+      "text": "(ΙΙ ΠΕ ΙΙΙ ΙΕ ΗΝ",
+      "confidence": 41.2,
+      "bbox": [
+        93,
+        53,
+        649,
+        55
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ΠΕ ETN ME PME",
+      "confidence": 28.5,
+      "bbox": [
+        164,
+        116,
+        485,
+        80
+      ]
+    },
+    {
+      "region": 3,
+      "text": "(MMI NLT A",
+      "confidence": 33.0,
+      "bbox": [
+        210,
+        186,
+        383,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "VIVA ΓΗ ΗΕ ΠΡΙ",
+      "confidence": 17.5,
+      "bbox": [
+        71,
+        254,
+        695,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ΕΙ ΠΕ μμ.",
+      "confidence": 46.33,
+      "bbox": [
+        47,
+        320,
+        742,
+        57
+      ]
+    },
+    {
+      "region": 6,
+      "text": "[Η/Μ ΕΕ ΙΙΙ",
+      "confidence": 15.33,
+      "bbox": [
+        140,
+        388,
+        556,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "LAN / Mi Wh) η",
+      "confidence": 16.8,
+      "bbox": [
+        54,
+        476,
+        735,
+        57
+      ]
+    },
+    {
+      "region": 8,
+      "text": "πμ αμ...",
+      "confidence": 49.0,
+      "bbox": [
+        47,
+        612,
+        742,
+        62
+      ]
+    },
+    {
+      "region": 9,
+      "text": "多 所 中 HHA) 14, (1",
+      "confidence": 24.17,
+      "bbox": [
+        47,
+        679,
+        742,
+        63
+      ]
+    },
+    {
+      "region": 10,
+      "text": "αμ πι.",
+      "confidence": 37.5,
+      "bbox": [
+        47,
+        748,
+        740,
+        61
+      ]
+    },
+    {
+      "region": 11,
+      "text": "0 和)",
+      "confidence": 37.0,
+      "bbox": [
+        47,
+        880,
+        744,
+        109
+      ]
+    },
+    {
+      "region": 12,
+      "text": "4 /\\",
+      "confidence": 74.0,
+      "bbox": [
+        699,
+        983,
+        92,
+        87
+      ]
+    },
+    {
+      "region": 13,
+      "text": "WME AW YM) FROIN",
+      "confidence": 21.0,
+      "bbox": [
+        47,
+        1048,
+        737,
+        88
+      ]
+    },
+    {
+      "region": 14,
+      "text": "ΠΠ AMI PLN Hy",
+      "confidence": 32.75,
+      "bbox": [
+        47,
+        1145,
+        743,
+        58
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ΠΜ",
+      "confidence": 0.0,
+      "bbox": [
+        70,
+        1212,
+        666,
+        58
+      ]
+    },
+    {
+      "region": 16,
+      "text": "ΙΛ",
+      "confidence": 25.0,
+      "bbox": [
+        47,
+        1280,
+        627,
+        57
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ή!",
+      "confidence": 21.0,
+      "bbox": [
+        629,
+        1773,
+        91,
+        54
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ΓΗ \"ΙΙΙ YE",
+      "confidence": 15.67,
+      "bbox": [
+        140,
+        1834,
+        557,
+        58
+      ]
+    }
+  ]
+}

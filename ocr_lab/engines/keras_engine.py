@@ -18,6 +18,9 @@ class KerasOCREngine(OCREngine):
     def load(self) -> None:
         import keras_ocr
 
+        if config.OCR_LANGS != ["en"]:
+            logger.warning("keras-ocr is English-only: the requested languages %s are ignored", config.OCR_LANGS)
+
         self.pipeline = keras_ocr.pipeline.Pipeline()
 
     def recognize_crop(self, gray_crop):

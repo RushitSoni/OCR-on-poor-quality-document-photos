@@ -1,0 +1,61 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "STARBUCKS",
+    "confidence": 0.865,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "STARBUCKS",
+      "paddleocr": "STARBUCKS",
+      "tesseract": "STARBUCKS"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2019-07-10",
+    "confidence": 0.74,
+    "needs_review": false,
+    "votes": {
+      "rapidocr": "2019-07-10",
+      "paddleocr": "2019-07-10",
+      "tesseract": "2019-07-10"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Jardan Road",
+    "confidence": 0.53,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "Jardn Road",
+      "paddleocr": "Jardan Road",
+      "tesseract": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  },
+  "total": {
+    "value": 100.0,
+    "confidence": 0.532,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 100.0,
+      "paddleocr": 100.0,
+      "tesseract": 100.0
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  }
+}

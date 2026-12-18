@@ -1,0 +1,448 @@
+{
+  "image_id": "neg_01_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "colour",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1195.5,
+        94.7
+      ],
+      [
+        1193.0,
+        1986.6
+      ],
+      [
+        281.6,
+        1966.1
+      ]
+    ],
+    "quality": {
+      "blur": 11.9,
+      "brightness": 254.0,
+      "shade": 17.0,
+      "skew_deg": 0.0,
+      "width": 921
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.182
+  },
+  "text": "WHOLE FOODS MARKET PasadenaPAS626-351-5994 3751E Foothi11Blvd Pasadena,CA91107 OPPY COTTON CANOY GRAPES $4.99F ANNIE MHT OCR MAC CHEESE $1.99 ANNIE CLASSIC MAC OHEESE $2.19 F TER SNEET APLCINNA CHIPS $3.99 S.btotal: $13.16 Net Sales: $13.16 Total: $13.16 Sold Itens: 4 Paid: MasterCard #5562 13.16 Chfp Card:DEBIT MASTERCARO Ch1pCardAID:A0000000041010 RETURNS:A11returns require a recelpt.\n\nNo returns on iteas purchased after\n\n90 days.For addit iona1 information\n\nplease visit wfa.com/returns.\n\n888888888888888088008808008008 Prine scnbers save at Mole Foods Market, and get Free Shipptng.Video,Music & more Learn more at anazon.coa/PrimeSavtngs Earn 5s Back at Mhole Foods Harket wIth the Anazon Prioe Rewards Visa Learn more atasazon.con/wfmvisa HOMMAS YOURSHOPPING EXPERIENCE?\n\nGoto:http://wm.wfs.con/feedback ENTER FOR A CHANCE TO MINA SZSO GIFT CARD 2068101711/27/202107:41PM 63011010820681017712720210 928PQAY1FS Thanks for shccoing at Mhole Foods Market MholeFoodsMarket.com",
+  "text_raw": "WHOLE FOODS\nMARKET\nPasadenaPAS626-351-5994\n3751E Foothi11Blvd\nPasadena,CA91107\nOPPY COTTON CANOY GRAPES $4.99F\nANNIE MHT OCR MAC CHEESE $1.99\nANNIE CLASSIC MAC OHEESE $2.19 F\nTER SNEET APLCINNA CHIPS $3.99\nS.btotal: $13.16\nNet Sales: $13.16\nTotal: $13.16\nSold Itens: 4\nPaid:\nMasterCard #5562 13.16\nChfp Card:DEBIT MASTERCARO\nCh1pCardAID:A0000000041010\nRETURNS:A11returns require a recelpt.\nNo returns on iteas purchased after\n90 days.For addit iona1 information\nplease visit wfa.com/returns.\n888888888888888088008808008008\nPrine scnbers save at Mole Foods Market,\nand get Free Shipptng.Video,Music & more\nLearn more at anazon.coa/PrimeSavtngs\nEarn 5s Back at Mhole Foods Harket\nwIth the Anazon Prioe Rewards Visa\nLearn more atasazon.con/wfmvisa\nHOMMAS YOURSHOPPING EXPERIENCE?\nGoto:http://wm.wfs.con/feedback\nENTER FOR A CHANCE TO MINA SZSO GIFT CARD\n2068101711/27/202107:41PM\n63011010820681017712720210\n928PQAY1FS\nThanks for shccoing at Mhole Foods Market\nMholeFoodsMarket.com",
+  "n_regions": 36,
+  "n_accepted": 36,
+  "n_rejected": 0,
+  "mean_conf": 89.78,
+  "ocr_time_s": 5.865,
+  "prep_time_s": 0.182,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 92.46,
+      "bbox": [
+        81,
+        13,
+        779,
+        147
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 99.6,
+      "bbox": [
+        292,
+        165,
+        366,
+        58
+      ]
+    },
+    {
+      "region": 3,
+      "text": "PasadenaPAS626-351-5994",
+      "confidence": 93.31,
+      "bbox": [
+        189,
+        261,
+        526,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "3751E Foothi11Blvd",
+      "confidence": 87.82,
+      "bbox": [
+        251,
+        308,
+        419,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Pasadena,CA91107",
+      "confidence": 92.6,
+      "bbox": [
+        269,
+        352,
+        383,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "OPPY COTTON CANOY GRAPES $4.99F",
+      "confidence": 92.82,
+      "bbox": [
+        27,
+        390,
+        837,
+        59
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ANNIE MHT OCR MAC CHEESE $1.99",
+      "confidence": 88.29,
+      "bbox": [
+        27,
+        438,
+        799,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ANNIE CLASSIC MAC OHEESE $2.19 F",
+      "confidence": 94.41,
+      "bbox": [
+        29,
+        482,
+        828,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TER SNEET APLCINNA CHIPS $3.99",
+      "confidence": 93.4,
+      "bbox": [
+        29,
+        525,
+        818,
+        54
+      ]
+    },
+    {
+      "region": 10,
+      "text": "S.btotal: $13.16",
+      "confidence": 94.42,
+      "bbox": [
+        230,
+        569,
+        589,
+        57
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Net Sales: $13.16",
+      "confidence": 94.96,
+      "bbox": [
+        230,
+        609,
+        588,
+        58
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Total: $13.16",
+      "confidence": 97.39,
+      "bbox": [
+        317,
+        657,
+        503,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Sold Itens: 4",
+      "confidence": 93.96,
+      "bbox": [
+        308,
+        694,
+        512,
+        57
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Paid:",
+      "confidence": 90.33,
+      "bbox": [
+        230,
+        741,
+        113,
+        49
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MasterCard #5562 13.16",
+      "confidence": 94.44,
+      "bbox": [
+        232,
+        786,
+        607,
+        50
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Chfp Card:DEBIT MASTERCARO",
+      "confidence": 87.63,
+      "bbox": [
+        269,
+        828,
+        549,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Ch1pCardAID:A0000000041010",
+      "confidence": 94.62,
+      "bbox": [
+        271,
+        874,
+        582,
+        46
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RETURNS:A11returns require a recelpt.",
+      "confidence": 85.31,
+      "bbox": [
+        64,
+        931,
+        802,
+        57
+      ]
+    },
+    {
+      "region": 19,
+      "text": "No returns on iteas purchased after",
+      "confidence": 90.98,
+      "bbox": [
+        105,
+        979,
+        728,
+        48
+      ]
+    },
+    {
+      "region": 20,
+      "text": "90 days.For addit iona1 information",
+      "confidence": 83.87,
+      "bbox": [
+        105,
+        1021,
+        726,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "please visit wfa.com/returns.",
+      "confidence": 90.35,
+      "bbox": [
+        160,
+        1061,
+        609,
+        56
+      ]
+    },
+    {
+      "region": 22,
+      "text": "888888888888888088008808008008",
+      "confidence": 54.34,
+      "bbox": [
+        156,
+        1109,
+        619,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Prine scnbers save at Mole Foods Market,",
+      "confidence": 89.79,
+      "bbox": [
+        37,
+        1154,
+        851,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "and get Free Shipptng.Video,Music & more",
+      "confidence": 87.19,
+      "bbox": [
+        33,
+        1202,
+        868,
+        50
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Learn more at anazon.coa/PrimeSavtngs",
+      "confidence": 89.25,
+      "bbox": [
+        78,
+        1246,
+        771,
+        50
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Earn 5s Back at Mhole Foods Harket",
+      "confidence": 86.48,
+      "bbox": [
+        103,
+        1298,
+        707,
+        46
+      ]
+    },
+    {
+      "region": 27,
+      "text": "wIth the Anazon Prioe Rewards Visa",
+      "confidence": 86.91,
+      "bbox": [
+        103,
+        1338,
+        722,
+        56
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Learn more atasazon.con/wfmvisa",
+      "confidence": 87.38,
+      "bbox": [
+        131,
+        1387,
+        669,
+        46
+      ]
+    },
+    {
+      "region": 29,
+      "text": "HOMMAS YOURSHOPPING EXPERIENCE?",
+      "confidence": 94.05,
+      "bbox": [
+        123,
+        1479,
+        685,
+        48
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Goto:http://wm.wfs.con/feedback",
+      "confidence": 83.52,
+      "bbox": [
+        113,
+        1523,
+        701,
+        48
+      ]
+    },
+    {
+      "region": 31,
+      "text": "ENTER FOR A CHANCE TO MINA SZSO GIFT CARD",
+      "confidence": 86.18,
+      "bbox": [
+        31,
+        1561,
+        872,
+        54
+      ]
+    },
+    {
+      "region": 32,
+      "text": "2068101711/27/202107:41PM",
+      "confidence": 94.21,
+      "bbox": [
+        154,
+        1608,
+        609,
+        46
+      ]
+    },
+    {
+      "region": 33,
+      "text": "63011010820681017712720210",
+      "confidence": 89.28,
+      "bbox": [
+        191,
+        1702,
+        551,
+        44
+      ]
+    },
+    {
+      "region": 34,
+      "text": "928PQAY1FS",
+      "confidence": 88.0,
+      "bbox": [
+        360,
+        1744,
+        212,
+        46
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Thanks for shccoing at Mhole Foods Market",
+      "confidence": 88.54,
+      "bbox": [
+        41,
+        1791,
+        849,
+        56
+      ]
+    },
+    {
+      "region": 36,
+      "text": "MholeFoodsMarket.com",
+      "confidence": 93.92,
+      "bbox": [
+        255,
+        1837,
+        424,
+        56
+      ]
+    }
+  ]
+}

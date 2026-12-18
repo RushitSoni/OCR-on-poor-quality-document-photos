@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 701.3,
+      "brightness": 254.0,
+      "shade": 127.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.222
+  },
+  "text": "TRADER JOE'S :00 Front Street Sania Cru? CA 95060 sture 8314?5 j0140 JPEN 8:CJAM T0 9:U0PM DAIIY IALE TRANSACT 10N WRAP 0RG Sl THWEST CHICK $5.99 cuT FWTuI. MEOLFY 16 $3.99 Items in Transaction:2 Ba lanee? to paiy $9.98 MasterCard $9.98 PAYMENI CAF PURCHIASE TRANSAl:T CLSTOMER COPY DEBIT MASTERC:A ***********4702 Type: CONTACTLESS Auth Code: N64K4H MID*******13 TID: **6000 TOTAL PURCHASE $9.98 please ratainl for Your reuorus 二 Natalie STORE TILI. TRANS DATE\n\n0193 2 393512 09-01-2316:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S W w. trailerjoes cili",
+  "text_raw": "TRADER JOE'S\n:00 Front Street\nSania Cru? CA 95060\nsture 8314?5 j0140\nJPEN 8:CJAM T0 9:U0PM DAIIY\nIALE TRANSACT 10N\nWRAP 0RG Sl THWEST CHICK $5.99\ncuT FWTuI. MEOLFY 16 $3.99\nItems in Transaction:2\nBa lanee? to paiy $9.98\nMasterCard $9.98\nPAYMENI CAF PURCHIASE TRANSAl:T\nCLSTOMER COPY\nDEBIT MASTERC:A ***********4702\nType: CONTACTLESS Auth Code: N64K4H\nMID*******13 TID: **6000\nTOTAL PURCHASE $9.98\nplease ratainl for Your reuorus\n二 Natalie\nSTORE TILI. TRANS DATE\n0193 2 393512 09-01-2316:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nW w. trailerjoes cili",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 91.51,
+  "ocr_time_s": 3.349,
+  "prep_time_s": 0.222,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 94.06,
+      "bbox": [
+        73,
+        36,
+        844,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": ":00 Front Street",
+      "confidence": 99.2,
+      "bbox": [
+        318,
+        287,
+        350,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru? CA 95060",
+      "confidence": 94.39,
+      "bbox": [
+        132,
+        326,
+        612,
+        61
+      ]
+    },
+    {
+      "region": 4,
+      "text": "sture 8314?5 j0140",
+      "confidence": 89.72,
+      "bbox": [
+        207,
+        372,
+        565,
+        54
+      ]
+    },
+    {
+      "region": 5,
+      "text": "JPEN 8:CJAM T0 9:U0PM DAIIY",
+      "confidence": 79.58,
+      "bbox": [
+        160,
+        459,
+        589,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "IALE TRANSACT 10N",
+      "confidence": 85.65,
+      "bbox": [
+        320,
+        548,
+        346,
+        46
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP 0RG Sl THWEST CHICK $5.99",
+      "confidence": 85.85,
+      "bbox": [
+        75,
+        676,
+        865,
+        46
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cuT FWTuI. MEOLFY 16 $3.99",
+      "confidence": 81.97,
+      "bbox": [
+        77,
+        713,
+        865,
+        55
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 96.29,
+      "bbox": [
+        34,
+        805,
+        472,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lanee? to paiy $9.98",
+      "confidence": 88.16,
+      "bbox": [
+        32,
+        849,
+        908,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.56,
+      "bbox": [
+        34,
+        893,
+        906,
+        44
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAF PURCHIASE TRANSAl:T",
+      "confidence": 88.44,
+      "bbox": [
+        101,
+        1020,
+        645,
+        49
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 95.36,
+      "bbox": [
+        290,
+        1067,
+        285,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERC:A ***********4702",
+      "confidence": 84.66,
+      "bbox": [
+        34,
+        1148,
+        902,
+        44
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 94.56,
+      "bbox": [
+        36,
+        1190,
+        902,
+        46
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******13 TID: **6000",
+      "confidence": 93.36,
+      "bbox": [
+        32,
+        1230,
+        908,
+        49
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 97.4,
+      "bbox": [
+        36,
+        1274,
+        908,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please ratainl for Your reuorus",
+      "confidence": 86.64,
+      "bbox": [
+        162,
+        1404,
+        646,
+        52
+      ]
+    },
+    {
+      "region": 19,
+      "text": "二 Natalie",
+      "confidence": 95.62,
+      "bbox": [
+        38,
+        1583,
+        209,
+        36
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILI. TRANS DATE",
+      "confidence": 95.54,
+      "bbox": [
+        53,
+        1616,
+        652,
+        49
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 393512 09-01-2316:56",
+      "confidence": 97.46,
+      "bbox": [
+        71,
+        1659,
+        842,
+        52
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 93.24,
+      "bbox": [
+        229,
+        1749,
+        530,
+        39
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 96.41,
+      "bbox": [
+        360,
+        1788,
+        264,
+        46
+      ]
+    },
+    {
+      "region": 24,
+      "text": "W w. trailerjoes cili",
+      "confidence": 83.12,
+      "bbox": [
+        294,
+        1834,
+        392,
+        48
+      ]
+    }
+  ]
+}

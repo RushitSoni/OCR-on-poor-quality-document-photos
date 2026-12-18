@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "method": "rules/merge",
+  "engines": [
+    "rapidocr",
+    "paddleocr",
+    "tesseract"
+  ],
+  "company": {
+    "value": "0417Lolpzig",
+    "confidence": 0.241,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": "Es bed1ente 51e Ke11ner",
+      "paddleocr": "0417Lolpzig",
+      "tesseract": "LLL, a"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr='Es bed1ente 51e Ke11ner'; tesseract='LLL, a'"
+    ]
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": null,
+      "tesseract": null
+    },
+    "notes": [
+      "no engine found a value"
+    ]
+  },
+  "address": {
+    "value": "loseohstrasse44-46",
+    "confidence": 0.366,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": null,
+      "paddleocr": "loseohstrasse44-46",
+      "tesseract": null
+    },
+    "notes": [
+      "only paddleocr found a value (no confirmation)"
+    ]
+  },
+  "total": {
+    "value": 221.3,
+    "confidence": 0.39,
+    "needs_review": true,
+    "votes": {
+      "rapidocr": 10.5,
+      "paddleocr": 221.3,
+      "tesseract": 4.94
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: rapidocr=10.5; tesseract=4.94"
+    ]
+  }
+}

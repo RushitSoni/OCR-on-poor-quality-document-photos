@@ -1,0 +1,318 @@
+{
+  "image_id": "pos_07",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 2085.7,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 857
+    },
+    "fixes": [],
+    "time_s": 0.17
+  },
+  "text": "dean and david 王 Jungfernstieg Bal1indamm 40\n\n20095 Hamburg\n\nUst.-Id.:0E 282311424 RECHNUNG *木 Rechnungsnummer: 164109 Rechnungsdatum: 20.02. 2019 19:03:24 Ausrufnummer: 295 Pagernummer : ES bedi erite sie Alisa # 9 X Lachs Avocado Bow] 10,95 Rechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Miwst 9,20 1,75 10,95 Wir danken fur Ihren Besuch!\n\nSTART YOUR 25% YEAR RIGHT! Den\n\n[Page number: 166]\n\nEinmaliger Kentitnleri-Raball auf Deine Saftkur bei us Weushg!\n\ndeananddavid.de/snop ilig bis 30.C319 fii JIe ers!E Besiallung. ruf i Onlir:eshiop einlae bar Jirige dEI Vorfa! eicinl 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david 王 Jungfernstieg\nBal1indamm 40\n20095 Hamburg\n************************************\nUst.-Id.:0E 282311424\nRECHNUNG *木\nRechnungsnummer: 164109\nRechnungsdatum: 20.02. 2019 19:03:24\nAusrufnummer: 295\nPagernummer :\nES bedi erite sie Alisa # 9\nX Lachs Avocado Bow] 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Miwst 9,20 1,75 10,95\nWir danken fur Ihren Besuch!\nSTART YOUR 25%\nYEAR RIGHT! Den\n166\nEinmaliger Kentitnleri-Raball\nauf Deine Saftkur bei us Weushg!\ndeananddavid.de/snop\nilig bis 30.C319 fii JIe ers!E Besiallung. ruf i\nOnlir:eshiop einlae bar Jirige dEI Vorfa! eicinl\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 26,
+  "n_accepted": 25,
+  "n_rejected": 1,
+  "mean_conf": 94.57,
+  "ocr_time_s": 4.901,
+  "prep_time_s": 0.17,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david 王 Jungfernstieg",
+      "confidence": 95.87,
+      "bbox": [
+        82,
+        19,
+        601,
+        90
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bal1indamm 40",
+      "confidence": 96.61,
+      "bbox": [
+        295,
+        144,
+        252,
+        46
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 99.95,
+      "bbox": [
+        311,
+        189,
+        254,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 98.09,
+      "bbox": [
+        90,
+        247,
+        681,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.:0E 282311424",
+      "confidence": 96.95,
+      "bbox": [
+        216,
+        289,
+        404,
+        41
+      ]
+    },
+    {
+      "region": 6,
+      "text": "RECHNUNG *木",
+      "confidence": 77.58,
+      "bbox": [
+        352,
+        338,
+        251,
+        35
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 99.92,
+      "bbox": [
+        28,
+        428,
+        441,
+        49
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 20.02. 2019 19:03:24",
+      "confidence": 99.49,
+      "bbox": [
+        28,
+        476,
+        670,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.94,
+      "bbox": [
+        29,
+        567,
+        463,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer :",
+      "confidence": 94.25,
+      "bbox": [
+        24,
+        624,
+        238,
+        74
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ES bedi erite sie Alisa # 9",
+      "confidence": 92.14,
+      "bbox": [
+        31,
+        692,
+        769,
+        49
+      ]
+    },
+    {
+      "region": 12,
+      "text": "X Lachs Avocado Bow] 10,95",
+      "confidence": 92.56,
+      "bbox": [
+        96,
+        786,
+        738,
+        48
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 97.72,
+      "bbox": [
+        27,
+        883,
+        801,
+        48
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.92,
+      "bbox": [
+        27,
+        929,
+        807,
+        47
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.87,
+      "bbox": [
+        27,
+        1024,
+        803,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19% Miwst 9,20 1,75 10,95",
+      "confidence": 97.67,
+      "bbox": [
+        52,
+        1069,
+        782,
+        51
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken fur Ihren Besuch!",
+      "confidence": 96.06,
+      "bbox": [
+        157,
+        1168,
+        537,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 91.86,
+      "bbox": [
+        96,
+        1285,
+        635,
+        117
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIGHT! Den",
+      "confidence": 96.06,
+      "bbox": [
+        96,
+        1395,
+        579,
+        113
+      ]
+    },
+    {
+      "region": 20,
+      "text": "166",
+      "confidence": 98.53,
+      "bbox": [
+        607,
+        1478,
+        53,
+        41
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Einmaliger Kentitnleri-Raball",
+      "confidence": 93.45,
+      "bbox": [
+        95,
+        1519,
+        383,
+        34
+      ]
+    },
+    {
+      "region": 22,
+      "text": "auf Deine Saftkur bei us Weushg!",
+      "confidence": 85.89,
+      "bbox": [
+        99,
+        1547,
+        462,
+        34
+      ]
+    },
+    {
+      "region": 23,
+      "text": "deananddavid.de/snop",
+      "confidence": 99.91,
+      "bbox": [
+        94,
+        1577,
+        283,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ilig bis 30.C319 fii JIe ers!E Besiallung. ruf i",
+      "confidence": 82.75,
+      "bbox": [
+        55,
+        1624,
+        616,
+        40
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Onlir:eshiop einlae bar Jirige dEI Vorfa! eicinl",
+      "confidence": 79.73,
+      "bbox": [
+        49,
+        1656,
+        575,
+        38
+      ]
+    },
+    {
+      "region": 26,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 99.65,
+      "bbox": [
+        201,
+        1842,
+        455,
+        27
+      ]
+    }
+  ]
+}
