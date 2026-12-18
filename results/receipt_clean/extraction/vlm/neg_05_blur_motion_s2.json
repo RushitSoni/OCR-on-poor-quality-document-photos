@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2023-04-19",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "1000 Grant Street, Santa Cruz, CA 95060",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "total": {
+    "value": 89.56,
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"TRADER JOE'S\",\n  \"date\": \"2023-04-19\",\n  \"address\": \"1000 Grant Street, Santa Cruz, CA 95060\",\n  \"total\": 89.56,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 0.95,\n    \"address\": 0.95,\n    \"total\": 0.98\n  }\n}"
+}

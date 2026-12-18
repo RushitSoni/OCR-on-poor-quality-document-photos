@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "JOSEPH PUB",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2023-12-20",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Josephstrasse 44 - 46, 04177 Leipzig",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "total": {
+    "value": 221.3,
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"JOSEPH PUB\",\n  \"date\": \"2023-12-20\",\n  \"address\": \"Josephstrasse 44 - 46, 04177 Leipzig\",\n  \"total\": 221.30,\n  \"confidence\": {\n    \"company\": 0.95,\n    \"date\": 0.95,\n    \"address\": 0.95,\n    \"total\": 0.98\n  }\n}"
+}

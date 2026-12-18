@@ -1,0 +1,26 @@
+{
+  "image_id": "pos_03",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "ΔΗΜΟΥ ΚΑΙΣΑΡΙΑΝΗΣ",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.99,
+    "needs_review": false
+  },
+  "address": {
+    "value": "ΦΙΛΑΔΕΛΦΕΙΑΣ & ΒΡΥΟΥΛΩΝ 125, ΒΥΡΩΝΑ",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 0.99,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"ΔΗΜΟΥ ΚΑΙΣΑΡΙΑΝΗΣ\",\n  \"date\": \"2022-09-12\",\n  \"address\": \"ΦΙΛΑΔΕΛΦΕΙΑΣ & ΒΡΥΟΥΛΩΝ 125, ΒΥΡΩΝΑ\",\n  \"total\": 4.7,\n  \"confidence\": {\n    \"company\": 0.95,\n    \"date\": 0.99,\n    \"address\": 0.95,\n    \"total\": 0.99\n  }\n}"
+}

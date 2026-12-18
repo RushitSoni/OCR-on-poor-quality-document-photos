@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "ΦΟΡΟΛΟΓΙΚΗ ΑΝΔΟΞΕΙΣ",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "ΕΩΡΑ ΟΠΑΔΕΩΕΙΣ & ΒΡΥΟΝΑ 125, ΑΘΗΝΑ",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"ΦΟΡΟΛΟΓΙΚΗ ΑΝΔΟΞΕΙΣ\",\n  \"date\": \"2022-09-12\",\n  \"address\": \"ΕΩΡΑ ΟΠΑΔΕΩΕΙΣ & ΒΡΥΟΝΑ 125, ΑΘΗΝΑ\",\n  \"total\": 4.7,\n  \"confidence\": {\n    \"company\": 0.85,\n    \"date\": 0.95,\n    \"address\": 0.6,\n    \"total\": 0.98\n  }\n}"
+}

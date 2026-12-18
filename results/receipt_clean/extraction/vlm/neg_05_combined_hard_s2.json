@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "100 Front Street, Santa Cruz, CA 95060",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"TRADER JOE'S\",\n  \"date\": \"2023-09-01\",\n  \"address\": \"100 Front Street, Santa Cruz, CA 95060\",\n  \"total\": 9.98,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 0.95,\n    \"address\": 0.95,\n    \"total\": 1.0\n  }\n}"
+}

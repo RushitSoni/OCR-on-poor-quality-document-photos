@@ -1,0 +1,26 @@
+{
+  "image_id": "pos_04",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2023-10-25",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Petersstrasse 12-14, 04109 Leipzig",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "total": {
+    "value": 23.0,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"Hugendubel.de\",\n  \"date\": \"2023-10-25\",\n  \"address\": \"Petersstrasse 12-14, 04109 Leipzig\",\n  \"total\": 23.00,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 1.0,\n    \"address\": 1.0,\n    \"total\": 1.0\n  }\n}"
+}

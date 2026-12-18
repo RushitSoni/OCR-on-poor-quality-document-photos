@@ -1,0 +1,20 @@
+Field extraction update  (extract this zip into the project root, overwrite when asked)
+
+ADDED
+  run_extraction.py
+  ocr_lab/extract_rules.py        approach A: rules + layout position on OCR lines
+  ocr_lab/extract_vlm.py          approach B: Groq VLM prompted for JSON
+  ocr_lab/extract_eval.py         compares every image to the original pos image of its set
+  results/receipt_clean/extraction/rules/<engine>/<image_id>.json
+        rules output for the 5 engines on the flattened + cleaned images (110 each)
+
+UPDATED
+  nothing in your existing files
+
+DELETED
+  ocr_lab/extract_merge.py        delete it if you copied an earlier version (no merging)
+  data/gold_fields/               delete it if you created it earlier (no separate gold run any more)
+
+THEN RUN (activate your main venv; Groq is needed for the first command only):
+  python run_extraction.py vlm        # 110 Groq calls, cached; pos_01..pos_10 are done first
+  python run_extraction.py evaluate   # -> results/receipt_clean/extraction/REPORT.md

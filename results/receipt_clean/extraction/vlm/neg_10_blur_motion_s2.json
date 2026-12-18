@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "Panera Bread",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-05-25",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "total": {
+    "value": 36.03,
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"Panera Bread\",\n  \"date\": \"2022-05-25\",\n  \"address\": null,\n  \"total\": 36.03,\n  \"confidence\": {\n    \"company\": 0.95,\n    \"date\": 0.9,\n    \"address\": 0.0,\n    \"total\": 0.95\n  }\n}"
+}

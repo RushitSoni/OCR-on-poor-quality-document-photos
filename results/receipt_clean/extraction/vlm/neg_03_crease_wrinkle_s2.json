@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_03_crease_wrinkle_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "ΟΗΜΟΥ ΚΑΙΣΑΡΙΑΝΗΣ",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "ΟΔΟΣ ΦΙΛΑΔΕΛΦΕΙΑΣ & ΒΡΥΟΥΩΝ 125, ΒΡΥΩΝΑ",
+    "confidence": 0.8,
+    "needs_review": false
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"ΟΗΜΟΥ ΚΑΙΣΑΡΙΑΝΗΣ\",\n  \"date\": \"2022-09-12\",\n  \"address\": \"ΟΔΟΣ ΦΙΛΑΔΕΛΦΕΙΑΣ & ΒΡΥΟΥΩΝ 125, ΒΡΥΩΝΑ\",\n  \"total\": 4.70,\n  \"confidence\": {\n    \"company\": 0.9,\n    \"date\": 0.95,\n    \"address\": 0.8,\n    \"total\": 1.0\n  }\n}"
+}

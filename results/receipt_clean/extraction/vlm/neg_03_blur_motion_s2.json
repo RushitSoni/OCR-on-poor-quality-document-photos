@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "ΚΟΙΝΩΦΕΛΗΣ ΕΠΙΧΕΙΡΗΣΗ ΟΗΜΟΥ ΚΑΤΕΡΓΑΣΙΑΣ",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-09-12",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "ΥΠ/ΜΑ 03, ΚΑΘΟΔΟΥ ΑΝΑΠΥΚΤΗΡΙΟ, ΕΔΡΑ: ΟΤΑΓΕΛΕΩΝ 112 & ΒΡΥΣΩΝ 125, 600 066 ΟΔΥ. ΒΡΥΣΩΝ",
+    "confidence": 0.6,
+    "needs_review": true
+  },
+  "total": {
+    "value": 4.7,
+    "confidence": 0.98,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"ΚΟΙΝΩΦΕΛΗΣ ΕΠΙΧΕΙΡΗΣΗ ΟΗΜΟΥ ΚΑΤΕΡΓΑΣΙΑΣ\",\n  \"date\": \"2022-09-12\",\n  \"address\": \"ΥΠ/ΜΑ 03, ΚΑΘΟΔΟΥ ΑΝΑΠΥΚΤΗΡΙΟ, ΕΔΡΑ: ΟΤΑΓΕΛΕΩΝ 112 & ΒΡΥΣΩΝ 125, 600 066 ΟΔΥ. ΒΡΥΣΩΝ\",\n  \"total\": 4.7,\n  \"confidence\": {\n    \"company\": 0.85,\n    \"date\": 0.95,\n    \"address\": 0.6,\n    \"total\": 0.98\n  }\n}"
+}

@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "STARBUCKS",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2018-05-10",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Jordan Road",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "total": {
+    "value": 64.0,
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"STARBUCKS\",\n  \"date\": \"2018-05-10\",\n  \"address\": \"Jordan Road\",\n  \"total\": 64.0,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 0.95,\n    \"address\": 0.9,\n    \"total\": 0.95\n  }\n}"
+}
