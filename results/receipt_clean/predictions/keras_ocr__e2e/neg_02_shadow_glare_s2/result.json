@@ -1,0 +1,657 @@
+{
+  "image_id": "neg_02_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.959,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        66.6
+      ],
+      [
+        1029.1,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 410.4,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 518
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.163
+  },
+  "text": "whole foods d market franklin frk\n\n1765 cal ifornia st\n\nsan francisco ca 94109 4156740500 berry and mango o 76 lb e so 99 nb s701 f schg scone rspbry s5 99 f hot bar o0 94 1b 59 99 1nb 5939 t tare weight o 11 lb subtota t d s2 39 net sa lest 522 39 tax 8 504 so 80 total s13 19 sold itemss 5 pa ids mastercard s15 19 oa0812019 1515311 20 mid 100161666 tida 201246 credit card purchase card ha xxxxxxxxx8z5 chip cards debit mastercard chip card aida aooo001010 atca 0206 tca deszaidbadsdcafil tsi e800 arch nzudiy invoicer 500100364 approva i coder nzudiy enti ry methods cntct less moder issuer sale amount s235 19 approved by issuer faztfs save 510 on your next s20 purchase when you signup for a free aai zon pri ine trial at amazon comlwho lefoods 10 by april 30th earn 5x back at whole foods market with the amazon pr ime rewards visa learn more at amazons comlamazonvisa si how was your shopping experiencer go tos ht tps i www wful comy feedback enter for a chance to win a s250 gift card\n\n12181157 10044\n\n201 8077 0a 10612019 03153 pm\n\n6290 0044201 807 t0 4082019\n\n351hzzyylh thanks for shoppi ing at whole foods market who lefoodsmarkets com",
+  "text_raw": "whole\nfoods\nd\nmarket\nfranklin frk\n1765 cal ifornia st\nsan francisco ca 94109\n4156740500\nberry and mango\no 76 lb e so 99 nb s701 f\nschg scone rspbry s5 99 f\nhot bar\no0 94 1b 59 99 1nb 5939 t\ntare weight o 11 lb\nsubtota t d s2 39\nnet sa lest 522 39\ntax 8 504 so 80\ntotal s13 19\nsold itemss 5\npa ids\nmastercard s15 19\noa0812019 1515311 20\nmid 100161666 tida\n201246\ncredit card\npurchase\ncard ha xxxxxxxxx8z5\nchip cards debit mastercard\nchip card aida aooo001010\natca 0206\ntca deszaidbadsdcafil\ntsi e800 arch nzudiy\ninvoicer 500100364\napprova i coder nzudiy\nenti ry methods cntct less\nmoder issuer\nsale amount s235 19\napproved by issuer\nfaztfs\nsave 510 on your next s20 purchase when\nyou signup for a free aai zon pri ine trial\nat amazon comlwho lefoods 10 by april 30th\nearn 5x back at whole foods market\nwith the amazon pr ime rewards visa\nlearn more at amazons comlamazonvisa\nsi\nhow was your shopping experiencer\ngo tos ht tps i www wful comy feedback\nenter for a chance to win a s250 gift card\n12181157 10044\n201 8077 0a 10612019 03153 pm\n6290 0044201 807 t0 4082019\n351hzzyylh\nthanks for shoppi ing at whole foods market\nwho lefoodsmarkets com",
+  "n_regions": 55,
+  "n_accepted": 55,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 20.357,
+  "prep_time_s": 0.163,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole",
+      "confidence": null,
+      "bbox": [
+        127,
+        39,
+        284,
+        90
+      ]
+    },
+    {
+      "region": 2,
+      "text": "foods",
+      "confidence": null,
+      "bbox": [
+        136,
+        127,
+        273,
+        74
+      ]
+    },
+    {
+      "region": 3,
+      "text": "d",
+      "confidence": null,
+      "bbox": [
+        395,
+        180,
+        24,
+        24
+      ]
+    },
+    {
+      "region": 4,
+      "text": "market",
+      "confidence": null,
+      "bbox": [
+        171,
+        208,
+        191,
+        30
+      ]
+    },
+    {
+      "region": 5,
+      "text": "franklin frk",
+      "confidence": null,
+      "bbox": [
+        197,
+        276,
+        139,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1765 cal ifornia st",
+      "confidence": null,
+      "bbox": [
+        165,
+        300,
+        203,
+        27
+      ]
+    },
+    {
+      "region": 7,
+      "text": "san francisco ca 94109",
+      "confidence": null,
+      "bbox": [
+        129,
+        325,
+        261,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "4156740500",
+      "confidence": null,
+      "bbox": [
+        197,
+        350,
+        139,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "berry and mango",
+      "confidence": null,
+      "bbox": [
+        28,
+        398,
+        173,
+        26
+      ]
+    },
+    {
+      "region": 10,
+      "text": "o 76 lb e so 99 nb s701 f",
+      "confidence": null,
+      "bbox": [
+        50,
+        425,
+        429,
+        28
+      ]
+    },
+    {
+      "region": 11,
+      "text": "schg scone rspbry s5 99 f",
+      "confidence": null,
+      "bbox": [
+        28,
+        447,
+        449,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "hot bar",
+      "confidence": null,
+      "bbox": [
+        28,
+        472,
+        84,
+        26
+      ]
+    },
+    {
+      "region": 13,
+      "text": "o0 94 1b 59 99 1nb 5939 t",
+      "confidence": null,
+      "bbox": [
+        50,
+        498,
+        427,
+        28
+      ]
+    },
+    {
+      "region": 14,
+      "text": "tare weight o 11 lb",
+      "confidence": null,
+      "bbox": [
+        50,
+        523,
+        216,
+        26
+      ]
+    },
+    {
+      "region": 15,
+      "text": "subtota t d s2 39",
+      "confidence": null,
+      "bbox": [
+        139,
+        547,
+        318,
+        28
+      ]
+    },
+    {
+      "region": 16,
+      "text": "net sa lest 522 39",
+      "confidence": null,
+      "bbox": [
+        141,
+        573,
+        316,
+        26
+      ]
+    },
+    {
+      "region": 17,
+      "text": "tax 8 504 so 80",
+      "confidence": null,
+      "bbox": [
+        141,
+        597,
+        316,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "total s13 19",
+      "confidence": null,
+      "bbox": [
+        184,
+        622,
+        272,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "sold itemss 5",
+      "confidence": null,
+      "bbox": [
+        184,
+        646,
+        270,
+        27
+      ]
+    },
+    {
+      "region": 20,
+      "text": "pa ids",
+      "confidence": null,
+      "bbox": [
+        139,
+        671,
+        58,
+        26
+      ]
+    },
+    {
+      "region": 21,
+      "text": "mastercard s15 19",
+      "confidence": null,
+      "bbox": [
+        139,
+        696,
+        318,
+        28
+      ]
+    },
+    {
+      "region": 22,
+      "text": "oa0812019 1515311 20",
+      "confidence": null,
+      "bbox": [
+        26,
+        720,
+        453,
+        28
+      ]
+    },
+    {
+      "region": 23,
+      "text": "mid 100161666 tida",
+      "confidence": null,
+      "bbox": [
+        28,
+        745,
+        370,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "201246",
+      "confidence": null,
+      "bbox": [
+        28,
+        769,
+        71,
+        24
+      ]
+    },
+    {
+      "region": 25,
+      "text": "credit card",
+      "confidence": null,
+      "bbox": [
+        193,
+        820,
+        129,
+        24
+      ]
+    },
+    {
+      "region": 26,
+      "text": "purchase",
+      "confidence": null,
+      "bbox": [
+        193,
+        869,
+        95,
+        24
+      ]
+    },
+    {
+      "region": 27,
+      "text": "card ha xxxxxxxxx8z5",
+      "confidence": null,
+      "bbox": [
+        26,
+        918,
+        451,
+        28
+      ]
+    },
+    {
+      "region": 28,
+      "text": "chip cards debit mastercard",
+      "confidence": null,
+      "bbox": [
+        26,
+        942,
+        453,
+        28
+      ]
+    },
+    {
+      "region": 29,
+      "text": "chip card aida aooo001010",
+      "confidence": null,
+      "bbox": [
+        28,
+        967,
+        449,
+        28
+      ]
+    },
+    {
+      "region": 30,
+      "text": "atca 0206",
+      "confidence": null,
+      "bbox": [
+        28,
+        991,
+        449,
+        28
+      ]
+    },
+    {
+      "region": 31,
+      "text": "tca deszaidbadsdcafil",
+      "confidence": null,
+      "bbox": [
+        28,
+        1016,
+        449,
+        28
+      ]
+    },
+    {
+      "region": 32,
+      "text": "tsi e800 arch nzudiy",
+      "confidence": null,
+      "bbox": [
+        28,
+        1040,
+        449,
+        28
+      ]
+    },
+    {
+      "region": 33,
+      "text": "invoicer 500100364",
+      "confidence": null,
+      "bbox": [
+        28,
+        1065,
+        449,
+        28
+      ]
+    },
+    {
+      "region": 34,
+      "text": "approva i coder nzudiy",
+      "confidence": null,
+      "bbox": [
+        28,
+        1091,
+        449,
+        26
+      ]
+    },
+    {
+      "region": 35,
+      "text": "enti ry methods cntct less",
+      "confidence": null,
+      "bbox": [
+        28,
+        1115,
+        447,
+        26
+      ]
+    },
+    {
+      "region": 36,
+      "text": "moder issuer",
+      "confidence": null,
+      "bbox": [
+        28,
+        1140,
+        447,
+        24
+      ]
+    },
+    {
+      "region": 37,
+      "text": "sale amount s235 19",
+      "confidence": null,
+      "bbox": [
+        26,
+        1189,
+        453,
+        28
+      ]
+    },
+    {
+      "region": 38,
+      "text": "approved by issuer",
+      "confidence": null,
+      "bbox": [
+        139,
+        1213,
+        205,
+        26
+      ]
+    },
+    {
+      "region": 39,
+      "text": "faztfs",
+      "confidence": null,
+      "bbox": [
+        73,
+        1343,
+        69,
+        13
+      ]
+    },
+    {
+      "region": 40,
+      "text": "save 510 on your next s20 purchase when",
+      "confidence": null,
+      "bbox": [
+        47,
+        1360,
+        440,
+        28
+      ]
+    },
+    {
+      "region": 41,
+      "text": "you signup for a free aai zon pri ine trial",
+      "confidence": null,
+      "bbox": [
+        35,
+        1386,
+        461,
+        29
+      ]
+    },
+    {
+      "region": 42,
+      "text": "at amazon comlwho lefoods 10 by april 30th",
+      "confidence": null,
+      "bbox": [
+        41,
+        1411,
+        453,
+        29
+      ]
+    },
+    {
+      "region": 43,
+      "text": "earn 5x back at whole foods market",
+      "confidence": null,
+      "bbox": [
+        71,
+        1460,
+        382,
+        28
+      ]
+    },
+    {
+      "region": 44,
+      "text": "with the amazon pr ime rewards visa",
+      "confidence": null,
+      "bbox": [
+        69,
+        1484,
+        393,
+        29
+      ]
+    },
+    {
+      "region": 45,
+      "text": "learn more at amazons comlamazonvisa",
+      "confidence": null,
+      "bbox": [
+        70,
+        1509,
+        392,
+        26
+      ]
+    },
+    {
+      "region": 46,
+      "text": "si",
+      "confidence": null,
+      "bbox": [
+        103,
+        1560,
+        325,
+        18
+      ]
+    },
+    {
+      "region": 47,
+      "text": "how was your shopping experiencer",
+      "confidence": null,
+      "bbox": [
+        80,
+        1580,
+        372,
+        26
+      ]
+    },
+    {
+      "region": 48,
+      "text": "go tos ht tps i www wful comy feedback",
+      "confidence": null,
+      "bbox": [
+        75,
+        1607,
+        383,
+        24
+      ]
+    },
+    {
+      "region": 49,
+      "text": "enter for a chance to win a s250 gift card",
+      "confidence": null,
+      "bbox": [
+        31,
+        1628,
+        472,
+        27
+      ]
+    },
+    {
+      "region": 50,
+      "text": "12181157 10044",
+      "confidence": null,
+      "bbox": [
+        176,
+        1678,
+        171,
+        26
+      ]
+    },
+    {
+      "region": 51,
+      "text": "201 8077 0a 10612019 03153 pm",
+      "confidence": null,
+      "bbox": [
+        109,
+        1703,
+        316,
+        26
+      ]
+    },
+    {
+      "region": 52,
+      "text": "6290 0044201 807 t0 4082019",
+      "confidence": null,
+      "bbox": [
+        131,
+        1770,
+        269,
+        26
+      ]
+    },
+    {
+      "region": 53,
+      "text": "351hzzyylh",
+      "confidence": null,
+      "bbox": [
+        210,
+        1797,
+        116,
+        24
+      ]
+    },
+    {
+      "region": 54,
+      "text": "thanks for shoppi ing at whole foods market",
+      "confidence": null,
+      "bbox": [
+        36,
+        1843,
+        462,
+        30
+      ]
+    },
+    {
+      "region": 55,
+      "text": "who lefoodsmarkets com",
+      "confidence": null,
+      "bbox": [
+        152,
+        1870,
+        227,
+        24
+      ]
+    }
+  ]
+}

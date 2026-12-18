@@ -1,0 +1,314 @@
+{
+  "image_id": "neg_05_perspective_tilt_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        240.6,
+        97.3
+      ],
+      [
+        1262.1,
+        217.6
+      ],
+      [
+        1136.6,
+        1904.6
+      ],
+      [
+        330.2,
+        1999.4
+      ]
+    ],
+    "quality": {
+      "blur": 1298.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 1039
+    },
+    "fixes": [],
+    "time_s": 0.196
+  },
+  "text": "OQ Front Street Sania Cru? CA 95060 Store #0193 831-425-0140 :ALE TRANSACT IOM Items in Traric act ion;2 Balance to pay 89.98 MasterCard 89 . 98 PAYMENT CAF) PURCHASE TRANSAC , (N MyBe: ConTACTLESS Auth Code: N64KAHI ##*4+**2i)13 TID: :+4*6000 TOTAL PURCHASE $9.98 Please retain for yuur records N Natalie STORE TILL TRANS DATE\n\n0193 393512 09-01-23 16:56\n\nTRADER JOE '$",
+  "text_raw": "TRAIJER JOE\nOQ Front Street\nSania Cru? CA 95060\nStore #0193 831-425-0140\n(FEN 8:€ JAM TO 9;UOPM D4TLY\n:ALE TRANSACT IOM\nWRAP ORG   SCU TKWEST CHICK #5,99\nCuT  FRuiTfUL   MEDLFY 16 0 43.99\nItems in Traric act ion;2\nBalance to pay 89.98\nMasterCard 89 . 98\nPAYMENT CAF) PURCHASE   TRANSAC , (N\nCL STOMER COPY\nDEBIT MASTERCA ?0 4*+44+++#*++47u2\nMyBe: ConTACTLESS Auth Code: N64KAHI\n##*4+**2i)13 TID: :+4*6000\nTOTAL  PURCHASE $9.98\nPlease retain for yuur records\nN Natalie\nSTORE TILL TRANS DATE\n0193 393512 09-01-23 16:56\nThAAK YOu FOR shoppinG AT\nTRADER JOE '$\nWl W tralerjoes.Cilli",
+  "n_regions": 24,
+  "n_accepted": 16,
+  "n_rejected": 8,
+  "mean_conf": 68.4,
+  "ocr_time_s": 12.663,
+  "prep_time_s": 0.196,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIJER JOE",
+      "confidence": 30.54,
+      "bbox": [
+        65,
+        25,
+        920,
+        114
+      ]
+    },
+    {
+      "region": 2,
+      "text": "OQ Front Street",
+      "confidence": 65.89,
+      "bbox": [
+        360,
+        286,
+        356,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru? CA 95060",
+      "confidence": 73.48,
+      "bbox": [
+        142,
+        330,
+        654,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 831-425-0140",
+      "confidence": 81.4,
+      "bbox": [
+        222,
+        372,
+        608,
+        54
+      ]
+    },
+    {
+      "region": 5,
+      "text": "(FEN 8:€ JAM TO 9;UOPM D4TLY",
+      "confidence": 19.66,
+      "bbox": [
+        170,
+        458,
+        628,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": ":ALE TRANSACT IOM",
+      "confidence": 61.04,
+      "bbox": [
+        338,
+        544,
+        384,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG   SCU TKWEST CHICK #5,99",
+      "confidence": 33.46,
+      "bbox": [
+        77,
+        674,
+        929,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CuT  FRuiTfUL   MEDLFY 16 0 43.99",
+      "confidence": 41.73,
+      "bbox": [
+        76,
+        718,
+        930,
+        56
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traric act ion;2",
+      "confidence": 75.92,
+      "bbox": [
+        34,
+        808,
+        514,
+        52
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay 89.98",
+      "confidence": 72.14,
+      "bbox": [
+        31,
+        847,
+        973,
+        66
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89 . 98",
+      "confidence": 81.17,
+      "bbox": [
+        32,
+        892,
+        974,
+        54
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAF) PURCHASE   TRANSAC , (N",
+      "confidence": 63.36,
+      "bbox": [
+        102,
+        1022,
+        768,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 43.71,
+      "bbox": [
+        305,
+        1063,
+        314,
+        57
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA ?0 4*+44+++#*++47u2",
+      "confidence": 38.81,
+      "bbox": [
+        31,
+        1150,
+        975,
+        56
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MyBe: ConTACTLESS Auth Code: N64KAHI",
+      "confidence": 50.18,
+      "bbox": [
+        26,
+        1192,
+        980,
+        104
+      ]
+    },
+    {
+      "region": 16,
+      "text": "##*4+**2i)13 TID: :+4*6000",
+      "confidence": 57.99,
+      "bbox": [
+        148,
+        1233,
+        856,
+        57
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL  PURCHASE $9.98",
+      "confidence": 52.6,
+      "bbox": [
+        34,
+        1277,
+        970,
+        57
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for yuur records",
+      "confidence": 58.61,
+      "bbox": [
+        170,
+        1409,
+        698,
+        53
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 97.13,
+      "bbox": [
+        38,
+        1582,
+        234,
+        54
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILL TRANS DATE",
+      "confidence": 92.41,
+      "bbox": [
+        53,
+        1621,
+        700,
+        60
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 58.81,
+      "bbox": [
+        78,
+        1664,
+        904,
+        58
+      ]
+    },
+    {
+      "region": 22,
+      "text": "ThAAK YOu FOR shoppinG AT",
+      "confidence": 42.07,
+      "bbox": [
+        236,
+        1750,
+        580,
+        56
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE '$",
+      "confidence": 52.25,
+      "bbox": [
+        384,
+        1794,
+        286,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Wl W tralerjoes.Cilli",
+      "confidence": 34.11,
+      "bbox": [
+        314,
+        1840,
+        424,
+        52
+      ]
+    }
+  ]
+}

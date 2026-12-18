@@ -1,0 +1,162 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.05,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.241
+  },
+  "text": "tanus jan on colononn mao nurbon nuain ian non vuos ns to vuo iho sn na",
+  "text_raw": "tanus\njan on\ncolononn mao\nnurbon nuain\nian\nnon vuos\nns to vuo\niho\nsn\nna",
+  "n_regions": 10,
+  "n_accepted": 10,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 7.645,
+  "prep_time_s": 0.241,
+  "regions": [
+    {
+      "region": 1,
+      "text": "tanus",
+      "confidence": null,
+      "bbox": [
+        213,
+        83,
+        422,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "jan on",
+      "confidence": null,
+      "bbox": [
+        240,
+        178,
+        165,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "colononn mao",
+      "confidence": null,
+      "bbox": [
+        97,
+        238,
+        547,
+        71
+      ]
+    },
+    {
+      "region": 4,
+      "text": "nurbon nuain",
+      "confidence": null,
+      "bbox": [
+        97,
+        341,
+        469,
+        73
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ian",
+      "confidence": null,
+      "bbox": [
+        493,
+        405,
+        125,
+        71
+      ]
+    },
+    {
+      "region": 6,
+      "text": "non vuos",
+      "confidence": null,
+      "bbox": [
+        265,
+        479,
+        353,
+        67
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ns to vuo",
+      "confidence": null,
+      "bbox": [
+        150,
+        479,
+        496,
+        134
+      ]
+    },
+    {
+      "region": 8,
+      "text": "iho",
+      "confidence": null,
+      "bbox": [
+        43,
+        1026,
+        75,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "sn",
+      "confidence": null,
+      "bbox": [
+        255,
+        1160,
+        52,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "na",
+      "confidence": null,
+      "bbox": [
+        481,
+        1256,
+        69,
+        62
+      ]
+    }
+  ]
+}

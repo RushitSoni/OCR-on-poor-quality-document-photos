@@ -1,0 +1,404 @@
+{
+  "image_id": "neg_01_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "colour",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1195.5,
+        94.7
+      ],
+      [
+        1193.0,
+        1986.6
+      ],
+      [
+        281.6,
+        1966.1
+      ]
+    ],
+    "quality": {
+      "blur": 11.9,
+      "brightness": 254.0,
+      "shade": 17.0,
+      "skew_deg": 0.0,
+      "width": 921
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.168
+  },
+  "text": "WHOLE FOODS Pald:",
+  "text_raw": "WHOLE FOODS\nHARKET\n\"aateida Pas E6 bl4X\nPen 09ii01\n081 Qllo dronoits\nSesa 5 GB 6 1\nIBSA ch4 oups\n5en; 01 416\nJotal; 16\nSid iter:\nPald:\nrstercard '22 WJI6\nOlo Cddol Hooosteooto1o\n01 Cr Aid:e\nRes; A rtuns (eulre & (ecelot\nprcm Ilee Ddecd 4tler\n9 Gr: For @itot Intortitio\nplease #isiet coa /retur\nPoie Gon #r4l Eole Fcos trket ,\nIelfrc Simoimg. Mioo MEic ( 5r8\nLetn Fore Jt eon CoPt ies Inga\nLm #ed4 Hoke foxsunet\nJutn Inum Prie Rlridtvix.\nLeam Er 4{ Eon oy\ntoaS {R Jopi Vell{\n6to: hlto: Mlleered\n0bf0 puiI0 Isgin C4o\nT6 biol Wnnoi oli\ndicancd\n578  ifs\nInns Ior Mcolm 4 Uole fos Nret\nEoleoontet coa",
+  "n_regions": 32,
+  "n_accepted": 2,
+  "n_rejected": 30,
+  "mean_conf": 75.34,
+  "ocr_time_s": 17.113,
+  "prep_time_s": 0.168,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 73.83,
+      "bbox": [
+        84,
+        20,
+        794,
+        149
+      ]
+    },
+    {
+      "region": 2,
+      "text": "HARKET",
+      "confidence": 23.57,
+      "bbox": [
+        293,
+        161,
+        374,
+        66
+      ]
+    },
+    {
+      "region": 3,
+      "text": "\"aateida Pas E6 bl4X",
+      "confidence": 1.07,
+      "bbox": [
+        173,
+        250,
+        545,
+        122
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pen 09ii01",
+      "confidence": 25.83,
+      "bbox": [
+        268,
+        348,
+        388,
+        53
+      ]
+    },
+    {
+      "region": 5,
+      "text": "081 Qllo dronoits",
+      "confidence": 1.62,
+      "bbox": [
+        19,
+        377,
+        519,
+        68
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Sesa 5 GB 6 1",
+      "confidence": 40.73,
+      "bbox": [
+        15,
+        386,
+        849,
+        157
+      ]
+    },
+    {
+      "region": 7,
+      "text": "IBSA ch4 oups",
+      "confidence": 0.86,
+      "bbox": [
+        23,
+        517,
+        532,
+        60
+      ]
+    },
+    {
+      "region": 8,
+      "text": "5en; 01 416",
+      "confidence": 12.61,
+      "bbox": [
+        221,
+        511,
+        614,
+        208
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Jotal; 16",
+      "confidence": 24.18,
+      "bbox": [
+        313,
+        651,
+        511,
+        57
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Sid iter:",
+      "confidence": 20.21,
+      "bbox": [
+        308,
+        685,
+        243,
+        63
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Pald:",
+      "confidence": 76.86,
+      "bbox": [
+        225,
+        735,
+        122,
+        60
+      ]
+    },
+    {
+      "region": 12,
+      "text": "rstercard '22 WJI6",
+      "confidence": 14.18,
+      "bbox": [
+        228,
+        782,
+        616,
+        60
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Olo Cddol Hooosteooto1o",
+      "confidence": 3.62,
+      "bbox": [
+        264,
+        817,
+        608,
+        114
+      ]
+    },
+    {
+      "region": 14,
+      "text": "01 Cr Aid:e",
+      "confidence": 8.48,
+      "bbox": [
+        264,
+        866,
+        308,
+        55
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Res; A rtuns (eulre & (ecelot",
+      "confidence": 2.06,
+      "bbox": [
+        53,
+        925,
+        810,
+        66
+      ]
+    },
+    {
+      "region": 16,
+      "text": "prcm Ilee Ddecd 4tler",
+      "confidence": 0.4,
+      "bbox": [
+        100,
+        976,
+        737,
+        57
+      ]
+    },
+    {
+      "region": 17,
+      "text": "9 Gr: For @itot Intortitio",
+      "confidence": 42.93,
+      "bbox": [
+        100,
+        1014,
+        739,
+        64
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please #isiet coa /retur",
+      "confidence": 0.27,
+      "bbox": [
+        156,
+        1057,
+        598,
+        62
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Poie Gon #r4l Eole Fcos trket ,",
+      "confidence": 0.03,
+      "bbox": [
+        35,
+        1151,
+        863,
+        64
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Ielfrc Simoimg. Mioo MEic ( 5r8",
+      "confidence": 4.64,
+      "bbox": [
+        30,
+        1192,
+        881,
+        66
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Letn Fore Jt eon CoPt ies Inga",
+      "confidence": 0.01,
+      "bbox": [
+        79,
+        1239,
+        776,
+        60
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Lm #ed4 Hoke foxsunet",
+      "confidence": 0.81,
+      "bbox": [
+        96,
+        1289,
+        721,
+        65
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Jutn Inum Prie Rlridtvix.",
+      "confidence": 0.11,
+      "bbox": [
+        99,
+        1335,
+        739,
+        60
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Leam Er 4{ Eon oy",
+      "confidence": 3.91,
+      "bbox": [
+        127,
+        1380,
+        676,
+        54
+      ]
+    },
+    {
+      "region": 25,
+      "text": "toaS {R Jopi Vell{",
+      "confidence": 1.38,
+      "bbox": [
+        118,
+        1476,
+        696,
+        52
+      ]
+    },
+    {
+      "region": 26,
+      "text": "6to: hlto: Mlleered",
+      "confidence": 6.91,
+      "bbox": [
+        108,
+        1518,
+        702,
+        56
+      ]
+    },
+    {
+      "region": 27,
+      "text": "0bf0 puiI0 Isgin C4o",
+      "confidence": 5.44,
+      "bbox": [
+        28,
+        1558,
+        882,
+        57
+      ]
+    },
+    {
+      "region": 28,
+      "text": "T6 biol Wnnoi oli",
+      "confidence": 10.63,
+      "bbox": [
+        146,
+        1600,
+        562,
+        60
+      ]
+    },
+    {
+      "region": 29,
+      "text": "dicancd",
+      "confidence": 2.62,
+      "bbox": [
+        296,
+        1696,
+        176,
+        50
+      ]
+    },
+    {
+      "region": 30,
+      "text": "578  ifs",
+      "confidence": 3.14,
+      "bbox": [
+        356,
+        1738,
+        222,
+        52
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Inns Ior Mcolm 4 Uole fos Nret",
+      "confidence": 0.58,
+      "bbox": [
+        37,
+        1789,
+        862,
+        64
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Eoleoontet coa",
+      "confidence": 9.84,
+      "bbox": [
+        254,
+        1834,
+        423,
+        55
+      ]
+    }
+  ]
+}

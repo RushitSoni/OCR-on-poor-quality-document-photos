@@ -1,0 +1,86 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.255
+  },
+  "text": "Hugendubelde EWMN MAN",
+  "text_raw": "Hugendubelde\nEWMN\nMAN",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 64.14,
+  "ocr_time_s": 3.053,
+  "prep_time_s": 0.255,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubelde",
+      "confidence": 90.14,
+      "bbox": [
+        52,
+        53,
+        757,
+        132
+      ]
+    },
+    {
+      "region": 2,
+      "text": "EWMN",
+      "confidence": 51.27,
+      "bbox": [
+        332,
+        1989,
+        179,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MAN",
+      "confidence": 51.02,
+      "bbox": [
+        429,
+        2254,
+        83,
+        54
+      ]
+    }
+  ]
+}

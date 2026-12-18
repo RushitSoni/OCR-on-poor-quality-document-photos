@@ -1,0 +1,646 @@
+{
+  "image_id": "neg_02_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.562,
+    "method": "edges",
+    "corners": [
+      [
+        276.5,
+        271.4
+      ],
+      [
+        724.5,
+        0.0
+      ],
+      [
+        1208.3,
+        1881.6
+      ],
+      [
+        773.1,
+        1845.8
+      ]
+    ],
+    "quality": {
+      "blur": 98.6,
+      "brightness": 77.0,
+      "shade": 31.0,
+      "skew_deg": 0.0,
+      "width": 529
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.198
+  },
+  "text": "whole foods market franklin frk\n\n1765 california st\n\nsan franciscos ca 94109\n\n415 6140500\n\nderry and mangd o 78 lb l s8 99 db sto f schg scone rspbry s5a 99 f hot bar o 94 lb s9 99 ib 59139 t tare weight o 1 ld subtotall sz 59 net sa less s22 89 tax 85 sox so 80 iotal s23 19 sold itemss 3 paidk mastercard ses 19 oafo612019 11535 20 mide 00189966 tids 201246 credic card purchase card ts xxxxxxixzbz chip carda debit mastercard chip card aide aooooooao atcs 0206 tc destaidbaisdcafl tsi e800 arc s nzudiy invoice sooo364 approva s codee nzudly eniry methods cntet less modes issuer sale amount sz5 9 apppoved by issule itarts ltestee ete save 510 0n your text 120 purchase when you signup for d fiee amlazon pr le trial at aazon comwholefoodsio by apran 3oth earn 54 back at wnole foads market with the anazon prine rewards visa tearn nore at anazon comlamazinvisa ntsii how has your stiopping experiencet go tas htipy wiu tfu com terdback enter for a change to win a s250 gift card 2n jogaa\n\n20 cot oaob 12019 06 ses pm\n\noo 44 20 ooltnaoszog bshizyes thanks for shopp ling dt hhale cootis market wnolefoodsmarket com",
+  "text_raw": "whole\nfoods\nmarket\nfranklin frk\n1765 california st\nsan franciscos ca 94109\n415 6140500\nderry and mangd\no 78 lb l s8 99 db sto f\nschg scone rspbry s5a 99 f\nhot bar\no 94 lb s9 99 ib 59139 t\ntare weight o 1 ld\nsubtotall sz 59\nnet sa less s22 89\ntax 85 sox so 80\niotal s23 19\nsold itemss 3\npaidk\nmastercard ses 19\noafo612019 11535 20\nmide 00189966 tids\n201246\ncredic card\npurchase\ncard ts xxxxxxixzbz\nchip carda debit mastercard\nchip card aide aooooooao\natcs 0206\ntc destaidbaisdcafl\ntsi e800 arc s nzudiy\ninvoice sooo364\napprova s codee nzudly\neniry methods cntet less\nmodes issuer\nsale amount sz5 9\napppoved by issule\nitarts ltestee ete\nsave 510 0n your text 120 purchase when\nyou signup for d fiee amlazon pr le trial\nat aazon comwholefoodsio by apran 3oth\nearn 54 back at wnole foads market\nwith the anazon prine rewards visa\ntearn nore at anazon comlamazinvisa\nntsii\nhow has your stiopping experiencet\ngo tas htipy wiu tfu com terdback\nenter for a change to win a s250 gift card\n2n jogaa\n20 cot oaob 12019 06 ses pm\noo 44 20 ooltnaoszog\nbshizyes\nthanks for shopp ling dt hhale cootis market\nwnolefoodsmarket com",
+  "n_regions": 54,
+  "n_accepted": 54,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 19.689,
+  "prep_time_s": 0.198,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole",
+      "confidence": null,
+      "bbox": [
+        146,
+        38,
+        310,
+        101
+      ]
+    },
+    {
+      "region": 2,
+      "text": "foods",
+      "confidence": null,
+      "bbox": [
+        153,
+        132,
+        316,
+        94
+      ]
+    },
+    {
+      "region": 3,
+      "text": "market",
+      "confidence": null,
+      "bbox": [
+        187,
+        218,
+        211,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "franklin frk",
+      "confidence": null,
+      "bbox": [
+        218,
+        296,
+        151,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 california st",
+      "confidence": null,
+      "bbox": [
+        183,
+        322,
+        220,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "san franciscos ca 94109",
+      "confidence": null,
+      "bbox": [
+        143,
+        348,
+        286,
+        33
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415 6140500",
+      "confidence": null,
+      "bbox": [
+        216,
+        377,
+        151,
+        26
+      ]
+    },
+    {
+      "region": 8,
+      "text": "derry and mangd",
+      "confidence": null,
+      "bbox": [
+        34,
+        427,
+        187,
+        28
+      ]
+    },
+    {
+      "region": 9,
+      "text": "o 78 lb l s8 99 db sto f",
+      "confidence": null,
+      "bbox": [
+        57,
+        454,
+        463,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "schg scone rspbry s5a 99 f",
+      "confidence": null,
+      "bbox": [
+        34,
+        479,
+        486,
+        34
+      ]
+    },
+    {
+      "region": 11,
+      "text": "hot bar",
+      "confidence": null,
+      "bbox": [
+        34,
+        505,
+        90,
+        26
+      ]
+    },
+    {
+      "region": 12,
+      "text": "o 94 lb s9 99 ib 59139 t",
+      "confidence": null,
+      "bbox": [
+        57,
+        532,
+        461,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "tare weight o 1 ld",
+      "confidence": null,
+      "bbox": [
+        57,
+        556,
+        235,
+        31
+      ]
+    },
+    {
+      "region": 14,
+      "text": "subtotall sz 59",
+      "confidence": null,
+      "bbox": [
+        155,
+        586,
+        341,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "net sa less s22 89",
+      "confidence": null,
+      "bbox": [
+        155,
+        613,
+        341,
+        30
+      ]
+    },
+    {
+      "region": 16,
+      "text": "tax 85 sox so 80",
+      "confidence": null,
+      "bbox": [
+        155,
+        639,
+        339,
+        26
+      ]
+    },
+    {
+      "region": 17,
+      "text": "iotal s23 19",
+      "confidence": null,
+      "bbox": [
+        203,
+        664,
+        293,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "sold itemss 3",
+      "confidence": null,
+      "bbox": [
+        203,
+        690,
+        291,
+        27
+      ]
+    },
+    {
+      "region": 19,
+      "text": "paidk",
+      "confidence": null,
+      "bbox": [
+        153,
+        716,
+        63,
+        26
+      ]
+    },
+    {
+      "region": 20,
+      "text": "mastercard ses 19",
+      "confidence": null,
+      "bbox": [
+        153,
+        743,
+        341,
+        28
+      ]
+    },
+    {
+      "region": 21,
+      "text": "oafo612019 11535 20",
+      "confidence": null,
+      "bbox": [
+        32,
+        766,
+        484,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "mide 00189966 tids",
+      "confidence": null,
+      "bbox": [
+        32,
+        790,
+        398,
+        31
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": null,
+      "bbox": [
+        32,
+        816,
+        76,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "credic card",
+      "confidence": null,
+      "bbox": [
+        212,
+        869,
+        136,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "purchase",
+      "confidence": null,
+      "bbox": [
+        210,
+        921,
+        101,
+        24
+      ]
+    },
+    {
+      "region": 26,
+      "text": "card ts xxxxxxixzbz",
+      "confidence": null,
+      "bbox": [
+        32,
+        969,
+        479,
+        30
+      ]
+    },
+    {
+      "region": 27,
+      "text": "chip carda debit mastercard",
+      "confidence": null,
+      "bbox": [
+        30,
+        993,
+        481,
+        33
+      ]
+    },
+    {
+      "region": 28,
+      "text": "chip card aide aooooooao",
+      "confidence": null,
+      "bbox": [
+        31,
+        1018,
+        480,
+        31
+      ]
+    },
+    {
+      "region": 29,
+      "text": "atcs 0206",
+      "confidence": null,
+      "bbox": [
+        32,
+        1044,
+        479,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "tc destaidbaisdcafl",
+      "confidence": null,
+      "bbox": [
+        34,
+        1069,
+        475,
+        30
+      ]
+    },
+    {
+      "region": 31,
+      "text": "tsi e800 arc s nzudiy",
+      "confidence": null,
+      "bbox": [
+        32,
+        1095,
+        477,
+        28
+      ]
+    },
+    {
+      "region": 32,
+      "text": "invoice sooo364",
+      "confidence": null,
+      "bbox": [
+        32,
+        1117,
+        477,
+        31
+      ]
+    },
+    {
+      "region": 33,
+      "text": "approva s codee nzudly",
+      "confidence": null,
+      "bbox": [
+        34,
+        1147,
+        475,
+        24
+      ]
+    },
+    {
+      "region": 34,
+      "text": "eniry methods cntet less",
+      "confidence": null,
+      "bbox": [
+        31,
+        1169,
+        477,
+        31
+      ]
+    },
+    {
+      "region": 35,
+      "text": "modes issuer",
+      "confidence": null,
+      "bbox": [
+        32,
+        1195,
+        473,
+        24
+      ]
+    },
+    {
+      "region": 36,
+      "text": "sale amount sz5 9",
+      "confidence": null,
+      "bbox": [
+        32,
+        1243,
+        475,
+        28
+      ]
+    },
+    {
+      "region": 37,
+      "text": "apppoved by issule",
+      "confidence": null,
+      "bbox": [
+        151,
+        1270,
+        214,
+        26
+      ]
+    },
+    {
+      "region": 38,
+      "text": "itarts ltestee ete",
+      "confidence": null,
+      "bbox": [
+        51,
+        1396,
+        454,
+        15
+      ]
+    },
+    {
+      "region": 39,
+      "text": "save 510 0n your text 120 purchase when",
+      "confidence": null,
+      "bbox": [
+        53,
+        1415,
+        457,
+        27
+      ]
+    },
+    {
+      "region": 40,
+      "text": "you signup for d fiee amlazon pr le trial",
+      "confidence": null,
+      "bbox": [
+        42,
+        1438,
+        479,
+        31
+      ]
+    },
+    {
+      "region": 41,
+      "text": "at aazon comwholefoodsio by apran 3oth",
+      "confidence": null,
+      "bbox": [
+        47,
+        1463,
+        471,
+        28
+      ]
+    },
+    {
+      "region": 42,
+      "text": "earn 54 back at wnole foads market",
+      "confidence": null,
+      "bbox": [
+        78,
+        1513,
+        398,
+        24
+      ]
+    },
+    {
+      "region": 43,
+      "text": "with the anazon prine rewards visa",
+      "confidence": null,
+      "bbox": [
+        76,
+        1535,
+        403,
+        30
+      ]
+    },
+    {
+      "region": 44,
+      "text": "tearn nore at anazon comlamazinvisa",
+      "confidence": null,
+      "bbox": [
+        78,
+        1561,
+        408,
+        22
+      ]
+    },
+    {
+      "region": 45,
+      "text": "ntsii",
+      "confidence": null,
+      "bbox": [
+        113,
+        1609,
+        337,
+        17
+      ]
+    },
+    {
+      "region": 46,
+      "text": "how has your stiopping experiencet",
+      "confidence": null,
+      "bbox": [
+        88,
+        1630,
+        387,
+        24
+      ]
+    },
+    {
+      "region": 47,
+      "text": "go tas htipy wiu tfu com terdback",
+      "confidence": null,
+      "bbox": [
+        84,
+        1653,
+        394,
+        24
+      ]
+    },
+    {
+      "region": 48,
+      "text": "enter for a change to win a s250 gift card",
+      "confidence": null,
+      "bbox": [
+        36,
+        1676,
+        490,
+        26
+      ]
+    },
+    {
+      "region": 49,
+      "text": "2n jogaa",
+      "confidence": null,
+      "bbox": [
+        189,
+        1724,
+        176,
+        24
+      ]
+    },
+    {
+      "region": 50,
+      "text": "20 cot oaob 12019 06 ses pm",
+      "confidence": null,
+      "bbox": [
+        116,
+        1746,
+        327,
+        28
+      ]
+    },
+    {
+      "region": 51,
+      "text": "oo 44 20 ooltnaoszog",
+      "confidence": null,
+      "bbox": [
+        199,
+        1814,
+        218,
+        21
+      ]
+    },
+    {
+      "region": 52,
+      "text": "bshizyes",
+      "confidence": null,
+      "bbox": [
+        222,
+        1835,
+        118,
+        24
+      ]
+    },
+    {
+      "region": 53,
+      "text": "thanks for shopp ling dt hhale cootis market",
+      "confidence": null,
+      "bbox": [
+        44,
+        1881,
+        469,
+        25
+      ]
+    },
+    {
+      "region": 54,
+      "text": "wnolefoodsmarket com",
+      "confidence": null,
+      "bbox": [
+        162,
+        1904,
+        231,
+        22
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "image_id": "neg_09_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.771,
+    "method": "colour",
+    "corners": [
+      [
+        268.8,
+        284.2
+      ],
+      [
+        778.2,
+        0.0
+      ],
+      [
+        1198.1,
+        1876.5
+      ],
+      [
+        765.4,
+        1848.3
+      ]
+    ],
+    "quality": {
+      "blur": 112.1,
+      "brightness": 73.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 589
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.166
+  },
+  "text": "JOSEPH PUB Olaf Winkler Josephstrasse 44 46\n\n04177 Leipzig\n\nGaststatte Rechnung-Nr 67461 F9sc3 12 . 2033 22:02 1-2 Es bediente Sie Kel Iner 2 Artikel Preis HH BRATKARTOFFELN 31,80 b JOSEEESCoMAUS 2x 15 11 6x 16,90 FASSBRAUSE 0.331 10,50 Milck 3,50 MEESLodeAKES y 4c | 25,38 a SUHHE EUR 221,30 19,8 Mwsee (83 23,69 Nette 128, 4 Summe MwSt 28 , 44 Netto 192,,86 BAR-Zahlung Gegeben: 221 , 30 Zuruck 0,00 Bis Stn: \"8528281j04836 Wiedersehen infoejoseph-pub .de tag] ich geoffnet EAS-SerNr : 001 1D4B3 ISE-Start: 2023-12-20121:02:49 883 Signatur",
+  "text_raw": "JOSEPH PUB\nOlaf Winkler\nJosephstrasse 44 46\n04177 Leipzig\nGaststatte\nRechnung-Nr 67461\nF9sc3 12 . 2033 22:02 1-2\nEs bediente Sie Kel Iner 2\nArtikel Preis\nHH BRATKARTOFFELN 31,80 b\nJOSEEESCoMAUS 2x 15 11\nSCRZEHEESCH #Sr958r 19 81\npy4che55cBinNEss 0 107 0\n6x 16,90\nFASSBRAUSE 0.331 10,50\nMilck 3,50\nMEESLodeAKES y 4c | 25,38 a\nKuchE {9vers 550_b\nSUHHE EUR 221,30\n19,8 Mwsee (83 23,69 Nette 128, 4\nSumme MwSt 28 , 44 Netto 192,,86\nBAR-Zahlung\nGegeben: 221 , 30\nZuruck 0,00\nBis Stn: \"8528281j04836 Wiedersehen\ninfoejoseph-pub .de tag] ich geoffnet\nEAS-SerNr : 001\nTSE-SerNr : 4494954872358\n1D4B3\nQ87E076851300378\nISE-Begin: 2023-12-201 16:57 :28\nISE-Start: 2023-12-20121:02:49 883\nTSE -{toer; 12-20121:02:50\nIs-STalr; 2\nSignatur\n2279",
+  "n_regions": 36,
+  "n_accepted": 27,
+  "n_rejected": 9,
+  "mean_conf": 76.75,
+  "ocr_time_s": 11.222,
+  "prep_time_s": 0.166,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 65.16,
+      "bbox": [
+        21,
+        5,
+        154,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Winkler",
+      "confidence": 79.78,
+      "bbox": [
+        22,
+        54,
+        177,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Josephstrasse 44 46",
+      "confidence": 91.77,
+      "bbox": [
+        23,
+        101,
+        296,
+        62
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177 Leipzig",
+      "confidence": 79.33,
+      "bbox": [
+        23,
+        149,
+        192,
+        63
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 100.0,
+      "bbox": [
+        26,
+        200,
+        144,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr 67461",
+      "confidence": 97.26,
+      "bbox": [
+        24,
+        269,
+        250,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "F9sc3 12 . 2033 22:02 1-2",
+      "confidence": 73.15,
+      "bbox": [
+        23,
+        315,
+        333,
+        62
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Es bediente Sie Kel Iner 2",
+      "confidence": 91.21,
+      "bbox": [
+        27,
+        389,
+        342,
+        36
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Artikel Preis",
+      "confidence": 80.26,
+      "bbox": [
+        28,
+        438,
+        494,
+        37
+      ]
+    },
+    {
+      "region": 10,
+      "text": "HH BRATKARTOFFELN 31,80 b",
+      "confidence": 73.78,
+      "bbox": [
+        28,
+        486,
+        516,
+        34
+      ]
+    },
+    {
+      "region": 11,
+      "text": "JOSEEESCoMAUS 2x 15 11",
+      "confidence": 55.79,
+      "bbox": [
+        25,
+        509,
+        455,
+        62
+      ]
+    },
+    {
+      "region": 12,
+      "text": "SCRZEHEESCH #Sr958r 19 81",
+      "confidence": 27.27,
+      "bbox": [
+        23,
+        529,
+        527,
+        139
+      ]
+    },
+    {
+      "region": 13,
+      "text": "py4che55cBinNEss 0 107 0",
+      "confidence": 40.18,
+      "bbox": [
+        21,
+        601,
+        522,
+        68
+      ]
+    },
+    {
+      "region": 14,
+      "text": "6x 16,90",
+      "confidence": 96.3,
+      "bbox": [
+        40,
+        656,
+        116,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "FASSBRAUSE 0.331 10,50",
+      "confidence": 88.61,
+      "bbox": [
+        27,
+        675,
+        493,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Milck 3,50",
+      "confidence": 55.88,
+      "bbox": [
+        21,
+        701,
+        123,
+        62
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MEESLodeAKES y 4c | 25,38 a",
+      "confidence": 62.94,
+      "bbox": [
+        25,
+        725,
+        518,
+        64
+      ]
+    },
+    {
+      "region": 18,
+      "text": "KuchE {9vers 550_b",
+      "confidence": 15.89,
+      "bbox": [
+        21,
+        771,
+        527,
+        79
+      ]
+    },
+    {
+      "region": 19,
+      "text": "SUHHE EUR 221,30",
+      "confidence": 60.8,
+      "bbox": [
+        22,
+        848,
+        503,
+        61
+      ]
+    },
+    {
+      "region": 20,
+      "text": "19,8 Mwsee (83 23,69 Nette 128, 4",
+      "confidence": 52.02,
+      "bbox": [
+        25,
+        917,
+        484,
+        66
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Summe MwSt 28 , 44 Netto 192,,86",
+      "confidence": 62.01,
+      "bbox": [
+        26,
+        969,
+        483,
+        36
+      ]
+    },
+    {
+      "region": 22,
+      "text": "BAR-Zahlung",
+      "confidence": 99.72,
+      "bbox": [
+        24,
+        1015,
+        161,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Gegeben: 221 , 30",
+      "confidence": 59.04,
+      "bbox": [
+        24,
+        1066,
+        215,
+        39
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Zuruck 0,00",
+      "confidence": 98.46,
+      "bbox": [
+        28,
+        1091,
+        211,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Bis Stn: \"8528281j04836 Wiedersehen",
+      "confidence": 63.26,
+      "bbox": [
+        28,
+        1138,
+        417,
+        63
+      ]
+    },
+    {
+      "region": 26,
+      "text": "infoejoseph-pub .de tag] ich geoffnet",
+      "confidence": 74.24,
+      "bbox": [
+        28,
+        1186,
+        495,
+        42
+      ]
+    },
+    {
+      "region": 27,
+      "text": "EAS-SerNr : 001",
+      "confidence": 80.62,
+      "bbox": [
+        26,
+        1259,
+        360,
+        38
+      ]
+    },
+    {
+      "region": 28,
+      "text": "TSE-SerNr : 4494954872358",
+      "confidence": 45.52,
+      "bbox": [
+        27,
+        1250,
+        491,
+        105
+      ]
+    },
+    {
+      "region": 29,
+      "text": "1D4B3",
+      "confidence": 94.03,
+      "bbox": [
+        436,
+        1312,
+        74,
+        32
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Q87E076851300378",
+      "confidence": 41.85,
+      "bbox": [
+        174,
+        1331,
+        229,
+        40
+      ]
+    },
+    {
+      "region": 31,
+      "text": "ISE-Begin: 2023-12-201 16:57 :28",
+      "confidence": 30.5,
+      "bbox": [
+        27,
+        1358,
+        418,
+        37
+      ]
+    },
+    {
+      "region": 32,
+      "text": "ISE-Start: 2023-12-20121:02:49 883",
+      "confidence": 67.79,
+      "bbox": [
+        27,
+        1354,
+        487,
+        94
+      ]
+    },
+    {
+      "region": 33,
+      "text": "TSE -{toer; 12-20121:02:50",
+      "confidence": 36.02,
+      "bbox": [
+        28,
+        1403,
+        417,
+        64
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Is-STalr; 2",
+      "confidence": 16.64,
+      "bbox": [
+        23,
+        1398,
+        253,
+        100
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Signatur",
+      "confidence": 68.95,
+      "bbox": [
+        27,
+        1481,
+        116,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "2279",
+      "confidence": 3.07,
+      "bbox": [
+        15,
+        1490,
+        574,
+        126
+      ]
+    }
+  ]
+}

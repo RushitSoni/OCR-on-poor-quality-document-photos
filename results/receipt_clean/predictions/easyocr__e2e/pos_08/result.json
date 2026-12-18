@@ -1,0 +1,395 @@
+{
+  "image_id": "pos_08",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 1722.0,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 684
+    },
+    "fixes": [],
+    "time_s": 0.098
+  },
+  "text": "StarBUCKS Jordan Road\n\n1 ColdBrew:v 844.0\n\n1 Blueberry Muffin\n\nNot Hot S0,0 Dine In SO , 0 @mekB 2 #I: 536, 0 Enjoy a 30-minute free csl Wi-Fi service by entering below activation cude.\n\nSSID: StarbucksHK WiF1 Activatiori Code: fx68fd82 Visit WWW.cslwifi.com for more details, Please note that starting May 2019, Starbucks Card balances Wil] expire three years after the date Of the last transaction.\n\nFor further information, please visit Coffee Concepts (Horg Kong) Limited\n\n02010622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "StarBUCKS\nJordan Road\n1 ColdBrew:v 844.0\n1 Blueberry Muffin\nS20, 0\nNot Hot S0,0\nDine In SO , 0\n^*+!lid;ilheekxx\n4335 964,0\n@mekB 2\n{t#Fjf :\nf4i ($100.0 S64.0\n#I: 536, 0\nEnjoy a 30-minute free csl Wi-Fi service\nby entering below activation cude.\nAA WX Fek jhUij 9305} f4Gxics] Wi-FilRi\nSSID: StarbucksHK WiF1\nActivatiori Code: fx68fd82\nActivation code 1S only valid on 2019/07/10,\nVisit WWW.cslwifi.com for more details,\n0A6*2019/07/10 17 {+HAk @hEBS _ 4HUArE\" >\n#Mbaet WWW cslwifi.COM\nPlease note that starting May 2019,\nStarbucks Card balances Wil] expire\nthree years after the date Of the\nlast transaction.\nFor   further information, please visit\ncard starbucks. COM, hk\nH1201945):] | El EL _ @e5z #@RafH#h:\n#ix ~~RZz5S EliL#t=#/kilh:\n##Is#Ai yzcard  starbucks.COM hk\nCoffee Concepts (Horg Kong) Limited\n02010622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 33,
+  "n_accepted": 20,
+  "n_rejected": 13,
+  "mean_conf": 77.74,
+  "ocr_time_s": 11.132,
+  "prep_time_s": 0.098,
+  "regions": [
+    {
+      "region": 1,
+      "text": "StarBUCKS",
+      "confidence": 56.52,
+      "bbox": [
+        211,
+        72,
+        447,
+        66
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 98.99,
+      "bbox": [
+        243,
+        177,
+        174,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:v 844.0",
+      "confidence": 66.78,
+      "bbox": [
+        15,
+        237,
+        650,
+        77
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 98.69,
+      "bbox": [
+        17,
+        345,
+        561,
+        77
+      ]
+    },
+    {
+      "region": 5,
+      "text": "S20, 0",
+      "confidence": 45.51,
+      "bbox": [
+        502,
+        418,
+        162,
+        72
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot S0,0",
+      "confidence": 63.94,
+      "bbox": [
+        151,
+        491,
+        510,
+        68
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In SO , 0",
+      "confidence": 88.03,
+      "bbox": [
+        151,
+        561,
+        512,
+        68
+      ]
+    },
+    {
+      "region": 8,
+      "text": "^*+!lid;ilheekxx",
+      "confidence": 4.26,
+      "bbox": [
+        230,
+        705,
+        215,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "4335 964,0",
+      "confidence": 25.64,
+      "bbox": [
+        11,
+        741,
+        650,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "@mekB 2",
+      "confidence": 53.73,
+      "bbox": [
+        11,
+        811,
+        648,
+        42
+      ]
+    },
+    {
+      "region": 11,
+      "text": "{t#Fjf :",
+      "confidence": 22.06,
+      "bbox": [
+        13,
+        849,
+        144,
+        38
+      ]
+    },
+    {
+      "region": 12,
+      "text": "f4i ($100.0 S64.0",
+      "confidence": 46.14,
+      "bbox": [
+        11,
+        883,
+        652,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "#I: 536, 0",
+      "confidence": 63.02,
+      "bbox": [
+        13,
+        919,
+        650,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Enjoy a 30-minute free csl Wi-Fi service",
+      "confidence": 68.04,
+      "bbox": [
+        39,
+        1060,
+        596,
+        39
+      ]
+    },
+    {
+      "region": 15,
+      "text": "by entering below activation cude.",
+      "confidence": 75.68,
+      "bbox": [
+        85,
+        1095,
+        496,
+        40
+      ]
+    },
+    {
+      "region": 16,
+      "text": "AA WX Fek jhUij 9305} f4Gxics] Wi-FilRi",
+      "confidence": 0.89,
+      "bbox": [
+        37,
+        1129,
+        612,
+        42
+      ]
+    },
+    {
+      "region": 17,
+      "text": "SSID: StarbucksHK WiF1",
+      "confidence": 84.35,
+      "bbox": [
+        171,
+        1201,
+        330,
+        38
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Activatiori Code: fx68fd82",
+      "confidence": 98.16,
+      "bbox": [
+        157,
+        1233,
+        376,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Activation code 1S only valid on 2019/07/10,",
+      "confidence": 44.71,
+      "bbox": [
+        13,
+        1307,
+        642,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Visit WWW.cslwifi.com for more details,",
+      "confidence": 73.87,
+      "bbox": [
+        41,
+        1341,
+        572,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0A6*2019/07/10 17 {+HAk @hEBS _ 4HUArE\" >",
+      "confidence": 7.42,
+      "bbox": [
+        41,
+        1375,
+        582,
+        42
+      ]
+    },
+    {
+      "region": 22,
+      "text": "#Mbaet WWW cslwifi.COM",
+      "confidence": 20.53,
+      "bbox": [
+        143,
+        1410,
+        392,
+        41
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Please note that starting May 2019,",
+      "confidence": 77.09,
+      "bbox": [
+        69,
+        1515,
+        548,
+        40
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Starbucks Card balances Wil] expire",
+      "confidence": 70.52,
+      "bbox": [
+        71,
+        1551,
+        522,
+        38
+      ]
+    },
+    {
+      "region": 25,
+      "text": "three years after the date Of the",
+      "confidence": 76.03,
+      "bbox": [
+        101,
+        1587,
+        492,
+        38
+      ]
+    },
+    {
+      "region": 26,
+      "text": "last transaction.",
+      "confidence": 92.87,
+      "bbox": [
+        219,
+        1621,
+        246,
+        38
+      ]
+    },
+    {
+      "region": 27,
+      "text": "For   further information, please visit",
+      "confidence": 85.33,
+      "bbox": [
+        71,
+        1655,
+        550,
+        40
+      ]
+    },
+    {
+      "region": 28,
+      "text": "card starbucks. COM, hk",
+      "confidence": 27.29,
+      "bbox": [
+        187,
+        1693,
+        316,
+        36
+      ]
+    },
+    {
+      "region": 29,
+      "text": "H1201945):] | El EL _ @e5z #@RafH#h:",
+      "confidence": 10.96,
+      "bbox": [
+        86,
+        1757,
+        505,
+        44
+      ]
+    },
+    {
+      "region": 30,
+      "text": "#ix ~~RZz5S EliL#t=#/kilh:",
+      "confidence": 1.11,
+      "bbox": [
+        117,
+        1795,
+        418,
+        40
+      ]
+    },
+    {
+      "region": 31,
+      "text": "##Is#Ai yzcard  starbucks.COM hk",
+      "confidence": 6.27,
+      "bbox": [
+        103,
+        1829,
+        460,
+        42
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Coffee Concepts (Horg Kong) Limited",
+      "confidence": 75.06,
+      "bbox": [
+        71,
+        1900,
+        522,
+        39
+      ]
+    },
+    {
+      "region": 33,
+      "text": "02010622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 88.19,
+      "bbox": [
+        13,
+        1933,
+        652,
+        41
+      ]
+    }
+  ]
+}

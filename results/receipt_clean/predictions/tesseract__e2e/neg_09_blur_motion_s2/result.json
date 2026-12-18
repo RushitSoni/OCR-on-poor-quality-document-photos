@@ -1,0 +1,305 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 105.9,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": -2.49,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.183
+  },
+  "text": "mi | 4,94) WW a",
+  "text_raw": "LLL, a\nHilf wh) Wie Nd\nbe Wmdimite ie Kal lnar 7\nAV hal viele\nr) (I OFFELW 41,0 W\n;\nWA\nmi |\nMEM) it! VA\n4,94) WW a\n/\nHy Nl ry if\nNvare Mh\nWME a\noll A Mi\nHate LAW\nha\ntedereatin {\nWeen A i\nWi / thalioh qauttiwl |\ni\n~_\nme",
+  "n_regions": 23,
+  "n_accepted": 2,
+  "n_rejected": 21,
+  "mean_conf": 56.66,
+  "ocr_time_s": 0.687,
+  "prep_time_s": 0.183,
+  "regions": [
+    {
+      "region": 1,
+      "text": "LLL, a",
+      "confidence": 23.5,
+      "bbox": [
+        29,
+        292,
+        213,
+        29
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Hilf wh) Wie Nd",
+      "confidence": 33.75,
+      "bbox": [
+        30,
+        335,
+        287,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "be Wmdimite ie Kal lnar 7",
+      "confidence": 18.17,
+      "bbox": [
+        30,
+        410,
+        299,
+        27
+      ]
+    },
+    {
+      "region": 4,
+      "text": "AV hal viele",
+      "confidence": 45.0,
+      "bbox": [
+        29,
+        457,
+        433,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "r) (I OFFELW 41,0 W",
+      "confidence": 13.0,
+      "bbox": [
+        29,
+        493,
+        461,
+        65
+      ]
+    },
+    {
+      "region": 6,
+      "text": ";",
+      "confidence": 44.0,
+      "bbox": [
+        35,
+        554,
+        4,
+        26
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WA",
+      "confidence": 42.0,
+      "bbox": [
+        407,
+        555,
+        79,
+        73
+      ]
+    },
+    {
+      "region": 8,
+      "text": "mi |",
+      "confidence": 55.0,
+      "bbox": [
+        126,
+        554,
+        333,
+        121
+      ]
+    },
+    {
+      "region": 9,
+      "text": "MEM) it! VA",
+      "confidence": 31.33,
+      "bbox": [
+        144,
+        626,
+        341,
+        52
+      ]
+    },
+    {
+      "region": 10,
+      "text": "4,94) WW a",
+      "confidence": 58.33,
+      "bbox": [
+        161,
+        693,
+        328,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "/",
+      "confidence": 86.0,
+      "bbox": [
+        93,
+        735,
+        4,
+        12
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Hy Nl ry if",
+      "confidence": 38.0,
+      "bbox": [
+        141,
+        744,
+        344,
+        53
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Nvare Mh",
+      "confidence": 16.0,
+      "bbox": [
+        93,
+        806,
+        393,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "WME a",
+      "confidence": 26.5,
+      "bbox": [
+        29,
+        862,
+        433,
+        54
+      ]
+    },
+    {
+      "region": 15,
+      "text": "oll A Mi",
+      "confidence": 30.33,
+      "bbox": [
+        29,
+        932,
+        421,
+        79
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Hate LAW",
+      "confidence": 29.5,
+      "bbox": [
+        29,
+        1028,
+        132,
+        29
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ha",
+      "confidence": 36.0,
+      "bbox": [
+        29,
+        1076,
+        92,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "tedereatin {",
+      "confidence": 24.0,
+      "bbox": [
+        241,
+        1145,
+        169,
+        55
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Ween A i",
+      "confidence": 34.0,
+      "bbox": [
+        29,
+        1148,
+        168,
+        76
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Wi / thalioh qauttiwl |",
+      "confidence": 35.2,
+      "bbox": [
+        48,
+        1193,
+        434,
+        32
+      ]
+    },
+    {
+      "region": 21,
+      "text": "i",
+      "confidence": 20.0,
+      "bbox": [
+        30,
+        1265,
+        33,
+        50
+      ]
+    },
+    {
+      "region": 22,
+      "text": "~_",
+      "confidence": 0.0,
+      "bbox": [
+        359,
+        1292,
+        91,
+        144
+      ]
+    },
+    {
+      "region": 23,
+      "text": "me",
+      "confidence": 46.0,
+      "bbox": [
+        475,
+        1505,
+        35,
+        71
+      ]
+    }
+  ]
+}

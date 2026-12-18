@@ -1,0 +1,259 @@
+{
+  "image_id": "neg_03_low_contrast_bg_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        384.0,
+        51.2
+      ],
+      [
+        1236.5,
+        166.4
+      ],
+      [
+        1067.5,
+        1958.4
+      ],
+      [
+        291.8,
+        1948.2
+      ]
+    ],
+    "quality": {
+      "blur": 771.1,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 869
+    },
+    "fixes": [],
+    "time_s": 0.165
+  },
+  "text": "12/09/2022 QPA: 12:37 QIAQOPA 2,50 13,00* QIAQOPA 2,20 13,O0* HMEP AP AMOO EEOOQN: 000021 APIOMOE MhTpQOY _ CCH 19001341",
+  "text_raw": "QUPOOOC IKH AHUOELzh ENAP:H\nKOInQOEAHE   EqiXEIPHEH\ndhMOY KAIEAPIANHE\nYIMA 03. KAAOMOyOA ANAWYKTHPIO\nEAPA: OIAAQEAQEIAE & BPYOON  125\nAOM: 090069706  qoY , BYPONA\n12/09/2022 QPA: 12:37\nQIAQOPA 2,50 13,00*\nQIAQOPA 2,20 13,O0*\nMEPIKO  EYNOAO 4,70€\nEYNQNU E 4,70\nHETPHTA 0 4,70\nHMEP AP AMOO EEOOQN: 000021\nMpqoc AP HnCO EEUOSN  00066525\nAPIOMOE  MhTpQOY _ CCH 19001341\nMAHWE : 202f2559Fe166495E460\n96OB8CEB4ZBIS9A2FeDA\n@OPOCOCIkH AnO_EIzh OHEH\nEyXApiETOYME THANK  YOU",
+  "n_regions": 19,
+  "n_accepted": 5,
+  "n_rejected": 14,
+  "mean_conf": 64.04,
+  "ocr_time_s": 11.673,
+  "prep_time_s": 0.165,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QUPOOOC IKH AHUOELzh ENAP:H",
+      "confidence": 38.57,
+      "bbox": [
+        91,
+        41,
+        694,
+        66
+      ]
+    },
+    {
+      "region": 2,
+      "text": "KOInQOEAHE   EqiXEIPHEH",
+      "confidence": 13.93,
+      "bbox": [
+        165,
+        107,
+        524,
+        66
+      ]
+    },
+    {
+      "region": 3,
+      "text": "dhMOY KAIEAPIANHE",
+      "confidence": 39.43,
+      "bbox": [
+        210,
+        172,
+        432,
+        72
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YIMA 03. KAAOMOyOA ANAWYKTHPIO",
+      "confidence": 9.19,
+      "bbox": [
+        67,
+        240,
+        742,
+        68
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA: OIAAQEAQEIAE & BPYOON  125",
+      "confidence": 30.72,
+      "bbox": [
+        40,
+        305,
+        793,
+        72
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706  qoY , BYPONA",
+      "confidence": 25.79,
+      "bbox": [
+        138,
+        372,
+        602,
+        72
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 QPA: 12:37",
+      "confidence": 70.93,
+      "bbox": [
+        42,
+        460,
+        789,
+        72
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAQOPA 2,50 13,00*",
+      "confidence": 60.84,
+      "bbox": [
+        41,
+        594,
+        795,
+        74
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QIAQOPA 2,20 13,O0*",
+      "confidence": 54.16,
+      "bbox": [
+        40,
+        662,
+        797,
+        76
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO  EYNOAO 4,70€",
+      "confidence": 45.53,
+      "bbox": [
+        39,
+        731,
+        796,
+        70
+      ]
+    },
+    {
+      "region": 11,
+      "text": "EYNQNU E 4,70",
+      "confidence": 20.68,
+      "bbox": [
+        34,
+        866,
+        804,
+        104
+      ]
+    },
+    {
+      "region": 12,
+      "text": "HETPHTA 0 4,70",
+      "confidence": 43.28,
+      "bbox": [
+        31,
+        962,
+        809,
+        109
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP AMOO EEOOQN: 000021",
+      "confidence": 71.15,
+      "bbox": [
+        37,
+        1061,
+        796,
+        74
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Mpqoc AP HnCO EEUOSN  00066525",
+      "confidence": 31.6,
+      "bbox": [
+        41,
+        1129,
+        794,
+        72
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIOMOE  MhTpQOY _ CCH 19001341",
+      "confidence": 63.11,
+      "bbox": [
+        61,
+        1191,
+        720,
+        80
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MAHWE : 202f2559Fe166495E460",
+      "confidence": 44.9,
+      "bbox": [
+        39,
+        1262,
+        677,
+        77
+      ]
+    },
+    {
+      "region": 17,
+      "text": "96OB8CEB4ZBIS9A2FeDA",
+      "confidence": 32.98,
+      "bbox": [
+        209,
+        1327,
+        507,
+        76
+      ]
+    },
+    {
+      "region": 18,
+      "text": "@OPOCOCIkH AnO_EIzh OHEH",
+      "confidence": 18.56,
+      "bbox": [
+        112,
+        1754,
+        651,
+        72
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EyXApiETOYME THANK  YOU",
+      "confidence": 47.91,
+      "bbox": [
+        134,
+        1817,
+        605,
+        77
+      ]
+    }
+  ]
+}

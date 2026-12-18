@@ -1,0 +1,578 @@
+{
+  "image_id": "neg_09_crease_wrinkle_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 552.8,
+      "brightness": 254.0,
+      "shade": 7.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [],
+    "time_s": 0.189
+  },
+  "text": "joseph pub olaf winker jisephstrasse m 45 vavz leizig gaststatte rechnungenr 67461\n\n20 128 2023 2202 1z\n\ntisch 34 es bedi ente sie kel iner 2 art ikel preis hh bra tkartoffeln 31 80 b 2x 15 90 josephschmaus 11 90 hurzfleisch gross 10 b schnitzel au four 17 s guinness o 41 44 a pitcher gui nness 101 a 8x 16 90 fassbrause o 331 10 l 50 da 3x 3 50 milch shakes 280 90 a aberlour 12 y acl a\n\n8 50\n\nkiche dit vers 15 50 b summe eur 2 0\n\n19 o4 mustl 28 65 netto 124 45\n\n706 must q 19 netto 68 41\n\nsumme mwst 28 44 netto 192 86 barlahlung gegeben 221 30 zuruck o o0 bis auf w iedersehen stne msrie 104830 infoojosephpub de tagl ich geof fnet eas sernrs 1110401585 001 ises sernri 612cbdfbe eaboditociea fobebzcooea 4123e95idab3 0b7076511c17 tse begina 2023 12 20t16 d 57 28 oooz tses starta 2023 128 20121 102 49 oooz ise stor 2023 1220121 021 50 oooz ise 236206 tse signrs 492564 si gnaturi e5 dsse pelbadcmatzidyoann thx r ioidgastxulw mxbhwrev",
+  "text_raw": "joseph pub\nolaf winker\njisephstrasse m 45\nvavz leizig\ngaststatte\nrechnungenr 67461\n20 128 2023 2202 1z\ntisch 34\nes bedi ente sie kel iner 2\nart ikel preis\nhh bra tkartoffeln 31 80 b\n2x 15 90\njosephschmaus 11 90\nhurzfleisch gross 10 b\nschnitzel au four 17 s\nguinness o 41 44 a\npitcher gui nness 101 a\n8x 16 90\nfassbrause o 331 10 l 50 da\n3x 3 50\nmilch shakes 280 90 a\naberlour 12 y acl a\n8 50\nkiche dit vers 15 50 b\nsumme eur 2 0\n19 o4 mustl 28 65 netto 124 45\n706 must q 19 netto 68 41\nsumme mwst 28 44 netto 192 86\nbarlahlung\ngegeben 221 30\nzuruck o o0\nbis auf w iedersehen\nstne msrie 104830\ninfoojosephpub de tagl ich geof fnet\neas sernrs 1110401585 001\nises sernri 612cbdfbe eaboditociea\nfobebzcooea 4123e95idab3\n0b7076511c17\ntse begina 2023 12 20t16 d 57 28 oooz\ntses starta 2023 128 20121 102 49 oooz\nise stor 2023 1220121 021 50 oooz\nise 236206\ntse signrs 492564\nsi gnaturi\ne5\ndsse\npelbadcmatzidyoann thx r ioidgastxulw\nmxbhwrev",
+  "n_regions": 48,
+  "n_accepted": 48,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 20.693,
+  "prep_time_s": 0.189,
+  "regions": [
+    {
+      "region": 1,
+      "text": "joseph pub",
+      "confidence": null,
+      "bbox": [
+        24,
+        30,
+        129,
+        53
+      ]
+    },
+    {
+      "region": 2,
+      "text": "olaf winker",
+      "confidence": null,
+      "bbox": [
+        26,
+        78,
+        152,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "jisephstrasse m 45",
+      "confidence": null,
+      "bbox": [
+        24,
+        126,
+        261,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "vavz leizig",
+      "confidence": null,
+      "bbox": [
+        26,
+        172,
+        165,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "gaststatte",
+      "confidence": null,
+      "bbox": [
+        30,
+        220,
+        122,
+        28
+      ]
+    },
+    {
+      "region": 6,
+      "text": "rechnungenr 67461",
+      "confidence": null,
+      "bbox": [
+        29,
+        294,
+        214,
+        30
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20 128 2023 2202 1z",
+      "confidence": null,
+      "bbox": [
+        28,
+        338,
+        293,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "tisch 34",
+      "confidence": null,
+      "bbox": [
+        30,
+        363,
+        126,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "es bedi ente sie kel iner 2",
+      "confidence": null,
+      "bbox": [
+        26,
+        411,
+        306,
+        28
+      ]
+    },
+    {
+      "region": 10,
+      "text": "art ikel preis",
+      "confidence": null,
+      "bbox": [
+        24,
+        460,
+        440,
+        26
+      ]
+    },
+    {
+      "region": 11,
+      "text": "hh bra tkartoffeln 31 80 b",
+      "confidence": null,
+      "bbox": [
+        28,
+        502,
+        458,
+        33
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x 15 90",
+      "confidence": null,
+      "bbox": [
+        41,
+        530,
+        95,
+        26
+      ]
+    },
+    {
+      "region": 13,
+      "text": "josephschmaus 11 90",
+      "confidence": null,
+      "bbox": [
+        31,
+        545,
+        430,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "hurzfleisch gross 10 b",
+      "confidence": null,
+      "bbox": [
+        29,
+        558,
+        459,
+        71
+      ]
+    },
+    {
+      "region": 15,
+      "text": "schnitzel au four 17 s",
+      "confidence": null,
+      "bbox": [
+        28,
+        581,
+        438,
+        94
+      ]
+    },
+    {
+      "region": 16,
+      "text": "guinness o 41 44 a",
+      "confidence": null,
+      "bbox": [
+        26,
+        626,
+        462,
+        28
+      ]
+    },
+    {
+      "region": 17,
+      "text": "pitcher gui nness 101 a",
+      "confidence": null,
+      "bbox": [
+        24,
+        643,
+        464,
+        35
+      ]
+    },
+    {
+      "region": 18,
+      "text": "8x 16 90",
+      "confidence": null,
+      "bbox": [
+        39,
+        673,
+        101,
+        26
+      ]
+    },
+    {
+      "region": 19,
+      "text": "fassbrause o 331 10 l 50 da",
+      "confidence": null,
+      "bbox": [
+        30,
+        694,
+        458,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "3x 3 50",
+      "confidence": null,
+      "bbox": [
+        43,
+        722,
+        84,
+        24
+      ]
+    },
+    {
+      "region": 21,
+      "text": "milch shakes 280 90 a",
+      "confidence": null,
+      "bbox": [
+        28,
+        742,
+        458,
+        54
+      ]
+    },
+    {
+      "region": 22,
+      "text": "aberlour 12 y acl a",
+      "confidence": null,
+      "bbox": [
+        28,
+        767,
+        457,
+        28
+      ]
+    },
+    {
+      "region": 23,
+      "text": "8 50",
+      "confidence": null,
+      "bbox": [
+        75,
+        791,
+        54,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "kiche dit vers 15 50 b",
+      "confidence": null,
+      "bbox": [
+        26,
+        793,
+        460,
+        50
+      ]
+    },
+    {
+      "region": 25,
+      "text": "summe eur 2 0",
+      "confidence": null,
+      "bbox": [
+        24,
+        863,
+        442,
+        54
+      ]
+    },
+    {
+      "region": 26,
+      "text": "19 o4 mustl 28 65 netto 124 45",
+      "confidence": null,
+      "bbox": [
+        28,
+        932,
+        421,
+        30
+      ]
+    },
+    {
+      "region": 27,
+      "text": "706 must q 19 netto 68 41",
+      "confidence": null,
+      "bbox": [
+        39,
+        957,
+        408,
+        31
+      ]
+    },
+    {
+      "region": 28,
+      "text": "summe mwst 28 44 netto 192 86",
+      "confidence": null,
+      "bbox": [
+        28,
+        979,
+        421,
+        30
+      ]
+    },
+    {
+      "region": 29,
+      "text": "barlahlung",
+      "confidence": null,
+      "bbox": [
+        31,
+        1024,
+        132,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "gegeben 221 30",
+      "confidence": null,
+      "bbox": [
+        27,
+        1075,
+        187,
+        35
+      ]
+    },
+    {
+      "region": 31,
+      "text": "zuruck o o0",
+      "confidence": null,
+      "bbox": [
+        29,
+        1102,
+        186,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "bis auf w iedersehen",
+      "confidence": null,
+      "bbox": [
+        28,
+        1147,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 33,
+      "text": "stne msrie 104830",
+      "confidence": null,
+      "bbox": [
+        28,
+        1151,
+        220,
+        50
+      ]
+    },
+    {
+      "region": 34,
+      "text": "infoojosephpub de tagl ich geof fnet",
+      "confidence": null,
+      "bbox": [
+        30,
+        1194,
+        432,
+        30
+      ]
+    },
+    {
+      "region": 35,
+      "text": "eas sernrs 1110401585 001",
+      "confidence": null,
+      "bbox": [
+        28,
+        1263,
+        312,
+        28
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ises sernri 612cbdfbe eaboditociea",
+      "confidence": null,
+      "bbox": [
+        30,
+        1287,
+        423,
+        32
+      ]
+    },
+    {
+      "region": 37,
+      "text": "fobebzcooea 4123e95idab3",
+      "confidence": null,
+      "bbox": [
+        159,
+        1311,
+        296,
+        34
+      ]
+    },
+    {
+      "region": 38,
+      "text": "0b7076511c17",
+      "confidence": null,
+      "bbox": [
+        161,
+        1337,
+        195,
+        28
+      ]
+    },
+    {
+      "region": 39,
+      "text": "tse begina 2023 12 20t16 d 57 28 oooz",
+      "confidence": null,
+      "bbox": [
+        28,
+        1359,
+        423,
+        33
+      ]
+    },
+    {
+      "region": 40,
+      "text": "tses starta 2023 128 20121 102 49 oooz",
+      "confidence": null,
+      "bbox": [
+        28,
+        1382,
+        423,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "ise stor 2023 1220121 021 50 oooz",
+      "confidence": null,
+      "bbox": [
+        28,
+        1406,
+        425,
+        50
+      ]
+    },
+    {
+      "region": 42,
+      "text": "ise 236206",
+      "confidence": null,
+      "bbox": [
+        30,
+        1431,
+        203,
+        26
+      ]
+    },
+    {
+      "region": 43,
+      "text": "tse signrs 492564",
+      "confidence": null,
+      "bbox": [
+        30,
+        1453,
+        205,
+        30
+      ]
+    },
+    {
+      "region": 44,
+      "text": "si gnaturi",
+      "confidence": null,
+      "bbox": [
+        28,
+        1478,
+        105,
+        27
+      ]
+    },
+    {
+      "region": 45,
+      "text": "e5",
+      "confidence": null,
+      "bbox": [
+        28,
+        1502,
+        28,
+        24
+      ]
+    },
+    {
+      "region": 46,
+      "text": "dsse",
+      "confidence": null,
+      "bbox": [
+        26,
+        1500,
+        489,
+        56
+      ]
+    },
+    {
+      "region": 47,
+      "text": "pelbadcmatzidyoann thx r ioidgastxulw",
+      "confidence": null,
+      "bbox": [
+        26,
+        1547,
+        487,
+        31
+      ]
+    },
+    {
+      "region": 48,
+      "text": "mxbhwrev",
+      "confidence": null,
+      "bbox": [
+        23,
+        1570,
+        104,
+        32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "quality": {
+      "blur": 49.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 791
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.207
+  },
+  "text": "la md potm ean caeas wed samaa wn die yel i oro mude ls arsns wms momime a das tp caa a aaes ias iia peaen une tm",
+  "text_raw": "la md\npotm\nean\ncaeas wed\nsamaa\nwn die yel i\noro\nmude\nls arsns\nwms\nmomime\na das\ntp\ncaa a\naaes ias\niia peaen une tm",
+  "n_regions": 16,
+  "n_accepted": 16,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 9.551,
+  "prep_time_s": 0.207,
+  "regions": [
+    {
+      "region": 1,
+      "text": "la md",
+      "confidence": null,
+      "bbox": [
+        286,
+        33,
+        165,
+        43
+      ]
+    },
+    {
+      "region": 2,
+      "text": "potm",
+      "confidence": null,
+      "bbox": [
+        321,
+        79,
+        111,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ean",
+      "confidence": null,
+      "bbox": [
+        65,
+        327,
+        191,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "caeas wed",
+      "confidence": null,
+      "bbox": [
+        37,
+        412,
+        316,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "samaa",
+      "confidence": null,
+      "bbox": [
+        134,
+        543,
+        126,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "wn die yel i",
+      "confidence": null,
+      "bbox": [
+        190,
+        592,
+        297,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "oro",
+      "confidence": null,
+      "bbox": [
+        690,
+        720,
+        73,
+        39
+      ]
+    },
+    {
+      "region": 8,
+      "text": "mude",
+      "confidence": null,
+      "bbox": [
+        195,
+        880,
+        135,
+        50
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ls arsns",
+      "confidence": null,
+      "bbox": [
+        397,
+        1051,
+        248,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "wms",
+      "confidence": null,
+      "bbox": [
+        390,
+        1138,
+        346,
+        98
+      ]
+    },
+    {
+      "region": 11,
+      "text": "momime",
+      "confidence": null,
+      "bbox": [
+        477,
+        1270,
+        197,
+        39
+      ]
+    },
+    {
+      "region": 12,
+      "text": "a das",
+      "confidence": null,
+      "bbox": [
+        359,
+        1642,
+        129,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "tp",
+      "confidence": null,
+      "bbox": [
+        416,
+        1658,
+        145,
+        127
+      ]
+    },
+    {
+      "region": 14,
+      "text": "caa a",
+      "confidence": null,
+      "bbox": [
+        169,
+        1723,
+        323,
+        48
+      ]
+    },
+    {
+      "region": 15,
+      "text": "aaes ias",
+      "confidence": null,
+      "bbox": [
+        287,
+        1812,
+        269,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "iia peaen une tm",
+      "confidence": null,
+      "bbox": [
+        135,
+        1849,
+        355,
+        48
+      ]
+    }
+  ]
+}

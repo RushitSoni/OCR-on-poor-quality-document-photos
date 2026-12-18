@@ -1,0 +1,261 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 10.5,
+      "brightness": 254.0,
+      "shade": 20.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.165
+  },
+  "text": "",
+  "text_raw": "cupouini Hiuclih (MHPh\nNikcNE enikIadh\nCtuy Kaixpiakr\nMvia 03 Numuma Fariipio\nEgpa jimacirs L Enummh 13\n04 00069706 (uy Bipd\nI?AVr2 0A: 12.37\n0ia Opa 2,50 13,0\n0ia IPA 2,2 13_ 0 0\nIPik Iod 4,70\nEYIM 047\nKETPHA E4,7\nKCP FP Mud exOOON ORI\nIPUd Fp Mud FUUI (0EsSS\nppiene Mhipouy coh 19001311\nAA . a325*0 Ie54K40\nH8B4 IS9&69\ncopmi0ImI AnonEh (heh\nEypifionE MaK YWU",
+  "n_regions": 19,
+  "n_accepted": 0,
+  "n_rejected": 19,
+  "mean_conf": null,
+  "ocr_time_s": 12.638,
+  "prep_time_s": 0.165,
+  "regions": [
+    {
+      "region": 1,
+      "text": "cupouini Hiuclih (MHPh",
+      "confidence": 10.91,
+      "bbox": [
+        89,
+        43,
+        670,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "NikcNE enikIadh",
+      "confidence": 3.06,
+      "bbox": [
+        155,
+        107,
+        512,
+        69
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ctuy Kaixpiakr",
+      "confidence": 3.44,
+      "bbox": [
+        203,
+        173,
+        416,
+        68
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Mvia 03 Numuma Fariipio",
+      "confidence": 2.64,
+      "bbox": [
+        71,
+        245,
+        710,
+        64
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Egpa jimacirs L Enummh 13",
+      "confidence": 20.96,
+      "bbox": [
+        41,
+        310,
+        764,
+        68
+      ]
+    },
+    {
+      "region": 6,
+      "text": "04 00069706 (uy Bipd",
+      "confidence": 11.3,
+      "bbox": [
+        132,
+        374,
+        582,
+        72
+      ]
+    },
+    {
+      "region": 7,
+      "text": "I?AVr2 0A: 12.37",
+      "confidence": 11.91,
+      "bbox": [
+        43,
+        467,
+        760,
+        68
+      ]
+    },
+    {
+      "region": 8,
+      "text": "0ia Opa 2,50 13,0",
+      "confidence": 36.28,
+      "bbox": [
+        39,
+        603,
+        766,
+        68
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0ia IPA 2,2 13_ 0 0",
+      "confidence": 35.51,
+      "bbox": [
+        37,
+        668,
+        768,
+        71
+      ]
+    },
+    {
+      "region": 10,
+      "text": "IPik Iod 4,70",
+      "confidence": 40.33,
+      "bbox": [
+        39,
+        739,
+        769,
+        73
+      ]
+    },
+    {
+      "region": 11,
+      "text": "EYIM 047",
+      "confidence": 24.01,
+      "bbox": [
+        32,
+        869,
+        775,
+        108
+      ]
+    },
+    {
+      "region": 12,
+      "text": "KETPHA E4,7",
+      "confidence": 20.53,
+      "bbox": [
+        32,
+        968,
+        777,
+        108
+      ]
+    },
+    {
+      "region": 13,
+      "text": "KCP FP Mud exOOON ORI",
+      "confidence": 30.99,
+      "bbox": [
+        39,
+        1072,
+        762,
+        66
+      ]
+    },
+    {
+      "region": 14,
+      "text": "IPUd Fp Mud FUUI (0EsSS",
+      "confidence": 19.11,
+      "bbox": [
+        37,
+        1139,
+        768,
+        64
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ppiene Mhipouy coh 19001311",
+      "confidence": 20.01,
+      "bbox": [
+        59,
+        1203,
+        694,
+        68
+      ]
+    },
+    {
+      "region": 16,
+      "text": "AA . a325*0 Ie54K40",
+      "confidence": 5.11,
+      "bbox": [
+        39,
+        1272,
+        647,
+        65
+      ]
+    },
+    {
+      "region": 17,
+      "text": "H8B4 IS9&69",
+      "confidence": 2.72,
+      "bbox": [
+        203,
+        1338,
+        484,
+        67
+      ]
+    },
+    {
+      "region": 18,
+      "text": "copmi0ImI AnonEh (heh",
+      "confidence": 21.73,
+      "bbox": [
+        109,
+        1761,
+        624,
+        66
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EypifionE MaK YWU",
+      "confidence": 6.3,
+      "bbox": [
+        129,
+        1827,
+        578,
+        66
+      ]
+    }
+  ]
+}

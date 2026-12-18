@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 701.2,
+      "brightness": 254.0,
+      "shade": 127.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.234
+  },
+  "text": "TRAIJER JOE 0Q Front Street Senia Cru? CA 95060 Store #0193 831-425-0140 WRAP ORG SCUL THWEST CHICK 85,99 Items in Traric action;2 Balance to pay s9.93 MasterCard 89.98 PAYMENT CFF) PURCHASE TRANSAC' , (hN Mybe: CONTACTLESS Auth Code: N64KAH ##*4***27)13 TID: :**6000 TOTAL FURCHASE 89.98 Please retain for yuur recoras N Natalie 'STORE TILL TRANS DATE\n\n0193 393512 09-01-23 16:56",
+  "text_raw": "TRAIJER JOE\n0Q Front Street\nSenia Cru? CA 95060\nStore #0193 831-425-0140\n(FEn 8:€ JAM TO 9:UOPM DATLY\nALE  TRANSACT IOM\nWRAP  ORG   SCUL  THWEST   CHICK 85,99\nCUT   FruITfUL   MEDLeY 16 U 43.99\nItems in Traric action;2\nBalance to pay s9.93\nMasterCard 89.98\nPAYMENT CFF) PURCHASE TRANSAC' ,  (hN\nCL STOMER copY\nDEBIT MASTERCA ?0 44+44+++\"**+47u2\nMybe: CONTACTLESS Auth Code: N64KAH\n##*4***27)13 TID: :**6000\nTOTAL FURCHASE 89.98\nPlease retain for yuur recoras\nN Natalie\n'STORE TILL TRANS DATE\n0193 393512 09-01-23 16:56\nThAAk   YOu FCR SHoppinG AT\nTRADER  JOE 'S\nWl W trailerjoes .Ciilli",
+  "n_regions": 24,
+  "n_accepted": 16,
+  "n_rejected": 8,
+  "mean_conf": 70.37,
+  "ocr_time_s": 12.884,
+  "prep_time_s": 0.234,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIJER JOE",
+      "confidence": 66.13,
+      "bbox": [
+        59,
+        28,
+        864,
+        116
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0Q Front Street",
+      "confidence": 71.53,
+      "bbox": [
+        336,
+        285,
+        335,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Senia Cru? CA 95060",
+      "confidence": 86.52,
+      "bbox": [
+        132,
+        330,
+        614,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 831-425-0140",
+      "confidence": 69.58,
+      "bbox": [
+        205,
+        370,
+        573,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "(FEn 8:€ JAM TO 9:UOPM DATLY",
+      "confidence": 14.09,
+      "bbox": [
+        158,
+        458,
+        590,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE  TRANSACT IOM",
+      "confidence": 49.24,
+      "bbox": [
+        338,
+        543,
+        338,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP  ORG   SCUL  THWEST   CHICK 85,99",
+      "confidence": 55.06,
+      "bbox": [
+        71,
+        672,
+        871,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT   FruITfUL   MEDLeY 16 U 43.99",
+      "confidence": 45.11,
+      "bbox": [
+        72,
+        716,
+        870,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traric action;2",
+      "confidence": 78.42,
+      "bbox": [
+        32,
+        804,
+        482,
+        54
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay s9.93",
+      "confidence": 62.41,
+      "bbox": [
+        29,
+        845,
+        913,
+        60
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89.98",
+      "confidence": 70.16,
+      "bbox": [
+        30,
+        890,
+        912,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CFF) PURCHASE TRANSAC' ,  (hN",
+      "confidence": 61.57,
+      "bbox": [
+        94,
+        1018,
+        723,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER copY",
+      "confidence": 29.82,
+      "bbox": [
+        286,
+        1059,
+        292,
+        55
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA ?0 44+44+++\"**+47u2",
+      "confidence": 43.67,
+      "bbox": [
+        30,
+        1145,
+        912,
+        53
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Mybe: CONTACTLESS Auth Code: N64KAH",
+      "confidence": 63.79,
+      "bbox": [
+        24,
+        1184,
+        920,
+        102
+      ]
+    },
+    {
+      "region": 16,
+      "text": "##*4***27)13 TID: :**6000",
+      "confidence": 52.38,
+      "bbox": [
+        136,
+        1230,
+        806,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL FURCHASE 89.98",
+      "confidence": 65.07,
+      "bbox": [
+        32,
+        1271,
+        910,
+        55
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for yuur recoras",
+      "confidence": 64.42,
+      "bbox": [
+        156,
+        1400,
+        658,
+        56
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 80.69,
+      "bbox": [
+        34,
+        1574,
+        222,
+        50
+      ]
+    },
+    {
+      "region": 20,
+      "text": "'STORE TILL TRANS DATE",
+      "confidence": 89.77,
+      "bbox": [
+        49,
+        1603,
+        657,
+        66
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 88.46,
+      "bbox": [
+        70,
+        1656,
+        850,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "ThAAk   YOu FCR SHoppinG AT",
+      "confidence": 12.52,
+      "bbox": [
+        220,
+        1742,
+        544,
+        54
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER  JOE 'S",
+      "confidence": 34.18,
+      "bbox": [
+        357,
+        1784,
+        271,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Wl W trailerjoes .Ciilli",
+      "confidence": 16.88,
+      "bbox": [
+        292,
+        1832,
+        400,
+        52
+      ]
+    }
+  ]
+}

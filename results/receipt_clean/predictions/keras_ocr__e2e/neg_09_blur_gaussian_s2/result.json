@@ -1,0 +1,416 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 15.4,
+      "brightness": 254.0,
+      "shade": 44.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [
+      "shadow",
+      "sharpen"
+    ],
+    "time_s": 0.179
+  },
+  "text": "n po ola lintler bsostrax aas cizl leivig cosiso drre comnglg ss rais no 12 s beclente sle vellner 2 atiuel prels s cautoiels nco b sso rios s n s 0 to tiones flss omi jos0 nso io saes 5sa os cel lot 0 olers l sune u na scd d s e plenlng ce nl o nicoracnen s sarnate duo wolle ofinet s asns sicg too cosasnn",
+  "text_raw": "n po\nola lintler\nbsostrax aas\ncizl leivig\ncosiso drre\ncomnglg ss\nrais no 12\ns beclente sle vellner 2\natiuel prels\ns cautoiels nco b\nsso\nrios s\nn\ns 0\nto\ntiones\nflss omi jos0\nnso\nio saes 5sa\nos cel\nlot 0\nolers l\nsune u na\nscd d s e\nplenlng\nce nl o\nnicoracnen s\nsarnate\nduo wolle ofinet s\nasns\nsicg\ntoo\ncosasnn",
+  "n_regions": 33,
+  "n_accepted": 33,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 9.726,
+  "prep_time_s": 0.179,
+  "regions": [
+    {
+      "region": 1,
+      "text": "n po",
+      "confidence": null,
+      "bbox": [
+        26,
+        30,
+        127,
+        48
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ola lintler",
+      "confidence": null,
+      "bbox": [
+        24,
+        78,
+        157,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "bsostrax aas",
+      "confidence": null,
+      "bbox": [
+        26,
+        126,
+        261,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "cizl leivig",
+      "confidence": null,
+      "bbox": [
+        22,
+        171,
+        172,
+        57
+      ]
+    },
+    {
+      "region": 5,
+      "text": "cosiso drre",
+      "confidence": null,
+      "bbox": [
+        26,
+        221,
+        124,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "comnglg ss",
+      "confidence": null,
+      "bbox": [
+        25,
+        291,
+        222,
+        33
+      ]
+    },
+    {
+      "region": 7,
+      "text": "rais no 12",
+      "confidence": null,
+      "bbox": [
+        26,
+        338,
+        297,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "s beclente sle vellner 2",
+      "confidence": null,
+      "bbox": [
+        26,
+        410,
+        306,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "atiuel prels",
+      "confidence": null,
+      "bbox": [
+        26,
+        457,
+        441,
+        37
+      ]
+    },
+    {
+      "region": 10,
+      "text": "s cautoiels nco b",
+      "confidence": null,
+      "bbox": [
+        28,
+        502,
+        460,
+        33
+      ]
+    },
+    {
+      "region": 11,
+      "text": "sso",
+      "confidence": null,
+      "bbox": [
+        69,
+        530,
+        71,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "rios s",
+      "confidence": null,
+      "bbox": [
+        176,
+        558,
+        312,
+        69
+      ]
+    },
+    {
+      "region": 13,
+      "text": "n",
+      "confidence": null,
+      "bbox": [
+        387,
+        554,
+        80,
+        124
+      ]
+    },
+    {
+      "region": 14,
+      "text": "s 0",
+      "confidence": null,
+      "bbox": [
+        101,
+        626,
+        52,
+        24
+      ]
+    },
+    {
+      "region": 15,
+      "text": "to",
+      "confidence": null,
+      "bbox": [
+        29,
+        637,
+        62,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "tiones",
+      "confidence": null,
+      "bbox": [
+        65,
+        645,
+        159,
+        77
+      ]
+    },
+    {
+      "region": 17,
+      "text": "flss omi jos0",
+      "confidence": null,
+      "bbox": [
+        28,
+        695,
+        440,
+        30
+      ]
+    },
+    {
+      "region": 18,
+      "text": "nso",
+      "confidence": null,
+      "bbox": [
+        39,
+        718,
+        88,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "io saes 5sa",
+      "confidence": null,
+      "bbox": [
+        24,
+        734,
+        467,
+        63
+      ]
+    },
+    {
+      "region": 20,
+      "text": "os cel",
+      "confidence": null,
+      "bbox": [
+        73,
+        769,
+        173,
+        22
+      ]
+    },
+    {
+      "region": 21,
+      "text": "lot 0",
+      "confidence": null,
+      "bbox": [
+        26,
+        788,
+        101,
+        58
+      ]
+    },
+    {
+      "region": 22,
+      "text": "olers l",
+      "confidence": null,
+      "bbox": [
+        97,
+        814,
+        394,
+        45
+      ]
+    },
+    {
+      "region": 23,
+      "text": "sune u na",
+      "confidence": null,
+      "bbox": [
+        20,
+        859,
+        450,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "scd d s e",
+      "confidence": null,
+      "bbox": [
+        22,
+        931,
+        436,
+        80
+      ]
+    },
+    {
+      "region": 25,
+      "text": "plenlng",
+      "confidence": null,
+      "bbox": [
+        25,
+        1027,
+        139,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "ce nl o",
+      "confidence": null,
+      "bbox": [
+        24,
+        1075,
+        191,
+        56
+      ]
+    },
+    {
+      "region": 27,
+      "text": "nicoracnen s",
+      "confidence": null,
+      "bbox": [
+        255,
+        1149,
+        159,
+        28
+      ]
+    },
+    {
+      "region": 28,
+      "text": "sarnate",
+      "confidence": null,
+      "bbox": [
+        24,
+        1152,
+        227,
+        71
+      ]
+    },
+    {
+      "region": 29,
+      "text": "duo wolle ofinet s",
+      "confidence": null,
+      "bbox": [
+        169,
+        1194,
+        319,
+        31
+      ]
+    },
+    {
+      "region": 30,
+      "text": "asns",
+      "confidence": null,
+      "bbox": [
+        26,
+        1267,
+        124,
+        41
+      ]
+    },
+    {
+      "region": 31,
+      "text": "sicg",
+      "confidence": null,
+      "bbox": [
+        350,
+        1286,
+        105,
+        57
+      ]
+    },
+    {
+      "region": 32,
+      "text": "too",
+      "confidence": null,
+      "bbox": [
+        361,
+        1359,
+        82,
+        50
+      ]
+    },
+    {
+      "region": 33,
+      "text": "cosasnn",
+      "confidence": null,
+      "bbox": [
+        184,
+        1502,
+        214,
+        30
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "quality": {
+      "blur": 956.7,
+      "brightness": 253.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.107
+  },
+  "text": "TRADER JOE'S “00 Front Street Senta Cruz, CA 95060 Store #0193 - 831-425- 0140 OPEN 8:C JAM TO 9:00PM DSILY SALE TRANSACTION WRAP ORG SGLTHHEST CHICK CUT FRUITFUL MEDLEY 16 0 Items in Transaction:2 Balance to pay MasterCard PAYMENT CAB) PURCHASE TRANGAC UN CUSTOMER COPY Type: CONTACT:.E9S Auth Code; N64K4H TOTAL PURCHASE $9.98 Please ratain for your records N, Natalie STORE =‘ THLI TRANS. DATE\n\n01 “ 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "TRADER JOE'S\n“00 Front Street\nSenta Cruz, CA 95060\nStore #0193 - 831-425- 0140\nOPEN 8:C JAM TO 9:00PM DSILY\nSALE TRANSACTION\nWRAP ORG SGLTHHEST CHICK\nCUT FRUITFUL MEDLEY 16 0\nItems in Transaction:2\nBalance to pay\nMasterCard\nPAYMENT CAB) PURCHASE TRANGAC UN\nCUSTOMER COPY\n(\nDEBIT MASTERCE 2D KEREERT ENE HEAT?\nType: CONTACT:.E9S Auth Code; N64K4H\nMID; #84427 13 TiO: “+4000\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN, Natalie\nSTORE =‘ THLI TRANS. DATE\n01 “ 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nwu, traderjoes cum",
+  "n_regions": 25,
+  "n_accepted": 21,
+  "n_rejected": 4,
+  "mean_conf": 77.97,
+  "ocr_time_s": 0.729,
+  "prep_time_s": 0.107,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 50.0,
+      "bbox": [
+        53,
+        25,
+        636,
+        71
+      ]
+    },
+    {
+      "region": 2,
+      "text": "“00 Front Street",
+      "confidence": 82.33,
+      "bbox": [
+        243,
+        220,
+        255,
+        43
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Senta Cruz, CA 95060",
+      "confidence": 79.75,
+      "bbox": [
+        106,
+        252,
+        444,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425- 0140",
+      "confidence": 83.4,
+      "bbox": [
+        162,
+        256,
+        418,
+        57
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C JAM TO 9:00PM DSILY",
+      "confidence": 82.67,
+      "bbox": [
+        125,
+        349,
+        433,
+        29
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SALE TRANSACTION",
+      "confidence": 52.5,
+      "bbox": [
+        243,
+        415,
+        258,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SGLTHHEST CHICK",
+      "confidence": 70.5,
+      "bbox": [
+        59,
+        512,
+        386,
+        29
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0",
+      "confidence": 92.8,
+      "bbox": [
+        60,
+        545,
+        386,
+        29
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 75.0,
+      "bbox": [
+        30,
+        611,
+        350,
+        28
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay",
+      "confidence": 94.67,
+      "bbox": [
+        28,
+        642,
+        221,
+        33
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 94.0,
+      "bbox": [
+        28,
+        675,
+        160,
+        28
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAB) PURCHASE TRANGAC UN",
+      "confidence": 73.6,
+      "bbox": [
+        77,
+        765,
+        532,
+        48
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CUSTOMER COPY",
+      "confidence": 86.5,
+      "bbox": [
+        221,
+        804,
+        209,
+        28
+      ]
+    },
+    {
+      "region": 14,
+      "text": "(",
+      "confidence": 39.0,
+      "bbox": [
+        572,
+        842,
+        12,
+        6
+      ]
+    },
+    {
+      "region": 15,
+      "text": "DEBIT MASTERCE 2D KEREERT ENE HEAT?",
+      "confidence": 44.0,
+      "bbox": [
+        28,
+        864,
+        676,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Type: CONTACT:.E9S Auth Code; N64K4H",
+      "confidence": 64.4,
+      "bbox": [
+        33,
+        900,
+        672,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MID; #84427 13 TiO: “+4000",
+      "confidence": 39.2,
+      "bbox": [
+        28,
+        929,
+        676,
+        45
+      ]
+    },
+    {
+      "region": 18,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 78.67,
+      "bbox": [
+        33,
+        964,
+        671,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Please ratain for your records",
+      "confidence": 87.0,
+      "bbox": [
+        125,
+        1061,
+        482,
+        31
+      ]
+    },
+    {
+      "region": 20,
+      "text": "N, Natalie",
+      "confidence": 89.0,
+      "bbox": [
+        28,
+        1191,
+        158,
+        31
+      ]
+    },
+    {
+      "region": 21,
+      "text": "STORE =‘ THLI TRANS. DATE",
+      "confidence": 56.4,
+      "bbox": [
+        44,
+        1217,
+        481,
+        44
+      ]
+    },
+    {
+      "region": 22,
+      "text": "01 “ 393512 09-01-23 16:56",
+      "confidence": 61.8,
+      "bbox": [
+        59,
+        1254,
+        629,
+        30
+      ]
+    },
+    {
+      "region": 23,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 93.4,
+      "bbox": [
+        172,
+        1319,
+        395,
+        29
+      ]
+    },
+    {
+      "region": 24,
+      "text": "TRADER JOE'S",
+      "confidence": 89.0,
+      "bbox": [
+        275,
+        1351,
+        191,
+        30
+      ]
+    },
+    {
+      "region": 25,
+      "text": "wu, traderjoes cum",
+      "confidence": 36.0,
+      "bbox": [
+        225,
+        1380,
+        294,
+        41
+      ]
+    }
+  ]
+}

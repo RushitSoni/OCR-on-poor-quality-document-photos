@@ -1,0 +1,196 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.261
+  },
+  "text": "hugendubelde mwia ne s snin nn is cnten miu unen mo in onn ton untan ull nha mn in en bien cant mtnnn s",
+  "text_raw": "hugendubelde\nmwia ne\ns snin nn is cnten\nmiu\nunen mo in\nonn\nton\nuntan\null\nnha mn\nin en\nbien cant mtnnn\ns",
+  "n_regions": 13,
+  "n_accepted": 13,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 6.478,
+  "prep_time_s": 0.261,
+  "regions": [
+    {
+      "region": 1,
+      "text": "hugendubelde",
+      "confidence": null,
+      "bbox": [
+        51,
+        55,
+        756,
+        145
+      ]
+    },
+    {
+      "region": 2,
+      "text": "mwia ne",
+      "confidence": null,
+      "bbox": [
+        169,
+        345,
+        251,
+        97
+      ]
+    },
+    {
+      "region": 3,
+      "text": "s snin nn is cnten",
+      "confidence": null,
+      "bbox": [
+        161,
+        472,
+        503,
+        76
+      ]
+    },
+    {
+      "region": 4,
+      "text": "miu",
+      "confidence": null,
+      "bbox": [
+        578,
+        759,
+        195,
+        131
+      ]
+    },
+    {
+      "region": 5,
+      "text": "unen mo in",
+      "confidence": null,
+      "bbox": [
+        56,
+        916,
+        710,
+        56
+      ]
+    },
+    {
+      "region": 6,
+      "text": "onn",
+      "confidence": null,
+      "bbox": [
+        605,
+        1007,
+        161,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ton",
+      "confidence": null,
+      "bbox": [
+        112,
+        1142,
+        116,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "untan",
+      "confidence": null,
+      "bbox": [
+        338,
+        1277,
+        214,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ull",
+      "confidence": null,
+      "bbox": [
+        289,
+        1638,
+        112,
+        93
+      ]
+    },
+    {
+      "region": 10,
+      "text": "nha mn",
+      "confidence": null,
+      "bbox": [
+        176,
+        2258,
+        338,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "in en",
+      "confidence": null,
+      "bbox": [
+        242,
+        2350,
+        400,
+        89
+      ]
+    },
+    {
+      "region": 12,
+      "text": "bien cant mtnnn",
+      "confidence": null,
+      "bbox": [
+        224,
+        2463,
+        436,
+        67
+      ]
+    },
+    {
+      "region": 13,
+      "text": "s",
+      "confidence": null,
+      "bbox": [
+        52,
+        2923,
+        56,
+        56
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        312.3,
+        120.3
+      ],
+      [
+        1134.1,
+        64.0
+      ],
+      [
+        1180.2,
+        1981.4
+      ],
+      [
+        355.8,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 138.4,
+      "brightness": 255.0,
+      "shade": 10.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [],
+    "time_s": 0.198
+  },
+  "text": "2/04/900 A1247 0.5013.00 .013.00 4,700",
+  "text_raw": "2/04/900 A1247\n0.5013.00\n.013.00\n4,700",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 77.61,
+  "ocr_time_s": 0.307,
+  "prep_time_s": 0.198,
+  "regions": [
+    {
+      "region": 1,
+      "text": "2/04/900 A1247",
+      "confidence": 65.09,
+      "bbox": [
+        56,
+        474,
+        731,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0.5013.00",
+      "confidence": 74.06,
+      "bbox": [
+        537,
+        609,
+        250,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": ".013.00",
+      "confidence": 78.31,
+      "bbox": [
+        537,
+        680,
+        252,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "4,700",
+      "confidence": 92.99,
+      "bbox": [
+        667,
+        745,
+        126,
+        68
+      ]
+    }
+  ]
+}

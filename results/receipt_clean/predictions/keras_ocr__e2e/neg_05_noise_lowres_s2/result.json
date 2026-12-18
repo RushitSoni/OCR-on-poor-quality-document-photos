@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "quality": {
+      "blur": 957.1,
+      "brightness": 253.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.115
+  },
+  "text": "trader soess o0 front streen sanla crue ca gnuo store ho86 831 425 dlao dpen cacian to ghuopm dailt g ale transaction wrap org so thuest chick sauag cur frultful medlgy b o s5 89 tes tn traris actionz balance to pay 59 50 mastercard 59 86 payment caf d purchase transac dien blstomer lopy debin masterga ed tttaah lype contaci less auth coder ngakah mide ttlios tids ahbooo total punchase s9 b pleale rstan for your recoris n natalie store till trans dae\n\n0195 596517 ugos 1ls\n\nthank yod for shopping at trader joe s a w aerines scold",
+  "text_raw": "trader soess\no0 front streen\nsanla crue ca gnuo\nstore ho86 831 425 dlao\ndpen cacian to ghuopm dailt\ng ale transaction\nwrap org so thuest chick sauag\ncur frultful medlgy b o s5 89\ntes tn traris actionz\nbalance to pay 59 50\nmastercard 59 86\npayment caf d purchase transac dien\nblstomer lopy\ndebin masterga ed tttaah\nlype contaci less auth coder ngakah\nmide ttlios tids ahbooo\ntotal punchase s9 b\npleale rstan for your recoris\nn natalie\nstore till trans dae\n0195 596517 ugos 1ls\nthank yod for shopping at\ntrader joe s\na w aerines scold",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 16.358,
+  "prep_time_s": 0.115,
+  "regions": [
+    {
+      "region": 1,
+      "text": "trader soess",
+      "confidence": null,
+      "bbox": [
+        52,
+        23,
+        637,
+        77
+      ]
+    },
+    {
+      "region": 2,
+      "text": "o0 front streen",
+      "confidence": null,
+      "bbox": [
+        255,
+        217,
+        246,
+        33
+      ]
+    },
+    {
+      "region": 3,
+      "text": "sanla crue ca gnuo",
+      "confidence": null,
+      "bbox": [
+        100,
+        249,
+        459,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store ho86 831 425 dlao",
+      "confidence": null,
+      "bbox": [
+        157,
+        280,
+        425,
+        35
+      ]
+    },
+    {
+      "region": 5,
+      "text": "dpen cacian to ghuopm dailt",
+      "confidence": null,
+      "bbox": [
+        121,
+        344,
+        441,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "g ale transaction",
+      "confidence": null,
+      "bbox": [
+        239,
+        410,
+        265,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "wrap org so thuest chick sauag",
+      "confidence": null,
+      "bbox": [
+        56,
+        507,
+        652,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cur frultful medlgy b o s5 89",
+      "confidence": null,
+      "bbox": [
+        56,
+        540,
+        651,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "tes tn traris actionz",
+      "confidence": null,
+      "bbox": [
+        25,
+        607,
+        358,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "balance to pay 59 50",
+      "confidence": null,
+      "bbox": [
+        23,
+        638,
+        683,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mastercard 59 86",
+      "confidence": null,
+      "bbox": [
+        23,
+        671,
+        683,
+        35
+      ]
+    },
+    {
+      "region": 12,
+      "text": "payment caf d purchase transac dien",
+      "confidence": null,
+      "bbox": [
+        73,
+        768,
+        539,
+        35
+      ]
+    },
+    {
+      "region": 13,
+      "text": "blstomer lopy",
+      "confidence": null,
+      "bbox": [
+        217,
+        798,
+        218,
+        37
+      ]
+    },
+    {
+      "region": 14,
+      "text": "debin masterga ed tttaah",
+      "confidence": null,
+      "bbox": [
+        23,
+        865,
+        684,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "lype contaci less auth coder ngakah",
+      "confidence": null,
+      "bbox": [
+        26,
+        896,
+        682,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": "mide ttlios tids ahbooo",
+      "confidence": null,
+      "bbox": [
+        25,
+        929,
+        681,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "total punchase s9 b",
+      "confidence": null,
+      "bbox": [
+        26,
+        961,
+        678,
+        33
+      ]
+    },
+    {
+      "region": 18,
+      "text": "pleale rstan for your recoris",
+      "confidence": null,
+      "bbox": [
+        119,
+        1059,
+        489,
+        35
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n natalie",
+      "confidence": null,
+      "bbox": [
+        23,
+        1188,
+        166,
+        33
+      ]
+    },
+    {
+      "region": 20,
+      "text": "store till trans dae",
+      "confidence": null,
+      "bbox": [
+        39,
+        1211,
+        490,
+        42
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0195 596517 ugos 1ls",
+      "confidence": null,
+      "bbox": [
+        54,
+        1252,
+        637,
+        35
+      ]
+    },
+    {
+      "region": 22,
+      "text": "thank yod for shopping at",
+      "confidence": null,
+      "bbox": [
+        167,
+        1314,
+        406,
+        36
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trader joe s",
+      "confidence": null,
+      "bbox": [
+        270,
+        1348,
+        198,
+        35
+      ]
+    },
+    {
+      "region": 24,
+      "text": "a w aerines scold",
+      "confidence": null,
+      "bbox": [
+        219,
+        1381,
+        298,
+        33
+      ]
+    }
+  ]
+}

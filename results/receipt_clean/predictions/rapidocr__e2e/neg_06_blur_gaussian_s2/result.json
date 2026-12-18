@@ -1,0 +1,437 @@
+{
+  "image_id": "neg_06_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        112.6
+      ],
+      [
+        1154.6,
+        71.7
+      ],
+      [
+        1195.5,
+        1976.3
+      ],
+      [
+        414.7,
+        1958.4
+      ]
+    ],
+    "quality": {
+      "blur": 7.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 789
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.262
+  },
+  "text": "Pho VietUGsCo,KG Restaurant $ Bar Katherinerstr,15 04109Lelpz1g Telefon:0341-99391747 Fax.:0341-99391748 St.Nr.:231/161/23606 Rechnuno Nr.51854 T1sch#24\n\n8916 Hiabeere Linonade 4,80\n\nV9.Nen con chaydau chu 6,90\n\n8211 R11B0X80S8Ot 18,90\n\nTotal 30,60Euro Nettansatz 2e,14Euro Verksute 19x trk1, 4,80 Euro Mast 19% o.n Euro Verkaufe Tx frkl. 25.80Euro Mst 7X 1.69 Euro EC 30.60 Eur0 Detua undZeft:30.06.20318:51:13 Seq.-Nr.:1267791S/N:2691712 Begir/Ende:30.6.202318:16130.6.2023 18:51 Transakt1on:1264671S1gnaturzahler: 332145 LaYB-oA3w-rkP-arM4y-72LF1-1XayL-gaNS- nAPnR-dTEDV-GVOG+-SLbEw-LLUK-kKeLO-NBAu]- 2801+-108fL-TL201-de/ks-290\n\n30.6.20233 Ke11.3 51854\n\nKasse1 Veien Dark!\n\nktwledersehen ottn.No-So 11Uhr-Z3Uhr Thr Kellner: Kell.3 Slebesuchtenursan30.6.2023",
+  "text_raw": "Pho VietUGsCo,KG\nRestaurant $ Bar\nKatherinerstr,15\n04109Lelpz1g\nTelefon:0341-99391747\nFax.:0341-99391748\nSt.Nr.:231/161/23606\nRechnuno Nr.51854\nT1sch#24\n8916 Hiabeere Linonade 4,80\nV9.Nen con chaydau chu 6,90\n8211 R11B0X80S8Ot 18,90\nTotal 30,60Euro\nNettansatz 2e,14Euro\nVerksute 19x trk1, 4,80 Euro\nMast 19% o.n Euro\nVerkaufe Tx frkl. 25.80Euro\nMst 7X 1.69 Euro\nEC 30.60 Eur0\nDetua undZeft:30.06.20318:51:13\nSeq.-Nr.:1267791S/N:2691712\nBegir/Ende:30.6.202318:16130.6.2023\n18:51\nTransakt1on:1264671S1gnaturzahler:\n332145\nLaYB-oA3w-rkP-arM4y-72LF1-1XayL-gaNS-\nnAPnR-dTEDV-GVOG+-SLbEw-LLUK-kKeLO-NBAu]-\n2801+-108fL-TL201-de/ks-290\n30.6.20233 Ke11.3 51854\nKasse1\nVeien Dark!\nktwledersehen\nottn.No-So 11Uhr-Z3Uhr\nThr Kellner: Kell.3\nSlebesuchtenursan30.6.2023",
+  "n_regions": 35,
+  "n_accepted": 35,
+  "n_rejected": 0,
+  "mean_conf": 78.39,
+  "ocr_time_s": 3.567,
+  "prep_time_s": 0.262,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho VietUGsCo,KG",
+      "confidence": 80.52,
+      "bbox": [
+        220,
+        32,
+        353,
+        47
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Restaurant $ Bar",
+      "confidence": 80.82,
+      "bbox": [
+        253,
+        77,
+        287,
+        45
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Katherinerstr,15",
+      "confidence": 84.25,
+      "bbox": [
+        256,
+        123,
+        280,
+        40
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109Lelpz1g",
+      "confidence": 80.51,
+      "bbox": [
+        270,
+        163,
+        235,
+        43
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Telefon:0341-99391747",
+      "confidence": 88.08,
+      "bbox": [
+        187,
+        203,
+        403,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax.:0341-99391748",
+      "confidence": 83.59,
+      "bbox": [
+        201,
+        244,
+        371,
+        49
+      ]
+    },
+    {
+      "region": 7,
+      "text": "St.Nr.:231/161/23606",
+      "confidence": 85.67,
+      "bbox": [
+        200,
+        289,
+        373,
+        48
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnuno Nr.51854",
+      "confidence": 83.27,
+      "bbox": [
+        64,
+        329,
+        628,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "T1sch#24",
+      "confidence": 81.9,
+      "bbox": [
+        33,
+        414,
+        316,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "8916 Hiabeere Linonade 4,80",
+      "confidence": 73.77,
+      "bbox": [
+        31,
+        539,
+        736,
+        54
+      ]
+    },
+    {
+      "region": 11,
+      "text": "V9.Nen con chaydau chu 6,90",
+      "confidence": 70.66,
+      "bbox": [
+        129,
+        582,
+        638,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "8211 R11B0X80S8Ot 18,90",
+      "confidence": 65.42,
+      "bbox": [
+        32,
+        625,
+        735,
+        55
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Total 30,60Euro",
+      "confidence": 76.38,
+      "bbox": [
+        28,
+        708,
+        735,
+        55
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Nettansatz 2e,14Euro",
+      "confidence": 76.71,
+      "bbox": [
+        29,
+        752,
+        633,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Verksute 19x trk1, 4,80 Euro",
+      "confidence": 78.07,
+      "bbox": [
+        30,
+        797,
+        631,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Mast 19% o.n Euro",
+      "confidence": 67.23,
+      "bbox": [
+        28,
+        838,
+        633,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Verkaufe Tx frkl. 25.80Euro",
+      "confidence": 74.45,
+      "bbox": [
+        30,
+        882,
+        631,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Mst 7X 1.69 Euro",
+      "confidence": 70.98,
+      "bbox": [
+        25,
+        925,
+        636,
+        51
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EC 30.60 Eur0",
+      "confidence": 72.51,
+      "bbox": [
+        27,
+        964,
+        735,
+        59
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Detua undZeft:30.06.20318:51:13",
+      "confidence": 79.89,
+      "bbox": [
+        30,
+        1051,
+        610,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Seq.-Nr.:1267791S/N:2691712",
+      "confidence": 83.29,
+      "bbox": [
+        30,
+        1133,
+        543,
+        50
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Begir/Ende:30.6.202318:16130.6.2023",
+      "confidence": 86.33,
+      "bbox": [
+        32,
+        1178,
+        692,
+        47
+      ]
+    },
+    {
+      "region": 23,
+      "text": "18:51",
+      "confidence": 81.87,
+      "bbox": [
+        32,
+        1222,
+        96,
+        48
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Transakt1on:1264671S1gnaturzahler:",
+      "confidence": 83.59,
+      "bbox": [
+        31,
+        1263,
+        640,
+        46
+      ]
+    },
+    {
+      "region": 25,
+      "text": "332145",
+      "confidence": 85.22,
+      "bbox": [
+        28,
+        1304,
+        116,
+        50
+      ]
+    },
+    {
+      "region": 26,
+      "text": "LaYB-oA3w-rkP-arM4y-72LF1-1XayL-gaNS-",
+      "confidence": 65.05,
+      "bbox": [
+        29,
+        1345,
+        731,
+        51
+      ]
+    },
+    {
+      "region": 27,
+      "text": "nAPnR-dTEDV-GVOG+-SLbEw-LLUK-kKeLO-NBAu]-",
+      "confidence": 70.49,
+      "bbox": [
+        29,
+        1391,
+        730,
+        44
+      ]
+    },
+    {
+      "region": 28,
+      "text": "2801+-108fL-TL201-de/ks-290",
+      "confidence": 72.33,
+      "bbox": [
+        33,
+        1476,
+        470,
+        43
+      ]
+    },
+    {
+      "region": 29,
+      "text": "30.6.20233 Ke11.3 51854",
+      "confidence": 80.62,
+      "bbox": [
+        31,
+        1552,
+        738,
+        59
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Kasse1",
+      "confidence": 78.32,
+      "bbox": [
+        26,
+        1599,
+        140,
+        52
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Veien Dark!",
+      "confidence": 81.75,
+      "bbox": [
+        286,
+        1636,
+        218,
+        53
+      ]
+    },
+    {
+      "region": 32,
+      "text": "ktwledersehen",
+      "confidence": 79.8,
+      "bbox": [
+        255,
+        1683,
+        267,
+        46
+      ]
+    },
+    {
+      "region": 33,
+      "text": "ottn.No-So 11Uhr-Z3Uhr",
+      "confidence": 77.4,
+      "bbox": [
+        169,
+        1726,
+        437,
+        48
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Thr Kellner: Kell.3",
+      "confidence": 77.29,
+      "bbox": [
+        221,
+        1807,
+        335,
+        49
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Slebesuchtenursan30.6.2023",
+      "confidence": 85.75,
+      "bbox": [
+        135,
+        1852,
+        520,
+        47
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.88,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.247
+  },
+  "text": "1 Wat Hot $0.0\n\n1 Dine th WO\n\nWAN Wd W\\ \\",
+  "text_raw": "& STARBUCKS\nWA RAY\n1 Coleirersy M0\n1 Blueberry NaFALD\nWO\n1 Wat Hot $0.0\n1 Dine th WO\nASOT AON)\nWAN Wd\ntt \\\n\\\\ \\ ANY WY\nW\\ \\\nWw AW WY WHS LAA YY AA WAN\nLY WARQALY BRAY ALVA AN ANN vy\nWAN DRR RA RYAN HRA AEE\nWY AAAKAK AYA\nALAR QAR RAD\nBAAN RS: AS QW) WALL A Ws ANY iy ®\nVAAN Wid \\ SIAN A ARRAY ANY RIAN,\nJAAR QE\nNoe Nt | ANSARI Ny) WY\nWAN AKAY DUR ALANS Y Ae WAY\nURS ON QW NY \\ AE AE\nERG AY POWAY) \\ VAL\nNAW\nQAR\nWAU MN aid\nRAN \\ AY Ww Aaa\nAS NY ARR \\) XY \\ WN YAW) LAA eas",
+  "n_regions": 29,
+  "n_accepted": 4,
+  "n_rejected": 25,
+  "mean_conf": 58.56,
+  "ocr_time_s": 1.298,
+  "prep_time_s": 0.247,
+  "regions": [
+    {
+      "region": 1,
+      "text": "& STARBUCKS",
+      "confidence": 46.5,
+      "bbox": [
+        31,
+        33,
+        599,
+        154
+      ]
+    },
+    {
+      "region": 2,
+      "text": "WA RAY",
+      "confidence": 36.5,
+      "bbox": [
+        247,
+        180,
+        154,
+        35
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 Coleirersy M0",
+      "confidence": 44.0,
+      "bbox": [
+        23,
+        245,
+        613,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry NaFALD",
+      "confidence": 41.67,
+      "bbox": [
+        22,
+        349,
+        531,
+        63
+      ]
+    },
+    {
+      "region": 5,
+      "text": "WO",
+      "confidence": 0.0,
+      "bbox": [
+        497,
+        416,
+        139,
+        60
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Wat Hot $0.0",
+      "confidence": 57.0,
+      "bbox": [
+        80,
+        482,
+        556,
+        74
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine th WO",
+      "confidence": 55.25,
+      "bbox": [
+        79,
+        551,
+        557,
+        61
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ASOT AON)",
+      "confidence": 8.0,
+      "bbox": [
+        233,
+        683,
+        195,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "WAN Wd",
+      "confidence": 53.0,
+      "bbox": [
+        21,
+        720,
+        618,
+        62
+      ]
+    },
+    {
+      "region": 10,
+      "text": "tt \\",
+      "confidence": 7.0,
+      "bbox": [
+        22,
+        771,
+        174,
+        156
+      ]
+    },
+    {
+      "region": 11,
+      "text": "\\\\ \\ ANY WY",
+      "confidence": 29.75,
+      "bbox": [
+        22,
+        834,
+        617,
+        95
+      ]
+    },
+    {
+      "region": 12,
+      "text": "W\\ \\",
+      "confidence": 69.0,
+      "bbox": [
+        567,
+        889,
+        64,
+        34
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Ww AW WY WHS LAA YY AA WAN",
+      "confidence": 33.75,
+      "bbox": [
+        47,
+        1023,
+        564,
+        66
+      ]
+    },
+    {
+      "region": 14,
+      "text": "LY WARQALY BRAY ALVA AN ANN vy",
+      "confidence": 30.29,
+      "bbox": [
+        89,
+        1059,
+        535,
+        66
+      ]
+    },
+    {
+      "region": 15,
+      "text": "WAN DRR RA RYAN HRA AEE",
+      "confidence": 11.83,
+      "bbox": [
+        50,
+        1083,
+        497,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "WY AAAKAK AYA",
+      "confidence": 33.0,
+      "bbox": [
+        173,
+        1159,
+        309,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ALAR QAR RAD",
+      "confidence": 30.67,
+      "bbox": [
+        162,
+        1188,
+        351,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "BAAN RS: AS QW) WALL A Ws ANY iy ®",
+      "confidence": 29.4,
+      "bbox": [
+        19,
+        1258,
+        616,
+        72
+      ]
+    },
+    {
+      "region": 19,
+      "text": "VAAN Wid \\ SIAN A ARRAY ANY RIAN,",
+      "confidence": 33.5,
+      "bbox": [
+        46,
+        1293,
+        550,
+        73
+      ]
+    },
+    {
+      "region": 20,
+      "text": "JAAR QE",
+      "confidence": 42.0,
+      "bbox": [
+        148,
+        1348,
+        366,
+        49
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Noe Nt | ANSARI Ny) WY",
+      "confidence": 35.5,
+      "bbox": [
+        76,
+        1458,
+        517,
+        68
+      ]
+    },
+    {
+      "region": 22,
+      "text": "WAN AKAY DUR ALANS Y Ae WAY",
+      "confidence": 25.57,
+      "bbox": [
+        77,
+        1494,
+        492,
+        64
+      ]
+    },
+    {
+      "region": 23,
+      "text": "URS ON QW NY \\ AE AE",
+      "confidence": 42.14,
+      "bbox": [
+        106,
+        1525,
+        463,
+        55
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ERG AY POWAY) \\ VAL",
+      "confidence": 40.4,
+      "bbox": [
+        76,
+        1564,
+        518,
+        65
+      ]
+    },
+    {
+      "region": 25,
+      "text": "NAW",
+      "confidence": 23.0,
+      "bbox": [
+        426,
+        1597,
+        87,
+        43
+      ]
+    },
+    {
+      "region": 26,
+      "text": "QAR",
+      "confidence": 35.0,
+      "bbox": [
+        188,
+        1625,
+        274,
+        36
+      ]
+    },
+    {
+      "region": 27,
+      "text": "WAU MN aid",
+      "confidence": 20.0,
+      "bbox": [
+        93,
+        1687,
+        473,
+        86
+      ]
+    },
+    {
+      "region": 28,
+      "text": "RAN \\ AY Ww Aaa",
+      "confidence": 31.6,
+      "bbox": [
+        107,
+        1723,
+        433,
+        74
+      ]
+    },
+    {
+      "region": 29,
+      "text": "AS NY ARR \\) XY \\ WN YAW) LAA eas",
+      "confidence": 32.7,
+      "bbox": [
+        20,
+        1824,
+        619,
+        71
+      ]
+    }
+  ]
+}

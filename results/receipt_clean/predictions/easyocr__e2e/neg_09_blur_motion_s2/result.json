@@ -1,0 +1,250 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 105.9,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": -2.49,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.188
+  },
+  "text": "M W",
+  "text_raw": "MM U\nM\nU'\nMogawwhm M, 6im1\nMR \"WA  443\n65 Haulonve Ole Vol mn\nMioi\nW\nNu| 73\nVi u\nME W YYM\nY8FVM 'M #HYM#\nWm Uohum\nYHMa \"M#\nWoduroulgn\n40u| cm (u (mu\nWMHHL\nVNAH",
+  "n_regions": 18,
+  "n_accepted": 2,
+  "n_rejected": 16,
+  "mean_conf": 70.43,
+  "ocr_time_s": 7.958,
+  "prep_time_s": 0.188,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MM U",
+      "confidence": 20.25,
+      "bbox": [
+        14,
+        14,
+        176,
+        124
+      ]
+    },
+    {
+      "region": 2,
+      "text": "M",
+      "confidence": 56.56,
+      "bbox": [
+        253,
+        125,
+        36,
+        46
+      ]
+    },
+    {
+      "region": 3,
+      "text": "U'",
+      "confidence": 0.97,
+      "bbox": [
+        10,
+        108,
+        200,
+        150
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Mogawwhm M, 6im1",
+      "confidence": 5.77,
+      "bbox": [
+        20,
+        282,
+        231,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MR \"WA  443",
+      "confidence": 2.19,
+      "bbox": [
+        18,
+        326,
+        224,
+        73
+      ]
+    },
+    {
+      "region": 6,
+      "text": "65 Haulonve Ole Vol mn",
+      "confidence": 2.37,
+      "bbox": [
+        25,
+        401,
+        286,
+        44
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Mioi",
+      "confidence": 36.41,
+      "bbox": [
+        27,
+        451,
+        92,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "W",
+      "confidence": 84.3,
+      "bbox": [
+        399,
+        693,
+        70,
+        40
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Nu| 73",
+      "confidence": 14.78,
+      "bbox": [
+        205,
+        734,
+        269,
+        74
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Vi u",
+      "confidence": 11.25,
+      "bbox": [
+        25,
+        801,
+        129,
+        43
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ME W YYM",
+      "confidence": 17.77,
+      "bbox": [
+        19,
+        857,
+        454,
+        64
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Y8FVM 'M #HYM#",
+      "confidence": 0.85,
+      "bbox": [
+        14,
+        920,
+        452,
+        100
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Wm Uohum",
+      "confidence": 3.95,
+      "bbox": [
+        21,
+        1019,
+        148,
+        44
+      ]
+    },
+    {
+      "region": 14,
+      "text": "YHMa \"M#",
+      "confidence": 1.48,
+      "bbox": [
+        17,
+        1067,
+        202,
+        68
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Woduroulgn",
+      "confidence": 1.54,
+      "bbox": [
+        247,
+        1138,
+        152,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "40u| cm (u (mu",
+      "confidence": 1.04,
+      "bbox": [
+        263,
+        1187,
+        204,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "WMHHL",
+      "confidence": 20.53,
+      "bbox": [
+        22,
+        1262,
+        134,
+        56
+      ]
+    },
+    {
+      "region": 18,
+      "text": "VNAH",
+      "confidence": 1.46,
+      "bbox": [
+        283,
+        1346,
+        177,
+        97
+      ]
+    }
+  ]
+}

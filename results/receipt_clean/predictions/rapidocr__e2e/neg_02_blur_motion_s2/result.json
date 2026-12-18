@@ -1,0 +1,96 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.224
+  },
+  "text": "WHOLE FOODS MARKET 28877104",
+  "text_raw": "WHOLE\nFOODS\nMARKET\n28877104",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 73.38,
+  "ocr_time_s": 3.908,
+  "prep_time_s": 0.224,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 83.1,
+      "bbox": [
+        113,
+        40,
+        306,
+        96
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 82.45,
+      "bbox": [
+        128,
+        125,
+        286,
+        76
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 74.53,
+      "bbox": [
+        165,
+        206,
+        195,
+        28
+      ]
+    },
+    {
+      "region": 4,
+      "text": "28877104",
+      "confidence": 53.43,
+      "bbox": [
+        167,
+        1672,
+        180,
+        28
+      ]
+    }
+  ]
+}

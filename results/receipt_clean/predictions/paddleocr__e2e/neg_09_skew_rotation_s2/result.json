@@ -1,0 +1,567 @@
+{
+  "image_id": "neg_09_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.953,
+    "method": "edges",
+    "corners": [
+      [
+        279.0,
+        176.6
+      ],
+      [
+        747.5,
+        30.7
+      ],
+      [
+        1239.0,
+        1827.8
+      ],
+      [
+        737.3,
+        1937.9
+      ]
+    ],
+    "quality": {
+      "blur": 811.5,
+      "brightness": 255.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 519
+    },
+    "fixes": [],
+    "time_s": 0.223
+  },
+  "text": "JOSEPH PUB O1af Winkler Josephstrasse 44 - 46 04177Leizig Gaststatte Rechnung-Nr.67461\n\n20.12.2023 322:02 1-2\n\nisch34 Es bediente Sie Kellner 2 Artikel Preis HH BRATKARTOFFELN 31,80b 2x1590 JOSEPHSCHMAUS 11.90b WURZFLEISCH GROSS 1050b SCHNITZEL AU FOUR 17,50b GUINNESS 0.41 480a PITCHER GUINNESS 10140a 6x16.90 FASSBRAUSE 0.331 10,50 a 3x3.50 MILCH'SHAKES 5.90 a ABERLOUR12Y.4c1 25,50 a 3x8,50 KUCHE'Divers 1,50b SUMME EUR 221,30 190% MwSta 23,65 Netto 124,45 70%MwStb 479 Netto 68,41 Summe MwSt 28,44 Netto 19286 BAR-Zahlung Gegeben:221,30 Zuruck000 Auf Wiedersehen!\n\nSTN232/287/04830 info@joseph-pub.de taglich geoffnet !\n\nEAS-SerNr:11104-01585-001 TSE-SerNr:67255C890FBEEAB8D970C7EA FF03587C60EAA123E951D4B3 0B7E0768513DC378 TSE-Begin:2 2023-12-20T16:57:28.000Z TSE-Stop. : ? 2023-12-20T21:02:50.000Z TSE-TrxNr: 236206 TSE-SigNr:492564 Signatur: E5TzgcyMXp9zkcC10VsioLPX47tCpYuczx5sUidz rDE60R+sL+hfMBPYvToM0cKf OuX35rwEAPUUDsx5 PE1bJBqdCMMqfzD1dY04NPpN1HXr/0IdQq5TXu1W MxbhWrev",
+  "text_raw": "JOSEPH PUB\nO1af Winkler\nJosephstrasse 44 - 46\n04177Leizig\nGaststatte\nRechnung-Nr.67461\n20.12.2023 322:02 1-2\nisch34\nEs bediente Sie Kellner 2\nArtikel Preis\nHH BRATKARTOFFELN 31,80b\n2x1590\nJOSEPHSCHMAUS 11.90b\nWURZFLEISCH GROSS 1050b\nSCHNITZEL AU FOUR 17,50b\nGUINNESS 0.41 480a\nPITCHER GUINNESS 10140a\n6x16.90\nFASSBRAUSE 0.331 10,50 a\n3x3.50\nMILCH'SHAKES 5.90 a\nABERLOUR12Y.4c1 25,50 a\n3x8,50\nKUCHE'Divers 1,50b\nSUMME EUR 221,30\n190% MwSta 23,65 Netto 124,45\n70%MwStb 479 Netto 68,41\nSumme MwSt 28,44 Netto 19286\nBAR-Zahlung\nGegeben:221,30\nZuruck000\nAuf Wiedersehen!\nSTN232/287/04830\ninfo@joseph-pub.de taglich geoffnet !\nEAS-SerNr:11104-01585-001\nTSE-SerNr:67255C890FBEEAB8D970C7EA\nFF03587C60EAA123E951D4B3\n0B7E0768513DC378\nTSE-Begin:2 2023-12-20T16:57:28.000Z\nTSE-Stop. : ? 2023-12-20T21:02:50.000Z\nTSE-TrxNr: 236206\nTSE-SigNr:492564\nSignatur:\nE5TzgcyMXp9zkcC10VsioLPX47tCpYuczx5sUidz\nrDE60R+sL+hfMBPYvToM0cKf OuX35rwEAPUUDsx5\nPE1bJBqdCMMqfzD1dY04NPpN1HXr/0IdQq5TXu1W\nMxbhWrev",
+  "n_regions": 47,
+  "n_accepted": 47,
+  "n_rejected": 0,
+  "mean_conf": 95.52,
+  "ocr_time_s": 3.063,
+  "prep_time_s": 0.223,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 96.69,
+      "bbox": [
+        24,
+        29,
+        126,
+        51
+      ]
+    },
+    {
+      "region": 2,
+      "text": "O1af Winkler",
+      "confidence": 88.84,
+      "bbox": [
+        24,
+        76,
+        146,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Josephstrasse 44 - 46",
+      "confidence": 95.2,
+      "bbox": [
+        22,
+        123,
+        258,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177Leizig",
+      "confidence": 98.65,
+      "bbox": [
+        22,
+        168,
+        165,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 99.72,
+      "bbox": [
+        24,
+        220,
+        124,
+        27
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr.67461",
+      "confidence": 99.02,
+      "bbox": [
+        24,
+        288,
+        215,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20.12.2023 322:02 1-2",
+      "confidence": 94.19,
+      "bbox": [
+        22,
+        329,
+        290,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "isch34",
+      "confidence": 99.24,
+      "bbox": [
+        32,
+        363,
+        114,
+        21
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kellner 2",
+      "confidence": 94.51,
+      "bbox": [
+        26,
+        406,
+        298,
+        27
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel Preis",
+      "confidence": 98.75,
+      "bbox": [
+        22,
+        448,
+        436,
+        35
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HH BRATKARTOFFELN 31,80b",
+      "confidence": 96.01,
+      "bbox": [
+        24,
+        498,
+        456,
+        27
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x1590",
+      "confidence": 95.94,
+      "bbox": [
+        32,
+        520,
+        108,
+        33
+      ]
+    },
+    {
+      "region": 13,
+      "text": "JOSEPHSCHMAUS 11.90b",
+      "confidence": 96.6,
+      "bbox": [
+        28,
+        545,
+        450,
+        27
+      ]
+    },
+    {
+      "region": 14,
+      "text": "WURZFLEISCH GROSS 1050b",
+      "confidence": 95.87,
+      "bbox": [
+        26,
+        567,
+        457,
+        29
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SCHNITZEL AU FOUR 17,50b",
+      "confidence": 94.23,
+      "bbox": [
+        28,
+        590,
+        455,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "GUINNESS 0.41 480a",
+      "confidence": 96.81,
+      "bbox": [
+        24,
+        612,
+        459,
+        31
+      ]
+    },
+    {
+      "region": 17,
+      "text": "PITCHER GUINNESS 10140a",
+      "confidence": 98.02,
+      "bbox": [
+        26,
+        633,
+        455,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "6x16.90",
+      "confidence": 92.65,
+      "bbox": [
+        36,
+        665,
+        102,
+        21
+      ]
+    },
+    {
+      "region": 19,
+      "text": "FASSBRAUSE 0.331 10,50 a",
+      "confidence": 93.15,
+      "bbox": [
+        26,
+        684,
+        454,
+        28
+      ]
+    },
+    {
+      "region": 20,
+      "text": "3x3.50",
+      "confidence": 90.8,
+      "bbox": [
+        32,
+        703,
+        96,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MILCH'SHAKES 5.90 a",
+      "confidence": 92.17,
+      "bbox": [
+        26,
+        725,
+        455,
+        34
+      ]
+    },
+    {
+      "region": 22,
+      "text": "ABERLOUR12Y.4c1 25,50 a",
+      "confidence": 95.45,
+      "bbox": [
+        26,
+        749,
+        457,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "3x8,50",
+      "confidence": 91.53,
+      "bbox": [
+        34,
+        778,
+        92,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "KUCHE'Divers 1,50b",
+      "confidence": 94.29,
+      "bbox": [
+        24,
+        798,
+        456,
+        32
+      ]
+    },
+    {
+      "region": 25,
+      "text": "SUMME EUR 221,30",
+      "confidence": 95.64,
+      "bbox": [
+        22,
+        845,
+        438,
+        55
+      ]
+    },
+    {
+      "region": 26,
+      "text": "190% MwSta 23,65 Netto 124,45",
+      "confidence": 93.18,
+      "bbox": [
+        30,
+        916,
+        414,
+        29
+      ]
+    },
+    {
+      "region": 27,
+      "text": "70%MwStb 479 Netto 68,41",
+      "confidence": 95.06,
+      "bbox": [
+        39,
+        930,
+        406,
+        41
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Summe MwSt 28,44 Netto 19286",
+      "confidence": 94.4,
+      "bbox": [
+        24,
+        958,
+        422,
+        37
+      ]
+    },
+    {
+      "region": 29,
+      "text": "BAR-Zahlung",
+      "confidence": 97.06,
+      "bbox": [
+        22,
+        1005,
+        141,
+        38
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Gegeben:221,30",
+      "confidence": 98.07,
+      "bbox": [
+        22,
+        1052,
+        187,
+        38
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Zuruck000",
+      "confidence": 98.34,
+      "bbox": [
+        26,
+        1080,
+        181,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Auf Wiedersehen!",
+      "confidence": 94.25,
+      "bbox": [
+        178,
+        1127,
+        229,
+        26
+      ]
+    },
+    {
+      "region": 33,
+      "text": "STN232/287/04830",
+      "confidence": 99.56,
+      "bbox": [
+        26,
+        1149,
+        217,
+        29
+      ]
+    },
+    {
+      "region": 34,
+      "text": "info@joseph-pub.de taglich geoffnet !",
+      "confidence": 94.6,
+      "bbox": [
+        28,
+        1168,
+        451,
+        34
+      ]
+    },
+    {
+      "region": 35,
+      "text": "EAS-SerNr:11104-01585-001",
+      "confidence": 97.16,
+      "bbox": [
+        26,
+        1239,
+        315,
+        29
+      ]
+    },
+    {
+      "region": 36,
+      "text": "TSE-SerNr:67255C890FBEEAB8D970C7EA",
+      "confidence": 93.67,
+      "bbox": [
+        26,
+        1257,
+        416,
+        37
+      ]
+    },
+    {
+      "region": 37,
+      "text": "FF03587C60EAA123E951D4B3",
+      "confidence": 95.58,
+      "bbox": [
+        158,
+        1288,
+        286,
+        25
+      ]
+    },
+    {
+      "region": 38,
+      "text": "0B7E0768513DC378",
+      "confidence": 94.48,
+      "bbox": [
+        158,
+        1312,
+        193,
+        25
+      ]
+    },
+    {
+      "region": 39,
+      "text": "TSE-Begin:2 2023-12-20T16:57:28.000Z",
+      "confidence": 94.95,
+      "bbox": [
+        30,
+        1333,
+        414,
+        26
+      ]
+    },
+    {
+      "region": 40,
+      "text": "TSE-Stop. : ? 2023-12-20T21:02:50.000Z",
+      "confidence": 92.64,
+      "bbox": [
+        30,
+        1374,
+        412,
+        42
+      ]
+    },
+    {
+      "region": 41,
+      "text": "TSE-TrxNr: 236206",
+      "confidence": 95.87,
+      "bbox": [
+        30,
+        1398,
+        205,
+        37
+      ]
+    },
+    {
+      "region": 42,
+      "text": "TSE-SigNr:492564",
+      "confidence": 96.48,
+      "bbox": [
+        32,
+        1427,
+        201,
+        28
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Signatur:",
+      "confidence": 99.18,
+      "bbox": [
+        30,
+        1455,
+        108,
+        19
+      ]
+    },
+    {
+      "region": 44,
+      "text": "E5TzgcyMXp9zkcC10VsioLPX47tCpYuczx5sUidz",
+      "confidence": 96.83,
+      "bbox": [
+        26,
+        1464,
+        475,
+        38
+      ]
+    },
+    {
+      "region": 45,
+      "text": "rDE60R+sL+hfMBPYvToM0cKf OuX35rwEAPUUDsx5",
+      "confidence": 94.39,
+      "bbox": [
+        32,
+        1494,
+        469,
+        27
+      ]
+    },
+    {
+      "region": 46,
+      "text": "PE1bJBqdCMMqfzD1dY04NPpN1HXr/0IdQq5TXu1W",
+      "confidence": 94.83,
+      "bbox": [
+        26,
+        1513,
+        477,
+        30
+      ]
+    },
+    {
+      "region": 47,
+      "text": "MxbhWrev",
+      "confidence": 94.8,
+      "bbox": [
+        30,
+        1545,
+        96,
+        21
+      ]
+    }
+  ]
+}

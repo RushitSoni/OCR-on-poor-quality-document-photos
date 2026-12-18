@@ -1,0 +1,259 @@
+{
+  "image_id": "neg_03_low_light_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        125.4
+      ],
+      [
+        1134.1,
+        69.1
+      ],
+      [
+        1182.7,
+        1971.2
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 118.3,
+      "brightness": 74.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 835
+    },
+    "fixes": [],
+    "time_s": 0.209
+  },
+  "text": "EAPA:OINAQENOEIAZ & BPYUYNON 126 1e/09/e0ee QPA: 12:37 QIAGOPA MEPIKO £YNONG HMEP AP. ANGO E20Q0N: 000021 EVHAPIZTOYME - THANK YOU",
+  "text_raw": "QOPONOF TKK ANUOEL=H - ENAPZH\n~— -ROTNQOENHE ENTHEIPHEH\nQHMOY RATZAPTANH?\nYI/MA 03-KANONUYAA ANAWYRTHP LO\nEAPA:OINAQENOEIAZ & BPYUYNON 126\nAOM: 090069706 AOY: BYPONA\n1e/09/e0ee QPA: 12:37\nQIAGOPA\nQTAQOPA\nMEPIKO £YNONG\nWl Oy OEATI\nAETPATA 4,70\nHMEP AP. ANGO E20Q0N: 000021\nNIPOUA AP ANUO EZOO0N 00066525\nAPIGMU2 MHTPOOY. CCH 19001341\nNAHYE : 20eFeSS9FE 166495 460\n960B8CEB42B159ACF BDA\nGOPONOFIKH ANOMEI=H - AH=H\nEVHAPIZTOYME - THANK YOU",
+  "n_regions": 19,
+  "n_accepted": 6,
+  "n_rejected": 13,
+  "mean_conf": 62.32,
+  "ocr_time_s": 0.951,
+  "prep_time_s": 0.209,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QOPONOF TKK ANUOEL=H - ENAPZH",
+      "confidence": 27.4,
+      "bbox": [
+        96,
+        51,
+        648,
+        48
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~— -ROTNQOENHE ENTHEIPHEH",
+      "confidence": 23.67,
+      "bbox": [
+        117,
+        117,
+        533,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY RATZAPTANH?",
+      "confidence": 45.0,
+      "bbox": [
+        212,
+        184,
+        391,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YI/MA 03-KANONUYAA ANAWYRTHP LO",
+      "confidence": 19.0,
+      "bbox": [
+        73,
+        248,
+        717,
+        71
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINAQENOEIAZ & BPYUYNON 126",
+      "confidence": 55.0,
+      "bbox": [
+        50,
+        318,
+        741,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 AOY: BYPONA",
+      "confidence": 37.5,
+      "bbox": [
+        143,
+        385,
+        554,
+        49
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1e/09/e0ee QPA: 12:37",
+      "confidence": 65.67,
+      "bbox": [
+        53,
+        474,
+        738,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAGOPA",
+      "confidence": 56.0,
+      "bbox": [
+        49,
+        610,
+        160,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QTAQOPA",
+      "confidence": 38.0,
+      "bbox": [
+        49,
+        677,
+        160,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO £YNONG",
+      "confidence": 58.5,
+      "bbox": [
+        49,
+        745,
+        299,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Wl Oy OEATI",
+      "confidence": 25.33,
+      "bbox": [
+        49,
+        878,
+        743,
+        93
+      ]
+    },
+    {
+      "region": 12,
+      "text": "AETPATA 4,70",
+      "confidence": 19.0,
+      "bbox": [
+        48,
+        974,
+        744,
+        115
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. ANGO E20Q0N: 000021",
+      "confidence": 66.0,
+      "bbox": [
+        48,
+        1077,
+        742,
+        52
+      ]
+    },
+    {
+      "region": 14,
+      "text": "NIPOUA AP ANUO EZOO0N 00066525",
+      "confidence": 44.2,
+      "bbox": [
+        48,
+        1143,
+        743,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIGMU2 MHTPOOY. CCH 19001341",
+      "confidence": 41.5,
+      "bbox": [
+        71,
+        1209,
+        667,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "NAHYE : 20eFeSS9FE 166495 460",
+      "confidence": 32.4,
+      "bbox": [
+        48,
+        1274,
+        626,
+        71
+      ]
+    },
+    {
+      "region": 17,
+      "text": "960B8CEB42B159ACF BDA",
+      "confidence": 45.5,
+      "bbox": [
+        210,
+        1341,
+        464,
+        71
+      ]
+    },
+    {
+      "region": 18,
+      "text": "GOPONOFIKH ANOMEI=H - AH=H",
+      "confidence": 44.75,
+      "bbox": [
+        117,
+        1766,
+        602,
+        53
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EVHAPIZTOYME - THANK YOU",
+      "confidence": 72.75,
+      "bbox": [
+        140,
+        1831,
+        555,
+        52
+      ]
+    }
+  ]
+}

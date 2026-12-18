@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.245
+  },
+  "text": "Hugendubel.de N wew RECNNUNG MN.\n\nNaster Wwiek MM NAN MN",
+  "text_raw": "Hugendubel.de\nN wew\nRECNNUNG\nMN.\nNaster\nWwiek\nMM\nNAN\nMN",
+  "n_regions": 9,
+  "n_accepted": 9,
+  "n_rejected": 0,
+  "mean_conf": 67.98,
+  "ocr_time_s": 2.893,
+  "prep_time_s": 0.245,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 92.24,
+      "bbox": [
+        56,
+        56,
+        743,
+        117
+      ]
+    },
+    {
+      "region": 2,
+      "text": "N wew",
+      "confidence": 51.72,
+      "bbox": [
+        155,
+        473,
+        511,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "RECNNUNG",
+      "confidence": 76.01,
+      "bbox": [
+        257,
+        592,
+        293,
+        98
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MN.",
+      "confidence": 58.75,
+      "bbox": [
+        587,
+        758,
+        151,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Naster",
+      "confidence": 62.2,
+      "bbox": [
+        49,
+        922,
+        140,
+        56
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Wwiek",
+      "confidence": 51.48,
+      "bbox": [
+        49,
+        1010,
+        140,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "MM",
+      "confidence": 53.79,
+      "bbox": [
+        356,
+        1355,
+        155,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "NAN",
+      "confidence": 75.75,
+      "bbox": [
+        375,
+        1988,
+        136,
+        44
+      ]
+    },
+    {
+      "region": 9,
+      "text": "MN",
+      "confidence": 89.9,
+      "bbox": [
+        428,
+        2257,
+        83,
+        48
+      ]
+    }
+  ]
+}

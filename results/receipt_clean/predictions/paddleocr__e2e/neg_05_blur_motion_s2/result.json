@@ -1,0 +1,74 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.279
+  },
+  "text": "TRADER NOES FE",
+  "text_raw": "TRADER NOES\nFE",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 64.78,
+  "ocr_time_s": 1.722,
+  "prep_time_s": 0.279,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER NOES",
+      "confidence": 79.54,
+      "bbox": [
+        75,
+        31,
+        851,
+        101
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FE",
+      "confidence": 50.01,
+      "bbox": [
+        522,
+        1223,
+        111,
+        63
+      ]
+    }
+  ]
+}

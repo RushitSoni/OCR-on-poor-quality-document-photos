@@ -1,0 +1,83 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        312.3,
+        120.3
+      ],
+      [
+        1134.1,
+        64.0
+      ],
+      [
+        1180.2,
+        1981.4
+      ],
+      [
+        355.8,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 138.3,
+      "brightness": 255.0,
+      "shade": 10.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [],
+    "time_s": 0.21
+  },
+  "text": "12/09/2022 13609 4.706",
+  "text_raw": "12/09/2022\n13609\n4.706",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 68.53,
+  "ocr_time_s": 0.727,
+  "prep_time_s": 0.21,
+  "regions": [
+    {
+      "region": 1,
+      "text": "12/09/2022",
+      "confidence": 87.77,
+      "bbox": [
+        48,
+        469,
+        233,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "13609",
+      "confidence": 51.24,
+      "bbox": [
+        626,
+        684,
+        156,
+        51
+      ]
+    },
+    {
+      "region": 3,
+      "text": "4.706",
+      "confidence": 66.57,
+      "bbox": [
+        678,
+        753,
+        105,
+        51
+      ]
+    }
+  ]
+}

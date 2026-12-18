@@ -1,0 +1,162 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.295
+  },
+  "text": "Suis BPO ~ WIRD ~ AS",
+  "text_raw": "OE SR\ncote SAW x y! S ss >>\nSuis BPO ~ WIRD\nRaa bp Teastin\nRSs\n—~\n~ AS\n~\nTOL BRS\nDRASS ih Mr Wat Saws",
+  "n_regions": 10,
+  "n_accepted": 2,
+  "n_rejected": 8,
+  "mean_conf": 58.12,
+  "ocr_time_s": 0.702,
+  "prep_time_s": 0.295,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OE SR",
+      "confidence": 33.5,
+      "bbox": [
+        321,
+        290,
+        369,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "cote SAW x y! S ss >>",
+      "confidence": 35.43,
+      "bbox": [
+        139,
+        335,
+        607,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Suis BPO ~ WIRD",
+      "confidence": 53.75,
+      "bbox": [
+        214,
+        356,
+        568,
+        75
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Raa bp Teastin",
+      "confidence": 21.33,
+      "bbox": [
+        38,
+        808,
+        481,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "RSs",
+      "confidence": 0.0,
+      "bbox": [
+        36,
+        899,
+        226,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "—~",
+      "confidence": 50.0,
+      "bbox": [
+        324,
+        1025,
+        44,
+        16
+      ]
+    },
+    {
+      "region": 7,
+      "text": "~ AS",
+      "confidence": 62.5,
+      "bbox": [
+        306,
+        1083,
+        204,
+        25
+      ]
+    },
+    {
+      "region": 8,
+      "text": "~",
+      "confidence": 73.0,
+      "bbox": [
+        758,
+        1113,
+        31,
+        14
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TOL BRS",
+      "confidence": 49.5,
+      "bbox": [
+        35,
+        1279,
+        309,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "DRASS ih Mr Wat Saws",
+      "confidence": 40.2,
+      "bbox": [
+        164,
+        1406,
+        655,
+        43
+      ]
+    }
+  ]
+}

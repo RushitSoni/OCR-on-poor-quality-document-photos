@@ -1,0 +1,404 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 662
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.173
+  },
+  "text": "starbucks jrun rao coldbrelev saao blueberry muffin s200 not hot solo dine in soso nisgnoo sso pearo te sioo so s0 inio doluo ire col si ir co acring elos clwion cuns macfecee conn csi ns iun so stroe mio cuws oo cooe ace lwolion cud s cnld walig oo dsoo isit wwcsu ce o r rs ozisotnon rtne aueas aan w slatico plers oxc guds trting lo os sroas cro bolnas ual coun cres nas jfg c cle of to ss raactien fa urus inaalions dlese isie cro taton con coesie cer cudl rmes ta bw o sdlcnn clee cunaos curg wre liditco cuaoes osworno 2as coanoee",
+  "text_raw": "starbucks\njrun rao\ncoldbrelev saao\nblueberry muffin\ns200\nnot hot solo\ndine in soso\nnisgnoo\nsso\npearo\nte sioo so\ns0\ninio doluo ire col si ir\nco acring elos clwion cuns\nmacfecee conn csi ns iun\nso stroe mio\ncuws oo cooe ace\nlwolion cud s cnld walig oo dsoo\nisit wwcsu ce o r rs\nozisotnon rtne aueas\naan w slatico\nplers oxc guds trting lo os\nsroas cro bolnas ual coun\ncres nas jfg c cle of to\nss raactien\nfa urus inaalions dlese isie\ncro taton con\ncoesie cer cudl\nrmes ta\nbw o sdlcnn\nclee cunaos curg wre liditco\ncuaoes osworno 2as coanoee",
+  "n_regions": 32,
+  "n_accepted": 32,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.433,
+  "prep_time_s": 0.173,
+  "regions": [
+    {
+      "region": 1,
+      "text": "starbucks",
+      "confidence": null,
+      "bbox": [
+        210,
+        87,
+        423,
+        55
+      ]
+    },
+    {
+      "region": 2,
+      "text": "jrun rao",
+      "confidence": null,
+      "bbox": [
+        238,
+        184,
+        162,
+        32
+      ]
+    },
+    {
+      "region": 3,
+      "text": "coldbrelev saao",
+      "confidence": null,
+      "bbox": [
+        95,
+        248,
+        544,
+        58
+      ]
+    },
+    {
+      "region": 4,
+      "text": "blueberry muffin",
+      "confidence": null,
+      "bbox": [
+        95,
+        351,
+        459,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "s200",
+      "confidence": null,
+      "bbox": [
+        492,
+        421,
+        146,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "not hot solo",
+      "confidence": null,
+      "bbox": [
+        150,
+        489,
+        489,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "dine in soso",
+      "confidence": null,
+      "bbox": [
+        154,
+        556,
+        485,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "nisgnoo",
+      "confidence": null,
+      "bbox": [
+        267,
+        694,
+        159,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "sso",
+      "confidence": null,
+      "bbox": [
+        570,
+        725,
+        71,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "pearo",
+      "confidence": null,
+      "bbox": [
+        28,
+        831,
+        127,
+        30
+      ]
+    },
+    {
+      "region": 11,
+      "text": "te sioo so",
+      "confidence": null,
+      "bbox": [
+        22,
+        859,
+        618,
+        33
+      ]
+    },
+    {
+      "region": 12,
+      "text": "s0",
+      "confidence": null,
+      "bbox": [
+        569,
+        895,
+        71,
+        28
+      ]
+    },
+    {
+      "region": 13,
+      "text": "inio doluo ire col si ir",
+      "confidence": null,
+      "bbox": [
+        43,
+        1030,
+        569,
+        31
+      ]
+    },
+    {
+      "region": 14,
+      "text": "co acring elos clwion cuns",
+      "confidence": null,
+      "bbox": [
+        84,
+        1061,
+        470,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "macfecee conn csi ns iun",
+      "confidence": null,
+      "bbox": [
+        46,
+        1087,
+        579,
+        46
+      ]
+    },
+    {
+      "region": 16,
+      "text": "so stroe mio",
+      "confidence": null,
+      "bbox": [
+        171,
+        1164,
+        314,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "cuws oo cooe ace",
+      "confidence": null,
+      "bbox": [
+        156,
+        1190,
+        360,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "lwolion cud s cnld walig oo dsoo",
+      "confidence": null,
+      "bbox": [
+        18,
+        1265,
+        618,
+        31
+      ]
+    },
+    {
+      "region": 19,
+      "text": "isit wwcsu ce o r rs",
+      "confidence": null,
+      "bbox": [
+        42,
+        1295,
+        551,
+        37
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ozisotnon rtne aueas",
+      "confidence": null,
+      "bbox": [
+        48,
+        1331,
+        549,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "aan w slatico",
+      "confidence": null,
+      "bbox": [
+        144,
+        1347,
+        370,
+        49
+      ]
+    },
+    {
+      "region": 22,
+      "text": "plers oxc guds trting lo os",
+      "confidence": null,
+      "bbox": [
+        71,
+        1461,
+        524,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "sroas cro bolnas ual coun",
+      "confidence": null,
+      "bbox": [
+        72,
+        1497,
+        495,
+        37
+      ]
+    },
+    {
+      "region": 24,
+      "text": "cres nas jfg c cle of to",
+      "confidence": null,
+      "bbox": [
+        103,
+        1529,
+        464,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "ss raactien",
+      "confidence": null,
+      "bbox": [
+        216,
+        1563,
+        239,
+        34
+      ]
+    },
+    {
+      "region": 26,
+      "text": "fa urus inaalions dlese isie",
+      "confidence": null,
+      "bbox": [
+        73,
+        1598,
+        526,
+        31
+      ]
+    },
+    {
+      "region": 27,
+      "text": "cro taton con",
+      "confidence": null,
+      "bbox": [
+        184,
+        1632,
+        263,
+        30
+      ]
+    },
+    {
+      "region": 28,
+      "text": "coesie cer cudl",
+      "confidence": null,
+      "bbox": [
+        88,
+        1694,
+        481,
+        35
+      ]
+    },
+    {
+      "region": 29,
+      "text": "rmes ta",
+      "confidence": null,
+      "bbox": [
+        206,
+        1727,
+        310,
+        36
+      ]
+    },
+    {
+      "region": 30,
+      "text": "bw o sdlcnn",
+      "confidence": null,
+      "bbox": [
+        184,
+        1766,
+        357,
+        28
+      ]
+    },
+    {
+      "region": 31,
+      "text": "clee cunaos curg wre liditco",
+      "confidence": null,
+      "bbox": [
+        71,
+        1830,
+        502,
+        33
+      ]
+    },
+    {
+      "region": 32,
+      "text": "cuaoes osworno 2as coanoee",
+      "confidence": null,
+      "bbox": [
+        18,
+        1860,
+        609,
+        34
+      ]
+    }
+  ]
+}

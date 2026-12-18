@@ -1,0 +1,229 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 59.2,
+      "brightness": 255.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.217
+  },
+  "text": "Hyqendubolde",
+  "text_raw": "Hyqendubolde\nMrrra\nNa AKawnmn\nNauS\nAa'\nAc in\nAmin\nR4\nAmhmi\nNht Mm\nNall\nM\nAtt\nAntim NN\nAanawnar#\nPip Ran Aamm",
+  "n_regions": 16,
+  "n_accepted": 1,
+  "n_rejected": 15,
+  "mean_conf": 52.78,
+  "ocr_time_s": 8.117,
+  "prep_time_s": 0.217,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hyqendubolde",
+      "confidence": 52.78,
+      "bbox": [
+        46,
+        52,
+        773,
+        172
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Mrrra",
+      "confidence": 0.42,
+      "bbox": [
+        353,
+        331,
+        285,
+        114
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Na AKawnmn",
+      "confidence": 4.8,
+      "bbox": [
+        206,
+        463,
+        466,
+        91
+      ]
+    },
+    {
+      "region": 4,
+      "text": "NauS",
+      "confidence": 9.06,
+      "bbox": [
+        359,
+        600,
+        201,
+        89
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Aa'",
+      "confidence": 23.8,
+      "bbox": [
+        567,
+        747,
+        218,
+        158
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Ac in",
+      "confidence": 2.69,
+      "bbox": [
+        578,
+        911,
+        190,
+        65
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Amin",
+      "confidence": 12.14,
+      "bbox": [
+        596,
+        999,
+        172,
+        67
+      ]
+    },
+    {
+      "region": 8,
+      "text": "R4",
+      "confidence": 5.87,
+      "bbox": [
+        118,
+        1140,
+        115,
+        61
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Amhmi",
+      "confidence": 8.99,
+      "bbox": [
+        328,
+        1269,
+        224,
+        64
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Nht Mm",
+      "confidence": 12.26,
+      "bbox": [
+        173,
+        1363,
+        338,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Nall",
+      "confidence": 25.08,
+      "bbox": [
+        284,
+        1646,
+        110,
+        89
+      ]
+    },
+    {
+      "region": 12,
+      "text": "M",
+      "confidence": 4.45,
+      "bbox": [
+        327,
+        2035,
+        39,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Att",
+      "confidence": 7.54,
+      "bbox": [
+        228,
+        2125,
+        84,
+        45
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Antim NN",
+      "confidence": 17.9,
+      "bbox": [
+        173,
+        2256,
+        342,
+        53
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Aanawnar#",
+      "confidence": 0.93,
+      "bbox": [
+        233,
+        2338,
+        419,
+        112
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Pip Ran Aamm",
+      "confidence": 0.15,
+      "bbox": [
+        220,
+        2460,
+        443,
+        67
+      ]
+    }
+  ]
+}

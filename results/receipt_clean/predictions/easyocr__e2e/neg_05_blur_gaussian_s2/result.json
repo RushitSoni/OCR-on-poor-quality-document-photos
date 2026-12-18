@@ -1,0 +1,294 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.153
+  },
+  "text": "TKAIER JOES",
+  "text_raw": "TKAIER JOES\n0 fmt 5tntei\na Ciut C niui\nStole Wid 0i- 4 0i0\nUt8 e I0 9 L0m Milt\n4L maciio\nQi ipma Ee 0G4u 1koug 16 V 49\nHe\" In Ineertl ?\n{0 5}\nMietC4rd\nPaiai 44638 /ec;\nC\nG0li 4m\n53 Lh Cor Ee\nMo; Jbdd\nIoiao 79.9\nPleax (tm Ior MuM oa\nAullc\n98693 T Fsiz   061-21 16+56\nImu Wil Zoid4\nRan4\"$\n4n/.44",
+  "n_regions": 22,
+  "n_accepted": 1,
+  "n_rejected": 21,
+  "mean_conf": 78.06,
+  "ocr_time_s": 12.196,
+  "prep_time_s": 0.153,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKAIER JOES",
+      "confidence": 78.06,
+      "bbox": [
+        61,
+        27,
+        860,
+        112
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0 fmt 5tntei",
+      "confidence": 7.92,
+      "bbox": [
+        334,
+        283,
+        335,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "a Ciut C niui",
+      "confidence": 9.15,
+      "bbox": [
+        125,
+        324,
+        619,
+        62
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Stole Wid 0i- 4 0i0",
+      "confidence": 33.23,
+      "bbox": [
+        202,
+        365,
+        579,
+        61
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ut8 e I0 9 L0m Milt",
+      "confidence": 0.73,
+      "bbox": [
+        155,
+        452,
+        600,
+        62
+      ]
+    },
+    {
+      "region": 6,
+      "text": "4L maciio",
+      "confidence": 2.3,
+      "bbox": [
+        336,
+        542,
+        338,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Qi ipma Ee 0G4u 1koug 16 V 49",
+      "confidence": 9.74,
+      "bbox": [
+        69,
+        667,
+        875,
+        110
+      ]
+    },
+    {
+      "region": 8,
+      "text": "He\" In Ineertl ?",
+      "confidence": 13.71,
+      "bbox": [
+        22,
+        799,
+        495,
+        113
+      ]
+    },
+    {
+      "region": 9,
+      "text": "{0 5}",
+      "confidence": 15.63,
+      "bbox": [
+        202,
+        852,
+        136,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MietC4rd",
+      "confidence": 0.98,
+      "bbox": [
+        32,
+        890,
+        226,
+        52
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Paiai 44638 /ec;",
+      "confidence": 4.65,
+      "bbox": [
+        90,
+        1004,
+        734,
+        115
+      ]
+    },
+    {
+      "region": 12,
+      "text": "C",
+      "confidence": 30.43,
+      "bbox": [
+        478,
+        1060,
+        96,
+        48
+      ]
+    },
+    {
+      "region": 13,
+      "text": "G0li 4m",
+      "confidence": 14.09,
+      "bbox": [
+        26,
+        1142,
+        915,
+        60
+      ]
+    },
+    {
+      "region": 14,
+      "text": "53 Lh Cor Ee",
+      "confidence": 18.47,
+      "bbox": [
+        21,
+        1131,
+        916,
+        162
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Mo; Jbdd",
+      "confidence": 7.55,
+      "bbox": [
+        526,
+        1227,
+        415,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Ioiao 79.9",
+      "confidence": 8.9,
+      "bbox": [
+        34,
+        1257,
+        909,
+        69
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Pleax (tm Ior MuM oa",
+      "confidence": 5.65,
+      "bbox": [
+        153,
+        1397,
+        658,
+        62
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Aullc",
+      "confidence": 12.19,
+      "bbox": [
+        86,
+        1574,
+        172,
+        56
+      ]
+    },
+    {
+      "region": 19,
+      "text": "98693 T Fsiz   061-21 16+56",
+      "confidence": 34.65,
+      "bbox": [
+        44,
+        1598,
+        887,
+        120
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Imu Wil Zoid4",
+      "confidence": 0.48,
+      "bbox": [
+        219,
+        1736,
+        548,
+        65
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Ran4\"$",
+      "confidence": 0.23,
+      "bbox": [
+        358,
+        1784,
+        272,
+        55
+      ]
+    },
+    {
+      "region": 22,
+      "text": "4n/.44",
+      "confidence": 9.17,
+      "bbox": [
+        338,
+        1832,
+        354,
+        50
+      ]
+    }
+  ]
+}

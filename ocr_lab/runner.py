@@ -22,7 +22,7 @@ from pathlib import Path
 
 import cv2
 
-from . import border, config, stages
+from . import border, clean, config, stages
 from .config import DATASETS, PARAMS, RESULTS_DIR
 from .data_sources import Item
 from .engines import group_into_lines, load_engine
@@ -37,7 +37,7 @@ def natural_key(path: Path):
 
 
 # ------------------------------------------------------------------
-# LOAD (+ Stage 2 border flattening when the dataset asks for it)
+# LOAD (+ flattening and cleaning when the dataset asks)
 # ------------------------------------------------------------------
 def load_image(item: Item):
     """-> (image, border_info). Without a confident border the photo is kept as is."""
@@ -49,10 +49,13 @@ def load_image(item: Item):
     if quad is not None:
         image = border.flatten(image, quad)
         info["corners"] = [[round(float(x), 1), round(float(y), 1)] for x, y in quad]
+    if DATASETS[item.dataset].clean:
+        image, info["quality"], info["fixes"] = clean.clean_image(image)
     info["time_s"] = round(time.time() - t0, 3)
 
     # saved once, so you can open it and SEE what the OCR engine received
-    out = RESULTS_DIR / item.dataset / "flattened" / f"{item.id}.jpg"
+    folder = "cleaned" if DATASETS[item.dataset].clean else "flattened"
+    out = RESULTS_DIR / item.dataset / folder / f"{item.id}.jpg"
     if not out.exists():
         out.parent.mkdir(parents=True, exist_ok=True)
         cv2.imwrite(str(out), image, [cv2.IMWRITE_JPEG_QUALITY, 95])

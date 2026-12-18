@@ -1,0 +1,217 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "quality": {
+      "blur": 49.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 791
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.282
+  },
+  "text": "",
+  "text_raw": "Wm %\nMMG\n1eehhm\n6hn W/m\nW tHm {mn\nM Va Nxi V\nV W,\nMh 'VAth Wlh\n'MYKahtMt\nMhhima Vh\nWmY=\nM Vatni W\n(na, Yilih\nINht\" |i\n\"ss tUM) U U",
+  "n_regions": 15,
+  "n_accepted": 0,
+  "n_rejected": 15,
+  "mean_conf": null,
+  "ocr_time_s": 8.673,
+  "prep_time_s": 0.282,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Wm %",
+      "confidence": 16.23,
+      "bbox": [
+        281,
+        28,
+        145,
+        56
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MMG",
+      "confidence": 0.5,
+      "bbox": [
+        319,
+        74,
+        120,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1eehhm",
+      "confidence": 1.43,
+      "bbox": [
+        61,
+        323,
+        198,
+        60
+      ]
+    },
+    {
+      "region": 4,
+      "text": "6hn W/m",
+      "confidence": 27.49,
+      "bbox": [
+        34,
+        410,
+        320,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "W tHm {mn",
+      "confidence": 14.16,
+      "bbox": [
+        130,
+        540,
+        307,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "M Va Nxi V",
+      "confidence": 7.21,
+      "bbox": [
+        187,
+        588,
+        302,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "V W,",
+      "confidence": 29.87,
+      "bbox": [
+        195,
+        875,
+        142,
+        60
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Mh 'VAth Wlh",
+      "confidence": 19.96,
+      "bbox": [
+        39,
+        1050,
+        607,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "'MYKahtMt",
+      "confidence": 1.72,
+      "bbox": [
+        425,
+        1130,
+        317,
+        115
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Mhhima Vh",
+      "confidence": 6.9,
+      "bbox": [
+        476,
+        1264,
+        203,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "WmY=",
+      "confidence": 9.59,
+      "bbox": [
+        408,
+        1640,
+        84,
+        50
+      ]
+    },
+    {
+      "region": 12,
+      "text": "M Vatni W",
+      "confidence": 8.46,
+      "bbox": [
+        357,
+        1687,
+        162,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "(na, Yilih",
+      "confidence": 5.53,
+      "bbox": [
+        166,
+        1722,
+        376,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "INht\" |i",
+      "confidence": 2.54,
+      "bbox": [
+        280,
+        1803,
+        281,
+        60
+      ]
+    },
+    {
+      "region": 15,
+      "text": "\"ss tUM) U U",
+      "confidence": 0.3,
+      "bbox": [
+        130,
+        1846,
+        364,
+        56
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "quality": {
+      "blur": 7.5,
+      "brightness": 254.0,
+      "shade": 9.0,
+      "skew_deg": 0.0,
+      "width": 870
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.223
+  },
+  "text": "en n darid m jungfenstieg g balinctes d 0oss noauro ustolgsde ina comnorer icaios cccmnotes 0 m 019 soa arinsers s rcemnes es balente sle alls9 9 lecns locloo boal 00 s rccrunotetrag ur togs ester 0 s sselelee sle stcursgt elto psl urito s1 asl 9 0 ts 0 s tie csten for inrun beauonl start your 254 rabatt year righti ao teoo nisoes",
+  "text_raw": "en n darid m jungfenstieg g\nbalinctes d\n0oss noauro\nustolgsde ina\ncomnorer icaios\ncccmnotes 0 m 019 soa\narinsers s\nrcemnes\nes balente sle alls9 9\nlecns locloo boal 00 s\nrccrunotetrag ur togs\nester 0 s\nsselelee sle\nstcursgt elto psl urito\ns1 asl 9 0 ts 0 s\ntie csten for inrun beauonl\nstart your 254\nrabatt\nyear righti\nao teoo nisoes",
+  "n_regions": 20,
+  "n_accepted": 20,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 12.519,
+  "prep_time_s": 0.223,
+  "regions": [
+    {
+      "region": 1,
+      "text": "en n darid m jungfenstieg g",
+      "confidence": null,
+      "bbox": [
+        89,
+        34,
+        703,
+        87
+      ]
+    },
+    {
+      "region": 2,
+      "text": "balinctes d",
+      "confidence": null,
+      "bbox": [
+        299,
+        158,
+        256,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "0oss noauro",
+      "confidence": null,
+      "bbox": [
+        320,
+        206,
+        256,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ustolgsde ina",
+      "confidence": null,
+      "bbox": [
+        222,
+        302,
+        410,
+        47
+      ]
+    },
+    {
+      "region": 5,
+      "text": "comnorer icaios",
+      "confidence": null,
+      "bbox": [
+        32,
+        443,
+        447,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "cccmnotes 0 m 019 soa",
+      "confidence": null,
+      "bbox": [
+        32,
+        491,
+        678,
+        51
+      ]
+    },
+    {
+      "region": 7,
+      "text": "arinsers s",
+      "confidence": null,
+      "bbox": [
+        37,
+        588,
+        459,
+        40
+      ]
+    },
+    {
+      "region": 8,
+      "text": "rcemnes",
+      "confidence": null,
+      "bbox": [
+        27,
+        637,
+        248,
+        90
+      ]
+    },
+    {
+      "region": 9,
+      "text": "es balente sle alls9 9",
+      "confidence": null,
+      "bbox": [
+        37,
+        710,
+        767,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "lecns locloo boal 00 s",
+      "confidence": null,
+      "bbox": [
+        148,
+        806,
+        692,
+        42
+      ]
+    },
+    {
+      "region": 11,
+      "text": "rccrunotetrag ur togs",
+      "confidence": null,
+      "bbox": [
+        35,
+        897,
+        801,
+        48
+      ]
+    },
+    {
+      "region": 12,
+      "text": "ester 0 s",
+      "confidence": null,
+      "bbox": [
+        34,
+        946,
+        805,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "sselelee sle",
+      "confidence": null,
+      "bbox": [
+        40,
+        1005,
+        793,
+        20
+      ]
+    },
+    {
+      "region": 14,
+      "text": "stcursgt elto psl urito",
+      "confidence": null,
+      "bbox": [
+        35,
+        1040,
+        805,
+        41
+      ]
+    },
+    {
+      "region": 15,
+      "text": "s1 asl 9 0 ts 0 s",
+      "confidence": null,
+      "bbox": [
+        57,
+        1087,
+        784,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "tie csten for inrun beauonl",
+      "confidence": null,
+      "bbox": [
+        166,
+        1179,
+        538,
+        43
+      ]
+    },
+    {
+      "region": 17,
+      "text": "start your 254",
+      "confidence": null,
+      "bbox": [
+        102,
+        1303,
+        628,
+        98
+      ]
+    },
+    {
+      "region": 18,
+      "text": "rabatt",
+      "confidence": null,
+      "bbox": [
+        563,
+        1360,
+        203,
+        93
+      ]
+    },
+    {
+      "region": 19,
+      "text": "year righti",
+      "confidence": null,
+      "bbox": [
+        104,
+        1407,
+        379,
+        100
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ao teoo nisoes",
+      "confidence": null,
+      "bbox": [
+        210,
+        1838,
+        454,
+        31
+      ]
+    }
+  ]
+}

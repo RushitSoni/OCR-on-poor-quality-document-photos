@@ -1,0 +1,74 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 39.8,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 608
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.242
+  },
+  "text": "EDNED SN",
+  "text_raw": "EDNED\nSN",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 63.11,
+  "ocr_time_s": 3.348,
+  "prep_time_s": 0.242,
+  "regions": [
+    {
+      "region": 1,
+      "text": "EDNED",
+      "confidence": 69.39,
+      "bbox": [
+        224,
+        1202,
+        177,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "SN",
+      "confidence": 56.82,
+      "bbox": [
+        188,
+        1835,
+        249,
+        62
+      ]
+    }
+  ]
+}

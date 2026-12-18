@@ -1,0 +1,591 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 15.7,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 515
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.203
+  },
+  "text": "WHOLE FOODS.\n\nMARKET FraklinFRK 176sCal1forntaSt SanFrarc1sco.CaS4109 415-674-0500 BERRY AIO HANGO\n\n0.7810 18.99 /16 $7.01 F\n\n$5.99 F HOT BAR\n\n0.9415 89.99 /10 89.39 T\n\nTareweight0.11lb Sbtotal: 122.39 Net Sales: 122.39 Tax 8.50x 80.80 Total: ss.19 Sold Itens: Pad: MasterCard 123.19 04/08/2019 15:53:20 WID:001893898 TID: 201246 CREDIT CARD PUROHASE CANO1: 00002925 Ontp Card: Debit asterCard Onip Card ATD: 40000000041010 ATC: 0206 DE524908A030CAF1 TS1:E800 ARC:NZUDTY 500100364 Aoproval Code: Eniry Hethod: Ontet less Kode: Issuer SALEANOLUNT 120.19 APPROVED BYISSUER Save110 onyaur rext s20purchise hen yau sig-ip foro free Aaaron Prine trial Earn Ss Badk at WoleFoods Kerket Dith the Aauron Priee Reaards Visa.\n\nLearnsoreat asazon.con/azurvlsa HONASYOURSOPINGDPERIENCE?\n\nGoto:http:llew.ta.con/teedad ENTER FOR AOANCE TO WINA SSO GIFT CARO (2187757)10044 201.8077.04/08/2019.03:53.pm Thaks for shoolro at wole Foots Harket wrolefoodarket.cos",
+  "text_raw": "WHOLE\nFOODS.\nMARKET\nFraklinFRK\n176sCal1forntaSt\nSanFrarc1sco.CaS4109\n415-674-0500\nBERRY AIO HANGO\n0.7810 18.99 /16 $7.01 F\n$5.99 F\nHOT BAR\n0.9415 89.99 /10 89.39 T\nTareweight0.11lb\nSbtotal: 122.39\nNet Sales: 122.39\nTax 8.50x 80.80\nTotal: ss.19\nSold Itens:\nPad:\nMasterCard 123.19\n04/08/2019 15:53:20\nWID:001893898 TID:\n201246\nCREDIT CARD\nPUROHASE\nCANO1: 00002925\nOntp Card: Debit asterCard\nOnip Card ATD: 40000000041010\nATC: 0206\nDE524908A030CAF1\nTS1:E800 ARC:NZUDTY\n500100364\nAoproval Code:\nEniry Hethod: Ontet less\nKode: Issuer\nSALEANOLUNT 120.19\nAPPROVED BYISSUER\nSave110 onyaur rext s20purchise hen\nyau sig-ip foro free Aaaron Prine trial\nEarn Ss Badk at WoleFoods Kerket\nDith the Aauron Priee Reaards Visa.\nLearnsoreat asazon.con/azurvlsa\nHONASYOURSOPINGDPERIENCE?\nGoto:http:llew.ta.con/teedad\nENTER FOR AOANCE TO WINA SSO GIFT CARO\n(2187757)10044\n201.8077.04/08/2019.03:53.pm\nThaks for shoolro at wole Foots Harket\nwrolefoodarket.cos",
+  "n_regions": 49,
+  "n_accepted": 49,
+  "n_rejected": 0,
+  "mean_conf": 74.77,
+  "ocr_time_s": 4.07,
+  "prep_time_s": 0.203,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 83.25,
+      "bbox": [
+        121,
+        55,
+        290,
+        77
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 69.15,
+      "bbox": [
+        132,
+        128,
+        281,
+        76
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 53.07,
+      "bbox": [
+        166,
+        206,
+        193,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "FraklinFRK",
+      "confidence": 68.53,
+      "bbox": [
+        194,
+        274,
+        140,
+        30
+      ]
+    },
+    {
+      "region": 5,
+      "text": "176sCal1forntaSt",
+      "confidence": 75.37,
+      "bbox": [
+        164,
+        300,
+        201,
+        29
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SanFrarc1sco.CaS4109",
+      "confidence": 79.73,
+      "bbox": [
+        129,
+        325,
+        259,
+        29
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 89.48,
+      "bbox": [
+        194,
+        349,
+        141,
+        30
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AIO HANGO",
+      "confidence": 72.07,
+      "bbox": [
+        28,
+        397,
+        171,
+        28
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0.7810 18.99 /16 $7.01 F",
+      "confidence": 70.23,
+      "bbox": [
+        48,
+        422,
+        430,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "$5.99 F",
+      "confidence": 80.91,
+      "bbox": [
+        395,
+        452,
+        82,
+        30
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HOT BAR",
+      "confidence": 79.73,
+      "bbox": [
+        27,
+        473,
+        88,
+        27
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.9415 89.99 /10 89.39 T",
+      "confidence": 72.28,
+      "bbox": [
+        48,
+        497,
+        430,
+        34
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tareweight0.11lb",
+      "confidence": 68.58,
+      "bbox": [
+        52,
+        522,
+        215,
+        29
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Sbtotal: 122.39",
+      "confidence": 76.55,
+      "bbox": [
+        139,
+        546,
+        318,
+        38
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net Sales: 122.39",
+      "confidence": 74.49,
+      "bbox": [
+        140,
+        572,
+        316,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.50x 80.80",
+      "confidence": 68.83,
+      "bbox": [
+        140,
+        597,
+        316,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Total: ss.19",
+      "confidence": 68.47,
+      "bbox": [
+        184,
+        621,
+        272,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold Itens:",
+      "confidence": 79.58,
+      "bbox": [
+        182,
+        646,
+        127,
+        31
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Pad:",
+      "confidence": 74.86,
+      "bbox": [
+        135,
+        670,
+        65,
+        32
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard 123.19",
+      "confidence": 73.75,
+      "bbox": [
+        138,
+        697,
+        318,
+        31
+      ]
+    },
+    {
+      "region": 21,
+      "text": "04/08/2019 15:53:20",
+      "confidence": 77.01,
+      "bbox": [
+        26,
+        718,
+        450,
+        33
+      ]
+    },
+    {
+      "region": 22,
+      "text": "WID:001893898 TID:",
+      "confidence": 62.53,
+      "bbox": [
+        25,
+        744,
+        377,
+        37
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 84.82,
+      "bbox": [
+        27,
+        770,
+        72,
+        27
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREDIT CARD",
+      "confidence": 75.52,
+      "bbox": [
+        193,
+        819,
+        127,
+        31
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PUROHASE",
+      "confidence": 69.59,
+      "bbox": [
+        191,
+        865,
+        97,
+        35
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CANO1: 00002925",
+      "confidence": 61.19,
+      "bbox": [
+        25,
+        916,
+        447,
+        31
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Ontp Card: Debit asterCard",
+      "confidence": 83.87,
+      "bbox": [
+        25,
+        942,
+        449,
+        30
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Onip Card ATD: 40000000041010",
+      "confidence": 77.04,
+      "bbox": [
+        26,
+        967,
+        447,
+        29
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ATC: 0206",
+      "confidence": 69.73,
+      "bbox": [
+        26,
+        990,
+        446,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "DE524908A030CAF1",
+      "confidence": 80.22,
+      "bbox": [
+        294,
+        1020,
+        180,
+        25
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TS1:E800 ARC:NZUDTY",
+      "confidence": 65.63,
+      "bbox": [
+        28,
+        1038,
+        447,
+        35
+      ]
+    },
+    {
+      "region": 32,
+      "text": "500100364",
+      "confidence": 85.98,
+      "bbox": [
+        371,
+        1070,
+        105,
+        26
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Aoproval Code:",
+      "confidence": 74.31,
+      "bbox": [
+        26,
+        1089,
+        158,
+        30
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Eniry Hethod: Ontet less",
+      "confidence": 76.09,
+      "bbox": [
+        26,
+        1115,
+        451,
+        34
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Kode: Issuer",
+      "confidence": 74.12,
+      "bbox": [
+        24,
+        1139,
+        452,
+        37
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALEANOLUNT 120.19",
+      "confidence": 65.31,
+      "bbox": [
+        26,
+        1188,
+        451,
+        35
+      ]
+    },
+    {
+      "region": 37,
+      "text": "APPROVED BYISSUER",
+      "confidence": 84.02,
+      "bbox": [
+        138,
+        1213,
+        203,
+        31
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Save110 onyaur rext s20purchise hen",
+      "confidence": 76.68,
+      "bbox": [
+        45,
+        1363,
+        440,
+        31
+      ]
+    },
+    {
+      "region": 39,
+      "text": "yau sig-ip foro free Aaaron Prine trial",
+      "confidence": 73.19,
+      "bbox": [
+        36,
+        1388,
+        459,
+        29
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Earn Ss Badk at WoleFoods Kerket",
+      "confidence": 74.76,
+      "bbox": [
+        69,
+        1461,
+        380,
+        28
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Dith the Aauron Priee Reaards Visa.",
+      "confidence": 68.75,
+      "bbox": [
+        68,
+        1484,
+        392,
+        33
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Learnsoreat asazon.con/azurvlsa",
+      "confidence": 77.15,
+      "bbox": [
+        71,
+        1512,
+        390,
+        28
+      ]
+    },
+    {
+      "region": 43,
+      "text": "HONASYOURSOPINGDPERIENCE?",
+      "confidence": 78.67,
+      "bbox": [
+        79,
+        1582,
+        370,
+        28
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Goto:http:llew.ta.con/teedad",
+      "confidence": 72.69,
+      "bbox": [
+        75,
+        1608,
+        378,
+        26
+      ]
+    },
+    {
+      "region": 45,
+      "text": "ENTER FOR AOANCE TO WINA SSO GIFT CARO",
+      "confidence": 83.3,
+      "bbox": [
+        31,
+        1631,
+        467,
+        26
+      ]
+    },
+    {
+      "region": 46,
+      "text": "(2187757)10044",
+      "confidence": 81.74,
+      "bbox": [
+        176,
+        1680,
+        169,
+        25
+      ]
+    },
+    {
+      "region": 47,
+      "text": "201.8077.04/08/2019.03:53.pm",
+      "confidence": 75.1,
+      "bbox": [
+        109,
+        1703,
+        312,
+        29
+      ]
+    },
+    {
+      "region": 48,
+      "text": "Thaks for shoolro at wole Foots Harket",
+      "confidence": 73.2,
+      "bbox": [
+        38,
+        1844,
+        454,
+        28
+      ]
+    },
+    {
+      "region": 49,
+      "text": "wrolefoodarket.cos",
+      "confidence": 82.47,
+      "bbox": [
+        152,
+        1870,
+        226,
+        28
+      ]
+    }
+  ]
+}

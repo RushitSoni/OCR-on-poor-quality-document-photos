@@ -1,0 +1,262 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 15.4,
+      "brightness": 254.0,
+      "shade": 44.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [
+      "shadow",
+      "sharpen"
+    ],
+    "time_s": 0.267
+  },
+  "text": "JOSEPHPUB Olaf Wirkler Josephstrasse44-45\n\n04177 Leipzig\n\nGaststatte Recruno-Nr.67451 19:12-203 22:02 1-2 EsbedlenteSieKeliner2 Arttkel Prets HBRATKARTOFFELN 31,80 b IANESS 101,40 E0.331 10,50a\n\n12 Y.4cl 2:98 :\n\n1,50b 221,30 29.44 BAR-Zahlurg Wledersehen!\n\ncajosephr-pub.de tapllchgeoftnet!",
+  "text_raw": "JOSEPHPUB\nOlaf Wirkler\nJosephstrasse44-45\n04177 Leipzig\nGaststatte\nRecruno-Nr.67451\n19:12-203 22:02 1-2\nEsbedlenteSieKeliner2\nArttkel Prets\nHBRATKARTOFFELN 31,80 b\nIANESS 101,40\nE0.331 10,50a\n12 Y.4cl 2:98 :\n1,50b\n221,30\n29.44\nBAR-Zahlurg\nWledersehen!\ncajosephr-pub.de tapllchgeoftnet!",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": 75.49,
+  "ocr_time_s": 3.183,
+  "prep_time_s": 0.267,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPHPUB",
+      "confidence": 76.93,
+      "bbox": [
+        27,
+        26,
+        127,
+        54
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Wirkler",
+      "confidence": 79.81,
+      "bbox": [
+        27,
+        78,
+        153,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Josephstrasse44-45",
+      "confidence": 75.8,
+      "bbox": [
+        34,
+        122,
+        253,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177 Leipzig",
+      "confidence": 81.22,
+      "bbox": [
+        28,
+        172,
+        164,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 85.55,
+      "bbox": [
+        27,
+        221,
+        126,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Recruno-Nr.67451",
+      "confidence": 74.36,
+      "bbox": [
+        27,
+        291,
+        218,
+        31
+      ]
+    },
+    {
+      "region": 7,
+      "text": "19:12-203 22:02 1-2",
+      "confidence": 64.79,
+      "bbox": [
+        24,
+        334,
+        299,
+        63
+      ]
+    },
+    {
+      "region": 8,
+      "text": "EsbedlenteSieKeliner2",
+      "confidence": 86.58,
+      "bbox": [
+        28,
+        410,
+        301,
+        29
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Arttkel Prets",
+      "confidence": 72.4,
+      "bbox": [
+        27,
+        454,
+        441,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "HBRATKARTOFFELN 31,80 b",
+      "confidence": 79.5,
+      "bbox": [
+        27,
+        505,
+        461,
+        31
+      ]
+    },
+    {
+      "region": 11,
+      "text": "IANESS 101,40",
+      "confidence": 75.45,
+      "bbox": [
+        152,
+        646,
+        322,
+        36
+      ]
+    },
+    {
+      "region": 12,
+      "text": "E0.331 10,50a",
+      "confidence": 70.05,
+      "bbox": [
+        132,
+        694,
+        358,
+        33
+      ]
+    },
+    {
+      "region": 13,
+      "text": "12 Y.4cl 2:98 :",
+      "confidence": 65.11,
+      "bbox": [
+        135,
+        740,
+        361,
+        61
+      ]
+    },
+    {
+      "region": 14,
+      "text": "1,50b",
+      "confidence": 67.75,
+      "bbox": [
+        410,
+        810,
+        81,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "221,30",
+      "confidence": 74.87,
+      "bbox": [
+        383,
+        860,
+        87,
+        58
+      ]
+    },
+    {
+      "region": 16,
+      "text": "29.44",
+      "confidence": 75.94,
+      "bbox": [
+        206,
+        983,
+        70,
+        22
+      ]
+    },
+    {
+      "region": 17,
+      "text": "BAR-Zahlurg",
+      "confidence": 81.11,
+      "bbox": [
+        25,
+        1025,
+        139,
+        36
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Wledersehen!",
+      "confidence": 83.24,
+      "bbox": [
+        252,
+        1148,
+        161,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "cajosephr-pub.de tapllchgeoftnet!",
+      "confidence": 63.91,
+      "bbox": [
+        64,
+        1196,
+        422,
+        30
+      ]
+    }
+  ]
+}

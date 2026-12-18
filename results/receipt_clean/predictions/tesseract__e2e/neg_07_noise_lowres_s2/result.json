@@ -1,0 +1,294 @@
+{
+  "image_id": "neg_07_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "unsaturated",
+    "corners": [
+      [
+        166.8,
+        25.4
+      ],
+      [
+        530.3,
+        34.4
+      ],
+      [
+        510.5,
+        832.0
+      ],
+      [
+        147.1,
+        823.1
+      ]
+    ],
+    "quality": {
+      "blur": 1274.3,
+      "brightness": 253.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.154
+  },
+  "text": "dean and david HH Jungfernstieg Gnbl Ballindamm 40\n\n20095 Hamburg\n\nUst.-Id. :DE 282311424 Rechnungsnummer: 164109 Rechnungsdatum: 20.02.2019 19:03:24 Ausrufnummer : 295 Pagernumer 6 Es bediente Sie Alisa Steuersatz Netto MwSt Brutto 19% Must 9,20 1,75 10,95 Wir danken fir Ihren Besuch!\n\nYEAR RIGHT!\n\nEinmaliger Keanenlern-Haball aul Deine Saltkur be. uns un Webshop\n\n3 ‘Gullig bis 30.03.19 fur do erste Bestel lung, auc in\n\n2 Onticeshop eimioebar, so \\anga dul Vorrat reicnt",
+  "text_raw": "dean and david HH Jungfernstieg Gnbl\nBallindamm 40\n20095 Hamburg\npeatsiitettterttetsrttces etc: cede et ts\nUst.-Id. :DE 282311424\n+### RECHNUNG +++\nRechnungsnummer: 164109\nRechnungsdatum: 20.02.2019 19:03:24\nAusrufnummer : 295\nPagernumer 6\nEs bediente Sie Alisa\nSteuersatz Netto MwSt Brutto\n19% Must 9,20 1,75 10,95\nWir danken fir Ihren Besuch!\nYEAR RIGHT!\nEinmaliger Keanenlern-Haball\naul Deine Saltkur be. uns un Webshop\n‘ deansnddavid.de/snop\n:\n3 ‘Gullig bis 30.03.19 fur do erste Bestel lung, auc in\n2 Onticeshop eimioebar, so \\anga dul Vorrat reicnt\n6d9cat 78bebaf95925c79527d6e6655",
+  "n_regions": 22,
+  "n_accepted": 17,
+  "n_rejected": 5,
+  "mean_conf": 77.6,
+  "ocr_time_s": 0.824,
+  "prep_time_s": 0.154,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg Gnbl",
+      "confidence": 78.83,
+      "bbox": [
+        79,
+        32,
+        580,
+        69
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindamm 40",
+      "confidence": 93.0,
+      "bbox": [
+        256,
+        137,
+        209,
+        31
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 89.0,
+      "bbox": [
+        273,
+        178,
+        207,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "peatsiitettterttetsrttces etc: cede et ts",
+      "confidence": 24.4,
+      "bbox": [
+        80,
+        208,
+        578,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id. :DE 282311424",
+      "confidence": 56.0,
+      "bbox": [
+        192,
+        255,
+        336,
+        43
+      ]
+    },
+    {
+      "region": 6,
+      "text": "+### RECHNUNG +++",
+      "confidence": 36.0,
+      "bbox": [
+        227,
+        300,
+        283,
+        26
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 80.0,
+      "bbox": [
+        31,
+        378,
+        368,
+        34
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 20.02.2019 19:03:24",
+      "confidence": 79.0,
+      "bbox": [
+        31,
+        418,
+        561,
+        35
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer : 295",
+      "confidence": 88.0,
+      "bbox": [
+        32,
+        494,
+        383,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernumer 6",
+      "confidence": 69.0,
+      "bbox": [
+        32,
+        541,
+        351,
+        64
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie Alisa",
+      "confidence": 94.25,
+      "bbox": [
+        33,
+        602,
+        333,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 92.0,
+      "bbox": [
+        32,
+        882,
+        668,
+        29
+      ]
+    },
+    {
+      "region": 13,
+      "text": "19% Must 9,20 1,75 10,95",
+      "confidence": 94.0,
+      "bbox": [
+        51,
+        921,
+        649,
+        33
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Wir danken fir Ihren Besuch!",
+      "confidence": 87.4,
+      "bbox": [
+        144,
+        1000,
+        442,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "YEAR RIGHT!",
+      "confidence": 92.5,
+      "bbox": [
+        93,
+        1193,
+        301,
+        79
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Einmaliger Keanenlern-Haball",
+      "confidence": 53.0,
+      "bbox": [
+        91,
+        1294,
+        314,
+        22
+      ]
+    },
+    {
+      "region": 17,
+      "text": "aul Deine Saltkur be. uns un Webshop",
+      "confidence": 65.86,
+      "bbox": [
+        91,
+        1318,
+        385,
+        21
+      ]
+    },
+    {
+      "region": 18,
+      "text": "‘ deansnddavid.de/snop",
+      "confidence": 32.5,
+      "bbox": [
+        33,
+        1343,
+        287,
+        27
+      ]
+    },
+    {
+      "region": 19,
+      "text": ":",
+      "confidence": 39.0,
+      "bbox": [
+        33,
+        1374,
+        7,
+        8
+      ]
+    },
+    {
+      "region": 20,
+      "text": "3 ‘Gullig bis 30.03.19 fur do erste Bestel lung, auc in",
+      "confidence": 54.55,
+      "bbox": [
+        33,
+        1384,
+        533,
+        23
+      ]
+    },
+    {
+      "region": 21,
+      "text": "2 Onticeshop eimioebar, so \\anga dul Vorrat reicnt",
+      "confidence": 52.88,
+      "bbox": [
+        33,
+        1409,
+        491,
+        23
+      ]
+    },
+    {
+      "region": 22,
+      "text": "6d9cat 78bebaf95925c79527d6e6655",
+      "confidence": 23.5,
+      "bbox": [
+        176,
+        1555,
+        378,
+        24
+      ]
+    }
+  ]
+}

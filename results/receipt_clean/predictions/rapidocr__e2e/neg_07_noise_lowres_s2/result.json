@@ -1,0 +1,338 @@
+{
+  "image_id": "neg_07_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "unsaturated",
+    "corners": [
+      [
+        166.8,
+        25.4
+      ],
+      [
+        530.3,
+        34.4
+      ],
+      [
+        510.5,
+        832.0
+      ],
+      [
+        147.1,
+        823.1
+      ]
+    ],
+    "quality": {
+      "blur": 1274.3,
+      "brightness": 253.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.154
+  },
+  "text": "dean and david H Jungfernstieg GmbH Bal7indamm40 20095Hamburg Ust.-1d.:DE282311424 ***+ RECHNUNG +*++ Rechnungsnummer:164109 Rechnungsdatum:20.02.201919:03:24 Ausrufnummer: 295 Pagernummer: Es bediente Sie Alisa # 9\n\n1 xLachs Avocado Bowl 10,95\n\nRechnungsbetrag EUR 10.95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1.75 10,95 Wir danken fur IhrenBesuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT! Rabatlcode Dan\n\n[Page number: 166]\n\nEinmaligerKenntnlerin-Raban auf Ceine Saitkun be uns ly Webshc deansnddavid.de/snop 3ullugbic30c319tu5ioursieBasrellung.nurim Ontineshopelniocbar sabangader Vorral eicht 8d9ca178be6sf95925c79527d6e6b655",
+  "text_raw": "dean and david H Jungfernstieg GmbH\nBal7indamm40\n20095Hamburg\nUst.-1d.:DE282311424\n***+ RECHNUNG +*++\nRechnungsnummer:164109\nRechnungsdatum:20.02.201919:03:24\nAusrufnummer: 295\nPagernummer:\nEs bediente Sie Alisa # 9\n1 xLachs Avocado Bowl 10,95\nRechnungsbetrag EUR 10.95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1.75 10,95\nWir danken fur IhrenBesuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT! Rabatlcode Dan\n166\nEinmaligerKenntnlerin-Raban\nauf Ceine Saitkun be uns ly Webshc\ndeansnddavid.de/snop\n3ullugbic30c319tu5ioursieBasrellung.nurim\nOntineshopelniocbar sabangader Vorral eicht\n8d9ca178be6sf95925c79527d6e6b655",
+  "n_regions": 26,
+  "n_accepted": 26,
+  "n_rejected": 0,
+  "mean_conf": 80.31,
+  "ocr_time_s": 2.568,
+  "prep_time_s": 0.154,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david H Jungfernstieg GmbH",
+      "confidence": 89.44,
+      "bbox": [
+        76,
+        26,
+        586,
+        75
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bal7indamm40",
+      "confidence": 81.88,
+      "bbox": [
+        254,
+        134,
+        216,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095Hamburg",
+      "confidence": 87.96,
+      "bbox": [
+        268,
+        172,
+        215,
+        43
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Ust.-1d.:DE282311424",
+      "confidence": 79.09,
+      "bbox": [
+        191,
+        259,
+        338,
+        30
+      ]
+    },
+    {
+      "region": 5,
+      "text": "***+ RECHNUNG +*++",
+      "confidence": 74.94,
+      "bbox": [
+        225,
+        300,
+        291,
+        27
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnungsnummer:164109",
+      "confidence": 93.9,
+      "bbox": [
+        27,
+        372,
+        376,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsdatum:20.02.201919:03:24",
+      "confidence": 94.37,
+      "bbox": [
+        28,
+        415,
+        565,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ausrufnummer: 295",
+      "confidence": 75.0,
+      "bbox": [
+        30,
+        492,
+        389,
+        41
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Pagernummer:",
+      "confidence": 88.08,
+      "bbox": [
+        25,
+        536,
+        205,
+        72
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Es bediente Sie Alisa # 9",
+      "confidence": 72.71,
+      "bbox": [
+        31,
+        596,
+        647,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1 xLachs Avocado Bowl 10,95",
+      "confidence": 81.56,
+      "bbox": [
+        65,
+        676,
+        643,
+        43
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Rechnungsbetrag EUR 10.95",
+      "confidence": 79.09,
+      "bbox": [
+        28,
+        756,
+        676,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Master 10,95",
+      "confidence": 80.1,
+      "bbox": [
+        25,
+        797,
+        682,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 80.19,
+      "bbox": [
+        29,
+        876,
+        677,
+        40
+      ]
+    },
+    {
+      "region": 15,
+      "text": "19% Mwst 9,20 1.75 10,95",
+      "confidence": 76.82,
+      "bbox": [
+        46,
+        913,
+        661,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Wir danken fur IhrenBesuch!",
+      "confidence": 87.42,
+      "bbox": [
+        145,
+        1000,
+        441,
+        31
+      ]
+    },
+    {
+      "region": 17,
+      "text": "START YOUR 25%",
+      "confidence": 71.86,
+      "bbox": [
+        88,
+        1099,
+        527,
+        87
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RABATT",
+      "confidence": 79.69,
+      "bbox": [
+        469,
+        1149,
+        170,
+        78
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIGHT! Rabatlcode Dan",
+      "confidence": 71.43,
+      "bbox": [
+        87,
+        1191,
+        511,
+        86
+      ]
+    },
+    {
+      "region": 20,
+      "text": "166",
+      "confidence": 58.18,
+      "bbox": [
+        512,
+        1257,
+        48,
+        34
+      ]
+    },
+    {
+      "region": 21,
+      "text": "EinmaligerKenntnlerin-Raban",
+      "confidence": 83.36,
+      "bbox": [
+        87,
+        1289,
+        321,
+        27
+      ]
+    },
+    {
+      "region": 22,
+      "text": "auf Ceine Saitkun be uns ly Webshc",
+      "confidence": 78.61,
+      "bbox": [
+        89,
+        1314,
+        391,
+        29
+      ]
+    },
+    {
+      "region": 23,
+      "text": "deansnddavid.de/snop",
+      "confidence": 90.28,
+      "bbox": [
+        87,
+        1338,
+        236,
+        31
+      ]
+    },
+    {
+      "region": 24,
+      "text": "3ullugbic30c319tu5ioursieBasrellung.nurim",
+      "confidence": 70.01,
+      "bbox": [
+        57,
+        1379,
+        511,
+        28
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Ontineshopelniocbar sabangader Vorral eicht",
+      "confidence": 74.9,
+      "bbox": [
+        51,
+        1404,
+        480,
+        28
+      ]
+    },
+    {
+      "region": 26,
+      "text": "8d9ca178be6sf95925c79527d6e6b655",
+      "confidence": 87.1,
+      "bbox": [
+        173,
+        1553,
+        381,
+        29
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "quality": {
+      "blur": 189.6,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 0.248
+  },
+  "text": "wloll oons n unnn inin mind hann tan nsc odd nanot",
+  "text_raw": "wloll oons\nn unnn\ninin mind\nhann tan nsc odd nanot",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 9.543,
+  "prep_time_s": 0.248,
+  "regions": [
+    {
+      "region": 1,
+      "text": "wloll oons",
+      "confidence": null,
+      "bbox": [
+        99,
+        41,
+        768,
+        123
+      ]
+    },
+    {
+      "region": 2,
+      "text": "n unnn",
+      "confidence": null,
+      "bbox": [
+        60,
+        928,
+        150,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "inin mind",
+      "confidence": null,
+      "bbox": [
+        39,
+        1550,
+        865,
+        70
+      ]
+    },
+    {
+      "region": 4,
+      "text": "hann tan nsc odd nanot",
+      "confidence": null,
+      "bbox": [
+        37,
+        1791,
+        853,
+        103
+      ]
+    }
+  ]
+}

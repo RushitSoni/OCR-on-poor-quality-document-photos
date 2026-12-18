@@ -1,0 +1,426 @@
+{
+  "image_id": "neg_01_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "colour",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1195.5,
+        94.7
+      ],
+      [
+        1193.0,
+        1986.6
+      ],
+      [
+        281.6,
+        1966.1
+      ]
+    ],
+    "quality": {
+      "blur": 11.9,
+      "brightness": 254.0,
+      "shade": 17.0,
+      "skew_deg": 0.0,
+      "width": 921
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.191
+  },
+  "text": "whole foods market pls slo al pessne foounmt dlra pecsons ca sno cotos cao clines oit at od uc olese s le aassic us oeese ur ster a cia oies i sootee g cet saless 6 cotite 6 sola palds astercara sse2 sihg onle cardidon mastuceo cald carg ade sioio deuass a refurns eautre ccalot o retuns on tces durchasco afier\n\n80 cars for soational intoraotion\n\ndlease isie to coaretuns pe te tetoers cve at ole fooos wanets ino pet frce nicoing tioo usie dore lcarn lore d5 cearon conrrinstings can s5 cso at sole fooes olin te learun priee deeares na lcan hore at oaaon feaies no las our sog giece co lob htlel collccoosa eme fo l crace o asso gift ceo 0o connon merones has lor hccoling dl hole fooos anet hocfooo aries cos",
+  "text_raw": "whole foods\nmarket\npls slo al\npessne foounmt dlra\npecsons ca sno\ncotos cao clines\noit at od uc olese s\nle aassic us oeese\nur ster a cia oies i\nsootee g\ncet saless 6\ncotite 6\nsola\npalds\nastercara sse2 sihg\nonle cardidon mastuceo\ncald carg ade sioio\ndeuass a refurns eautre ccalot\no retuns on tces durchasco afier\n80 cars for soational intoraotion\ndlease isie to coaretuns\npe te tetoers cve at ole fooos wanets\nino pet frce nicoing tioo usie dore\nlcarn lore d5 cearon conrrinstings\ncan s5 cso at sole fooes\nolin te learun priee deeares na\nlcan hore at oaaon feaies\nno las our sog giece\nco lob htlel collccoosa\neme fo l crace o asso gift ceo\n0o connon\nmerones\nhas lor hccoling dl hole fooos anet\nhocfooo aries cos",
+  "n_regions": 34,
+  "n_accepted": 34,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 18.338,
+  "prep_time_s": 0.191,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole foods",
+      "confidence": null,
+      "bbox": [
+        96,
+        30,
+        776,
+        125
+      ]
+    },
+    {
+      "region": 2,
+      "text": "market",
+      "confidence": null,
+      "bbox": [
+        298,
+        164,
+        366,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "pls slo al",
+      "confidence": null,
+      "bbox": [
+        376,
+        266,
+        235,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "pessne foounmt dlra",
+      "confidence": null,
+      "bbox": [
+        184,
+        261,
+        488,
+        96
+      ]
+    },
+    {
+      "region": 5,
+      "text": "pecsons ca sno",
+      "confidence": null,
+      "bbox": [
+        272,
+        351,
+        383,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "cotos cao clines",
+      "confidence": null,
+      "bbox": [
+        128,
+        381,
+        405,
+        61
+      ]
+    },
+    {
+      "region": 7,
+      "text": "oit at od uc olese s",
+      "confidence": null,
+      "bbox": [
+        22,
+        393,
+        798,
+        135
+      ]
+    },
+    {
+      "region": 8,
+      "text": "le aassic us oeese",
+      "confidence": null,
+      "bbox": [
+        27,
+        468,
+        506,
+        57
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ur ster a cia oies i",
+      "confidence": null,
+      "bbox": [
+        29,
+        401,
+        748,
+        302
+      ]
+    },
+    {
+      "region": 10,
+      "text": "sootee g",
+      "confidence": null,
+      "bbox": [
+        230,
+        528,
+        591,
+        89
+      ]
+    },
+    {
+      "region": 11,
+      "text": "cet saless 6",
+      "confidence": null,
+      "bbox": [
+        235,
+        606,
+        584,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "cotite 6",
+      "confidence": null,
+      "bbox": [
+        308,
+        624,
+        512,
+        156
+      ]
+    },
+    {
+      "region": 13,
+      "text": "sola",
+      "confidence": null,
+      "bbox": [
+        313,
+        697,
+        95,
+        46
+      ]
+    },
+    {
+      "region": 14,
+      "text": "palds",
+      "confidence": null,
+      "bbox": [
+        228,
+        740,
+        115,
+        48
+      ]
+    },
+    {
+      "region": 15,
+      "text": "astercara sse2 sihg",
+      "confidence": null,
+      "bbox": [
+        231,
+        787,
+        611,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "onle cardidon mastuceo",
+      "confidence": null,
+      "bbox": [
+        270,
+        824,
+        550,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "cald carg ade sioio",
+      "confidence": null,
+      "bbox": [
+        268,
+        867,
+        593,
+        54
+      ]
+    },
+    {
+      "region": 18,
+      "text": "deuass a refurns eautre ccalot",
+      "confidence": null,
+      "bbox": [
+        58,
+        930,
+        812,
+        52
+      ]
+    },
+    {
+      "region": 19,
+      "text": "o retuns on tces durchasco afier",
+      "confidence": null,
+      "bbox": [
+        104,
+        975,
+        732,
+        54
+      ]
+    },
+    {
+      "region": 20,
+      "text": "80 cars for soational intoraotion",
+      "confidence": null,
+      "bbox": [
+        104,
+        1018,
+        730,
+        51
+      ]
+    },
+    {
+      "region": 21,
+      "text": "dlease isie to coaretuns",
+      "confidence": null,
+      "bbox": [
+        164,
+        1065,
+        586,
+        43
+      ]
+    },
+    {
+      "region": 22,
+      "text": "pe te tetoers cve at ole fooos wanets",
+      "confidence": null,
+      "bbox": [
+        31,
+        1151,
+        864,
+        60
+      ]
+    },
+    {
+      "region": 23,
+      "text": "ino pet frce nicoing tioo usie dore",
+      "confidence": null,
+      "bbox": [
+        33,
+        1163,
+        873,
+        87
+      ]
+    },
+    {
+      "region": 24,
+      "text": "lcarn lore d5 cearon conrrinstings",
+      "confidence": null,
+      "bbox": [
+        79,
+        1243,
+        773,
+        50
+      ]
+    },
+    {
+      "region": 25,
+      "text": "can s5 cso at sole fooes",
+      "confidence": null,
+      "bbox": [
+        103,
+        1296,
+        565,
+        45
+      ]
+    },
+    {
+      "region": 26,
+      "text": "olin te learun priee deeares na",
+      "confidence": null,
+      "bbox": [
+        104,
+        1299,
+        734,
+        92
+      ]
+    },
+    {
+      "region": 27,
+      "text": "lcan hore at oaaon feaies",
+      "confidence": null,
+      "bbox": [
+        130,
+        1385,
+        671,
+        42
+      ]
+    },
+    {
+      "region": 28,
+      "text": "no las our sog giece",
+      "confidence": null,
+      "bbox": [
+        121,
+        1476,
+        692,
+        48
+      ]
+    },
+    {
+      "region": 29,
+      "text": "co lob htlel collccoosa",
+      "confidence": null,
+      "bbox": [
+        111,
+        1522,
+        701,
+        47
+      ]
+    },
+    {
+      "region": 30,
+      "text": "eme fo l crace o asso gift ceo",
+      "confidence": null,
+      "bbox": [
+        31,
+        1563,
+        878,
+        49
+      ]
+    },
+    {
+      "region": 31,
+      "text": "0o connon",
+      "confidence": null,
+      "bbox": [
+        156,
+        1608,
+        546,
+        46
+      ]
+    },
+    {
+      "region": 32,
+      "text": "merones",
+      "confidence": null,
+      "bbox": [
+        362,
+        1743,
+        212,
+        41
+      ]
+    },
+    {
+      "region": 33,
+      "text": "has lor hccoling dl hole fooos anet",
+      "confidence": null,
+      "bbox": [
+        42,
+        1793,
+        853,
+        55
+      ]
+    },
+    {
+      "region": 34,
+      "text": "hocfooo aries cos",
+      "confidence": null,
+      "bbox": [
+        257,
+        1832,
+        417,
+        54
+      ]
+    }
+  ]
+}

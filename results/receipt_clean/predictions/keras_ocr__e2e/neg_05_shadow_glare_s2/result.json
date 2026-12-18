@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 701.3,
+      "brightness": 254.0,
+      "shade": 127.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.189
+  },
+  "text": "trader joe scg o0 front street santa cruz ca 96060 store ho1s3 831 5475 01 40 open eacoam to guuopm datly t ale transaction wrap org soil thwest chick p5 99 cut fruitful miedlfy 16 o s3 99 items in trarns actionz ba lance to pay 59 90 mastercard s9 98 payment caf j purchiase transac talin clstomer copy debir masterca dd tttal miye contact less auth coder neakah fkkkakill 913 tids sckakbooo total purchase s99b please retain for your records n natalie store till trans date\n\n0195 3955 12 d901 2x3 18156\n\nthank you for shopping at trader joe s lil w traterines acuilt",
+  "text_raw": "trader joe scg\no0 front street\nsanta cruz ca 96060\nstore ho1s3 831 5475 01 40\nopen eacoam to guuopm datly\nt ale transaction\nwrap org soil thwest chick p5 99\ncut fruitful miedlfy 16 o s3 99\nitems in trarns actionz\nba lance to pay 59 90\nmastercard s9 98\npayment caf j purchiase transac talin\nclstomer copy\ndebir masterca dd tttal\nmiye contact less auth coder neakah\nfkkkakill 913 tids sckakbooo\ntotal purchase s99b\nplease retain for your records\nn natalie\nstore till trans date\n0195 3955 12 d901 2x3 18156\nthank you for shopping at\ntrader joe s\nlil w traterines acuilt",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 16.777,
+  "prep_time_s": 0.189,
+  "regions": [
+    {
+      "region": 1,
+      "text": "trader joe scg",
+      "confidence": null,
+      "bbox": [
+        71,
+        37,
+        841,
+        95
+      ]
+    },
+    {
+      "region": 2,
+      "text": "o0 front street",
+      "confidence": null,
+      "bbox": [
+        340,
+        291,
+        328,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa cruz ca 96060",
+      "confidence": null,
+      "bbox": [
+        136,
+        334,
+        607,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store ho1s3 831 5475 01 40",
+      "confidence": null,
+      "bbox": [
+        210,
+        375,
+        565,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "open eacoam to guuopm datly",
+      "confidence": null,
+      "bbox": [
+        162,
+        461,
+        583,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "t ale transaction",
+      "confidence": null,
+      "bbox": [
+        321,
+        547,
+        349,
+        46
+      ]
+    },
+    {
+      "region": 7,
+      "text": "wrap org soil thwest chick p5 99",
+      "confidence": null,
+      "bbox": [
+        76,
+        677,
+        861,
+        46
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cut fruitful miedlfy 16 o s3 99",
+      "confidence": null,
+      "bbox": [
+        76,
+        719,
+        861,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "items in trarns actionz",
+      "confidence": null,
+      "bbox": [
+        35,
+        809,
+        475,
+        43
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ba lance to pay 59 90",
+      "confidence": null,
+      "bbox": [
+        33,
+        850,
+        904,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mastercard s9 98",
+      "confidence": null,
+      "bbox": [
+        33,
+        891,
+        904,
+        48
+      ]
+    },
+    {
+      "region": 12,
+      "text": "payment caf j purchiase transac talin",
+      "confidence": null,
+      "bbox": [
+        99,
+        1020,
+        713,
+        47
+      ]
+    },
+    {
+      "region": 13,
+      "text": "clstomer copy",
+      "confidence": null,
+      "bbox": [
+        289,
+        1065,
+        285,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "debir masterca dd tttal",
+      "confidence": null,
+      "bbox": [
+        33,
+        1149,
+        904,
+        44
+      ]
+    },
+    {
+      "region": 15,
+      "text": "miye contact less auth coder neakah",
+      "confidence": null,
+      "bbox": [
+        31,
+        1189,
+        908,
+        90
+      ]
+    },
+    {
+      "region": 16,
+      "text": "fkkkakill 913 tids sckakbooo",
+      "confidence": null,
+      "bbox": [
+        142,
+        1233,
+        797,
+        45
+      ]
+    },
+    {
+      "region": 17,
+      "text": "total purchase s99b",
+      "confidence": null,
+      "bbox": [
+        35,
+        1276,
+        905,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please retain for your records",
+      "confidence": null,
+      "bbox": [
+        162,
+        1407,
+        647,
+        45
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n natalie",
+      "confidence": null,
+      "bbox": [
+        37,
+        1577,
+        214,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "store till trans date",
+      "confidence": null,
+      "bbox": [
+        54,
+        1605,
+        650,
+        57
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0195 3955 12 d901 2x3 18156",
+      "confidence": null,
+      "bbox": [
+        74,
+        1661,
+        844,
+        44
+      ]
+    },
+    {
+      "region": 22,
+      "text": "thank you for shopping at",
+      "confidence": null,
+      "bbox": [
+        224,
+        1744,
+        536,
+        48
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trader joe s",
+      "confidence": null,
+      "bbox": [
+        362,
+        1788,
+        261,
+        46
+      ]
+    },
+    {
+      "region": 24,
+      "text": "lil w traterines acuilt",
+      "confidence": null,
+      "bbox": [
+        295,
+        1835,
+        392,
+        42
+      ]
+    }
+  ]
+}

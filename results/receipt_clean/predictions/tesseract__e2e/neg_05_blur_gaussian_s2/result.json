@@ -1,0 +1,305 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.179
+  },
+  "text": "TRADER JOE'S @ Front Street Cul FRUITFUL MEDLEY 10 0 in Trare ct ton?\n\nPlease (item for yaw records TRANS. ATE",
+  "text_raw": "TRADER JOE'S\n@ Front Street\nSeva Crus, CA Fi\nStore #012) - 631-425-0140\nPte G:C ae TO 9:00PM DALY\n‘ALE TRACI ION\nwar ORG Sa Tees! Ole\nCul FRUITFUL MEDLEY 10 0\nin Trare ct ton?\nLy a\nSg te pe»\nmesterCa\nParete! Ch) PUMOUASE [RAC ON\n1. 10 COPY\nOFBIT maSliete D eeeeeeeeceeed yD\n* eeeeeeers ot)\niA ARO\nPlease (item for yaw records\nTRANS. ATE\n‘ BWHi2 W-01-7) 6:5\nHAMA YOR) FOR OMOPPING Al\nTRAOER JOE'S\nwe.traderjots.ce",
+  "n_regions": 23,
+  "n_accepted": 6,
+  "n_rejected": 17,
+  "mean_conf": 60.26,
+  "ocr_time_s": 0.929,
+  "prep_time_s": 0.179,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 50.5,
+      "bbox": [
+        70,
+        34,
+        844,
+        96
+      ]
+    },
+    {
+      "region": 2,
+      "text": "@ Front Street",
+      "confidence": 63.0,
+      "bbox": [
+        341,
+        293,
+        317,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Seva Crus, CA Fi",
+      "confidence": 42.25,
+      "bbox": [
+        138,
+        336,
+        600,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #012) - 631-425-0140",
+      "confidence": 46.0,
+      "bbox": [
+        213,
+        363,
+        558,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Pte G:C ae TO 9:00PM DALY",
+      "confidence": 35.17,
+      "bbox": [
+        162,
+        464,
+        577,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "‘ALE TRACI ION",
+      "confidence": 31.0,
+      "bbox": [
+        321,
+        546,
+        346,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "war ORG Sa Tees! Ole",
+      "confidence": 36.6,
+      "bbox": [
+        77,
+        680,
+        511,
+        40
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Cul FRUITFUL MEDLEY 10 0",
+      "confidence": 69.6,
+      "bbox": [
+        77,
+        722,
+        516,
+        40
+      ]
+    },
+    {
+      "region": 9,
+      "text": "in Trare ct ton?",
+      "confidence": 53.75,
+      "bbox": [
+        173,
+        806,
+        333,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ly a",
+      "confidence": 45.5,
+      "bbox": [
+        60,
+        805,
+        61,
+        91
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Sg te pe»",
+      "confidence": 47.67,
+      "bbox": [
+        143,
+        849,
+        187,
+        84
+      ]
+    },
+    {
+      "region": 12,
+      "text": "mesterCa",
+      "confidence": 24.0,
+      "bbox": [
+        34,
+        890,
+        174,
+        75
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Parete! Ch) PUMOUASE [RAC ON",
+      "confidence": 23.6,
+      "bbox": [
+        99,
+        1016,
+        711,
+        55
+      ]
+    },
+    {
+      "region": 14,
+      "text": "1. 10 COPY",
+      "confidence": 29.33,
+      "bbox": [
+        292,
+        1066,
+        278,
+        39
+      ]
+    },
+    {
+      "region": 15,
+      "text": "OFBIT maSliete D eeeeeeeeceeed yD",
+      "confidence": 17.8,
+      "bbox": [
+        35,
+        1143,
+        901,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "* eeeeeeers ot)",
+      "confidence": 26.0,
+      "bbox": [
+        35,
+        1237,
+        366,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "iA ARO",
+      "confidence": 31.0,
+      "bbox": [
+        40,
+        1279,
+        287,
+        40
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please (item for yaw records",
+      "confidence": 73.2,
+      "bbox": [
+        164,
+        1408,
+        643,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "TRANS. ATE",
+      "confidence": 51.5,
+      "bbox": [
+        426,
+        1621,
+        269,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "‘ BWHi2 W-01-7) 6:5",
+      "confidence": 35.0,
+      "bbox": [
+        293,
+        1664,
+        622,
+        40
+      ]
+    },
+    {
+      "region": 21,
+      "text": "HAMA YOR) FOR OMOPPING Al",
+      "confidence": 43.0,
+      "bbox": [
+        230,
+        1748,
+        526,
+        40
+      ]
+    },
+    {
+      "region": 22,
+      "text": "TRAOER JOE'S",
+      "confidence": 40.0,
+      "bbox": [
+        367,
+        1790,
+        254,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "we.traderjots.ce",
+      "confidence": 0.0,
+      "bbox": [
+        300,
+        1838,
+        387,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 662
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.165
+  },
+  "text": "STARBUCKS Jardn Road ColdBrew:v $44.0 BlueberryMuffin $20.0 Not Hot $0.0 Dine In $0.0 S5A.0 （$100.0 A.0 $36.0 Enjoya30-nirutefree Csl Wi-fi service by enterinotelovactivation cude.\n\nSstD:StaburkskWif1 KctivationCode:fkeefcs2 Kctiationcode1s cnlyvalidcn2019/01/10.\n\nvisit ww.cslvili.cte far are dstails.\n\n认2019/07/10富天使用效然码，吾明服技 Pleaserote that strtino 1May 2013.\n\nStartucks Crd balances vill epire trree yers after the dute of the lasttrarsxction.\n\nFarfurtur infatatian,pleasevisit crd.sta.boxs.con.rk 小2019年5小日起，量巴克就然特价 wau.aro.stabks.con.rk Coffee Corcepts Ctrocorg) Liaited 02006220892019/07/1012:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJardn Road\nColdBrew:v $44.0\nBlueberryMuffin\n$20.0\nNot Hot $0.0\nDine In $0.0\nS5A.0\n什款方大！\n（$100.0 A.0\n$36.0\nEnjoya30-nirutefree Csl Wi-fi service\nby enterinotelovactivation cude.\nSstD:StaburkskWif1\nKctivationCode:fkeefcs2\nKctiationcode1s cnlyvalidcn2019/01/10.\nvisit ww.cslvili.cte far are dstails.\n认2019/07/10富天使用效然码，吾明服技\nPleaserote that strtino 1May 2013.\nStartucks Crd balances vill epire\ntrree yers after the dute of the\nlasttrarsxction.\nFarfurtur infatatian,pleasevisit\ncrd.sta.boxs.con.rk\n小2019年5小日起，量巴克就然特价\nwau.aro.stabks.con.rk\nCoffee Corcepts Ctrocorg) Liaited\n02006220892019/07/1012:36 4422/1008852",
+  "n_regions": 28,
+  "n_accepted": 27,
+  "n_rejected": 1,
+  "mean_conf": 74.09,
+  "ocr_time_s": 3.556,
+  "prep_time_s": 0.165,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 87.91,
+      "bbox": [
+        211,
+        91,
+        413,
+        51
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jardn Road",
+      "confidence": 70.32,
+      "bbox": [
+        236,
+        180,
+        164,
+        43
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 76.36,
+      "bbox": [
+        95,
+        245,
+        545,
+        68
+      ]
+    },
+    {
+      "region": 4,
+      "text": "BlueberryMuffin",
+      "confidence": 93.02,
+      "bbox": [
+        91,
+        351,
+        462,
+        64
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 74.92,
+      "bbox": [
+        487,
+        413,
+        154,
+        69
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 79.06,
+      "bbox": [
+        142,
+        480,
+        502,
+        74
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 77.25,
+      "bbox": [
+        150,
+        551,
+        493,
+        68
+      ]
+    },
+    {
+      "region": 8,
+      "text": "S5A.0",
+      "confidence": 52.42,
+      "bbox": [
+        560,
+        720,
+        81,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "什款方大！",
+      "confidence": 57.05,
+      "bbox": [
+        17,
+        830,
+        135,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "（$100.0 A.0",
+      "confidence": 69.22,
+      "bbox": [
+        15,
+        855,
+        627,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "$36.0",
+      "confidence": 75.71,
+      "bbox": [
+        559,
+        889,
+        83,
+        43
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Enjoya30-nirutefree Csl Wi-fi service",
+      "confidence": 79.38,
+      "bbox": [
+        41,
+        1028,
+        568,
+        37
+      ]
+    },
+    {
+      "region": 13,
+      "text": "by enterinotelovactivation cude.",
+      "confidence": 79.77,
+      "bbox": [
+        84,
+        1064,
+        478,
+        33
+      ]
+    },
+    {
+      "region": 14,
+      "text": "SstD:StaburkskWif1",
+      "confidence": 65.57,
+      "bbox": [
+        169,
+        1161,
+        313,
+        38
+      ]
+    },
+    {
+      "region": 15,
+      "text": "KctivationCode:fkeefcs2",
+      "confidence": 69.51,
+      "bbox": [
+        157,
+        1197,
+        354,
+        36
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Kctiationcode1s cnlyvalidcn2019/01/10.",
+      "confidence": 71.88,
+      "bbox": [
+        17,
+        1262,
+        614,
+        38
+      ]
+    },
+    {
+      "region": 17,
+      "text": "visit ww.cslvili.cte far are dstails.",
+      "confidence": 77.88,
+      "bbox": [
+        45,
+        1300,
+        546,
+        31
+      ]
+    },
+    {
+      "region": 18,
+      "text": "认2019/07/10富天使用效然码，吾明服技",
+      "confidence": 55.21,
+      "bbox": [
+        47,
+        1332,
+        548,
+        33
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Pleaserote that strtino 1May 2013.",
+      "confidence": 75.79,
+      "bbox": [
+        73,
+        1462,
+        517,
+        36
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Startucks Crd balances vill epire",
+      "confidence": 82.66,
+      "bbox": [
+        74,
+        1497,
+        495,
+        35
+      ]
+    },
+    {
+      "region": 21,
+      "text": "trree yers after the dute of the",
+      "confidence": 78.28,
+      "bbox": [
+        103,
+        1532,
+        463,
+        33
+      ]
+    },
+    {
+      "region": 22,
+      "text": "lasttrarsxction.",
+      "confidence": 80.49,
+      "bbox": [
+        214,
+        1565,
+        239,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Farfurtur infatatian,pleasevisit",
+      "confidence": 82.55,
+      "bbox": [
+        72,
+        1597,
+        523,
+        35
+      ]
+    },
+    {
+      "region": 24,
+      "text": "crd.sta.boxs.con.rk",
+      "confidence": 75.37,
+      "bbox": [
+        185,
+        1633,
+        299,
+        33
+      ]
+    },
+    {
+      "region": 25,
+      "text": "小2019年5小日起，量巴克就然特价",
+      "confidence": 52.58,
+      "bbox": [
+        92,
+        1695,
+        473,
+        35
+      ]
+    },
+    {
+      "region": 26,
+      "text": "wau.aro.stabks.con.rk",
+      "confidence": 61.71,
+      "bbox": [
+        105,
+        1764,
+        432,
+        34
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Coffee Corcepts Ctrocorg) Liaited",
+      "confidence": 72.08,
+      "bbox": [
+        73,
+        1828,
+        496,
+        34
+      ]
+    },
+    {
+      "region": 28,
+      "text": "02006220892019/07/1012:36 4422/1008852",
+      "confidence": 83.52,
+      "bbox": [
+        19,
+        1862,
+        618,
+        34
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.257
+  },
+  "text": "ss s ss st se o",
+  "text_raw": "ss s\nss st\nse\no",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 9.815,
+  "prep_time_s": 0.257,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ss s",
+      "confidence": null,
+      "bbox": [
+        84,
+        34,
+        856,
+        98
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ss st",
+      "confidence": null,
+      "bbox": [
+        347,
+        554,
+        255,
+        35
+      ]
+    },
+    {
+      "region": 3,
+      "text": "se",
+      "confidence": null,
+      "bbox": [
+        170,
+        1414,
+        138,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "o",
+      "confidence": null,
+      "bbox": [
+        892,
+        1676,
+        39,
+        28
+      ]
+    }
+  ]
+}

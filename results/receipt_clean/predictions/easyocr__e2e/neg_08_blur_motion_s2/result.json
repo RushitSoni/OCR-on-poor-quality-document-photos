@@ -1,0 +1,129 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.88,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.177
+  },
+  "text": "",
+  "text_raw": "#raamuca#\n#nm Aam\nQolcay( 044,0\n@llryrnyy Nurib\nN! HAde N,\nIo NPL,0\nRhihi",
+  "n_regions": 7,
+  "n_accepted": 0,
+  "n_rejected": 7,
+  "mean_conf": null,
+  "ocr_time_s": 6.992,
+  "prep_time_s": 0.177,
+  "regions": [
+    {
+      "region": 1,
+      "text": "#raamuca#",
+      "confidence": 2.86,
+      "bbox": [
+        207,
+        77,
+        433,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "#nm Aam",
+      "confidence": 11.15,
+      "bbox": [
+        239,
+        177,
+        170,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Qolcay( 044,0",
+      "confidence": 14.07,
+      "bbox": [
+        92,
+        234,
+        556,
+        82
+      ]
+    },
+    {
+      "region": 4,
+      "text": "@llryrnyy Nurib",
+      "confidence": 9.04,
+      "bbox": [
+        92,
+        321,
+        540,
+        173
+      ]
+    },
+    {
+      "region": 5,
+      "text": "N! HAde N,",
+      "confidence": 14.46,
+      "bbox": [
+        137,
+        465,
+        478,
+        162
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Io NPL,0",
+      "confidence": 5.13,
+      "bbox": [
+        290,
+        542,
+        356,
+        74
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rhihi",
+      "confidence": 35.46,
+      "bbox": [
+        43,
+        1029,
+        78,
+        38
+      ]
+    }
+  ]
+}

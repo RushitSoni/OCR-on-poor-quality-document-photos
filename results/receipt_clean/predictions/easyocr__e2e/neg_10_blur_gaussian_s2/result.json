@@ -1,0 +1,558 @@
+{
+  "image_id": "neg_10_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.987,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        89.6
+      ],
+      [
+        1047.0,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        496.6,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 8.8,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 610
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.175
+  },
+  "text": "Eine 0 Ablotal D 33",
+  "text_raw": "H RFM \"\nbabueu\nL\n(35Tio\n02 0ia Fio C\nTr Bat\n1 \"2d Piata \"0\nEd E\necctu\nMean 18\nOMAL\nEine 0\nONcal 7 8\nJD 1\nPiaro I\nEd24\n@rr-In\nO4T 0\"\nBocid\nRo M Jai0\nAblotal D 33\nI\nIcal 30\nt: 30\nKmmnan\nLucrnCCI\n\"douela\nCnatle\n5 D Rasidcko\nALLLLLL49O\nEdile m\nRrfiw\nar tadiad (4817\nIcaiado\" itt\nYadreta 08 479ut piato .\n\"inin ? &n.@ {0\na eett cO4teerach\n45' Cor\nTe 081-8 0\n'4l Ore I relned {0\nReces Fe t caDn c0t{0\neatigidalim In U0 480\nDin {2l4 en\nCeo Fuar \"njm gletialg\nPu coa\nOste 6 1",
+  "n_regions": 46,
+  "n_accepted": 2,
+  "n_rejected": 44,
+  "mean_conf": 53.33,
+  "ocr_time_s": 16.158,
+  "prep_time_s": 0.175,
+  "regions": [
+    {
+      "region": 1,
+      "text": "H RFM \"",
+      "confidence": 7.76,
+      "bbox": [
+        232,
+        26,
+        202,
+        56
+      ]
+    },
+    {
+      "region": 2,
+      "text": "babueu",
+      "confidence": 0.55,
+      "bbox": [
+        184,
+        106,
+        280,
+        54
+      ]
+    },
+    {
+      "region": 3,
+      "text": "L",
+      "confidence": 17.35,
+      "bbox": [
+        227,
+        153,
+        122,
+        36
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(35Tio",
+      "confidence": 5.59,
+      "bbox": [
+        233,
+        175,
+        186,
+        42
+      ]
+    },
+    {
+      "region": 5,
+      "text": "02 0ia Fio C",
+      "confidence": 5.72,
+      "bbox": [
+        16,
+        228,
+        556,
+        73
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Tr Bat",
+      "confidence": 5.09,
+      "bbox": [
+        114,
+        257,
+        442,
+        41
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 \"2d Piata \"0",
+      "confidence": 47.16,
+      "bbox": [
+        66,
+        306,
+        518,
+        79
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ed E",
+      "confidence": 37.3,
+      "bbox": [
+        134,
+        338,
+        206,
+        72
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ecctu",
+      "confidence": 3.6,
+      "bbox": [
+        136,
+        398,
+        182,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Mean 18",
+      "confidence": 20.08,
+      "bbox": [
+        132,
+        424,
+        450,
+        34
+      ]
+    },
+    {
+      "region": 11,
+      "text": "OMAL",
+      "confidence": 10.21,
+      "bbox": [
+        132,
+        452,
+        176,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Eine 0",
+      "confidence": 50.6,
+      "bbox": [
+        91,
+        473,
+        449,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ONcal 7 8",
+      "confidence": 32.52,
+      "bbox": [
+        132,
+        477,
+        451,
+        116
+      ]
+    },
+    {
+      "region": 14,
+      "text": "JD 1",
+      "confidence": 8.31,
+      "bbox": [
+        91,
+        529,
+        453,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Piaro I",
+      "confidence": 16.04,
+      "bbox": [
+        90,
+        558,
+        458,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Ed24",
+      "confidence": 11.69,
+      "bbox": [
+        131,
+        585,
+        202,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "@rr-In",
+      "confidence": 6.69,
+      "bbox": [
+        132,
+        612,
+        202,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "O4T 0\"",
+      "confidence": 4.53,
+      "bbox": [
+        132,
+        640,
+        148,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Bocid",
+      "confidence": 0.21,
+      "bbox": [
+        134,
+        668,
+        184,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Ro M Jai0",
+      "confidence": 5.73,
+      "bbox": [
+        92,
+        694,
+        490,
+        34
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Ablotal D 33",
+      "confidence": 56.06,
+      "bbox": [
+        244,
+        745,
+        339,
+        64
+      ]
+    },
+    {
+      "region": 22,
+      "text": "I",
+      "confidence": 14.67,
+      "bbox": [
+        244,
+        776,
+        50,
+        28
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Ical 30",
+      "confidence": 40.94,
+      "bbox": [
+        238,
+        802,
+        346,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "t: 30",
+      "confidence": 34.76,
+      "bbox": [
+        236,
+        882,
+        348,
+        54
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Kmmnan",
+      "confidence": 2.54,
+      "bbox": [
+        241,
+        929,
+        244,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "LucrnCCI",
+      "confidence": 0.41,
+      "bbox": [
+        242,
+        958,
+        214,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "\"douela",
+      "confidence": 8.21,
+      "bbox": [
+        241,
+        983,
+        272,
+        38
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Cnatle",
+      "confidence": 3.58,
+      "bbox": [
+        86,
+        1035,
+        163,
+        37
+      ]
+    },
+    {
+      "region": 29,
+      "text": "5 D Rasidcko",
+      "confidence": 6.45,
+      "bbox": [
+        15,
+        1030,
+        305,
+        101
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ALLLLLL49O",
+      "confidence": 5.56,
+      "bbox": [
+        94,
+        1094,
+        200,
+        32
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Edile m",
+      "confidence": 6.6,
+      "bbox": [
+        222,
+        1195,
+        185,
+        64
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Rrfiw",
+      "confidence": 9.35,
+      "bbox": [
+        208,
+        1252,
+        210,
+        56
+      ]
+    },
+    {
+      "region": 33,
+      "text": "ar tadiad (4817",
+      "confidence": 0.28,
+      "bbox": [
+        103,
+        1303,
+        432,
+        37
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Icaiado\" itt",
+      "confidence": 0.25,
+      "bbox": [
+        127,
+        1327,
+        396,
+        41
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Yadreta 08 479ut piato .",
+      "confidence": 0.8,
+      "bbox": [
+        114,
+        1356,
+        415,
+        37
+      ]
+    },
+    {
+      "region": 36,
+      "text": "\"inin ? &n.@ {0",
+      "confidence": 3.98,
+      "bbox": [
+        171,
+        1385,
+        284,
+        36
+      ]
+    },
+    {
+      "region": 37,
+      "text": "a eett cO4teerach",
+      "confidence": 10.67,
+      "bbox": [
+        142,
+        1414,
+        352,
+        28
+      ]
+    },
+    {
+      "region": 38,
+      "text": "45' Cor",
+      "confidence": 17.12,
+      "bbox": [
+        216,
+        1458,
+        168,
+        73
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Te 081-8 0",
+      "confidence": 8.59,
+      "bbox": [
+        134,
+        1492,
+        376,
+        32
+      ]
+    },
+    {
+      "region": 40,
+      "text": "'4l Ore I relned {0",
+      "confidence": 6.69,
+      "bbox": [
+        118,
+        1546,
+        406,
+        32
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Reces Fe t caDn c0t{0",
+      "confidence": 1.36,
+      "bbox": [
+        128,
+        1574,
+        380,
+        30
+      ]
+    },
+    {
+      "region": 42,
+      "text": "eatigidalim In U0 480",
+      "confidence": 0.3,
+      "bbox": [
+        114,
+        1596,
+        379,
+        37
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Din {2l4 en",
+      "confidence": 8.71,
+      "bbox": [
+        184,
+        1704,
+        267,
+        32
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Ceo Fuar \"njm gletialg",
+      "confidence": 2.15,
+      "bbox": [
+        78,
+        1731,
+        499,
+        36
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Pu coa",
+      "confidence": 14.41,
+      "bbox": [
+        207,
+        1755,
+        229,
+        36
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Oste 6 1",
+      "confidence": 37.11,
+      "bbox": [
+        214,
+        1835,
+        223,
+        65
+      ]
+    }
+  ]
+}

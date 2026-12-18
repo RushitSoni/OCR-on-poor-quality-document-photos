@@ -1,0 +1,272 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "quality": {
+      "blur": 7.5,
+      "brightness": 254.0,
+      "shade": 9.0,
+      "skew_deg": 0.0,
+      "width": 870
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.166
+  },
+  "text": "",
+  "text_raw": "enad Gvid HH brefenstieg & i\nuilima 0\nT0s @a\nMed d Eiin\nReonenarzt : 14ig\nRann t: 0.0.719 19.01724\nLniner :\nBi;\nUediee Sie4iiu\nLdsAk 0.3\nRan*ln9 0a 10.95\nRestet 10.3\nEaeaae\nSertuu Btto ento\nI9at 9 20 1;s 10.$\nUlr dam Iu Ihm Beacl\nStArT  YouR 25*\nRaBATT\nYEAR RIghT!\nBaa Khes",
+  "n_regions": 20,
+  "n_accepted": 0,
+  "n_rejected": 20,
+  "mean_conf": null,
+  "ocr_time_s": 11.205,
+  "prep_time_s": 0.166,
+  "regions": [
+    {
+      "region": 1,
+      "text": "enad Gvid HH brefenstieg & i",
+      "confidence": 1.64,
+      "bbox": [
+        80,
+        29,
+        716,
+        98
+      ]
+    },
+    {
+      "region": 2,
+      "text": "uilima 0",
+      "confidence": 19.95,
+      "bbox": [
+        294,
+        156,
+        266,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "T0s @a",
+      "confidence": 2.26,
+      "bbox": [
+        314,
+        203,
+        263,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Med d Eiin",
+      "confidence": 0.94,
+      "bbox": [
+        219,
+        298,
+        391,
+        54
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Reonenarzt : 14ig",
+      "confidence": 0.78,
+      "bbox": [
+        29,
+        440,
+        453,
+        57
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rann t: 0.0.719 19.01724",
+      "confidence": 1.88,
+      "bbox": [
+        29,
+        487,
+        683,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Lniner :",
+      "confidence": 3.71,
+      "bbox": [
+        32,
+        586,
+        258,
+        48
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Bi;",
+      "confidence": 5.0,
+      "bbox": [
+        16,
+        626,
+        266,
+        112
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Uediee Sie4iiu",
+      "confidence": 2.24,
+      "bbox": [
+        32,
+        705,
+        412,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "LdsAk 0.3",
+      "confidence": 29.73,
+      "bbox": [
+        144,
+        802,
+        698,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Ran*ln9 0a 10.95",
+      "confidence": 8.2,
+      "bbox": [
+        31,
+        892,
+        806,
+        60
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Restet 10.3",
+      "confidence": 16.33,
+      "bbox": [
+        31,
+        942,
+        811,
+        50
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Eaeaae",
+      "confidence": 1.3,
+      "bbox": [
+        38,
+        1002,
+        120,
+        26
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Sertuu Btto ento",
+      "confidence": 22.55,
+      "bbox": [
+        30,
+        1036,
+        810,
+        50
+      ]
+    },
+    {
+      "region": 15,
+      "text": "I9at 9 20 1;s 10.$",
+      "confidence": 20.91,
+      "bbox": [
+        54,
+        1082,
+        788,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Ulr dam Iu Ihm Beacl",
+      "confidence": 8.81,
+      "bbox": [
+        164,
+        1176,
+        542,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "StArT  YouR 25*",
+      "confidence": 27.17,
+      "bbox": [
+        92,
+        1294,
+        641,
+        120
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RaBATT",
+      "confidence": 44.86,
+      "bbox": [
+        553,
+        1353,
+        215,
+        107
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIghT!",
+      "confidence": 47.3,
+      "bbox": [
+        94,
+        1398,
+        398,
+        122
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Baa Khes",
+      "confidence": 0.32,
+      "bbox": [
+        207,
+        1835,
+        460,
+        40
+      ]
+    }
+  ]
+}

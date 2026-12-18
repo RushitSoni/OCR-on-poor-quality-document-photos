@@ -1,0 +1,151 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 39.7,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.43,
+      "width": 608
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.191
+  },
+  "text": "",
+  "text_raw": "X\n4\nKe X\n4\n4a\nR\n~ada\n0e\nX",
+  "n_regions": 9,
+  "n_accepted": 0,
+  "n_rejected": 9,
+  "mean_conf": null,
+  "ocr_time_s": 7.135,
+  "prep_time_s": 0.191,
+  "regions": [
+    {
+      "region": 1,
+      "text": "X",
+      "confidence": 29.06,
+      "bbox": [
+        504,
+        320,
+        38,
+        32
+      ]
+    },
+    {
+      "region": 2,
+      "text": "4",
+      "confidence": 12.7,
+      "bbox": [
+        513,
+        695,
+        72,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ke X",
+      "confidence": 13.02,
+      "bbox": [
+        286,
+        745,
+        299,
+        64
+      ]
+    },
+    {
+      "region": 4,
+      "text": "4",
+      "confidence": 2.37,
+      "bbox": [
+        499,
+        799,
+        90,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "4a",
+      "confidence": 1.01,
+      "bbox": [
+        500,
+        882,
+        88,
+        56
+      ]
+    },
+    {
+      "region": 6,
+      "text": "R",
+      "confidence": 3.8,
+      "bbox": [
+        334,
+        1491,
+        137,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "~ada",
+      "confidence": 0.05,
+      "bbox": [
+        362,
+        1548,
+        160,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "0e",
+      "confidence": 0.36,
+      "bbox": [
+        386,
+        1578,
+        66,
+        24
+      ]
+    },
+    {
+      "region": 9,
+      "text": "X",
+      "confidence": 3.2,
+      "bbox": [
+        209,
+        1835,
+        137,
+        67
+      ]
+    }
+  ]
+}

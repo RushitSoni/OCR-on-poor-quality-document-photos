@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "quality": {
+      "blur": 956.7,
+      "brightness": 253.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.131
+  },
+  "text": "TRADER JOE'S .00 Front Street Santa CruCA 95060 Store #0193-831-425-0140 OPEN8:CJAMTO9:UOPMDAILY ALE TRANSACTION WRAP ORGSOLTHHESI CHICK $5.9 CUY FRUITFUL MEDLEY 160 $3.99 Items in Transactiun:2 Balance to pay $9.98 MasterCard $9.98 PAYMENE CARD PURCHASE TRANSACON CLSTOMER COPY DEBITMASTERCARD 本********本*4702 TYDe:CONTACTESS Auth Code: N64K4H MID:*******21013 本*6000 TOTAL PURCHASE $9.98 Please retain for your records N,Natalie STORE TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHAAKYOU FOR SHOPPINGAT TRADER JOE'S ww.traderioes.coln",
+  "text_raw": "TRADER JOE'S\n.00 Front Street\nSanta CruCA 95060\nStore #0193-831-425-0140\nOPEN8:CJAMTO9:UOPMDAILY\nALE TRANSACTION\nWRAP ORGSOLTHHESI CHICK $5.9\nCUY FRUITFUL MEDLEY 160 $3.99\nItems in Transactiun:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENE CARD PURCHASE TRANSACON\nCLSTOMER COPY\nDEBITMASTERCARD 本********本*4702\nTYDe:CONTACTESS Auth Code: N64K4H\nMID:*******21013 本*6000\nTOTAL PURCHASE $9.98\nPlease retain for your records\nN,Natalie\nSTORE TRANS. DATE\n0193 393512 09-01-23 16:56\nTHAAKYOU FOR SHOPPINGAT\nTRADER JOE'S\nww.traderioes.coln",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 82.06,
+  "ocr_time_s": 2.632,
+  "prep_time_s": 0.131,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 81.66,
+      "bbox": [
+        50,
+        19,
+        641,
+        82
+      ]
+    },
+    {
+      "region": 2,
+      "text": ".00 Front Street",
+      "confidence": 84.01,
+      "bbox": [
+        241,
+        213,
+        260,
+        39
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa CruCA 95060",
+      "confidence": 81.71,
+      "bbox": [
+        103,
+        248,
+        457,
+        37
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193-831-425-0140",
+      "confidence": 87.66,
+      "bbox": [
+        159,
+        281,
+        422,
+        34
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN8:CJAMTO9:UOPMDAILY",
+      "confidence": 85.69,
+      "bbox": [
+        124,
+        346,
+        436,
+        34
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 87.39,
+      "bbox": [
+        238,
+        411,
+        264,
+        35
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORGSOLTHHESI CHICK $5.9",
+      "confidence": 79.32,
+      "bbox": [
+        60,
+        504,
+        649,
+        39
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUY FRUITFUL MEDLEY 160 $3.99",
+      "confidence": 78.57,
+      "bbox": [
+        61,
+        536,
+        650,
+        42
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transactiun:2",
+      "confidence": 82.93,
+      "bbox": [
+        30,
+        608,
+        352,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 83.08,
+      "bbox": [
+        26,
+        635,
+        682,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 83.74,
+      "bbox": [
+        25,
+        670,
+        684,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENE CARD PURCHASE TRANSACON",
+      "confidence": 84.67,
+      "bbox": [
+        74,
+        768,
+        534,
+        34
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 86.27,
+      "bbox": [
+        217,
+        800,
+        216,
+        35
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBITMASTERCARD 本********本*4702",
+      "confidence": 71.8,
+      "bbox": [
+        26,
+        864,
+        679,
+        33
+      ]
+    },
+    {
+      "region": 15,
+      "text": "TYDe:CONTACTESS Auth Code: N64K4H",
+      "confidence": 81.11,
+      "bbox": [
+        25,
+        894,
+        684,
+        39
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID:*******21013 本*6000",
+      "confidence": 71.71,
+      "bbox": [
+        23,
+        930,
+        685,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 80.95,
+      "bbox": [
+        28,
+        957,
+        683,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your records",
+      "confidence": 82.78,
+      "bbox": [
+        122,
+        1057,
+        487,
+        39
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N,Natalie",
+      "confidence": 80.01,
+      "bbox": [
+        24,
+        1188,
+        164,
+        34
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TRANS. DATE",
+      "confidence": 78.45,
+      "bbox": [
+        38,
+        1214,
+        494,
+        42
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 83.23,
+      "bbox": [
+        54,
+        1250,
+        634,
+        39
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAKYOU FOR SHOPPINGAT",
+      "confidence": 86.49,
+      "bbox": [
+        170,
+        1315,
+        404,
+        36
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 84.85,
+      "bbox": [
+        272,
+        1348,
+        199,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderioes.coln",
+      "confidence": 81.35,
+      "bbox": [
+        223,
+        1384,
+        295,
+        33
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        396.1,
+        57.7
+      ],
+      [
+        1254.8,
+        81.6
+      ],
+      [
+        1202.2,
+        1973.0
+      ],
+      [
+        343.6,
+        1949.2
+      ]
+    ],
+    "quality": {
+      "blur": 102.8,
+      "brightness": 255.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 868
+    },
+    "fixes": [],
+    "time_s": 0.258
+  },
+  "text": "dJue 164105 90.0.201919103124 WrHanmen",
+  "text_raw": "dJue\n164105\n90.0.201919103124\nWrHanmen",
+  "n_regions": 4,
+  "n_accepted": 4,
+  "n_rejected": 0,
+  "mean_conf": 56.85,
+  "ocr_time_s": 1.061,
+  "prep_time_s": 0.258,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dJue",
+      "confidence": 50.25,
+      "bbox": [
+        92,
+        31,
+        693,
+        98
+      ]
+    },
+    {
+      "region": 2,
+      "text": "164105",
+      "confidence": 63.96,
+      "bbox": [
+        370,
+        443,
+        101,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "90.0.201919103124",
+      "confidence": 55.32,
+      "bbox": [
+        344,
+        490,
+        358,
+        49
+      ]
+    },
+    {
+      "region": 4,
+      "text": "WrHanmen",
+      "confidence": 57.88,
+      "bbox": [
+        179,
+        1182,
+        188,
+        44
+      ]
+    }
+  ]
+}

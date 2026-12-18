@@ -1,0 +1,149 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        396.1,
+        57.7
+      ],
+      [
+        1254.8,
+        81.6
+      ],
+      [
+        1202.2,
+        1973.0
+      ],
+      [
+        343.6,
+        1949.2
+      ]
+    ],
+    "quality": {
+      "blur": 102.9,
+      "brightness": 255.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 868
+    },
+    "fixes": [],
+    "time_s": 0.214
+  },
+  "text": "sn od ovi io mat mn m mion dioyn van d mon lon noaen bem l o lnmon lo w yaa pt",
+  "text_raw": "sn od ovi io mat mn\nm\nmion dioyn\nvan\nd mon\nlon noaen bem\nl\no lnmon lo w\nyaa pt",
+  "n_regions": 9,
+  "n_accepted": 9,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 9.245,
+  "prep_time_s": 0.214,
+  "regions": [
+    {
+      "region": 1,
+      "text": "sn od ovi io mat mn",
+      "confidence": null,
+      "bbox": [
+        84,
+        29,
+        706,
+        89
+      ]
+    },
+    {
+      "region": 2,
+      "text": "m",
+      "confidence": null,
+      "bbox": [
+        397,
+        162,
+        42,
+        31
+      ]
+    },
+    {
+      "region": 3,
+      "text": "mion dioyn",
+      "confidence": null,
+      "bbox": [
+        385,
+        454,
+        325,
+        90
+      ]
+    },
+    {
+      "region": 4,
+      "text": "van",
+      "confidence": null,
+      "bbox": [
+        24,
+        642,
+        139,
+        87
+      ]
+    },
+    {
+      "region": 5,
+      "text": "d mon",
+      "confidence": null,
+      "bbox": [
+        302,
+        705,
+        139,
+        55
+      ]
+    },
+    {
+      "region": 6,
+      "text": "lon noaen bem",
+      "confidence": null,
+      "bbox": [
+        149,
+        802,
+        334,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "l",
+      "confidence": null,
+      "bbox": [
+        195,
+        1050,
+        33,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "o lnmon lo w",
+      "confidence": null,
+      "bbox": [
+        169,
+        1177,
+        462,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "yaa pt",
+      "confidence": null,
+      "bbox": [
+        102,
+        1302,
+        367,
+        210
+      ]
+    }
+  ]
+}

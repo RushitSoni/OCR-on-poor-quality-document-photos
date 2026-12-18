@@ -1,0 +1,215 @@
+{
+  "image_id": "neg_03_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        312.3,
+        120.3
+      ],
+      [
+        1134.1,
+        64.0
+      ],
+      [
+        1180.2,
+        1981.4
+      ],
+      [
+        355.8,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 138.3,
+      "brightness": 255.0,
+      "shade": 10.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [],
+    "time_s": 0.241
+  },
+  "text": "I M WMM (f W WM M ( MMM M",
+  "text_raw": "I M\nWMM\n(\nV\nMMMM M\nI WMMMXMM W\nWWWMXUK M WM\nMI U\n(f W\nMM I\nWM\nHW LA\nM (\nM\nMMM M",
+  "n_regions": 15,
+  "n_accepted": 6,
+  "n_rejected": 9,
+  "mean_conf": 67.0,
+  "ocr_time_s": 9.15,
+  "prep_time_s": 0.241,
+  "regions": [
+    {
+      "region": 1,
+      "text": "I M",
+      "confidence": 63.36,
+      "bbox": [
+        84,
+        54,
+        168,
+        56
+      ]
+    },
+    {
+      "region": 2,
+      "text": "WMM",
+      "confidence": 65.73,
+      "bbox": [
+        176,
+        115,
+        145,
+        62
+      ]
+    },
+    {
+      "region": 3,
+      "text": "(",
+      "confidence": 94.38,
+      "bbox": [
+        202,
+        188,
+        48,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "V",
+      "confidence": 29.05,
+      "bbox": [
+        132,
+        254,
+        62,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MMMM M",
+      "confidence": 28.49,
+      "bbox": [
+        182,
+        322,
+        182,
+        56
+      ]
+    },
+    {
+      "region": 6,
+      "text": "I WMMMXMM W",
+      "confidence": 37.17,
+      "bbox": [
+        130,
+        376,
+        497,
+        76
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WWWMXUK M WM",
+      "confidence": 32.6,
+      "bbox": [
+        38,
+        464,
+        761,
+        77
+      ]
+    },
+    {
+      "region": 8,
+      "text": "MI U",
+      "confidence": 30.41,
+      "bbox": [
+        36,
+        600,
+        767,
+        80
+      ]
+    },
+    {
+      "region": 9,
+      "text": "(f W",
+      "confidence": 55.75,
+      "bbox": [
+        25,
+        644,
+        776,
+        115
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MM I",
+      "confidence": 25.0,
+      "bbox": [
+        39,
+        737,
+        316,
+        68
+      ]
+    },
+    {
+      "region": 11,
+      "text": "WM",
+      "confidence": 68.54,
+      "bbox": [
+        32,
+        872,
+        168,
+        104
+      ]
+    },
+    {
+      "region": 12,
+      "text": "HW LA",
+      "confidence": 8.78,
+      "bbox": [
+        23,
+        951,
+        703,
+        135
+      ]
+    },
+    {
+      "region": 13,
+      "text": "M (",
+      "confidence": 58.07,
+      "bbox": [
+        34,
+        1062,
+        259,
+        76
+      ]
+    },
+    {
+      "region": 14,
+      "text": "M",
+      "confidence": 19.74,
+      "bbox": [
+        680,
+        1148,
+        70,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MMM M",
+      "confidence": 90.53,
+      "bbox": [
+        107,
+        1761,
+        302,
+        64
+      ]
+    }
+  ]
+}

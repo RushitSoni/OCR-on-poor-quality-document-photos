@@ -1,0 +1,239 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 106.1,
+      "brightness": 255.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.231
+  },
+  "text": "w maa m n iing lonn m do moe na mo doond so mo lot mol oo ml m u eoo to i an ta em don lolon mon doo ua woouon ool to wn iol arsn rasn",
+  "text_raw": "w maa\nm n\niing\nlonn m do\nmoe na mo\ndoond so mo lot\nmol\noo\nml m\nu eoo to\ni an ta em\ndon lolon\nmon doo\nua woouon\nool to wn iol\narsn\nrasn",
+  "n_regions": 17,
+  "n_accepted": 17,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 7.471,
+  "prep_time_s": 0.231,
+  "regions": [
+    {
+      "region": 1,
+      "text": "w maa",
+      "confidence": null,
+      "bbox": [
+        24,
+        24,
+        157,
+        105
+      ]
+    },
+    {
+      "region": 2,
+      "text": "m n",
+      "confidence": null,
+      "bbox": [
+        195,
+        122,
+        92,
+        54
+      ]
+    },
+    {
+      "region": 3,
+      "text": "iing",
+      "confidence": null,
+      "bbox": [
+        20,
+        118,
+        176,
+        129
+      ]
+    },
+    {
+      "region": 4,
+      "text": "lonn m do",
+      "confidence": null,
+      "bbox": [
+        23,
+        287,
+        224,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "moe na mo",
+      "confidence": null,
+      "bbox": [
+        24,
+        332,
+        212,
+        58
+      ]
+    },
+    {
+      "region": 6,
+      "text": "doond so mo lot",
+      "confidence": null,
+      "bbox": [
+        60,
+        403,
+        248,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "mol",
+      "confidence": null,
+      "bbox": [
+        52,
+        454,
+        62,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "oo",
+      "confidence": null,
+      "bbox": [
+        402,
+        695,
+        63,
+        31
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ml m",
+      "confidence": null,
+      "bbox": [
+        208,
+        740,
+        263,
+        58
+      ]
+    },
+    {
+      "region": 10,
+      "text": "u eoo to",
+      "confidence": null,
+      "bbox": [
+        22,
+        858,
+        447,
+        56
+      ]
+    },
+    {
+      "region": 11,
+      "text": "i an ta em",
+      "confidence": null,
+      "bbox": [
+        24,
+        930,
+        435,
+        82
+      ]
+    },
+    {
+      "region": 12,
+      "text": "don lolon",
+      "confidence": null,
+      "bbox": [
+        24,
+        1024,
+        140,
+        35
+      ]
+    },
+    {
+      "region": 13,
+      "text": "mon doo",
+      "confidence": null,
+      "bbox": [
+        22,
+        1070,
+        194,
+        59
+      ]
+    },
+    {
+      "region": 14,
+      "text": "ua woouon",
+      "confidence": null,
+      "bbox": [
+        24,
+        1142,
+        370,
+        71
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ool to wn iol",
+      "confidence": null,
+      "bbox": [
+        266,
+        1191,
+        199,
+        35
+      ]
+    },
+    {
+      "region": 16,
+      "text": "arsn",
+      "confidence": null,
+      "bbox": [
+        24,
+        1260,
+        129,
+        56
+      ]
+    },
+    {
+      "region": 17,
+      "text": "rasn",
+      "confidence": null,
+      "bbox": [
+        308,
+        1356,
+        146,
+        78
+      ]
+    }
+  ]
+}

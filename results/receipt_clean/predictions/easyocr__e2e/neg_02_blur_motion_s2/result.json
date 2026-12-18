@@ -1,0 +1,338 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.202
+  },
+  "text": "WHOLE FOODS\n\n[Page number: 3]",
+  "text_raw": "WHOLE\nFOODS\nR4SKET\nRoe\n4 Nom=\nEua\nCa 6 Aa\nLca\n3\n26 4ur 84\n02 Q\n3 3\n4\nDar\n~u\nBn7e\nCesn\nOand\nBeel &  edatr\nDaan Feedessans\nJat2r Re\nBi\n3\nBe\nTr `arork teta 0\nJero",
+  "n_regions": 26,
+  "n_accepted": 3,
+  "n_rejected": 23,
+  "mean_conf": 68.41,
+  "ocr_time_s": 8.144,
+  "prep_time_s": 0.202,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 80.36,
+      "bbox": [
+        119,
+        29,
+        302,
+        108
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 71.37,
+      "bbox": [
+        124,
+        111,
+        308,
+        101
+      ]
+    },
+    {
+      "region": 3,
+      "text": "R4SKET",
+      "confidence": 1.09,
+      "bbox": [
+        161,
+        203,
+        206,
+        36
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Roe",
+      "confidence": 2.23,
+      "bbox": [
+        192,
+        272,
+        146,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "4 Nom=",
+      "confidence": 17.23,
+      "bbox": [
+        160,
+        296,
+        158,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Eua",
+      "confidence": 0.36,
+      "bbox": [
+        90,
+        396,
+        114,
+        24
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Ca 6 Aa",
+      "confidence": 0.32,
+      "bbox": [
+        50,
+        418,
+        264,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Lca",
+      "confidence": 0.29,
+      "bbox": [
+        73,
+        439,
+        148,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "3",
+      "confidence": 7.08,
+      "bbox": [
+        68,
+        468,
+        38,
+        26
+      ]
+    },
+    {
+      "region": 10,
+      "text": "26 4ur 84",
+      "confidence": 23.81,
+      "bbox": [
+        95,
+        477,
+        360,
+        85
+      ]
+    },
+    {
+      "region": 11,
+      "text": "02 Q",
+      "confidence": 17.5,
+      "bbox": [
+        56,
+        518,
+        180,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "3 3",
+      "confidence": 31.32,
+      "bbox": [
+        210,
+        535,
+        225,
+        86
+      ]
+    },
+    {
+      "region": 13,
+      "text": "4",
+      "confidence": 29.98,
+      "bbox": [
+        382,
+        614,
+        50,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Dar",
+      "confidence": 0.46,
+      "bbox": [
+        138,
+        690,
+        118,
+        26
+      ]
+    },
+    {
+      "region": 15,
+      "text": "~u",
+      "confidence": 2.01,
+      "bbox": [
+        18,
+        1180,
+        136,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Bn7e",
+      "confidence": 0.09,
+      "bbox": [
+        130,
+        1206,
+        102,
+        28
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Cesn",
+      "confidence": 1.55,
+      "bbox": [
+        36,
+        1352,
+        140,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Oand",
+      "confidence": 0.18,
+      "bbox": [
+        70,
+        1382,
+        94,
+        26
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Beel &  edatr",
+      "confidence": 0.04,
+      "bbox": [
+        60,
+        1452,
+        396,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Daan Feedessans",
+      "confidence": 0.05,
+      "bbox": [
+        62,
+        1480,
+        396,
+        28
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Jat2r Re",
+      "confidence": 0.39,
+      "bbox": [
+        60,
+        1506,
+        403,
+        24
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Bi",
+      "confidence": 1.53,
+      "bbox": [
+        68,
+        1576,
+        44,
+        24
+      ]
+    },
+    {
+      "region": 23,
+      "text": "3",
+      "confidence": 53.5,
+      "bbox": [
+        100,
+        1602,
+        44,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Be",
+      "confidence": 2.48,
+      "bbox": [
+        17,
+        1619,
+        138,
+        37
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Tr `arork teta 0",
+      "confidence": 0.01,
+      "bbox": [
+        28,
+        1840,
+        470,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Jero",
+      "confidence": 0.18,
+      "bbox": [
+        146,
+        1870,
+        150,
+        24
+      ]
+    }
+  ]
+}

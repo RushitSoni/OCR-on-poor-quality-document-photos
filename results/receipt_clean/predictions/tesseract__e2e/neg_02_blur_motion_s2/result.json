@@ -1,0 +1,228 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "quality": {
+      "blur": 43.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 520
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.171
+  },
+  "text": "WHOLE Taek &",
+  "text_raw": "WHOLE\nTaek &\nSS SVS Bsr\nLOS WW\nSena S\nRV SANT BANNER We = >=\nRm RRA N Hae Ras Keel\nQaarh RS St SANT VAAN! SS\nOE ESS / eT SE TRA\nRSH RDS TN ESOS OD\nATS) W\n2 RIF SLITS TOSS\nSu ors =\nLOVUS\nThan hr Sasi S Wak Rss Herat\nWOSERVSSA",
+  "n_regions": 16,
+  "n_accepted": 2,
+  "n_rejected": 14,
+  "mean_conf": 78.0,
+  "ocr_time_s": 0.655,
+  "prep_time_s": 0.171,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        118,
+        30,
+        289,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Taek &",
+      "confidence": 60.0,
+      "bbox": [
+        163,
+        295,
+        206,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "SS SVS Bsr",
+      "confidence": 24.67,
+      "bbox": [
+        127,
+        313,
+        262,
+        33
+      ]
+    },
+    {
+      "region": 4,
+      "text": "LOS WW",
+      "confidence": 0.0,
+      "bbox": [
+        194,
+        343,
+        140,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Sena S",
+      "confidence": 15.5,
+      "bbox": [
+        30,
+        1362,
+        157,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "RV SANT BANNER We = >=",
+      "confidence": 36.17,
+      "bbox": [
+        35,
+        1381,
+        459,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rm RRA N Hae Ras Keel",
+      "confidence": 38.17,
+      "bbox": [
+        64,
+        1452,
+        391,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Qaarh RS St SANT VAAN! SS",
+      "confidence": 24.0,
+      "bbox": [
+        60,
+        1500,
+        407,
+        39
+      ]
+    },
+    {
+      "region": 9,
+      "text": "OE ESS / eT SE TRA",
+      "confidence": 39.17,
+      "bbox": [
+        61,
+        1604,
+        396,
+        29
+      ]
+    },
+    {
+      "region": 10,
+      "text": "RSH RDS TN ESOS OD",
+      "confidence": 33.4,
+      "bbox": [
+        57,
+        1612,
+        444,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ATS) W",
+      "confidence": 27.5,
+      "bbox": [
+        172,
+        1662,
+        149,
+        47
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2 RIF SLITS TOSS",
+      "confidence": 24.25,
+      "bbox": [
+        101,
+        1677,
+        286,
+        63
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Su ors =",
+      "confidence": 46.0,
+      "bbox": [
+        125,
+        1766,
+        274,
+        27
+      ]
+    },
+    {
+      "region": 14,
+      "text": "LOVUS",
+      "confidence": 0.0,
+      "bbox": [
+        245,
+        1795,
+        76,
+        22
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Than hr Sasi S Wak Rss Herat",
+      "confidence": 29.43,
+      "bbox": [
+        28,
+        1843,
+        467,
+        26
+      ]
+    },
+    {
+      "region": 16,
+      "text": "WOSERVSSA",
+      "confidence": 19.0,
+      "bbox": [
+        147,
+        1867,
+        231,
+        24
+      ]
+    }
+  ]
+}

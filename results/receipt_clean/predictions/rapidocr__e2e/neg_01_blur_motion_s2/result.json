@@ -1,0 +1,83 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "quality": {
+      "blur": 189.4,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 0.296
+  },
+  "text": "WHOLE FOODS MARKET ThankaFor",
+  "text_raw": "WHOLE FOODS\nMARKET\nThankaFor",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 76.06,
+  "ocr_time_s": 0.691,
+  "prep_time_s": 0.296,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 85.15,
+      "bbox": [
+        83,
+        30,
+        787,
+        154
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 79.77,
+      "bbox": [
+        294,
+        164,
+        357,
+        62
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ThankaFor",
+      "confidence": 63.26,
+      "bbox": [
+        46,
+        1796,
+        203,
+        54
+      ]
+    }
+  ]
+}

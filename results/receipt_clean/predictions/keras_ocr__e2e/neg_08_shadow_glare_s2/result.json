@@ -1,0 +1,415 @@
+{
+  "image_id": "neg_08_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.996,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1111.0,
+        1973.8
+      ],
+      [
+        465.9,
+        1981.4
+      ]
+    ],
+    "quality": {
+      "blur": 331.1,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 667
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.239
+  },
+  "text": "starbucks jordan road coldbrewiv 5440 blueberry muffin s200 not hot soo dine in solo slterkk uaza s64 o ae 2 itrits feiz si000 s6a od ixleija 536 o enjoy a jominute free csl wifi service dy enter ing below activation code alatto nasodiicsl wifi jre ssida starbuckshk wifl activat ion coder fxofd82 activation code 1s only val id on 201910710 visit wwwo cslwi fincom for more detai lss\n\n20110710 alte eflses\n\nstiges wwwa cslwi ficom please note that starting t may 20199 starbucks card balances wi 11 expire three years after the date of the last transaction for further informat ions please visit cards starbuckst com hk 2019hsj1 elies elt tesas nt ecarde starbuckst com hk cof fee concepts hong kong limi ted\n\n020622069 201910710 12536 442211008851",
+  "text_raw": "starbucks\njordan road\ncoldbrewiv 5440\nblueberry muffin\ns200\nnot hot soo\ndine in solo\nslterkk\nuaza s64 o\nae 2\nitrits\nfeiz si000 s6a od\nixleija 536 o\nenjoy a jominute free csl wifi service\ndy enter ing below activation code\nalatto nasodiicsl wifi jre\nssida starbuckshk wifl\nactivat ion coder fxofd82\nactivation code 1s only val id on 201910710\nvisit wwwo cslwi fincom for more detai lss\n20110710 alte eflses\nstiges wwwa cslwi ficom\nplease note that starting t may 20199\nstarbucks card balances wi 11 expire\nthree years after the date of the\nlast transaction\nfor further informat ions please visit\ncards starbuckst com hk\n2019hsj1 elies elt tesas\nnt\necarde starbuckst com hk\ncof fee concepts hong kong limi ted\n020622069 201910710 12536 442211008851",
+  "n_regions": 33,
+  "n_accepted": 33,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.889,
+  "prep_time_s": 0.239,
+  "regions": [
+    {
+      "region": 1,
+      "text": "starbucks",
+      "confidence": null,
+      "bbox": [
+        212,
+        85,
+        422,
+        55
+      ]
+    },
+    {
+      "region": 2,
+      "text": "jordan road",
+      "confidence": null,
+      "bbox": [
+        243,
+        184,
+        160,
+        30
+      ]
+    },
+    {
+      "region": 3,
+      "text": "coldbrewiv 5440",
+      "confidence": null,
+      "bbox": [
+        99,
+        245,
+        542,
+        62
+      ]
+    },
+    {
+      "region": 4,
+      "text": "blueberry muffin",
+      "confidence": null,
+      "bbox": [
+        99,
+        350,
+        458,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "s200",
+      "confidence": null,
+      "bbox": [
+        495,
+        420,
+        145,
+        56
+      ]
+    },
+    {
+      "region": 6,
+      "text": "not hot soo",
+      "confidence": null,
+      "bbox": [
+        156,
+        486,
+        482,
+        58
+      ]
+    },
+    {
+      "region": 7,
+      "text": "dine in solo",
+      "confidence": null,
+      "bbox": [
+        155,
+        553,
+        485,
+        58
+      ]
+    },
+    {
+      "region": 8,
+      "text": "slterkk",
+      "confidence": null,
+      "bbox": [
+        272,
+        689,
+        159,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "uaza s64 o",
+      "confidence": null,
+      "bbox": [
+        18,
+        727,
+        619,
+        32
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ae 2",
+      "confidence": null,
+      "bbox": [
+        20,
+        793,
+        617,
+        33
+      ]
+    },
+    {
+      "region": 11,
+      "text": "itrits",
+      "confidence": null,
+      "bbox": [
+        20,
+        828,
+        135,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "feiz si000 s6a od",
+      "confidence": null,
+      "bbox": [
+        20,
+        859,
+        617,
+        37
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ixleija 536 o",
+      "confidence": null,
+      "bbox": [
+        18,
+        894,
+        619,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "enjoy a jominute free csl wifi service",
+      "confidence": null,
+      "bbox": [
+        45,
+        1029,
+        568,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "dy enter ing below activation code",
+      "confidence": null,
+      "bbox": [
+        88,
+        1062,
+        470,
+        34
+      ]
+    },
+    {
+      "region": 16,
+      "text": "alatto nasodiicsl wifi jre",
+      "confidence": null,
+      "bbox": [
+        45,
+        1096,
+        582,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ssida starbuckshk wifl",
+      "confidence": null,
+      "bbox": [
+        173,
+        1164,
+        310,
+        31
+      ]
+    },
+    {
+      "region": 18,
+      "text": "activat ion coder fxofd82",
+      "confidence": null,
+      "bbox": [
+        160,
+        1198,
+        354,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "activation code 1s only val id on 201910710",
+      "confidence": null,
+      "bbox": [
+        20,
+        1265,
+        610,
+        32
+      ]
+    },
+    {
+      "region": 20,
+      "text": "visit wwwo cslwi fincom for more detai lss",
+      "confidence": null,
+      "bbox": [
+        47,
+        1299,
+        548,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "20110710 alte eflses",
+      "confidence": null,
+      "bbox": [
+        47,
+        1328,
+        551,
+        35
+      ]
+    },
+    {
+      "region": 22,
+      "text": "stiges wwwa cslwi ficom",
+      "confidence": null,
+      "bbox": [
+        145,
+        1363,
+        371,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "please note that starting t may 20199",
+      "confidence": null,
+      "bbox": [
+        75,
+        1465,
+        519,
+        30
+      ]
+    },
+    {
+      "region": 24,
+      "text": "starbucks card balances wi 11 expire",
+      "confidence": null,
+      "bbox": [
+        75,
+        1497,
+        495,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "three years after the date of the",
+      "confidence": null,
+      "bbox": [
+        103,
+        1533,
+        467,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "last transaction",
+      "confidence": null,
+      "bbox": [
+        218,
+        1564,
+        235,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "for further informat ions please visit",
+      "confidence": null,
+      "bbox": [
+        75,
+        1599,
+        525,
+        30
+      ]
+    },
+    {
+      "region": 28,
+      "text": "cards starbuckst com hk",
+      "confidence": null,
+      "bbox": [
+        188,
+        1633,
+        299,
+        28
+      ]
+    },
+    {
+      "region": 29,
+      "text": "2019hsj1 elies elt tesas",
+      "confidence": null,
+      "bbox": [
+        92,
+        1695,
+        478,
+        35
+      ]
+    },
+    {
+      "region": 30,
+      "text": "nt",
+      "confidence": null,
+      "bbox": [
+        120,
+        1731,
+        399,
+        32
+      ]
+    },
+    {
+      "region": 31,
+      "text": "ecarde starbuckst com hk",
+      "confidence": null,
+      "bbox": [
+        105,
+        1766,
+        437,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "cof fee concepts hong kong limi ted",
+      "confidence": null,
+      "bbox": [
+        75,
+        1831,
+        497,
+        32
+      ]
+    },
+    {
+      "region": 33,
+      "text": "020622069 201910710 12536 442211008851",
+      "confidence": null,
+      "bbox": [
+        20,
+        1864,
+        621,
+        30
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 701.2,
+      "brightness": 254.0,
+      "shade": 127.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.209
+  },
+  "text": "THADER JOES : 00 Front street Santa Cru?, CA 95060 Store #0193 - 831-425-0140 OPEN 8:C JAM TO 9:OOPM DAILY ALE TRANSACTION WRAP ORG SOI.THWEST CHICK $5.99 CUY FRUITFUL MEDLFY 16 0 $3.99 Items in Trans action:2 Balance to paly $9.98 MasterCard 86'6$ PAYMENT CAF) PURCHASE TRANSACIIUN CL STOMER COPY DEBIT MASTERCA RD Type: CONTACILESS Auth Code: N64K4H MID：*******27713 TID: ***6000 TOTAL PURCHASE $9.98 please ratain for your records N, Natalie STORE H. TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHAAK YOU FOR SHOPPING AT TRADER JOE'S wiw.tradjerjoes.cutni",
+  "text_raw": "THADER JOES\n: 00 Front street\nSanta Cru?, CA 95060\nStore #0193 - 831-425-0140\nOPEN 8:C JAM TO 9:OOPM DAILY\nALE TRANSACTION\nWRAP ORG SOI.THWEST CHICK $5.99\nCUY FRUITFUL MEDLFY 16 0 $3.99\nItems in Trans action:2\nBalance to paly $9.98\nMasterCard 86'6$\nPAYMENT CAF) PURCHASE TRANSACIIUN\nCL STOMER COPY\nDEBIT MASTERCA RD\nType: CONTACILESS Auth Code: N64K4H\nMID：*******27713 TID: ***6000\nTOTAL PURCHASE $9.98\nplease ratain for your records\nN, Natalie\nSTORE H. TRANS. DATE\n0193 393512 09-01-23 16:56\nTHAAK YOU FOR SHOPPING AT\nTRADER JOE'S\nwiw.tradjerjoes.cutni",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 82.18,
+  "ocr_time_s": 2.903,
+  "prep_time_s": 0.209,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THADER JOES",
+      "confidence": 82.94,
+      "bbox": [
+        68,
+        36,
+        849,
+        101
+      ]
+    },
+    {
+      "region": 2,
+      "text": ": 00 Front street",
+      "confidence": 88.1,
+      "bbox": [
+        321,
+        287,
+        344,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 73.66,
+      "bbox": [
+        139,
+        335,
+        604,
+        43
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 85.38,
+      "bbox": [
+        211,
+        374,
+        563,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C JAM TO 9:OOPM DAILY",
+      "confidence": 84.32,
+      "bbox": [
+        167,
+        465,
+        575,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 78.99,
+      "bbox": [
+        321,
+        551,
+        345,
+        40
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOI.THWEST CHICK $5.99",
+      "confidence": 82.73,
+      "bbox": [
+        79,
+        678,
+        861,
+        43
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUY FRUITFUL MEDLFY 16 0 $3.99",
+      "confidence": 81.8,
+      "bbox": [
+        79,
+        718,
+        864,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Trans action:2",
+      "confidence": 89.5,
+      "bbox": [
+        37,
+        806,
+        470,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to paly $9.98",
+      "confidence": 80.39,
+      "bbox": [
+        33,
+        847,
+        908,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 86'6$",
+      "confidence": 77.78,
+      "bbox": [
+        35,
+        892,
+        906,
+        48
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAF) PURCHASE TRANSACIIUN",
+      "confidence": 85.39,
+      "bbox": [
+        99,
+        1022,
+        710,
+        41
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 89.26,
+      "bbox": [
+        290,
+        1065,
+        285,
+        43
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA RD",
+      "confidence": 77.92,
+      "bbox": [
+        35,
+        1148,
+        346,
+        43
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACILESS Auth Code: N64K4H",
+      "confidence": 85.01,
+      "bbox": [
+        32,
+        1190,
+        909,
+        49
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID：*******27713 TID: ***6000",
+      "confidence": 74.52,
+      "bbox": [
+        33,
+        1230,
+        909,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 79.81,
+      "bbox": [
+        37,
+        1275,
+        906,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please ratain for your records",
+      "confidence": 88.27,
+      "bbox": [
+        162,
+        1404,
+        648,
+        49
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 78.7,
+      "bbox": [
+        35,
+        1578,
+        215,
+        41
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE H. TRANS. DATE",
+      "confidence": 72.1,
+      "bbox": [
+        52,
+        1616,
+        653,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 83.6,
+      "bbox": [
+        73,
+        1663,
+        841,
+        47
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK YOU FOR SHOPPING AT",
+      "confidence": 85.83,
+      "bbox": [
+        229,
+        1746,
+        529,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 90.64,
+      "bbox": [
+        363,
+        1789,
+        262,
+        45
+      ]
+    },
+    {
+      "region": 24,
+      "text": "wiw.tradjerjoes.cutni",
+      "confidence": 75.65,
+      "bbox": [
+        299,
+        1838,
+        389,
+        39
+      ]
+    }
+  ]
+}

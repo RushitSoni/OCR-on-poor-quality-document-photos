@@ -1,0 +1,459 @@
+{
+  "image_id": "neg_06_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        187.2,
+        52.8
+      ],
+      [
+        542.4,
+        33.6
+      ],
+      [
+        560.4,
+        927.6
+      ],
+      [
+        195.6,
+        919.2
+      ]
+    ],
+    "quality": {
+      "blur": 1059.8,
+      "brightness": 254.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 369
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.153
+  },
+  "text": "pho viet ig a co kg restaurant 2 bar katharinenstrs 5 0a109 leipzig telefons 0341g9 39 1747 fax 03an99 39 7a8 st nics 23116126606 rechnling nirs 51854 tisch tz4\n\n1916 himbeere limonade as 80\n\n19 v9 nem cuon chay dau phu 6190\n\n721 ri bo xao sa ot 188 90\n\ntotal 80 160 euro nettoumsatz 28 4 euro verkaufe 194 inkl 4 80 euro mwst 94 o 7 euro verkaufe 19 inkla 25180 euro mwist t5 169 euro ec so 8 50 euro datun und zei su 06 pals 156 15 unsatz bruttounsatz sed inr 80 2879 sin 2691712 beginnende 80 es 2025 184 16 i 80620z5 186151 transaktions oaa signaturzahlers\n\n5821 45\n\nugmyergasun nunkarmaeiel ggquws napnr dtebvigiegalbeilzake ckkelonbaxi oxentanc aquuja 20wi trubflizoldekizn 5obzz3 3 kefl 8 51854 kasse i lieren danki auf iecersehen offne moeso m uhraz uhr ihr kel iner kelles sie besuchten uns a 8ob 2028",
+  "text_raw": "pho viet ig a co kg\nrestaurant 2 bar\nkatharinenstrs 5\n0a109 leipzig\ntelefons 0341g9 39 1747\nfax 03an99 39 7a8\nst nics 23116126606\nrechnling nirs 51854\ntisch tz4\n1916 himbeere limonade as 80\n19 v9 nem cuon chay dau phu 6190\n721 ri bo xao sa ot 188 90\ntotal 80 160 euro\nnettoumsatz 28 4 euro\nverkaufe 194 inkl 4 80 euro\nmwst 94 o 7 euro\nverkaufe 19 inkla 25180 euro\nmwist t5 169 euro\nec so 8 50 euro\ndatun und zei su 06 pals 156 15\nunsatz bruttounsatz\nsed inr 80 2879 sin 2691712\nbeginnende 80 es 2025 184 16 i 80620z5\n186151\ntransaktions oaa signaturzahlers\n5821 45\nugmyergasun nunkarmaeiel ggquws\nnapnr dtebvigiegalbeilzake ckkelonbaxi\noxentanc aquuja\n20wi trubflizoldekizn\n5obzz3 3 kefl 8 51854\nkasse i\nlieren danki\nauf iecersehen\noffne moeso m uhraz uhr\nihr kel iner kelles\nsie besuchten uns a 8ob 2028",
+  "n_regions": 37,
+  "n_accepted": 37,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 18.825,
+  "prep_time_s": 0.153,
+  "regions": [
+    {
+      "region": 1,
+      "text": "pho viet ig a co kg",
+      "confidence": null,
+      "bbox": [
+        203,
+        31,
+        329,
+        37
+      ]
+    },
+    {
+      "region": 2,
+      "text": "restaurant 2 bar",
+      "confidence": null,
+      "bbox": [
+        236,
+        72,
+        264,
+        38
+      ]
+    },
+    {
+      "region": 3,
+      "text": "katharinenstrs 5",
+      "confidence": null,
+      "bbox": [
+        236,
+        110,
+        264,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "0a109 leipzig",
+      "confidence": null,
+      "bbox": [
+        252,
+        151,
+        216,
+        37
+      ]
+    },
+    {
+      "region": 5,
+      "text": "telefons 0341g9 39 1747",
+      "confidence": null,
+      "bbox": [
+        173,
+        188,
+        376,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "fax 03an99 39 7a8",
+      "confidence": null,
+      "bbox": [
+        190,
+        228,
+        342,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "st nics 23116126606",
+      "confidence": null,
+      "bbox": [
+        188,
+        269,
+        343,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "rechnling nirs 51854",
+      "confidence": null,
+      "bbox": [
+        61,
+        306,
+        582,
+        40
+      ]
+    },
+    {
+      "region": 9,
+      "text": "tisch tz4",
+      "confidence": null,
+      "bbox": [
+        31,
+        389,
+        289,
+        35
+      ]
+    },
+    {
+      "region": 10,
+      "text": "1916 himbeere limonade as 80",
+      "confidence": null,
+      "bbox": [
+        28,
+        506,
+        682,
+        39
+      ]
+    },
+    {
+      "region": 11,
+      "text": "19 v9 nem cuon chay dau phu 6190",
+      "confidence": null,
+      "bbox": [
+        29,
+        546,
+        680,
+        39
+      ]
+    },
+    {
+      "region": 12,
+      "text": "721 ri bo xao sa ot 188 90",
+      "confidence": null,
+      "bbox": [
+        28,
+        585,
+        682,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "total 80 160 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        664,
+        682,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "nettoumsatz 28 4 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        705,
+        585,
+        37
+      ]
+    },
+    {
+      "region": 15,
+      "text": "verkaufe 194 inkl 4 80 euro",
+      "confidence": null,
+      "bbox": [
+        28,
+        746,
+        585,
+        35
+      ]
+    },
+    {
+      "region": 16,
+      "text": "mwst 94 o 7 euro",
+      "confidence": null,
+      "bbox": [
+        26,
+        786,
+        587,
+        35
+      ]
+    },
+    {
+      "region": 17,
+      "text": "verkaufe 19 inkla 25180 euro",
+      "confidence": null,
+      "bbox": [
+        27,
+        824,
+        586,
+        39
+      ]
+    },
+    {
+      "region": 18,
+      "text": "mwist t5 169 euro",
+      "confidence": null,
+      "bbox": [
+        26,
+        863,
+        587,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ec so 8 50 euro",
+      "confidence": null,
+      "bbox": [
+        31,
+        904,
+        673,
+        37
+      ]
+    },
+    {
+      "region": 20,
+      "text": "datun und zei su 06 pals 156 15",
+      "confidence": null,
+      "bbox": [
+        28,
+        981,
+        569,
+        39
+      ]
+    },
+    {
+      "region": 21,
+      "text": "unsatz bruttounsatz",
+      "confidence": null,
+      "bbox": [
+        28,
+        1024,
+        308,
+        35
+      ]
+    },
+    {
+      "region": 22,
+      "text": "sed inr 80 2879 sin 2691712",
+      "confidence": null,
+      "bbox": [
+        26,
+        1061,
+        507,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "beginnende 80 es 2025 184 16 i 80620z5",
+      "confidence": null,
+      "bbox": [
+        27,
+        1099,
+        651,
+        42
+      ]
+    },
+    {
+      "region": 24,
+      "text": "186151",
+      "confidence": null,
+      "bbox": [
+        29,
+        1142,
+        81,
+        35
+      ]
+    },
+    {
+      "region": 25,
+      "text": "transaktions oaa signaturzahlers",
+      "confidence": null,
+      "bbox": [
+        28,
+        1181,
+        597,
+        37
+      ]
+    },
+    {
+      "region": 26,
+      "text": "5821 45",
+      "confidence": null,
+      "bbox": [
+        28,
+        1222,
+        102,
+        35
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ugmyergasun nunkarmaeiel ggquws",
+      "confidence": null,
+      "bbox": [
+        26,
+        1257,
+        681,
+        44
+      ]
+    },
+    {
+      "region": 28,
+      "text": "napnr dtebvigiegalbeilzake ckkelonbaxi",
+      "confidence": null,
+      "bbox": [
+        26,
+        1301,
+        680,
+        35
+      ]
+    },
+    {
+      "region": 29,
+      "text": "oxentanc aquuja",
+      "confidence": null,
+      "bbox": [
+        28,
+        1338,
+        679,
+        40
+      ]
+    },
+    {
+      "region": 30,
+      "text": "20wi trubflizoldekizn",
+      "confidence": null,
+      "bbox": [
+        26,
+        1379,
+        442,
+        35
+      ]
+    },
+    {
+      "region": 31,
+      "text": "5obzz3 3 kefl 8 51854",
+      "confidence": null,
+      "bbox": [
+        28,
+        1456,
+        684,
+        37
+      ]
+    },
+    {
+      "region": 32,
+      "text": "kasse i",
+      "confidence": null,
+      "bbox": [
+        26,
+        1499,
+        112,
+        33
+      ]
+    },
+    {
+      "region": 33,
+      "text": "lieren danki",
+      "confidence": null,
+      "bbox": [
+        268,
+        1536,
+        195,
+        35
+      ]
+    },
+    {
+      "region": 34,
+      "text": "auf iecersehen",
+      "confidence": null,
+      "bbox": [
+        236,
+        1573,
+        249,
+        40
+      ]
+    },
+    {
+      "region": 35,
+      "text": "offne moeso m uhraz uhr",
+      "confidence": null,
+      "bbox": [
+        155,
+        1617,
+        410,
+        35
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ihr kel iner kelles",
+      "confidence": null,
+      "bbox": [
+        206,
+        1694,
+        310,
+        35
+      ]
+    },
+    {
+      "region": 37,
+      "text": "sie besuchten uns a 8ob 2028",
+      "confidence": null,
+      "bbox": [
+        123,
+        1734,
+        492,
+        38
+      ]
+    }
+  ]
+}

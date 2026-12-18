@@ -1,0 +1,51 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "quality": {
+      "blur": 39.7,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.43,
+      "width": 608
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.191
+  },
+  "text": "",
+  "text_raw": "",
+  "n_regions": 0,
+  "n_accepted": 0,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 0.652,
+  "prep_time_s": 0.191,
+  "regions": []
+}

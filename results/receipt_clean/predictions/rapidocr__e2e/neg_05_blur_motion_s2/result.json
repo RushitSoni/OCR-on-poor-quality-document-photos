@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 49.9,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.262
+  },
+  "text": "THADERJOES",
+  "text_raw": "THADERJOES",
+  "n_regions": 1,
+  "n_accepted": 1,
+  "n_rejected": 0,
+  "mean_conf": 75.93,
+  "ocr_time_s": 1.687,
+  "prep_time_s": 0.262,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THADERJOES",
+      "confidence": 75.93,
+      "bbox": [
+        77,
+        30,
+        852,
+        108
+      ]
+    }
+  ]
+}

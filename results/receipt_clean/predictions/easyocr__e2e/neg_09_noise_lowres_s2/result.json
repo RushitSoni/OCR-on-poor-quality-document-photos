@@ -1,0 +1,547 @@
+{
+  "image_id": "neg_09_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        360.5,
+        39.5
+      ],
+      [
+        715.7,
+        30.5
+      ],
+      [
+        699.6,
+        1366.8
+      ],
+      [
+        331.8,
+        1347.1
+      ]
+    ],
+    "quality": {
+      "blur": 1001.8,
+      "brightness": 252.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 372
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.147
+  },
+  "text": "JOSEFH FUB Olaf Hinkter Jnsephstrasse 44 46\n\n04177 Leipzig\n\nGaststatte Rechnung-Nr . 57461 20, 12.2023 22:02 1-2 Tisch 34 Es bediente Sie Kel Iner 2 Artikel Preis Hh BRATKARTOFFELN 31,80 b 2x15,90 a FASSBRAUSE 0,331 10, 50 a 3x 3,50 MiLCH' SHAKES 5,90 & ABERLOUR 12 Y 4c| 25,50 0 3x 8,50 KUCHE' Divers 1,50 b SUE EUR 221,30 19,04 MwSt (a) 23,65 Netto 124,45\n\n7 ,05 MwSt (6 4,79 Netto 68,41\n\nSumme MwSt 28,44 Netto 192, 86 BAR-Zahlung Gegeben: 221,30 Zuruck 0,00 Bis \"8528281704836 Auf Wiedersehen STN: infodjoseph-pub . de taglich geoffnet 4 EAS-SerWr : 14104-01585-001 087E0768513DC378 ISE-Begin: 2023-12-20116:57 :28.0002 TSE 235206 E5",
+  "text_raw": "JOSEFH FUB\nOlaf Hinkter\nJnsephstrasse 44 46\n04177 Leipzig\nGaststatte\nRechnung-Nr . 57461\n20, 12.2023 22:02 1-2\nTisch 34\nEs bediente Sie Kel Iner 2\nArtikel Preis\nHh BRATKARTOFFELN 31,80 b\n2x15,90\nJOSEPHSEHNAUS m1\nSCHZEHEEsch AGreS83 19 8\nByfchers GBinhess 0.41 10i\na\n6x 16,90\nFASSBRAUSE 0,331 10, 50 a\n3x 3,50\nMiLCH' SHAKES 5,90 &\nABERLOUR 12 Y 4c| 25,50 0\n3x 8,50\nKUCHE' Divers 1,50 b\nSUE EUR 221,30\n19,04 MwSt (a) 23,65 Netto 124,45\n7 ,05 MwSt (6 4,79 Netto 68,41\nSumme MwSt 28,44 Netto 192, 86\nBAR-Zahlung\nGegeben: 221,30\nZuruck 0,00\nBis \"8528281704836 Auf Wiedersehen\nSTN:\ninfodjoseph-pub . de taglich geoffnet 4\nEAS-SerWr : 14104-01585-001\nTSE-SerNr : 67255C89FBEEAB8D97OC7EA\nFFO3587C60EAA123E9510463\n087E0768513DC378\nISE-Begin: 2023-12-20116:57 :28.0002\nTSE-Start: 2023-12-20121:02:49.000z\nTSE -{f00r 2023- 12-20121;02:50. 000z\nTSE 235206\nTSE-SigNr : 492564\nE5\nE7\nProruFedcwan",
+  "n_regions": 45,
+  "n_accepted": 34,
+  "n_rejected": 11,
+  "mean_conf": 71.95,
+  "ocr_time_s": 16.622,
+  "prep_time_s": 0.147,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEFH FUB",
+      "confidence": 51.26,
+      "bbox": [
+        27,
+        36,
+        194,
+        81
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Hinkter",
+      "confidence": 65.14,
+      "bbox": [
+        27,
+        103,
+        227,
+        78
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Jnsephstrasse 44 46",
+      "confidence": 68.87,
+      "bbox": [
+        26,
+        170,
+        374,
+        88
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177 Leipzig",
+      "confidence": 54.67,
+      "bbox": [
+        26,
+        237,
+        246,
+        88
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 99.67,
+      "bbox": [
+        32,
+        307,
+        184,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr . 57461",
+      "confidence": 60.01,
+      "bbox": [
+        33,
+        405,
+        314,
+        51
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20, 12.2023 22:02 1-2",
+      "confidence": 74.73,
+      "bbox": [
+        32,
+        473,
+        420,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Tisch 34",
+      "confidence": 88.49,
+      "bbox": [
+        37,
+        507,
+        179,
+        42
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kel Iner 2",
+      "confidence": 61.42,
+      "bbox": [
+        32,
+        572,
+        435,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel Preis",
+      "confidence": 92.95,
+      "bbox": [
+        34,
+        640,
+        618,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Hh BRATKARTOFFELN 31,80 b",
+      "confidence": 74.96,
+      "bbox": [
+        31,
+        702,
+        654,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x15,90",
+      "confidence": 87.39,
+      "bbox": [
+        49,
+        739,
+        150,
+        44
+      ]
+    },
+    {
+      "region": 13,
+      "text": "JOSEPHSEHNAUS m1",
+      "confidence": 42.97,
+      "bbox": [
+        31,
+        762,
+        568,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "SCHZEHEEsch AGreS83 19 8",
+      "confidence": 15.54,
+      "bbox": [
+        28,
+        769,
+        660,
+        183
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Byfchers GBinhess 0.41 10i",
+      "confidence": 40.99,
+      "bbox": [
+        26,
+        866,
+        578,
+        88
+      ]
+    },
+    {
+      "region": 16,
+      "text": "a",
+      "confidence": 67.73,
+      "bbox": [
+        659,
+        916,
+        21,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "6x 16,90",
+      "confidence": 39.44,
+      "bbox": [
+        51,
+        937,
+        146,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FASSBRAUSE 0,331 10, 50 a",
+      "confidence": 65.3,
+      "bbox": [
+        31,
+        966,
+        649,
+        51
+      ]
+    },
+    {
+      "region": 19,
+      "text": "3x 3,50",
+      "confidence": 56.11,
+      "bbox": [
+        51,
+        1005,
+        129,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MiLCH' SHAKES 5,90 &",
+      "confidence": 70.06,
+      "bbox": [
+        31,
+        1035,
+        651,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ABERLOUR 12 Y 4c| 25,50 0",
+      "confidence": 76.89,
+      "bbox": [
+        32,
+        1071,
+        648,
+        48
+      ]
+    },
+    {
+      "region": 22,
+      "text": "3x 8,50",
+      "confidence": 89.75,
+      "bbox": [
+        51,
+        1106,
+        129,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "KUCHE' Divers 1,50 b",
+      "confidence": 66.04,
+      "bbox": [
+        31,
+        1135,
+        654,
+        54
+      ]
+    },
+    {
+      "region": 24,
+      "text": "SUE EUR 221,30",
+      "confidence": 55.95,
+      "bbox": [
+        25,
+        1202,
+        633,
+        87
+      ]
+    },
+    {
+      "region": 25,
+      "text": "19,04 MwSt (a) 23,65 Netto 124,45",
+      "confidence": 61.4,
+      "bbox": [
+        36,
+        1302,
+        599,
+        52
+      ]
+    },
+    {
+      "region": 26,
+      "text": "7 ,05 MwSt (6 4,79 Netto 68,41",
+      "confidence": 77.45,
+      "bbox": [
+        52,
+        1334,
+        581,
+        51
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Summe MwSt 28,44 Netto 192, 86",
+      "confidence": 66.02,
+      "bbox": [
+        34,
+        1371,
+        602,
+        48
+      ]
+    },
+    {
+      "region": 28,
+      "text": "BAR-Zahlung",
+      "confidence": 99.49,
+      "bbox": [
+        33,
+        1435,
+        199,
+        52
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Gegeben: 221,30",
+      "confidence": 83.66,
+      "bbox": [
+        33,
+        1504,
+        266,
+        51
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Zuruck 0,00",
+      "confidence": 97.14,
+      "bbox": [
+        34,
+        1539,
+        266,
+        50
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Bis \"8528281704836 Auf Wiedersehen",
+      "confidence": 67.77,
+      "bbox": [
+        34,
+        1606,
+        517,
+        83
+      ]
+    },
+    {
+      "region": 32,
+      "text": "STN:",
+      "confidence": 55.5,
+      "bbox": [
+        32,
+        1640,
+        78,
+        42
+      ]
+    },
+    {
+      "region": 33,
+      "text": "infodjoseph-pub . de taglich geoffnet 4",
+      "confidence": 70.65,
+      "bbox": [
+        39,
+        1670,
+        639,
+        51
+      ]
+    },
+    {
+      "region": 34,
+      "text": "EAS-SerWr : 14104-01585-001",
+      "confidence": 64.31,
+      "bbox": [
+        34,
+        1770,
+        445,
+        45
+      ]
+    },
+    {
+      "region": 35,
+      "text": "TSE-SerNr : 67255C89FBEEAB8D97OC7EA",
+      "confidence": 37.65,
+      "bbox": [
+        34,
+        1804,
+        601,
+        44
+      ]
+    },
+    {
+      "region": 36,
+      "text": "FFO3587C60EAA123E9510463",
+      "confidence": 30.9,
+      "bbox": [
+        217,
+        1835,
+        419,
+        48
+      ]
+    },
+    {
+      "region": 37,
+      "text": "087E0768513DC378",
+      "confidence": 56.98,
+      "bbox": [
+        218,
+        1870,
+        282,
+        44
+      ]
+    },
+    {
+      "region": 38,
+      "text": "ISE-Begin: 2023-12-20116:57 :28.0002",
+      "confidence": 61.78,
+      "bbox": [
+        33,
+        1903,
+        601,
+        49
+      ]
+    },
+    {
+      "region": 39,
+      "text": "TSE-Start: 2023-12-20121:02:49.000z",
+      "confidence": 42.1,
+      "bbox": [
+        33,
+        1935,
+        601,
+        48
+      ]
+    },
+    {
+      "region": 40,
+      "text": "TSE -{f00r 2023- 12-20121;02:50. 000z",
+      "confidence": 44.35,
+      "bbox": [
+        34,
+        1967,
+        599,
+        86
+      ]
+    },
+    {
+      "region": 41,
+      "text": "TSE 235206",
+      "confidence": 58.27,
+      "bbox": [
+        34,
+        2003,
+        298,
+        43
+      ]
+    },
+    {
+      "region": 42,
+      "text": "TSE-SigNr : 492564",
+      "confidence": 47.31,
+      "bbox": [
+        31,
+        2033,
+        302,
+        50
+      ]
+    },
+    {
+      "region": 43,
+      "text": "E5",
+      "confidence": 98.43,
+      "bbox": [
+        34,
+        2102,
+        44,
+        44
+      ]
+    },
+    {
+      "region": 44,
+      "text": "E7",
+      "confidence": 14.07,
+      "bbox": [
+        7,
+        2048,
+        737,
+        207
+      ]
+    },
+    {
+      "region": 45,
+      "text": "ProruFedcwan",
+      "confidence": 3.88,
+      "bbox": [
+        28,
+        2161,
+        238,
+        86
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 34.5,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 2.88,
+      "width": 667
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.22
+  },
+  "text": "$44.0 Bluearyy Mufrin $20.0 Mot Hot $0.0 Dine In $0.0",
+  "text_raw": "$44.0\nBluearyy Mufrin\n$20.0\nMot Hot $0.0\nDine In $0.0",
+  "n_regions": 5,
+  "n_accepted": 5,
+  "n_rejected": 0,
+  "mean_conf": 68.92,
+  "ocr_time_s": 2.137,
+  "prep_time_s": 0.22,
+  "regions": [
+    {
+      "region": 1,
+      "text": "$44.0",
+      "confidence": 72.53,
+      "bbox": [
+        491,
+        242,
+        152,
+        68
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bluearyy Mufrin",
+      "confidence": 61.76,
+      "bbox": [
+        95,
+        344,
+        464,
+        69
+      ]
+    },
+    {
+      "region": 3,
+      "text": "$20.0",
+      "confidence": 72.11,
+      "bbox": [
+        492,
+        409,
+        154,
+        70
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Mot Hot $0.0",
+      "confidence": 70.6,
+      "bbox": [
+        150,
+        478,
+        497,
+        70
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Dine In $0.0",
+      "confidence": 67.61,
+      "bbox": [
+        151,
+        547,
+        495,
+        70
+      ]
+    }
+  ]
+}

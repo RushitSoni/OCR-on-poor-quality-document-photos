@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "quality": {
+      "blur": 956.7,
+      "brightness": 253.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.108
+  },
+  "text": "TKAIJER JOES 0Q Front Street Store #0ig3 831-425-0140 Items In Trars Ict Tun:2 Ba lance to pay 59.98 Hastei Card 98 CLSTOMER COPY Kybe: CONTACTLESS 4uth Code: N64KAH Please retam for yuur recorls n Natalie StORE TIL TRANS date\n\n0193 393512 (9-01- 10;56",
+  "text_raw": "TKAIJER JOES\n0Q Front Street\nSarhta Cru? CA 9506(\nStore #0ig3 831-425-0140\nupen 8:{ Jam T0 9:uOPM DsILY\nALE TRANSACT LON\nWRAP ORG   SCU THMEST ChICK 85,99\nCut  FRuiTfUL   MEOLFY 16 0 43.99\nItems In Trars Ict Tun:2\nBa lance to pay 59.98\nHastei Card 98\nPAymENI Cfk ) PUKCHASE TRANSAL: ,  (Hn\nCLSTOMER COPY\nDEBI [ HAStERCe ?0 #4444702\nKybe: CONTACTLESS 4uth Code: N64KAH\n1 J13 Tio: #6000\nTOTAL PURLHASE 59.98\nPlease retam for yuur recorls\nn Natalie\nStORE TIL TRANS date\n0193 393512 (9-01- 10;56\nTHANk   YOn FOR SHOPPING A1\nTRADER JOE 'S\nIvi w.talerjoes.Culi",
+  "n_regions": 24,
+  "n_accepted": 12,
+  "n_rejected": 12,
+  "mean_conf": 67.81,
+  "ocr_time_s": 8.065,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKAIJER JOES",
+      "confidence": 92.27,
+      "bbox": [
+        44,
+        17,
+        655,
+        91
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0Q Front Street",
+      "confidence": 85.59,
+      "bbox": [
+        251,
+        213,
+        252,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sarhta Cru? CA 9506(",
+      "confidence": 44.71,
+      "bbox": [
+        99,
+        245,
+        464,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0ig3 831-425-0140",
+      "confidence": 55.76,
+      "bbox": [
+        155,
+        275,
+        432,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "upen 8:{ Jam T0 9:uOPM DsILY",
+      "confidence": 6.34,
+      "bbox": [
+        117,
+        341,
+        448,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACT LON",
+      "confidence": 33.31,
+      "bbox": [
+        251,
+        407,
+        258,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG   SCU THMEST ChICK 85,99",
+      "confidence": 22.91,
+      "bbox": [
+        50,
+        503,
+        661,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Cut  FRuiTfUL   MEOLFY 16 0 43.99",
+      "confidence": 34.47,
+      "bbox": [
+        51,
+        537,
+        660,
+        42
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items In Trars Ict Tun:2",
+      "confidence": 52.61,
+      "bbox": [
+        23,
+        605,
+        366,
+        40
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lance to pay 59.98",
+      "confidence": 54.25,
+      "bbox": [
+        23,
+        630,
+        691,
+        80
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Hastei Card 98",
+      "confidence": 81.99,
+      "bbox": [
+        23,
+        665,
+        688,
+        44
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAymENI Cfk ) PUKCHASE TRANSAL: ,  (Hn",
+      "confidence": 9.06,
+      "bbox": [
+        68,
+        764,
+        547,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 57.98,
+      "bbox": [
+        213,
+        797,
+        224,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBI [ HAStERCe ?0 #4444702",
+      "confidence": 25.09,
+      "bbox": [
+        21,
+        861,
+        692,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Kybe: CONTACTLESS 4uth Code: N64KAH",
+      "confidence": 52.99,
+      "bbox": [
+        18,
+        893,
+        695,
+        77
+      ]
+    },
+    {
+      "region": 16,
+      "text": "1 J13 Tio: #6000",
+      "confidence": 20.53,
+      "bbox": [
+        219,
+        927,
+        492,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURLHASE 59.98",
+      "confidence": 27.06,
+      "bbox": [
+        23,
+        955,
+        688,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retam for yuur recorls",
+      "confidence": 71.08,
+      "bbox": [
+        119,
+        1057,
+        496,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n Natalie",
+      "confidence": 60.79,
+      "bbox": [
+        24,
+        1186,
+        168,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "StORE TIL TRANS date",
+      "confidence": 68.34,
+      "bbox": [
+        34,
+        1210,
+        499,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 (9-01- 10;56",
+      "confidence": 80.11,
+      "bbox": [
+        51,
+        1243,
+        644,
+        50
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANk   YOn FOR SHOPPING A1",
+      "confidence": 13.36,
+      "bbox": [
+        163,
+        1311,
+        414,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE 'S",
+      "confidence": 31.54,
+      "bbox": [
+        267,
+        1345,
+        204,
+        42
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Ivi w.talerjoes.Culi",
+      "confidence": 20.45,
+      "bbox": [
+        219,
+        1379,
+        304,
+        42
+      ]
+    }
+  ]
+}

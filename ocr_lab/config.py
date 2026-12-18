@@ -82,8 +82,9 @@ class DatasetConfig:
     debug_stages: bool     # save all stage_1..stage_8 diagnostic figures?
     apply_deskew: bool = False  # estimate+correct real skew (original: demo only)
     column_aware: bool = False  # read multi-column pages column by column
-    flatten: bool = False       # Stage 2: find the receipt border and flatten first
+    flatten: bool = False       # find the receipt border and flatten first
     base: str = ""              # reuse images + gold of this other dataset
+    clean: bool = False         # quality checks + fixes after flattening
 
 
 DATASETS = {
@@ -101,6 +102,10 @@ DATASETS = {
     # Same 110 photos and gold, but flattened before OCR (compare with receipt_test).
     "receipt_flat": DatasetConfig("receipt_flat", scale_params=True, crop_upscale=2,
                                   debug_stages=False, flatten=True, base="receipt_test"),
+    # Flattened AND cleaned (compare with receipt_flat).
+    "receipt_clean": DatasetConfig("receipt_clean", scale_params=True, crop_upscale=2,
+                                   debug_stages=False, flatten=True, clean=True,
+                                   base="receipt_test"),
 }
 
 
