@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "time_s": 0.101
+  },
+  "text": "sanncs nnn nn colgnenn mao dusenn nufin mud not lt so o dine tn so d",
+  "text_raw": "sanncs\nnnn nn\ncolgnenn mao\ndusenn nufin\nmud\nnot lt so o\ndine tn so d",
+  "n_regions": 7,
+  "n_accepted": 7,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 8.389,
+  "prep_time_s": 0.101,
+  "regions": [
+    {
+      "region": 1,
+      "text": "sanncs",
+      "confidence": null,
+      "bbox": [
+        212,
+        84,
+        425,
+        54
+      ]
+    },
+    {
+      "region": 2,
+      "text": "nnn nn",
+      "confidence": null,
+      "bbox": [
+        240,
+        178,
+        165,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "colgnenn mao",
+      "confidence": null,
+      "bbox": [
+        97,
+        238,
+        547,
+        71
+      ]
+    },
+    {
+      "region": 4,
+      "text": "dusenn nufin",
+      "confidence": null,
+      "bbox": [
+        97,
+        344,
+        466,
+        69
+      ]
+    },
+    {
+      "region": 5,
+      "text": "mud",
+      "confidence": null,
+      "bbox": [
+        493,
+        406,
+        151,
+        72
+      ]
+    },
+    {
+      "region": 6,
+      "text": "not lt so o",
+      "confidence": null,
+      "bbox": [
+        154,
+        481,
+        487,
+        67
+      ]
+    },
+    {
+      "region": 7,
+      "text": "dine tn so d",
+      "confidence": null,
+      "bbox": [
+        154,
+        545,
+        487,
+        67
+      ]
+    }
+  ]
+}

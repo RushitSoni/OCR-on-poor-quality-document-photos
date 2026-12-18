@@ -1,0 +1,196 @@
+{
+  "image_id": "neg_06_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        112.6
+      ],
+      [
+        1157.1,
+        71.7
+      ],
+      [
+        1195.5,
+        1978.9
+      ],
+      [
+        417.3,
+        1961.0
+      ]
+    ],
+    "time_s": 0.1
+  },
+  "text": "F B. 80 Euro 1,69 Euro Bo .60 Euro 28Wi+-uQBfL-TLz01-de/km-z90\n\n30.6.2023 3 Keil.3\n\nKasse 1 Yieien Danki 4uf Wiedersehen Offn. Mo-So 11 Uhr-23 Uhr Ihr Kellner: Kell.3 Sie besuchten uns am 30.6.2023",
+  "text_raw": "F B. 80 Euro\n1,69 Euro\nBo .60 Euro\nUGmY8-qA3un-nunkP-arM4y-72LF i - iXayZ-gquUWs-\nnAPnR-dTEbv-GVQG+-5LbEw-LZukf-kKeLQ-NB4x/-\na3Xie-Wt8Ile-ywkZa-d0xJj-q7Z25F-Bx2nce-4qwuJ-\n28Wi+-uQBfL-TLz01-de/km-z90\n30.6.2023 3 Keil.3\nKasse 1\nYieien Danki\n4uf Wiedersehen\nOffn. Mo-So 11 Uhr-23 Uhr\nIhr Kellner: Kell.3\nSie besuchten uns am 30.6.2023",
+  "n_regions": 14,
+  "n_accepted": 11,
+  "n_rejected": 3,
+  "mean_conf": 76.42,
+  "ocr_time_s": 0.875,
+  "prep_time_s": 0.1,
+  "regions": [
+    {
+      "region": 1,
+      "text": "F B. 80 Euro",
+      "confidence": 65.25,
+      "bbox": [
+        442,
+        860,
+        208,
+        59
+      ]
+    },
+    {
+      "region": 2,
+      "text": "1,69 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        500,
+        927,
+        151,
+        35
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Bo .60 Euro",
+      "confidence": 64.67,
+      "bbox": [
+        411,
+        951,
+        339,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "UGmY8-qA3un-nunkP-arM4y-72LF i - iXayZ-gquUWs-",
+      "confidence": 37.25,
+      "bbox": [
+        33,
+        1346,
+        718,
+        45
+      ]
+    },
+    {
+      "region": 5,
+      "text": "nAPnR-dTEbv-GVQG+-5LbEw-LZukf-kKeLQ-NB4x/-",
+      "confidence": 37.0,
+      "bbox": [
+        33,
+        1392,
+        719,
+        34
+      ]
+    },
+    {
+      "region": 6,
+      "text": "a3Xie-Wt8Ile-ywkZa-d0xJj-q7Z25F-Bx2nce-4qwuJ-",
+      "confidence": 1.0,
+      "bbox": [
+        33,
+        1434,
+        719,
+        35
+      ]
+    },
+    {
+      "region": 7,
+      "text": "28Wi+-uQBfL-TLz01-de/km-z90",
+      "confidence": 57.0,
+      "bbox": [
+        33,
+        1475,
+        463,
+        34
+      ]
+    },
+    {
+      "region": 8,
+      "text": "30.6.2023 3 Keil.3",
+      "confidence": 86.33,
+      "bbox": [
+        33,
+        1560,
+        308,
+        31
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Kasse 1",
+      "confidence": 96.0,
+      "bbox": [
+        33,
+        1603,
+        114,
+        31
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Yieien Danki",
+      "confidence": 76.5,
+      "bbox": [
+        291,
+        1644,
+        200,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "4uf Wiedersehen",
+      "confidence": 58.5,
+      "bbox": [
+        257,
+        1686,
+        256,
+        33
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Offn. Mo-So 11 Uhr-23 Uhr",
+      "confidence": 87.6,
+      "bbox": [
+        170,
+        1730,
+        429,
+        31
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Ihr Kellner: Kell.3",
+      "confidence": 61.0,
+      "bbox": [
+        224,
+        1813,
+        323,
+        32
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Sie besuchten uns am 30.6.2023",
+      "confidence": 91.8,
+      "bbox": [
+        136,
+        1856,
+        515,
+        31
+      ]
+    }
+  ]
+}

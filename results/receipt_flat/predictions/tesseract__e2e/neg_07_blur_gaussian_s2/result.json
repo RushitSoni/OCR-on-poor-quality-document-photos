@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "time_s": 0.113
+  },
+  "text": "Rectrergedetwe: 20.02.2019 19:00:24 START YOUR",
+  "text_raw": "ten ad Gavi HH Angternst eg Gate\nUst.-I¢. 08 Maza\nfecrurgrume (64105\nRectrergedetwe: 20.02.2019 19:00:24\n|\nSTART YOUR\n(ea RIGHT!",
+  "n_regions": 7,
+  "n_accepted": 2,
+  "n_rejected": 5,
+  "mean_conf": 72.0,
+  "ocr_time_s": 0.614,
+  "prep_time_s": 0.113,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ten ad Gavi HH Angternst eg Gate",
+      "confidence": 47.0,
+      "bbox": [
+        88,
+        34,
+        698,
+        106
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ust.-I¢. 08 Maza",
+      "confidence": 27.33,
+      "bbox": [
+        227,
+        302,
+        401,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "fecrurgrume (64105",
+      "confidence": 18.0,
+      "bbox": [
+        36,
+        447,
+        439,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Rectrergedetwe: 20.02.2019 19:00:24",
+      "confidence": 50.0,
+      "bbox": [
+        36,
+        495,
+        668,
+        43
+      ]
+    },
+    {
+      "region": 5,
+      "text": "|",
+      "confidence": 27.0,
+      "bbox": [
+        40,
+        1277,
+        9,
+        53
+      ]
+    },
+    {
+      "region": 6,
+      "text": "START YOUR",
+      "confidence": 94.0,
+      "bbox": [
+        110,
+        1307,
+        355,
+        96
+      ]
+    },
+    {
+      "region": 7,
+      "text": "(ea RIGHT!",
+      "confidence": 38.0,
+      "bbox": [
+        41,
+        1373,
+        431,
+        234
+      ]
+    }
+  ]
+}

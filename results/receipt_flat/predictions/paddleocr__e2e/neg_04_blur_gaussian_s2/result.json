@@ -1,0 +1,570 @@
+{
+  "image_id": "neg_04_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.5,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.8,
+        1938.6
+      ],
+      [
+        575.5,
+        1937.9
+      ]
+    ],
+    "time_s": 0.094
+  },
+  "text": "Hugendubel.de Hgendube In Letpz1g Petersstrasse 12-14\n\n04109 Le1pz1o\n\nTel.:0893075575 hatsAep 0171-7575777\n\n24 Sturden fur Ste geoffnet:\n\nwww.h.gend.bel.de RECHNUNG Pollatschek,Mle Kleine Prob leme 978-3-86971-240-6 23.00 Total: 23,00 EUR Naster: 23.00ER Zurack: 0.00EUR Typ MGt Netto Brutto 1: 7,00% 1,50 21,50 23,00 .. Kunderbeleg ..\n\n25.1.20 Irait: 5:26 Trea-r.\n\nBezahlurg Cantact less DEBIT NASTERCARD N.\n\n.9221 Tersiel-3 Pa-iafs -t2..N2 tetree 2.8 Autorisierung erfolgt B1tte Be leg aufbewahren Steuernummer: 143/528/10038 uSt-Idnr.: 130499567 Kassen-ID: /SNt8CaTRgan41SA26xZHms\n\n25.10.2023 16:12:45 223-3-2974\n\n0008 TSE Daten Transaktion 326362 Start 25.10.202316:12:44 Ende 25.10.202316:12:44 Sigreturzahler 1963876 Ser lerru8er 504254AEC10F2E020714468189067 58963321462690799AF1109189254544436 S1gnetur 6o8CAo7wbrT9TcGpMrcV86sYN/deesSJ 10qcQZaufq13B1xqjhvA2SHa6Zg|ktx8B63w9F5UxSC KAYTVGCOMLASs Mit dlesen Etnkaf hatten Ste",
+  "text_raw": "Hugendubel.de\nHgendube In Letpz1g\nPetersstrasse 12-14\n04109 Le1pz1o\nTel.:0893075575\nhatsAep 0171-7575777\n24 Sturden fur Ste geoffnet:\nwww.h.gend.bel.de\nRECHNUNG\nPollatschek,Mle\nKleine Prob leme\n978-3-86971-240-6 23.00\nTotal: 23,00 EUR\nNaster: 23.00ER\nZurack: 0.00EUR\nTyp MGt Netto Brutto\n1: 7,00% 1,50 21,50 23,00\n.. Kunderbeleg ..\n25.1.20\nIrait: 5:26\nTrea-r.\nBezahlurg\nCantact less\nDEBIT NASTERCARD\nN.\n.9221\nTersiel-3\nPa-iafs\n-t2..N2\ntetree 2.8\nAutorisierung erfolgt\nB1tte Be leg aufbewahren\nSteuernummer: 143/528/10038\nuSt-Idnr.: 130499567\nKassen-ID: /SNt8CaTRgan41SA26xZHms\n25.10.2023 16:12:45 223-3-2974\n0008\nTSE Daten\nTransaktion 326362\nStart 25.10.202316:12:44\nEnde 25.10.202316:12:44\nSigreturzahler 1963876\nSer lerru8er 504254AEC10F2E020714468189067\n58963321462690799AF1109189254544436\nS1gnetur 6o8CAo7wbrT9TcGpMrcV86sYN/deesSJ\n10qcQZaufq13B1xqjhvA2SHa6Zg|ktx8B63w9F5UxSC\nKAYTVGCOMLASs\nMit dlesen Etnkaf hatten Ste",
+  "n_regions": 48,
+  "n_accepted": 48,
+  "n_rejected": 0,
+  "mean_conf": 83.08,
+  "ocr_time_s": 3.406,
+  "prep_time_s": 0.094,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 99.52,
+      "bbox": [
+        26,
+        30,
+        374,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Hgendube In Letpz1g",
+      "confidence": 82.49,
+      "bbox": [
+        100,
+        106,
+        197,
+        28
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Petersstrasse 12-14",
+      "confidence": 94.97,
+      "bbox": [
+        110,
+        128,
+        180,
+        26
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Le1pz1o",
+      "confidence": 77.39,
+      "bbox": [
+        134,
+        146,
+        139,
+        32
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Tel.:0893075575",
+      "confidence": 78.76,
+      "bbox": [
+        95,
+        170,
+        214,
+        28
+      ]
+    },
+    {
+      "region": 6,
+      "text": "hatsAep 0171-7575777",
+      "confidence": 81.92,
+      "bbox": [
+        85,
+        192,
+        231,
+        30
+      ]
+    },
+    {
+      "region": 7,
+      "text": "24 Sturden fur Ste geoffnet:",
+      "confidence": 91.17,
+      "bbox": [
+        78,
+        236,
+        253,
+        26
+      ]
+    },
+    {
+      "region": 8,
+      "text": "www.h.gend.bel.de",
+      "confidence": 84.68,
+      "bbox": [
+        123,
+        260,
+        157,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "RECHNUNG",
+      "confidence": 98.4,
+      "bbox": [
+        126,
+        296,
+        151,
+        55
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pollatschek,Mle",
+      "confidence": 77.94,
+      "bbox": [
+        19,
+        332,
+        167,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Kleine Prob leme",
+      "confidence": 84.21,
+      "bbox": [
+        25,
+        360,
+        143,
+        28
+      ]
+    },
+    {
+      "region": 12,
+      "text": "978-3-86971-240-6 23.00",
+      "confidence": 91.36,
+      "bbox": [
+        25,
+        376,
+        367,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Total: 23,00 EUR",
+      "confidence": 92.89,
+      "bbox": [
+        23,
+        400,
+        363,
+        54
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Naster: 23.00ER",
+      "confidence": 84.73,
+      "bbox": [
+        25,
+        456,
+        357,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Zurack: 0.00EUR",
+      "confidence": 84.75,
+      "bbox": [
+        18,
+        498,
+        364,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Typ MGt Netto Brutto",
+      "confidence": 82.07,
+      "bbox": [
+        25,
+        546,
+        357,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "1: 7,00% 1,50 21,50 23,00",
+      "confidence": 86.94,
+      "bbox": [
+        26,
+        570,
+        358,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": ".. Kunderbeleg ..",
+      "confidence": 79.79,
+      "bbox": [
+        125,
+        638,
+        191,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "25.1.20",
+      "confidence": 69.11,
+      "bbox": [
+        178,
+        676,
+        79,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Irait: 5:26",
+      "confidence": 71.05,
+      "bbox": [
+        87,
+        702,
+        169,
+        28
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Trea-r.",
+      "confidence": 51.51,
+      "bbox": [
+        89,
+        750,
+        62,
+        22
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Bezahlurg",
+      "confidence": 92.87,
+      "bbox": [
+        174,
+        788,
+        91,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Cantact less",
+      "confidence": 93.03,
+      "bbox": [
+        167,
+        816,
+        109,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "DEBIT NASTERCARD",
+      "confidence": 96.17,
+      "bbox": [
+        146,
+        838,
+        147,
+        28
+      ]
+    },
+    {
+      "region": 25,
+      "text": "N.",
+      "confidence": 67.7,
+      "bbox": [
+        89,
+        886,
+        21,
+        20
+      ]
+    },
+    {
+      "region": 26,
+      "text": ".9221",
+      "confidence": 58.07,
+      "bbox": [
+        87,
+        946,
+        169,
+        29
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Tersiel-3",
+      "confidence": 60.03,
+      "bbox": [
+        89,
+        973,
+        79,
+        22
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Pa-iafs",
+      "confidence": 57.17,
+      "bbox": [
+        87,
+        993,
+        66,
+        28
+      ]
+    },
+    {
+      "region": 29,
+      "text": "-t2..N2",
+      "confidence": 62.44,
+      "bbox": [
+        87,
+        1017,
+        167,
+        26
+      ]
+    },
+    {
+      "region": 30,
+      "text": "tetree 2.8",
+      "confidence": 62.46,
+      "bbox": [
+        87,
+        1125,
+        170,
+        32
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Autorisierung erfolgt",
+      "confidence": 85.33,
+      "bbox": [
+        119,
+        1171,
+        197,
+        50
+      ]
+    },
+    {
+      "region": 32,
+      "text": "B1tte Be leg aufbewahren",
+      "confidence": 89.68,
+      "bbox": [
+        115,
+        1233,
+        211,
+        28
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Steuernummer: 143/528/10038",
+      "confidence": 93.39,
+      "bbox": [
+        23,
+        1314,
+        364,
+        39
+      ]
+    },
+    {
+      "region": 34,
+      "text": "uSt-Idnr.: 130499567",
+      "confidence": 86.65,
+      "bbox": [
+        23,
+        1345,
+        359,
+        28
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Kassen-ID: /SNt8CaTRgan41SA26xZHms",
+      "confidence": 90.56,
+      "bbox": [
+        23,
+        1367,
+        359,
+        32
+      ]
+    },
+    {
+      "region": 36,
+      "text": "25.10.2023 16:12:45 223-3-2974",
+      "confidence": 96.39,
+      "bbox": [
+        23,
+        1384,
+        362,
+        39
+      ]
+    },
+    {
+      "region": 37,
+      "text": "0008",
+      "confidence": 96.99,
+      "bbox": [
+        337,
+        1415,
+        47,
+        30
+      ]
+    },
+    {
+      "region": 38,
+      "text": "TSE Daten",
+      "confidence": 90.6,
+      "bbox": [
+        21,
+        1459,
+        93,
+        30
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Transaktion 326362",
+      "confidence": 98.06,
+      "bbox": [
+        23,
+        1481,
+        359,
+        30
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Start 25.10.202316:12:44",
+      "confidence": 95.25,
+      "bbox": [
+        21,
+        1505,
+        361,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Ende 25.10.202316:12:44",
+      "confidence": 97.07,
+      "bbox": [
+        23,
+        1527,
+        359,
+        30
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Sigreturzahler 1963876",
+      "confidence": 94.28,
+      "bbox": [
+        19,
+        1549,
+        365,
+        30
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Ser lerru8er 504254AEC10F2E020714468189067",
+      "confidence": 87.59,
+      "bbox": [
+        19,
+        1571,
+        386,
+        30
+      ]
+    },
+    {
+      "region": 44,
+      "text": "58963321462690799AF1109189254544436",
+      "confidence": 95.78,
+      "bbox": [
+        21,
+        1597,
+        323,
+        26
+      ]
+    },
+    {
+      "region": 45,
+      "text": "S1gnetur 6o8CAo7wbrT9TcGpMrcV86sYN/deesSJ",
+      "confidence": 76.81,
+      "bbox": [
+        21,
+        1619,
+        382,
+        28
+      ]
+    },
+    {
+      "region": 46,
+      "text": "10qcQZaufq13B1xqjhvA2SHa6Zg|ktx8B63w9F5UxSC",
+      "confidence": 73.62,
+      "bbox": [
+        21,
+        1641,
+        384,
+        30
+      ]
+    },
+    {
+      "region": 47,
+      "text": "KAYTVGCOMLASs",
+      "confidence": 68.2,
+      "bbox": [
+        23,
+        1669,
+        119,
+        22
+      ]
+    },
+    {
+      "region": 48,
+      "text": "Mit dlesen Etnkaf hatten Ste",
+      "confidence": 76.19,
+      "bbox": [
+        57,
+        1865,
+        271,
+        36
+      ]
+    }
+  ]
+}

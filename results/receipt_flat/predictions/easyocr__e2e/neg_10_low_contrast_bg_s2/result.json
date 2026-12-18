@@ -1,0 +1,603 @@
+{
+  "image_id": "neg_10_low_contrast_bg_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        79.4
+      ],
+      [
+        1024.0,
+        92.2
+      ],
+      [
+        1118.7,
+        1894.4
+      ],
+      [
+        560.6,
+        1986.6
+      ]
+    ],
+    "time_s": 0.078
+  },
+  "text": "Panda Express #0833 Las Vegas NV (702)369-1108 11/29/2022 6:12:48 PM ~To GO - Order : 502320 Server Brenda M\n\n1 Bigger Plate 12.80\n\nFRIED RICE-1/2 FRIED RICE-1/2 BROCCOLI BEEF HNY WLT SHRIMP 1.25 CKN EGG ROLL\n\n1 Smal 1 Entree 0.00\n\nCKN EGG ROLL 2.00\n\n1 SMALL DRINK 2 .80\n\nPlate 11.30 FRIED RICE-1/2 FRIED RICE-1/2 ORANGE CKN BROCCOLI BEEF\n\n1 MEDIUM DRINK 3.10\n\nSubTotal 33.25 TaX 2.78 Total 36,0 Haster Card 36.0 Acct:XXXXXXXX4702 AuthCode: NGLCCI #Card detai ls below EMV = Contactless APL : DEBIT MASTERCARD AID: A0000000041010 X HE'D LOVE TO X Share your thoughts ad receive a Free Smal | A La Carte Entree w/purchase of 2-entree Plate _ Within 2 days_ go to Survey Code 2922-0232-5330-0081-1812-03 xEmai address is required to * recei ve the coupon code for participating In the survey Join the Panda teaml PandaCareers. com",
+  "text_raw": "XX PURCHASE xx\nPanda Express #0833\nLas Vegas NV\n(702)369-1108\n11/29/2022 6:12:48 PM ~To GO -\nOrder : 502320 Server Brenda M\n1 Bigger Plate 12.80\nFRIED RICE-1/2\nFRIED RICE-1/2\nBROCCOLI BEEF\nHNY WLT SHRIMP 1.25\nCKN EGG ROLL\n1 Smal 1 Entree 0.00\nCKN EGG ROLL 2.00\n1 SMALL DRINK 2 .80\nPlate 11.30\nFRIED RICE-1/2\nFRIED RICE-1/2\nORANGE CKN\nBROCCOLI BEEF\n1 MEDIUM DRINK 3.10\nSubTotal 33.25\nTaX 2.78\nTotal 36,0\nHaster Card 36.0\nAcct:XXXXXXXX4702\nAuthCode: NGLCCI\n#Card detai ls below\nEMV = Contactless\nAPL : DEBIT MASTERCARD\nAID: A0000000041010\nKxX**Kr*rr*xxrr*r*r*rr*rx*\nX HE'D LOVE TO X\nX HEAR FROH VOUI X\nShare your thoughts ad receive\na Free Smal | A La Carte Entree\nw/purchase of 2-entree Plate _\nWithin 2 days_ go to\npandaexpress . COIV/ feedback _\nSurvey Code\n2922-0232-5330-0081-1812-03\nxEmai address is required to *\nrecei ve the coupon code for\nparticipating In the survey\n*xrrxrrr*rrrxxr*xr**x***y*xrxyxx*xxxx\nxrrrrrrrrrrrxrrxrrxrrrtrxrrxrrr*rxrxxx\nJoin the Panda teaml\n*General  Manager with S1OOK potential*\nPandaCareers. com\nXr***r******xrr*xx*rrr**rxr**xxx***rrx\nX Customer Copy X",
+  "n_regions": 51,
+  "n_accepted": 42,
+  "n_rejected": 9,
+  "mean_conf": 80.81,
+  "ocr_time_s": 12.267,
+  "prep_time_s": 0.078,
+  "regions": [
+    {
+      "region": 1,
+      "text": "XX PURCHASE xx",
+      "confidence": 47.03,
+      "bbox": [
+        240,
+        29,
+        207,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0833",
+      "confidence": 71.47,
+      "bbox": [
+        194,
+        110,
+        282,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Las Vegas NV",
+      "confidence": 85.41,
+      "bbox": [
+        239,
+        159,
+        205,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(702)369-1108",
+      "confidence": 53.19,
+      "bbox": [
+        241,
+        180,
+        189,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/2022 6:12:48 PM ~To GO -",
+      "confidence": 68.83,
+      "bbox": [
+        30,
+        242,
+        564,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order : 502320 Server Brenda M",
+      "confidence": 92.37,
+      "bbox": [
+        25,
+        268,
+        572,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Bigger Plate 12.80",
+      "confidence": 91.52,
+      "bbox": [
+        73,
+        323,
+        525,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2",
+      "confidence": 99.63,
+      "bbox": [
+        140,
+        352,
+        206,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-1/2",
+      "confidence": 81.28,
+      "bbox": [
+        140,
+        377,
+        206,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLI BEEF",
+      "confidence": 91.36,
+      "bbox": [
+        139,
+        403,
+        192,
+        36
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HNY WLT SHRIMP 1.25",
+      "confidence": 91.91,
+      "bbox": [
+        140,
+        432,
+        458,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "CKN EGG ROLL",
+      "confidence": 57.19,
+      "bbox": [
+        140,
+        460,
+        178,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "1 Smal 1 Entree 0.00",
+      "confidence": 89.64,
+      "bbox": [
+        75,
+        484,
+        523,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "CKN EGG ROLL 2.00",
+      "confidence": 78.93,
+      "bbox": [
+        140,
+        512,
+        458,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "1 SMALL DRINK 2 .80",
+      "confidence": 82.31,
+      "bbox": [
+        75,
+        540,
+        523,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Plate 11.30",
+      "confidence": 99.96,
+      "bbox": [
+        98,
+        566,
+        500,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "FRIED RICE-1/2",
+      "confidence": 73.12,
+      "bbox": [
+        140,
+        593,
+        204,
+        33
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FRIED RICE-1/2",
+      "confidence": 91.59,
+      "bbox": [
+        140,
+        622,
+        206,
+        32
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ORANGE CKN",
+      "confidence": 99.05,
+      "bbox": [
+        139,
+        647,
+        151,
+        33
+      ]
+    },
+    {
+      "region": 20,
+      "text": "BROCCOLI BEEF",
+      "confidence": 84.32,
+      "bbox": [
+        140,
+        676,
+        188,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "1 MEDIUM DRINK 3.10",
+      "confidence": 94.1,
+      "bbox": [
+        73,
+        702,
+        525,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "SubTotal 33.25",
+      "confidence": 83.11,
+      "bbox": [
+        252,
+        756,
+        346,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TaX 2.78",
+      "confidence": 91.25,
+      "bbox": [
+        254,
+        784,
+        342,
+        30
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Total 36,0",
+      "confidence": 90.09,
+      "bbox": [
+        248,
+        810,
+        352,
+        56
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Haster Card 36.0",
+      "confidence": 63.73,
+      "bbox": [
+        248,
+        890,
+        352,
+        56
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Acct:XXXXXXXX4702",
+      "confidence": 67.88,
+      "bbox": [
+        252,
+        940,
+        245,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "AuthCode: NGLCCI",
+      "confidence": 77.79,
+      "bbox": [
+        252,
+        968,
+        217,
+        32
+      ]
+    },
+    {
+      "region": 28,
+      "text": "#Card detai ls below",
+      "confidence": 63.64,
+      "bbox": [
+        252,
+        996,
+        274,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "EMV = Contactless",
+      "confidence": 86.72,
+      "bbox": [
+        28,
+        1050,
+        230,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "APL : DEBIT MASTERCARD",
+      "confidence": 93.35,
+      "bbox": [
+        28,
+        1075,
+        301,
+        33
+      ]
+    },
+    {
+      "region": 31,
+      "text": "AID: A0000000041010",
+      "confidence": 85.45,
+      "bbox": [
+        28,
+        1104,
+        274,
+        32
+      ]
+    },
+    {
+      "region": 32,
+      "text": "KxX**Kr*rr*xxrr*r*r*rr*rx*",
+      "confidence": 0.03,
+      "bbox": [
+        72,
+        1190,
+        379,
+        20
+      ]
+    },
+    {
+      "region": 33,
+      "text": "X HE'D LOVE TO X",
+      "confidence": 55.17,
+      "bbox": [
+        69,
+        1210,
+        522,
+        56
+      ]
+    },
+    {
+      "region": 34,
+      "text": "X HEAR FROH VOUI X",
+      "confidence": 38.2,
+      "bbox": [
+        69,
+        1262,
+        522,
+        56
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Share your thoughts ad receive",
+      "confidence": 65.46,
+      "bbox": [
+        109,
+        1313,
+        444,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "a Free Smal | A La Carte Entree",
+      "confidence": 75.34,
+      "bbox": [
+        110,
+        1340,
+        430,
+        34
+      ]
+    },
+    {
+      "region": 37,
+      "text": "w/purchase of 2-entree Plate _",
+      "confidence": 77.63,
+      "bbox": [
+        108,
+        1367,
+        434,
+        37
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Within 2 days_ go to",
+      "confidence": 91.58,
+      "bbox": [
+        179,
+        1393,
+        289,
+        38
+      ]
+    },
+    {
+      "region": 39,
+      "text": "pandaexpress . COIV/ feedback _",
+      "confidence": 43.85,
+      "bbox": [
+        151,
+        1421,
+        363,
+        32
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Survey Code",
+      "confidence": 99.81,
+      "bbox": [
+        235,
+        1475,
+        165,
+        31
+      ]
+    },
+    {
+      "region": 41,
+      "text": "2922-0232-5330-0081-1812-03",
+      "confidence": 61.74,
+      "bbox": [
+        136,
+        1498,
+        391,
+        36
+      ]
+    },
+    {
+      "region": 42,
+      "text": "xEmai address is required to *",
+      "confidence": 69.56,
+      "bbox": [
+        124,
+        1556,
+        467,
+        30
+      ]
+    },
+    {
+      "region": 43,
+      "text": "recei ve the coupon code for",
+      "confidence": 85.01,
+      "bbox": [
+        138,
+        1582,
+        384,
+        30
+      ]
+    },
+    {
+      "region": 44,
+      "text": "participating In the survey",
+      "confidence": 83.99,
+      "bbox": [
+        121,
+        1607,
+        389,
+        37
+      ]
+    },
+    {
+      "region": 45,
+      "text": "*xrrxrrr*rrrxxr*xr**x***y*xrxyxx*xxxx",
+      "confidence": 0.03,
+      "bbox": [
+        69,
+        1639,
+        519,
+        20
+      ]
+    },
+    {
+      "region": 46,
+      "text": "xrrrrrrrrrrrxrrxrrxrrrtrxrrxrrr*rxrxxx",
+      "confidence": 0.39,
+      "bbox": [
+        68,
+        1690,
+        536,
+        24
+      ]
+    },
+    {
+      "region": 47,
+      "text": "Join the Panda teaml",
+      "confidence": 65.15,
+      "bbox": [
+        196,
+        1714,
+        280,
+        32
+      ]
+    },
+    {
+      "region": 48,
+      "text": "*General  Manager with S1OOK potential*",
+      "confidence": 48.73,
+      "bbox": [
+        67,
+        1738,
+        538,
+        40
+      ]
+    },
+    {
+      "region": 49,
+      "text": "PandaCareers. com",
+      "confidence": 83.38,
+      "bbox": [
+        220,
+        1768,
+        232,
+        32
+      ]
+    },
+    {
+      "region": 50,
+      "text": "Xr***r******xrr*xx*rrr**rxr**xxx***rrx",
+      "confidence": 0.01,
+      "bbox": [
+        71,
+        1801,
+        531,
+        20
+      ]
+    },
+    {
+      "region": 51,
+      "text": "X Customer Copy X",
+      "confidence": 43.4,
+      "bbox": [
+        211,
+        1847,
+        238,
+        62
+      ]
+    }
+  ]
+}

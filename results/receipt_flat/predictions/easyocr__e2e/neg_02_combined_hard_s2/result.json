@@ -1,0 +1,647 @@
+{
+  "image_id": "neg_02_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.562,
+    "method": "edges",
+    "corners": [
+      [
+        276.5,
+        271.4
+      ],
+      [
+        724.5,
+        0.0
+      ],
+      [
+        1208.3,
+        1881.6
+      ],
+      [
+        773.1,
+        1845.8
+      ]
+    ],
+    "time_s": 0.081
+  },
+  "text": "WOLE FOODS MaRKET FrankIin FRK\n\n1765 California St\n\nSan Francisco CA 94109 415-674-0500 BERRY AND MANGO\n\n0.78 Ib 88.99 /1b 57.01 F\n\nSCHG SCONE RSPBRY 55,99 F\n\n0.94 Ib 59.99 / Ib 89.39\n\nTare Weight 0.11 Ib Subtotal 622.39 Tax 8.507 80 . 80 SoId Itens: 3 Paid; MasterCard 52819 04/08/2019 115453620 MID:001899898 Td; 201246 PURCHASE",
+  "text_raw": "WOLE\nFOODS\nV9\nMaRKET\nFrankIin FRK\n1765 California St\nSan Francisco CA 94109\n415-674-0500\nBERRY AND MANGO\n0.78 Ib 88.99 /1b 57.01 F\nSCHG   SCONE   RSPBRY 55,99 F\nHOt BAR\n0.94 Ib 59.99 / Ib 89.39\nTare Weight 0.11 Ib\nSubtotal 622.39\nNetSa les : 622.39\nTax 8.507 80 . 80\nTotal : 523.19\nSoId Itens: 3\nPaid;\nMasterCard 52819\n04/08/2019 115453620\nMID:001899898 Td;\n201246\nCREDIT -CARD\nPURCHASE\nCARD F; YKAXKRKKAK2825\nChip Card; pebi}t Mlaster Calrd\nChip Card AID; Kalordordoodd4 Tot0\nATC: 10206\nTC; [peS 49DBAO3DCAF[\nTSI 1E300 JNRE:enzudiN'\nINOICE # 500400364\nHppicola eodled udIy\nEntfy Vethodn Cniet[ess\nHede \" ssuer\nSAEESAmdunT 0237419\nApprom9038Y2 SSUEER\nManen nrai Sannonalnne\nSave $10 0n your riext $20 purchase when\nycu sign-up for Janee  Wilazontere  ueerenial\nAe amazon:comaho [exopus 10-by_Kprid 3Oih;\nEalu5 \" Backaehole Foods Khrket\nWilnner-Ana zoneerame; Reraros Wa\nHearhenorecat Falnlaraonecamaalanalasa\nMehe tneuenlnenlAEnaRut\naloman452 VouR  SHpaprngsEXPERILNCE?\nGo to: http Kanuuame eduaneedbaok\nENTER FOR aa ChaNee STo Win 5250*6FesCard\n72487757 H004a\n2014 8077784047/0872019 03n545P\n0290400429 307 1040820s\nSHzma\nHaanks for saopp ig aeerhale Fous: Malrker\nh erondsharkete coj",
+  "n_regions": 55,
+  "n_accepted": 21,
+  "n_rejected": 34,
+  "mean_conf": 77.09,
+  "ocr_time_s": 14.046,
+  "prep_time_s": 0.081,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WOLE",
+      "confidence": 99.58,
+      "bbox": [
+        131,
+        24,
+        332,
+        126
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.18,
+      "bbox": [
+        142,
+        124,
+        317,
+        103
+      ]
+    },
+    {
+      "region": 3,
+      "text": "V9",
+      "confidence": 4.54,
+      "bbox": [
+        438,
+        190,
+        24,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MaRKET",
+      "confidence": 56.25,
+      "bbox": [
+        184,
+        216,
+        217,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "FrankIin FRK",
+      "confidence": 72.22,
+      "bbox": [
+        216,
+        296,
+        156,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1765 California St",
+      "confidence": 73.15,
+      "bbox": [
+        181,
+        319,
+        226,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "San Francisco CA 94109",
+      "confidence": 80.99,
+      "bbox": [
+        141,
+        345,
+        291,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "415-674-0500",
+      "confidence": 99.98,
+      "bbox": [
+        214,
+        372,
+        157,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "BERRY AND MANGO",
+      "confidence": 73.41,
+      "bbox": [
+        31,
+        423,
+        194,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "0.78 Ib 88.99 /1b 57.01 F",
+      "confidence": 50.8,
+      "bbox": [
+        56,
+        452,
+        468,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SCHG   SCONE   RSPBRY 55,99 F",
+      "confidence": 57.47,
+      "bbox": [
+        31,
+        475,
+        491,
+        41
+      ]
+    },
+    {
+      "region": 12,
+      "text": "HOt BAR",
+      "confidence": 39.7,
+      "bbox": [
+        32,
+        504,
+        94,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "0.94 Ib 59.99 / Ib 89.39",
+      "confidence": 78.84,
+      "bbox": [
+        56,
+        532,
+        444,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Tare Weight 0.11 Ib",
+      "confidence": 85.04,
+      "bbox": [
+        54,
+        557,
+        240,
+        33
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Subtotal 622.39",
+      "confidence": 79.78,
+      "bbox": [
+        150,
+        582,
+        348,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": "NetSa les : 622.39",
+      "confidence": 42.9,
+      "bbox": [
+        154,
+        612,
+        344,
+        34
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Tax 8.507 80 . 80",
+      "confidence": 56.53,
+      "bbox": [
+        154,
+        638,
+        344,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Total : 523.19",
+      "confidence": 47.51,
+      "bbox": [
+        202,
+        664,
+        296,
+        34
+      ]
+    },
+    {
+      "region": 19,
+      "text": "SoId Itens: 3",
+      "confidence": 82.14,
+      "bbox": [
+        200,
+        690,
+        295,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Paid;",
+      "confidence": 86.89,
+      "bbox": [
+        152,
+        714,
+        68,
+        32
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MasterCard 52819",
+      "confidence": 74.09,
+      "bbox": [
+        151,
+        741,
+        345,
+        33
+      ]
+    },
+    {
+      "region": 22,
+      "text": "04/08/2019 115453620",
+      "confidence": 56.58,
+      "bbox": [
+        30,
+        763,
+        488,
+        37
+      ]
+    },
+    {
+      "region": 23,
+      "text": "MID:001899898 Td;",
+      "confidence": 59.41,
+      "bbox": [
+        30,
+        790,
+        402,
+        32
+      ]
+    },
+    {
+      "region": 24,
+      "text": "201246",
+      "confidence": 100.0,
+      "bbox": [
+        32,
+        816,
+        80,
+        30
+      ]
+    },
+    {
+      "region": 25,
+      "text": "CREDIT -CARD",
+      "confidence": 43.61,
+      "bbox": [
+        210,
+        868,
+        140,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "PURCHASE",
+      "confidence": 96.62,
+      "bbox": [
+        210,
+        918,
+        104,
+        30
+      ]
+    },
+    {
+      "region": 27,
+      "text": "CARD F; YKAXKRKKAK2825",
+      "confidence": 4.69,
+      "bbox": [
+        30,
+        968,
+        483,
+        34
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chip Card; pebi}t Mlaster Calrd",
+      "confidence": 23.72,
+      "bbox": [
+        30,
+        994,
+        480,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Chip Card AID; Kalordordoodd4 Tot0",
+      "confidence": 16.57,
+      "bbox": [
+        27,
+        1015,
+        487,
+        37
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ATC: 10206",
+      "confidence": 26.5,
+      "bbox": [
+        32,
+        1044,
+        482,
+        32
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TC; [peS 49DBAO3DCAF[",
+      "confidence": 29.39,
+      "bbox": [
+        32,
+        1067,
+        481,
+        36
+      ]
+    },
+    {
+      "region": 32,
+      "text": "TSI 1E300 JNRE:enzudiN'",
+      "confidence": 16.05,
+      "bbox": [
+        30,
+        1094,
+        482,
+        32
+      ]
+    },
+    {
+      "region": 33,
+      "text": "INOICE # 500400364",
+      "confidence": 21.94,
+      "bbox": [
+        31,
+        1117,
+        481,
+        33
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Hppicola eodled udIy",
+      "confidence": 3.93,
+      "bbox": [
+        32,
+        1146,
+        478,
+        30
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Entfy Vethodn Cniet[ess",
+      "confidence": 4.06,
+      "bbox": [
+        31,
+        1168,
+        478,
+        32
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Hede \" ssuer",
+      "confidence": 21.37,
+      "bbox": [
+        30,
+        1194,
+        476,
+        31
+      ]
+    },
+    {
+      "region": 37,
+      "text": "SAEESAmdunT 0237419",
+      "confidence": 4.27,
+      "bbox": [
+        30,
+        1244,
+        480,
+        32
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Approm9038Y2 SSUEER",
+      "confidence": 0.17,
+      "bbox": [
+        150,
+        1268,
+        218,
+        30
+      ]
+    },
+    {
+      "region": 39,
+      "text": "Manen nrai Sannonalnne",
+      "confidence": 0.0,
+      "bbox": [
+        61,
+        1397,
+        454,
+        16
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Save $10 0n your riext $20 purchase when",
+      "confidence": 44.41,
+      "bbox": [
+        52,
+        1414,
+        462,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "ycu sign-up for Janee  Wilazontere  ueerenial",
+      "confidence": 22.8,
+      "bbox": [
+        40,
+        1440,
+        482,
+        28
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Ae amazon:comaho [exopus 10-by_Kprid 3Oih;",
+      "confidence": 1.98,
+      "bbox": [
+        46,
+        1462,
+        474,
+        30
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Ealu5 \" Backaehole Foods Khrket",
+      "confidence": 0.86,
+      "bbox": [
+        76,
+        1512,
+        400,
+        28
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Wilnner-Ana zoneerame; Reraros Wa",
+      "confidence": 0.03,
+      "bbox": [
+        76,
+        1536,
+        402,
+        26
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Hearhenorecat Falnlaraonecamaalanalasa",
+      "confidence": 0.79,
+      "bbox": [
+        76,
+        1560,
+        412,
+        26
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Mehe tneuenlnenlAEnaRut",
+      "confidence": 0.0,
+      "bbox": [
+        117,
+        1611,
+        334,
+        18
+      ]
+    },
+    {
+      "region": 47,
+      "text": "aloman452 VouR  SHpaprngsEXPERILNCE?",
+      "confidence": 0.05,
+      "bbox": [
+        86,
+        1628,
+        388,
+        28
+      ]
+    },
+    {
+      "region": 48,
+      "text": "Go to: http Kanuuame eduaneedbaok",
+      "confidence": 32.78,
+      "bbox": [
+        80,
+        1652,
+        400,
+        28
+      ]
+    },
+    {
+      "region": 49,
+      "text": "ENTER FOR aa ChaNee STo Win 5250*6FesCard",
+      "confidence": 32.05,
+      "bbox": [
+        36,
+        1674,
+        492,
+        32
+      ]
+    },
+    {
+      "region": 50,
+      "text": "72487757 H004a",
+      "confidence": 11.83,
+      "bbox": [
+        185,
+        1722,
+        181,
+        30
+      ]
+    },
+    {
+      "region": 51,
+      "text": "2014 8077784047/0872019 03n545P",
+      "confidence": 0.09,
+      "bbox": [
+        116,
+        1746,
+        328,
+        28
+      ]
+    },
+    {
+      "region": 52,
+      "text": "0290400429 307 1040820s",
+      "confidence": 0.39,
+      "bbox": [
+        141,
+        1812,
+        279,
+        28
+      ]
+    },
+    {
+      "region": 53,
+      "text": "SHzma",
+      "confidence": 0.49,
+      "bbox": [
+        218,
+        1834,
+        124,
+        26
+      ]
+    },
+    {
+      "region": 54,
+      "text": "Haanks for saopp ig aeerhale Fous: Malrker",
+      "confidence": 21.63,
+      "bbox": [
+        42,
+        1879,
+        472,
+        30
+      ]
+    },
+    {
+      "region": 55,
+      "text": "h erondsharkete coj",
+      "confidence": 2.1,
+      "bbox": [
+        160,
+        1902,
+        238,
+        28
+      ]
+    }
+  ]
+}

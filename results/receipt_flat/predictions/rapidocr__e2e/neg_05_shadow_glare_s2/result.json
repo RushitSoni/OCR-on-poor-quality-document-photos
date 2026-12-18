@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "time_s": 0.102
+  },
+  "text": "THADER JOES : 00 Front street Santa Cru?, CA 95060 store #0193 - 831-425-0140 OPEN 8:C JAM TO 9:OOPM DAILY ALE TRANSACTION WRAP ORG SC.THWEST CHICK $5.99 CUT FRUITFUL MEDLFY 16 0 $3.99 Items in Trars action:2 Balance to pely $9.98 MasterCard $9.98 PAYMENI CAFO PURCHASE TRANSACIIUN CL STOMER COPY DEBIT MASTERCA RD Type: CONTACTLESS Auth Code: N64K4H MID：*******27013 TID: **6000 TOTAL PURCHASE $9.98 please ratain for your records N,Natalie STORE TRANS. DATE\n\n0193 393512 09-01-2316:56\n\nTHAAK YOU FOR SHOPPING AT TRADER JOE'S Mw.tradjerjoes.coti",
+  "text_raw": "THADER JOES\n: 00 Front street\nSanta Cru?, CA 95060\nstore #0193 - 831-425-0140\nOPEN 8:C JAM TO 9:OOPM DAILY\nALE TRANSACTION\nWRAP ORG SC.THWEST CHICK $5.99\nCUT FRUITFUL MEDLFY 16 0 $3.99\nItems in Trars action:2\nBalance to pely $9.98\nMasterCard $9.98\nPAYMENI CAFO PURCHASE TRANSACIIUN\nCL STOMER COPY\nDEBIT MASTERCA RD\nType: CONTACTLESS Auth Code: N64K4H\nMID：*******27013 TID: **6000\nTOTAL PURCHASE $9.98\nplease ratain for your records\nN,Natalie\nSTORE TRANS. DATE\n0193 393512 09-01-2316:56\nTHAAK YOU FOR SHOPPING AT\nTRADER JOE'S\nMw.tradjerjoes.coti",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 82.49,
+  "ocr_time_s": 2.905,
+  "prep_time_s": 0.102,
+  "regions": [
+    {
+      "region": 1,
+      "text": "THADER JOES",
+      "confidence": 80.84,
+      "bbox": [
+        71,
+        38,
+        844,
+        93
+      ]
+    },
+    {
+      "region": 2,
+      "text": ": 00 Front street",
+      "confidence": 87.34,
+      "bbox": [
+        321,
+        287,
+        344,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?, CA 95060",
+      "confidence": 79.73,
+      "bbox": [
+        140,
+        335,
+        603,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store #0193 - 831-425-0140",
+      "confidence": 86.18,
+      "bbox": [
+        211,
+        373,
+        563,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C JAM TO 9:OOPM DAILY",
+      "confidence": 84.35,
+      "bbox": [
+        167,
+        465,
+        575,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 79.61,
+      "bbox": [
+        321,
+        551,
+        345,
+        40
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SC.THWEST CHICK $5.99",
+      "confidence": 81.67,
+      "bbox": [
+        80,
+        677,
+        862,
+        45
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLFY 16 0 $3.99",
+      "confidence": 85.71,
+      "bbox": [
+        80,
+        717,
+        863,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Trars action:2",
+      "confidence": 82.51,
+      "bbox": [
+        36,
+        806,
+        472,
+        45
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pely $9.98",
+      "confidence": 81.53,
+      "bbox": [
+        34,
+        847,
+        908,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 85.05,
+      "bbox": [
+        36,
+        890,
+        905,
+        49
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAFO PURCHASE TRANSACIIUN",
+      "confidence": 83.33,
+      "bbox": [
+        99,
+        1021,
+        710,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 87.71,
+      "bbox": [
+        292,
+        1066,
+        283,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA RD",
+      "confidence": 77.11,
+      "bbox": [
+        35,
+        1148,
+        346,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 81.2,
+      "bbox": [
+        33,
+        1191,
+        908,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID：*******27013 TID: **6000",
+      "confidence": 66.93,
+      "bbox": [
+        33,
+        1230,
+        908,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 81.85,
+      "bbox": [
+        37,
+        1275,
+        906,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please ratain for your records",
+      "confidence": 85.96,
+      "bbox": [
+        162,
+        1404,
+        648,
+        49
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N,Natalie",
+      "confidence": 87.94,
+      "bbox": [
+        36,
+        1579,
+        214,
+        40
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TRANS. DATE",
+      "confidence": 77.87,
+      "bbox": [
+        52,
+        1616,
+        654,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-2316:56",
+      "confidence": 80.07,
+      "bbox": [
+        74,
+        1663,
+        839,
+        44
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK YOU FOR SHOPPING AT",
+      "confidence": 90.84,
+      "bbox": [
+        227,
+        1745,
+        532,
+        45
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 88.92,
+      "bbox": [
+        364,
+        1789,
+        262,
+        45
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Mw.tradjerjoes.coti",
+      "confidence": 75.58,
+      "bbox": [
+        299,
+        1837,
+        389,
+        39
+      ]
+    }
+  ]
+}

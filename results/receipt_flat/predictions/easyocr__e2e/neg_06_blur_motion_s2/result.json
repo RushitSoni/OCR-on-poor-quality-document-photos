@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "time_s": 0.123
+  },
+  "text": "",
+  "text_raw": "1amm\n61m W/m\nMi\nmW)\n6\nMXh\nM?mMt\n{#imnmh\nVama4h\nVt Mht",
+  "n_regions": 10,
+  "n_accepted": 0,
+  "n_rejected": 10,
+  "mean_conf": null,
+  "ocr_time_s": 11.825,
+  "prep_time_s": 0.123,
+  "regions": [
+    {
+      "region": 1,
+      "text": "1amm",
+      "confidence": 10.74,
+      "bbox": [
+        61,
+        323,
+        200,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "61m W/m",
+      "confidence": 17.67,
+      "bbox": [
+        28,
+        408,
+        326,
+        61
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Mi",
+      "confidence": 32.81,
+      "bbox": [
+        254,
+        794,
+        68,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "mW)",
+      "confidence": 21.55,
+      "bbox": [
+        185,
+        874,
+        153,
+        65
+      ]
+    },
+    {
+      "region": 5,
+      "text": "6",
+      "confidence": 23.89,
+      "bbox": [
+        719,
+        973,
+        42,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "MXh",
+      "confidence": 8.16,
+      "bbox": [
+        548,
+        1050,
+        98,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "M?mMt",
+      "confidence": 2.67,
+      "bbox": [
+        427,
+        1134,
+        314,
+        108
+      ]
+    },
+    {
+      "region": 8,
+      "text": "{#imnmh",
+      "confidence": 0.48,
+      "bbox": [
+        472,
+        1264,
+        208,
+        50
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Vama4h",
+      "confidence": 3.76,
+      "bbox": [
+        284,
+        1808,
+        156,
+        56
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Vt Mht",
+      "confidence": 4.07,
+      "bbox": [
+        132,
+        1846,
+        164,
+        54
+      ]
+    }
+  ]
+}

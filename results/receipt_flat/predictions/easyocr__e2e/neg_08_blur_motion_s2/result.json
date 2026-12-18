@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "time_s": 0.102
+  },
+  "text": "",
+  "text_raw": "Taanucat\nAnam Aaat\nQicy( 00\nNiuryKYYY Micfin\nA,0\nNt int 4\nOim I0 ML0",
+  "n_regions": 7,
+  "n_accepted": 0,
+  "n_rejected": 7,
+  "mean_conf": null,
+  "ocr_time_s": 8.299,
+  "prep_time_s": 0.102,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Taanucat",
+      "confidence": 1.1,
+      "bbox": [
+        207,
+        80,
+        431,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Anam Aaat",
+      "confidence": 0.11,
+      "bbox": [
+        234,
+        174,
+        176,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Qicy( 00",
+      "confidence": 20.41,
+      "bbox": [
+        90,
+        231,
+        559,
+        85
+      ]
+    },
+    {
+      "region": 4,
+      "text": "NiuryKYYY Micfin",
+      "confidence": 1.96,
+      "bbox": [
+        91,
+        336,
+        477,
+        85
+      ]
+    },
+    {
+      "region": 5,
+      "text": "A,0",
+      "confidence": 4.2,
+      "bbox": [
+        486,
+        401,
+        161,
+        84
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Nt int 4",
+      "confidence": 2.33,
+      "bbox": [
+        148,
+        471,
+        453,
+        86
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Oim I0 ML0",
+      "confidence": 6.58,
+      "bbox": [
+        146,
+        538,
+        498,
+        80
+      ]
+    }
+  ]
+}

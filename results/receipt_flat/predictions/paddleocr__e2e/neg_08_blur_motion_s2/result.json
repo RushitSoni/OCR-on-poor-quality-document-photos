@@ -1,0 +1,141 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "time_s": 0.099
+  },
+  "text": "STAREUCNS Colderewiv $44.0 BlberyyMuffin $20.0 Not Hot $0.0 DineIn $0.0 00410 0070 W.",
+  "text_raw": "STAREUCNS\nColderewiv $44.0\nBlberyyMuffin\n$20.0\nNot Hot $0.0\nDineIn $0.0\n00410\n0070\nW.",
+  "n_regions": 9,
+  "n_accepted": 9,
+  "n_rejected": 0,
+  "mean_conf": 75.68,
+  "ocr_time_s": 3.014,
+  "prep_time_s": 0.099,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STAREUCNS",
+      "confidence": 89.69,
+      "bbox": [
+        217,
+        84,
+        412,
+        54
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Colderewiv $44.0",
+      "confidence": 81.16,
+      "bbox": [
+        94,
+        241,
+        548,
+        68
+      ]
+    },
+    {
+      "region": 3,
+      "text": "BlberyyMuffin",
+      "confidence": 71.65,
+      "bbox": [
+        96,
+        345,
+        463,
+        66
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$20.0",
+      "confidence": 94.82,
+      "bbox": [
+        489,
+        407,
+        156,
+        73
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Not Hot $0.0",
+      "confidence": 91.92,
+      "bbox": [
+        144,
+        477,
+        500,
+        71
+      ]
+    },
+    {
+      "region": 6,
+      "text": "DineIn $0.0",
+      "confidence": 87.63,
+      "bbox": [
+        146,
+        546,
+        500,
+        70
+      ]
+    },
+    {
+      "region": 7,
+      "text": "00410",
+      "confidence": 63.17,
+      "bbox": [
+        563,
+        714,
+        83,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "0070",
+      "confidence": 51.0,
+      "bbox": [
+        560,
+        878,
+        87,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "W.",
+      "confidence": 50.04,
+      "bbox": [
+        171,
+        1153,
+        317,
+        43
+      ]
+    }
+  ]
+}

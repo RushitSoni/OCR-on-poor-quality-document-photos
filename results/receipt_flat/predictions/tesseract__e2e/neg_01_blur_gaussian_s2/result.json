@@ -1,0 +1,75 @@
+{
+  "image_id": "neg_01_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "colour",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1195.5,
+        94.7
+      ],
+      [
+        1193.0,
+        1986.6
+      ],
+      [
+        281.6,
+        1966.1
+      ]
+    ],
+    "time_s": 0.256
+  },
+  "text": "MARKET",
+  "text_raw": "MARKET\nSent\nRETURN: 4!) returns require «",
+  "n_regions": 3,
+  "n_accepted": 1,
+  "n_rejected": 2,
+  "mean_conf": 95.0,
+  "ocr_time_s": 0.735,
+  "prep_time_s": 0.256,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MARKET",
+      "confidence": 95.0,
+      "bbox": [
+        296,
+        170,
+        359,
+        49
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Sent",
+      "confidence": 31.0,
+      "bbox": [
+        232,
+        714,
+        395,
+        200
+      ]
+    },
+    {
+      "region": 3,
+      "text": "RETURN: 4!) returns require «",
+      "confidence": 39.4,
+      "bbox": [
+        63,
+        935,
+        622,
+        45
+      ]
+    }
+  ]
+}

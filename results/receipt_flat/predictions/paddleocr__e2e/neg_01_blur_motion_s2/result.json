@@ -1,0 +1,75 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "time_s": 0.138
+  },
+  "text": "WHOLE FOODS MARKET FoAdaMarke",
+  "text_raw": "WHOLE FOODS\nMARKET\nFoAdaMarke",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": 84.03,
+  "ocr_time_s": 0.382,
+  "prep_time_s": 0.138,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 95.57,
+      "bbox": [
+        93,
+        52,
+        761,
+        107
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 96.48,
+      "bbox": [
+        293,
+        164,
+        361,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "FoAdaMarke",
+      "confidence": 60.05,
+      "bbox": [
+        642,
+        1803,
+        232,
+        42
+      ]
+    }
+  ]
+}

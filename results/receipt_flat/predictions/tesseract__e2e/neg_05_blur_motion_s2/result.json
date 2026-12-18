@@ -1,0 +1,108 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "time_s": 0.101
+  },
+  "text": "TRADER JOE'S",
+  "text_raw": "TRADER JOE'S\nea rel cy\nSan STS HL\nSA | ee\n> Taian\nPSs TBA",
+  "n_regions": 6,
+  "n_accepted": 1,
+  "n_rejected": 5,
+  "mean_conf": 93.5,
+  "ocr_time_s": 0.631,
+  "prep_time_s": 0.101,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 93.5,
+      "bbox": [
+        78,
+        32,
+        848,
+        99
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ea rel cy",
+      "confidence": 37.33,
+      "bbox": [
+        141,
+        293,
+        356,
+        125
+      ]
+    },
+    {
+      "region": 3,
+      "text": "San STS HL",
+      "confidence": 34.0,
+      "bbox": [
+        154,
+        679,
+        449,
+        86
+      ]
+    },
+    {
+      "region": 4,
+      "text": "SA | ee",
+      "confidence": 39.33,
+      "bbox": [
+        359,
+        722,
+        244,
+        42
+      ]
+    },
+    {
+      "region": 5,
+      "text": "> Taian",
+      "confidence": 47.5,
+      "bbox": [
+        183,
+        809,
+        333,
+        42
+      ]
+    },
+    {
+      "region": 6,
+      "text": "PSs TBA",
+      "confidence": 31.5,
+      "bbox": [
+        37,
+        861,
+        302,
+        76
+      ]
+    }
+  ]
+}

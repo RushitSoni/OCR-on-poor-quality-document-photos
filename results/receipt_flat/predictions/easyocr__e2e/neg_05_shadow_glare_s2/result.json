@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "time_s": 0.177
+  },
+  "text": "TAIJER JOE S 0Q Front Street Senia Cru? CA 95060 Store #019J 831-425-0140 ALE TRANSACT IOM WRAP ORG SCUL THWEST CHICK 85,99 Items in Traric action;2 Balance to pay $9,93 MasterCard 89.98 PAYMENT CFF) PURCHASE TRANSAC ;(N CL STOMER COPY DEBIT MASTERCA ?0 44+44+++\"*++4702 KyBe: CONTACTLESS Auth Code: N64KAH TOTAL PURCHASE $9.98 Please retain for your recoris N Natalie 'STORE\" TILL TRANS DATE\n\n0193 393512 09-01-23 16:56",
+  "text_raw": "TAIJER JOE S\n0Q Front Street\nSenia Cru? CA 95060\nStore #019J 831-425-0140\n(FEn 8:€ JAM TO 9;UOPM DATLY\nALE  TRANSACT IOM\nWRAP   ORG   SCUL THWEST   CHICK 85,99\nCUT   FruITFUL   MEDLeY 16 U 43. 99\nItems in Traric action;2\nBalance to pay $9,93\nMasterCard 89.98\nPAYMENT CFF) PURCHASE TRANSAC ;(N\nCL STOMER COPY\nDEBIT MASTERCA ?0 44+44+++\"*++4702\nKyBe: CONTACTLESS Auth Code: N64KAH\n#444**+2)13 TID: :4*6000\nTOTAL PURCHASE $9.98\nPlease retain for your recoris\nN Natalie\n'STORE\" TILL TRANS DATE\n0193 393512 09-01-23 16:56\nTHAAk   YOu  FCR  SHOppinG AT\nTRADER   JOE 'S\nWl W.tralerjoes.Cuilli",
+  "n_regions": 24,
+  "n_accepted": 18,
+  "n_rejected": 6,
+  "mean_conf": 73.45,
+  "ocr_time_s": 14.149,
+  "prep_time_s": 0.177,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TAIJER JOE S",
+      "confidence": 61.05,
+      "bbox": [
+        58,
+        24,
+        867,
+        122
+      ]
+    },
+    {
+      "region": 2,
+      "text": "0Q Front Street",
+      "confidence": 79.82,
+      "bbox": [
+        336,
+        285,
+        335,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Senia Cru? CA 95060",
+      "confidence": 87.96,
+      "bbox": [
+        132,
+        330,
+        614,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #019J 831-425-0140",
+      "confidence": 72.92,
+      "bbox": [
+        205,
+        370,
+        573,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "(FEn 8:€ JAM TO 9;UOPM DATLY",
+      "confidence": 20.75,
+      "bbox": [
+        158,
+        458,
+        590,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE  TRANSACT IOM",
+      "confidence": 50.37,
+      "bbox": [
+        338,
+        543,
+        338,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP   ORG   SCUL THWEST   CHICK 85,99",
+      "confidence": 52.35,
+      "bbox": [
+        72,
+        672,
+        870,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT   FruITFUL   MEDLeY 16 U 43. 99",
+      "confidence": 48.86,
+      "bbox": [
+        72,
+        716,
+        870,
+        56
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Traric action;2",
+      "confidence": 77.78,
+      "bbox": [
+        32,
+        804,
+        482,
+        54
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9,93",
+      "confidence": 58.77,
+      "bbox": [
+        29,
+        845,
+        913,
+        60
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard 89.98",
+      "confidence": 81.51,
+      "bbox": [
+        30,
+        890,
+        912,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CFF) PURCHASE TRANSAC ;(N",
+      "confidence": 67.22,
+      "bbox": [
+        94,
+        1018,
+        721,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 94.38,
+      "bbox": [
+        286,
+        1062,
+        292,
+        50
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA ?0 44+44+++\"*++4702",
+      "confidence": 54.77,
+      "bbox": [
+        30,
+        1146,
+        912,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "KyBe: CONTACTLESS Auth Code: N64KAH",
+      "confidence": 72.6,
+      "bbox": [
+        24,
+        1184,
+        920,
+        102
+      ]
+    },
+    {
+      "region": 16,
+      "text": "#444**+2)13 TID: :4*6000",
+      "confidence": 43.68,
+      "bbox": [
+        136,
+        1230,
+        806,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 77.52,
+      "bbox": [
+        32,
+        1272,
+        910,
+        54
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your recoris",
+      "confidence": 60.5,
+      "bbox": [
+        156,
+        1400,
+        658,
+        55
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N Natalie",
+      "confidence": 94.86,
+      "bbox": [
+        34,
+        1574,
+        222,
+        50
+      ]
+    },
+    {
+      "region": 20,
+      "text": "'STORE\" TILL TRANS DATE",
+      "confidence": 86.58,
+      "bbox": [
+        49,
+        1601,
+        657,
+        68
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 91.11,
+      "bbox": [
+        70,
+        1656,
+        850,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAk   YOu  FCR  SHOppinG AT",
+      "confidence": 22.43,
+      "bbox": [
+        220,
+        1742,
+        544,
+        54
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER   JOE 'S",
+      "confidence": 38.76,
+      "bbox": [
+        357,
+        1784,
+        271,
+        56
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Wl W.tralerjoes.Cuilli",
+      "confidence": 36.86,
+      "bbox": [
+        292,
+        1832,
+        400,
+        52
+      ]
+    }
+  ]
+}

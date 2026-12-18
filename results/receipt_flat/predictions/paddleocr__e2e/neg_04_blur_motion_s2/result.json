@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "time_s": 0.105
+  },
+  "text": "Hugendubel.de RECNNUNG Nester Nete A FNSR MA r e NO",
+  "text_raw": "Hugendubel.de\nRECNNUNG\nNester\nNete\nA\nFNSR\nMA\nr\ne\nNO\n.",
+  "n_regions": 11,
+  "n_accepted": 10,
+  "n_rejected": 1,
+  "mean_conf": 65.41,
+  "ocr_time_s": 3.098,
+  "prep_time_s": 0.105,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 93.51,
+      "bbox": [
+        30,
+        30,
+        368,
+        54
+      ]
+    },
+    {
+      "region": 2,
+      "text": "RECNNUNG",
+      "confidence": 84.38,
+      "bbox": [
+        126,
+        294,
+        151,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Nester",
+      "confidence": 63.61,
+      "bbox": [
+        25,
+        459,
+        68,
+        30
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Nete",
+      "confidence": 50.86,
+      "bbox": [
+        233,
+        551,
+        47,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "A",
+      "confidence": 67.91,
+      "bbox": [
+        87,
+        701,
+        61,
+        29
+      ]
+    },
+    {
+      "region": 6,
+      "text": "FNSR",
+      "confidence": 56.01,
+      "bbox": [
+        148,
+        838,
+        147,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "MA",
+      "confidence": 72.11,
+      "bbox": [
+        89,
+        886,
+        23,
+        18
+      ]
+    },
+    {
+      "region": 8,
+      "text": "r",
+      "confidence": 52.42,
+      "bbox": [
+        125,
+        1176,
+        191,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "e",
+      "confidence": 58.38,
+      "bbox": [
+        117,
+        1233,
+        209,
+        28
+      ]
+    },
+    {
+      "region": 10,
+      "text": "NO",
+      "confidence": 54.9,
+      "bbox": [
+        259,
+        1316,
+        124,
+        35
+      ]
+    },
+    {
+      "region": 11,
+      "text": ".",
+      "confidence": 71.18,
+      "bbox": [
+        23,
+        1619,
+        380,
+        26
+      ]
+    }
+  ]
+}

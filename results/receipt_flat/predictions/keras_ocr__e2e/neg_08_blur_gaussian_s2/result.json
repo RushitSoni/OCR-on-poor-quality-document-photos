@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "time_s": 0.095
+  },
+  "text": "starbucks jauo o colabrewbv saao blueberry muffin\n\n[Page number: 200]\n\nnot hot soo dine in soo s tohlo ve cioo lo do uio d e sd stcoave uwio coo cllio ous old calic c osoc cs cotl dwonou suones u dlee asit ooesnie e late dures tue uiwoao z anoe",
+  "text_raw": "starbucks\njauo o\ncolabrewbv saao\nblueberry muffin\n200\nnot hot soo\ndine in soo\ns\ntohlo\nve cioo lo\ndo\nuio\nd e\nsd stcoave\nuwio coo\ncllio ous old calic c osoc\ncs cotl\ndwonou\nsuones\nu dlee asit\nooesnie\ne\nlate dures tue\nuiwoao z anoe",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 10.579,
+  "prep_time_s": 0.095,
+  "regions": [
+    {
+      "region": 1,
+      "text": "starbucks",
+      "confidence": null,
+      "bbox": [
+        210,
+        88,
+        423,
+        52
+      ]
+    },
+    {
+      "region": 2,
+      "text": "jauo o",
+      "confidence": null,
+      "bbox": [
+        240,
+        182,
+        159,
+        31
+      ]
+    },
+    {
+      "region": 3,
+      "text": "colabrewbv saao",
+      "confidence": null,
+      "bbox": [
+        95,
+        248,
+        544,
+        58
+      ]
+    },
+    {
+      "region": 4,
+      "text": "blueberry muffin",
+      "confidence": null,
+      "bbox": [
+        97,
+        353,
+        459,
+        60
+      ]
+    },
+    {
+      "region": 5,
+      "text": "200",
+      "confidence": null,
+      "bbox": [
+        494,
+        421,
+        146,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "not hot soo",
+      "confidence": null,
+      "bbox": [
+        152,
+        490,
+        489,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "dine in soo",
+      "confidence": null,
+      "bbox": [
+        154,
+        558,
+        485,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "s",
+      "confidence": null,
+      "bbox": [
+        357,
+        697,
+        26,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "tohlo",
+      "confidence": null,
+      "bbox": [
+        20,
+        831,
+        135,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ve cioo lo",
+      "confidence": null,
+      "bbox": [
+        20,
+        859,
+        622,
+        35
+      ]
+    },
+    {
+      "region": 11,
+      "text": "do",
+      "confidence": null,
+      "bbox": [
+        575,
+        895,
+        65,
+        28
+      ]
+    },
+    {
+      "region": 12,
+      "text": "uio",
+      "confidence": null,
+      "bbox": [
+        43,
+        1034,
+        62,
+        22
+      ]
+    },
+    {
+      "region": 13,
+      "text": "d e",
+      "confidence": null,
+      "bbox": [
+        159,
+        1094,
+        464,
+        33
+      ]
+    },
+    {
+      "region": 14,
+      "text": "sd stcoave",
+      "confidence": null,
+      "bbox": [
+        171,
+        1166,
+        244,
+        30
+      ]
+    },
+    {
+      "region": 15,
+      "text": "uwio coo",
+      "confidence": null,
+      "bbox": [
+        157,
+        1199,
+        206,
+        28
+      ]
+    },
+    {
+      "region": 16,
+      "text": "cllio ous old calic c osoc",
+      "confidence": null,
+      "bbox": [
+        20,
+        1265,
+        615,
+        31
+      ]
+    },
+    {
+      "region": 17,
+      "text": "cs cotl",
+      "confidence": null,
+      "bbox": [
+        129,
+        1299,
+        167,
+        30
+      ]
+    },
+    {
+      "region": 18,
+      "text": "dwonou",
+      "confidence": null,
+      "bbox": [
+        105,
+        1333,
+        165,
+        30
+      ]
+    },
+    {
+      "region": 19,
+      "text": "suones",
+      "confidence": null,
+      "bbox": [
+        73,
+        1500,
+        131,
+        28
+      ]
+    },
+    {
+      "region": 20,
+      "text": "u dlee asit",
+      "confidence": null,
+      "bbox": [
+        154,
+        1598,
+        443,
+        28
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ooesnie",
+      "confidence": null,
+      "bbox": [
+        95,
+        1698,
+        229,
+        30
+      ]
+    },
+    {
+      "region": 22,
+      "text": "e",
+      "confidence": null,
+      "bbox": [
+        370,
+        1768,
+        135,
+        20
+      ]
+    },
+    {
+      "region": 23,
+      "text": "late dures tue",
+      "confidence": null,
+      "bbox": [
+        77,
+        1831,
+        297,
+        30
+      ]
+    },
+    {
+      "region": 24,
+      "text": "uiwoao z anoe",
+      "confidence": null,
+      "bbox": [
+        171,
+        1860,
+        440,
+        33
+      ]
+    }
+  ]
+}

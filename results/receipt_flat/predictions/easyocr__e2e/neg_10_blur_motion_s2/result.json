@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "time_s": 0.083
+  },
+  "text": "",
+  "text_raw": "4\nOe X",
+  "n_regions": 2,
+  "n_accepted": 0,
+  "n_rejected": 2,
+  "mean_conf": null,
+  "ocr_time_s": 5.447,
+  "prep_time_s": 0.083,
+  "regions": [
+    {
+      "region": 1,
+      "text": "4",
+      "confidence": 10.08,
+      "bbox": [
+        515,
+        695,
+        70,
+        36
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Oe X",
+      "confidence": 4.65,
+      "bbox": [
+        288,
+        747,
+        297,
+        64
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@ from pathlib import Path
 
 import cv2
 
-from . import config, stages
+from . import border, config, stages
 from .config import DATASETS, PARAMS, RESULTS_DIR
 from .data_sources import Item
 from .engines import group_into_lines, load_engine
@@ -37,6 +37,29 @@ def natural_key(path: Path):
 
 
 # ------------------------------------------------------------------
+# LOAD (+ Stage 2 border flattening when the dataset asks for it)
+# ------------------------------------------------------------------
+def load_image(item: Item):
+    """-> (image, border_info). Without a confident border the photo is kept as is."""
+    image = stages.stage0_load(item.path)
+    if not DATASETS[item.dataset].flatten:
+        return image, None
+    t0 = time.time()
+    quad, info = border.find_receipt(image)
+    if quad is not None:
+        image = border.flatten(image, quad)
+        info["corners"] = [[round(float(x), 1), round(float(y), 1)] for x, y in quad]
+    info["time_s"] = round(time.time() - t0, 3)
+
+    # saved once, so you can open it and SEE what the OCR engine received
+    out = RESULTS_DIR / item.dataset / "flattened" / f"{item.id}.jpg"
+    if not out.exists():
+        out.parent.mkdir(parents=True, exist_ok=True)
+        cv2.imwrite(str(out), image, [cv2.IMWRITE_JPEG_QUALITY, 95])
+    return image, info
+
+
+# ------------------------------------------------------------------
 # PREPARE: stages 0-8
 # ------------------------------------------------------------------
 def prepare_item(item: Item, force: bool = False) -> dict:
@@ -48,7 +71,7 @@ def prepare_item(item: Item, force: bool = False) -> dict:
 
     out.mkdir(parents=True, exist_ok=True)
     t_start = time.time()
-    image = stages.stage0_load(item.path)
+    image, _ = load_image(item)
     gray = stages.stage1_grayscale(image, None)
     s = stages.pixel_scale(gray.shape[1], PARAMS, cfg.scale_params)
 
@@ -103,8 +126,7 @@ def _recognise_classical(engine, item: Item) -> tuple[list[dict], float]:
     return records, time.time() - t0
 
 
-def _recognise_e2e(engine, item: Item) -> tuple[list[dict], float]:
-    image = stages.stage0_load(item.path)
+def _recognise_e2e(engine, item: Item, image) -> tuple[list[dict], float]:
     t0 = time.time()
     tokens = engine.read_page(image)
     if DATASETS[item.dataset].column_aware and tokens:
@@ -138,7 +160,9 @@ def run_one(engine, mode: str, item: Item, prep_meta: dict | None, force: bool) 
         if mode == "classical":
             records, ocr_time = _recognise_classical(engine, item)
         else:
-            records, ocr_time = _recognise_e2e(engine, item)
+            image, border_info = load_image(item)
+            result["border"] = border_info
+            records, ocr_time = _recognise_e2e(engine, item, image)
         if DATASETS[item.dataset].column_aware:
             records = reorder_records_by_column(records, _page_width(item))
         cleaned, rejected, document = postprocess(records, PARAMS.confidence_threshold)
@@ -150,7 +174,8 @@ def run_one(engine, mode: str, item: Item, prep_meta: dict | None, force: bool) 
             "n_rejected": len(rejected),
             "mean_conf": round(sum(confs) / len(confs), 2) if confs else None,
             "ocr_time_s": round(ocr_time, 3),
-            "prep_time_s": (prep_meta or {}).get("prep_time_s", 0.0) if mode == "classical" else 0.0,
+            "prep_time_s": ((prep_meta or {}).get("prep_time_s", 0.0) if mode == "classical"
+                            else (result.get("border") or {}).get("time_s", 0.0)),
             "regions": records})
         _write_stage_artifacts(out_dir, records, cleaned, document)
     except Exception as exc:  # noqa: BLE001  one bad image must not kill the batch

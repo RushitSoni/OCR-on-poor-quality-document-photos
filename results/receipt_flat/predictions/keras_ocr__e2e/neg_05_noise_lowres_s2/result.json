@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "time_s": 0.082
+  },
+  "text": "traider soens o0 front street santa crus ca 906o store ho9g 831 ansoao dpen eatiam to gh oopm dsity ale transacion wrap org sol test chick 39 cur frultful medley lb d 55 59 items n trarie 1gt iunz ba lance to pay 59 80 master card 59 88 payment caf d purchase transactin clstomer copy deblr masterca d cratayuz contacless auth codes ngakan mibe l l js tida cttbooo total purchase 59 98 please retaln for your recorus n natalie strore til trans date\n\n0195 891517 ugos 16e6\n\nthank you for shopping at trader joe s sa de haer joes coll",
+  "text_raw": "traider soens\no0 front street\nsanta crus ca 906o\nstore ho9g 831 ansoao\ndpen eatiam to gh oopm dsity\nale transacion\nwrap org sol test chick 39\ncur frultful medley lb d 55 59\nitems n trarie 1gt iunz\nba lance to pay 59 80\nmaster card 59 88\npayment caf d purchase transactin\nclstomer copy\ndeblr masterca d cratayuz\ncontacless auth codes ngakan\nmibe l l js tida cttbooo\ntotal purchase 59 98\nplease retaln for your recorus\nn natalie\nstrore til trans date\n0195 891517 ugos 16e6\nthank you for shopping at\ntrader joe s\nsa de haer joes coll",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 12.765,
+  "prep_time_s": 0.082,
+  "regions": [
+    {
+      "region": 1,
+      "text": "traider soens",
+      "confidence": null,
+      "bbox": [
+        25,
+        11,
+        326,
+        39
+      ]
+    },
+    {
+      "region": 2,
+      "text": "o0 front street",
+      "confidence": null,
+      "bbox": [
+        128,
+        108,
+        124,
+        18
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa crus ca 906o",
+      "confidence": null,
+      "bbox": [
+        51,
+        124,
+        230,
+        18
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store ho9g 831 ansoao",
+      "confidence": null,
+      "bbox": [
+        78,
+        140,
+        214,
+        18
+      ]
+    },
+    {
+      "region": 5,
+      "text": "dpen eatiam to gh oopm dsity",
+      "confidence": null,
+      "bbox": [
+        60,
+        172,
+        224,
+        19
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ale transacion",
+      "confidence": null,
+      "bbox": [
+        127,
+        205,
+        126,
+        18
+      ]
+    },
+    {
+      "region": 7,
+      "text": "wrap org sol test chick 39",
+      "confidence": null,
+      "bbox": [
+        27,
+        254,
+        329,
+        18
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cur frultful medley lb d 55 59",
+      "confidence": null,
+      "bbox": [
+        28,
+        270,
+        327,
+        19
+      ]
+    },
+    {
+      "region": 9,
+      "text": "items n trarie 1gt iunz",
+      "confidence": null,
+      "bbox": [
+        13,
+        304,
+        181,
+        17
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ba lance to pay 59 80",
+      "confidence": null,
+      "bbox": [
+        13,
+        320,
+        343,
+        19
+      ]
+    },
+    {
+      "region": 11,
+      "text": "master card 59 88",
+      "confidence": null,
+      "bbox": [
+        13,
+        335,
+        342,
+        19
+      ]
+    },
+    {
+      "region": 12,
+      "text": "payment caf d purchase transactin",
+      "confidence": null,
+      "bbox": [
+        36,
+        384,
+        272,
+        19
+      ]
+    },
+    {
+      "region": 13,
+      "text": "clstomer copy",
+      "confidence": null,
+      "bbox": [
+        108,
+        401,
+        111,
+        17
+      ]
+    },
+    {
+      "region": 14,
+      "text": "deblr masterca d cratayuz",
+      "confidence": null,
+      "bbox": [
+        12,
+        431,
+        345,
+        19
+      ]
+    },
+    {
+      "region": 15,
+      "text": "contacless auth codes ngakan",
+      "confidence": null,
+      "bbox": [
+        68,
+        449,
+        288,
+        18
+      ]
+    },
+    {
+      "region": 16,
+      "text": "mibe l l js tida cttbooo",
+      "confidence": null,
+      "bbox": [
+        12,
+        450,
+        344,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "total purchase 59 98",
+      "confidence": null,
+      "bbox": [
+        13,
+        480,
+        343,
+        18
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please retaln for your recorus",
+      "confidence": null,
+      "bbox": [
+        61,
+        530,
+        246,
+        18
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n natalie",
+      "confidence": null,
+      "bbox": [
+        13,
+        595,
+        82,
+        16
+      ]
+    },
+    {
+      "region": 20,
+      "text": "strore til trans date",
+      "confidence": null,
+      "bbox": [
+        19,
+        606,
+        247,
+        22
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0195 891517 ugos 16e6",
+      "confidence": null,
+      "bbox": [
+        27,
+        624,
+        320,
+        21
+      ]
+    },
+    {
+      "region": 22,
+      "text": "thank you for shopping at",
+      "confidence": null,
+      "bbox": [
+        84,
+        658,
+        206,
+        19
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trader joe s",
+      "confidence": null,
+      "bbox": [
+        136,
+        675,
+        99,
+        18
+      ]
+    },
+    {
+      "region": 24,
+      "text": "sa de haer joes coll",
+      "confidence": null,
+      "bbox": [
+        111,
+        692,
+        150,
+        17
+      ]
+    }
+  ]
+}

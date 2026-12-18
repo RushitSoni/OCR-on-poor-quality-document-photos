@@ -1,0 +1,130 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "time_s": 0.092
+  },
+  "text": "MARKET",
+  "text_raw": "MARKET\n4 ,\nYgig\nae)\nMy w’\n~\n!\nSoSWSSel Ve",
+  "n_regions": 8,
+  "n_accepted": 1,
+  "n_rejected": 7,
+  "mean_conf": 84.0,
+  "ocr_time_s": 0.429,
+  "prep_time_s": 0.092,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MARKET",
+      "confidence": 84.0,
+      "bbox": [
+        165,
+        208,
+        195,
+        25
+      ]
+    },
+    {
+      "region": 2,
+      "text": "4 ,",
+      "confidence": 21.0,
+      "bbox": [
+        396,
+        496,
+        77,
+        20
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ygig",
+      "confidence": 0.0,
+      "bbox": [
+        383,
+        545,
+        47,
+        96
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ae)",
+      "confidence": 27.0,
+      "bbox": [
+        416,
+        497,
+        39,
+        241
+      ]
+    },
+    {
+      "region": 5,
+      "text": "My w’",
+      "confidence": 19.0,
+      "bbox": [
+        350,
+        716,
+        125,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "~",
+      "confidence": 0.0,
+      "bbox": [
+        125,
+        1776,
+        26,
+        16
+      ]
+    },
+    {
+      "region": 7,
+      "text": "!",
+      "confidence": 31.0,
+      "bbox": [
+        326,
+        1845,
+        90,
+        22
+      ]
+    },
+    {
+      "region": 8,
+      "text": "SoSWSSel Ve",
+      "confidence": 18.0,
+      "bbox": [
+        147,
+        1867,
+        230,
+        24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "image_id": "neg_02_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.562,
+    "method": "edges",
+    "corners": [
+      [
+        276.5,
+        271.4
+      ],
+      [
+        724.5,
+        0.0
+      ],
+      [
+        1208.3,
+        1881.6
+      ],
+      [
+        773.1,
+        1845.8
+      ]
+    ],
+    "time_s": 0.088
+  },
+  "text": "WHOLE FOODS.\n\nMARKET Franklin FRK\n\n1765 California St\n\nSan Francisco, CA 94109 415-674-0500 ue AND MANGO Ib @ $8.99 /Ib $7.01 F RSPBRY $5.99 F HOT BAR\n\n0.94 Ib & $9.99 /lb $9.39 T\n\nTare Weight 0.11 Ib Masti 04/08/2019 M1D:001899898 201246",
+  "text_raw": "WHOLE\nFOODS.\nMARKET\nFranklin FRK\n1765 California St\nSan Francisco, CA 94109\n415-674-0500\nue AND MANGO\nIb @ $8.99 /Ib $7.01 F\nset SCONE\nRSPBRY $5.99 F\nHOT BAR\n0.94 Ib & $9.99 /lb $9.39 T\nTare Weight 0.11 Ib\nMasti\n04/08/2019\nM1D:001899898\n201246",
+  "n_regions": 18,
+  "n_accepted": 17,
+  "n_rejected": 1,
+  "mean_conf": 84.08,
+  "ocr_time_s": 0.542,
+  "prep_time_s": 0.088,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        136,
+        28,
+        314,
+        108
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 59.0,
+      "bbox": [
+        154,
+        139,
+        306,
+        81
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 96.0,
+      "bbox": [
+        188,
+        225,
+        208,
+        29
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Franklin FRK",
+      "confidence": 89.5,
+      "bbox": [
+        221,
+        299,
+        146,
+        25
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 California St",
+      "confidence": 95.67,
+      "bbox": [
+        186,
+        325,
+        215,
+        25
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San Francisco, CA 94109",
+      "confidence": 95.25,
+      "bbox": [
+        146,
+        350,
+        280,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 94.0,
+      "bbox": [
+        220,
+        379,
+        145,
+        24
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ue AND MANGO",
+      "confidence": 70.33,
+      "bbox": [
+        35,
+        428,
+        183,
+        49
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ib @ $8.99 /Ib $7.01 F",
+      "confidence": 71.0,
+      "bbox": [
+        136,
+        456,
+        385,
+        29
+      ]
+    },
+    {
+      "region": 10,
+      "text": "set SCONE",
+      "confidence": 43.0,
+      "bbox": [
+        36,
+        452,
+        120,
+        64
+      ]
+    },
+    {
+      "region": 11,
+      "text": "RSPBRY $5.99 F",
+      "confidence": 87.33,
+      "bbox": [
+        170,
+        480,
+        350,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "HOT BAR",
+      "confidence": 96.0,
+      "bbox": [
+        35,
+        508,
+        85,
+        23
+      ]
+    },
+    {
+      "region": 13,
+      "text": "0.94 Ib & $9.99 /lb $9.39 T",
+      "confidence": 52.29,
+      "bbox": [
+        60,
+        534,
+        462,
+        37
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Tare Weight 0.11 Ib",
+      "confidence": 92.0,
+      "bbox": [
+        61,
+        560,
+        229,
+        26
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Masti",
+      "confidence": 88.0,
+      "bbox": [
+        155,
+        745,
+        47,
+        20
+      ]
+    },
+    {
+      "region": 16,
+      "text": "04/08/2019",
+      "confidence": 96.0,
+      "bbox": [
+        35,
+        768,
+        120,
+        25
+      ]
+    },
+    {
+      "region": 17,
+      "text": "M1D:001899898",
+      "confidence": 60.0,
+      "bbox": [
+        35,
+        794,
+        156,
+        23
+      ]
+    },
+    {
+      "region": 18,
+      "text": "201246",
+      "confidence": 91.0,
+      "bbox": [
+        35,
+        819,
+        72,
+        22
+      ]
+    }
+  ]
+}

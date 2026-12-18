@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "time_s": 0.103
+  },
+  "text": "",
+  "text_raw": "COPONE tit OE LP\nMOINDSENE ENIME IPHEH\nOHADY HAILAP LANE\nYIVAR 03 KNCTDWR ANRPYKIHP IO\nEOPA SINROENSE IR & BPYOYNON 125\nPICKS MHIPODY. CCH 1900134)\nAL A Ft bE HOD\nSE0BSCE 8428 | SSAeF BOR\nCOPOAOT 1KH ANDOET =H - OHH\nEVP ILTOVE - THK YOU",
+  "n_regions": 10,
+  "n_accepted": 0,
+  "n_rejected": 10,
+  "mean_conf": null,
+  "ocr_time_s": 0.758,
+  "prep_time_s": 0.103,
+  "regions": [
+    {
+      "region": 1,
+      "text": "COPONE tit OE LP",
+      "confidence": 20.5,
+      "bbox": [
+        91,
+        46,
+        657,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MOINDSENE ENIME IPHEH",
+      "confidence": 21.67,
+      "bbox": [
+        165,
+        112,
+        490,
+        74
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHADY HAILAP LANE",
+      "confidence": 23.33,
+      "bbox": [
+        212,
+        179,
+        396,
+        75
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YIVAR 03 KNCTDWR ANRPYKIHP IO",
+      "confidence": 30.8,
+      "bbox": [
+        72,
+        247,
+        704,
+        72
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EOPA SINROENSE IR & BPYOYNON 125",
+      "confidence": 43.5,
+      "bbox": [
+        48,
+        314,
+        747,
+        72
+      ]
+    },
+    {
+      "region": 6,
+      "text": "PICKS MHIPODY. CCH 1900134)",
+      "confidence": 40.0,
+      "bbox": [
+        70,
+        1212,
+        670,
+        51
+      ]
+    },
+    {
+      "region": 7,
+      "text": "AL A Ft bE HOD",
+      "confidence": 32.4,
+      "bbox": [
+        47,
+        1276,
+        632,
+        72
+      ]
+    },
+    {
+      "region": 8,
+      "text": "SE0BSCE 8428 | SSAeF BOR",
+      "confidence": 27.6,
+      "bbox": [
+        210,
+        1343,
+        471,
+        73
+      ]
+    },
+    {
+      "region": 9,
+      "text": "COPOAOT 1KH ANDOET =H - OHH",
+      "confidence": 27.0,
+      "bbox": [
+        111,
+        1764,
+        611,
+        74
+      ]
+    },
+    {
+      "region": 10,
+      "text": "EVP ILTOVE - THK YOU",
+      "confidence": 41.4,
+      "bbox": [
+        134,
+        1830,
+        568,
+        74
+      ]
+    }
+  ]
+}

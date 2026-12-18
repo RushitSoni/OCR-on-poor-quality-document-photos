@@ -1,0 +1,504 @@
+{
+  "image_id": "neg_10_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.987,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        89.6
+      ],
+      [
+        1047.0,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        496.6,
+        1953.3
+      ]
+    ],
+    "time_s": 0.11
+  },
+  "text": "PURCHASE PandaEgress#0833 (702)369-1108 11/29/2022.6:12:48PW -TO00- Gro：502320 Server:/Brends\n\n1 BiggPlate 12.80\n\nFRTED RICE-V3 FRIEDRICE-1 BROCCOLLEEF HNLTSRIP 1.25 CIN EG ROLL 1Small Entreo CON ECOROLL 2.00 SHALL DRTNK 2.80 iPlato ORANCE CIN 1HEDTU ORINK 3.10 SoTotal TAK Total 36.03 MasterCard 36.03 NcCt:N000000014702 Crd details belas Ew:Contactless AL:CDEBIT HASTERCARO ATD:N0000000041010 ME'DLOVETO HEARFRONYOU!\n\nvasthaughtsndrecelve FreeSmallALoCrtoEntree rchaof2-entreoPlate.\n\nwithin2dan.@to pandaepress.costeedback, sEsall adress ls reauired to receivethecaponcode far prtieipatino in tho srvey.\n\n89898889998896 8888888888888888888888\n\nJoin thePerdoteant General Hereocth S10oxbotential Perdscrer.con 1889899 +CustomerCopy",
+  "text_raw": "PURCHASE\nPandaEgress#0833\n(702)369-1108\n11/29/2022.6:12:48PW -TO00-\nGro：502320 Server:/Brends\n1 BiggPlate 12.80\nFRTED RICE-V3\nFRIEDRICE-1\nBROCCOLLEEF\nHNLTSRIP 1.25\nCIN EG ROLL\n1Small Entreo\nCON ECOROLL 2.00\nSHALL DRTNK 2.80\niPlato\nORANCE CIN\n1HEDTU ORINK 3.10\nSoTotal\nTAK\nTotal 36.03\nMasterCard 36.03\nNcCt:N000000014702\nCrd details belas\nEw:Contactless\nAL:CDEBIT HASTERCARO\nATD:N0000000041010\nME'DLOVETO\nHEARFRONYOU!\nvasthaughtsndrecelve\nFreeSmallALoCrtoEntree\nrchaof2-entreoPlate.\nwithin2dan.@to\npandaepress.costeedback,\nsEsall adress ls reauired to\nreceivethecaponcode far\nprtieipatino in tho srvey.\n89898889998896 8888888888888888888888\nJoin thePerdoteant\nGeneral Hereocth S10oxbotential\nPerdscrer.con\n1889899\n+CustomerCopy",
+  "n_regions": 42,
+  "n_accepted": 42,
+  "n_rejected": 0,
+  "mean_conf": 70.85,
+  "ocr_time_s": 3.345,
+  "prep_time_s": 0.11,
+  "regions": [
+    {
+      "region": 1,
+      "text": "PURCHASE",
+      "confidence": 81.27,
+      "bbox": [
+        225,
+        24,
+        213,
+        67
+      ]
+    },
+    {
+      "region": 2,
+      "text": "PandaEgress#0833",
+      "confidence": 75.99,
+      "bbox": [
+        185,
+        106,
+        277,
+        59
+      ]
+    },
+    {
+      "region": 3,
+      "text": "(702)369-1108",
+      "confidence": 72.11,
+      "bbox": [
+        229,
+        172,
+        193,
+        54
+      ]
+    },
+    {
+      "region": 4,
+      "text": "11/29/2022.6:12:48PW -TO00-",
+      "confidence": 70.04,
+      "bbox": [
+        29,
+        235,
+        550,
+        39
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gro：502320 Server:/Brends",
+      "confidence": 66.99,
+      "bbox": [
+        27,
+        254,
+        558,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 BiggPlate 12.80",
+      "confidence": 71.5,
+      "bbox": [
+        64,
+        315,
+        520,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "FRTED RICE-V3",
+      "confidence": 62.72,
+      "bbox": [
+        131,
+        343,
+        201,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIEDRICE-1",
+      "confidence": 71.2,
+      "bbox": [
+        133,
+        369,
+        200,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "BROCCOLLEEF",
+      "confidence": 65.97,
+      "bbox": [
+        136,
+        399,
+        189,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "HNLTSRIP 1.25",
+      "confidence": 57.14,
+      "bbox": [
+        133,
+        422,
+        452,
+        47
+      ]
+    },
+    {
+      "region": 11,
+      "text": "CIN EG ROLL",
+      "confidence": 63.19,
+      "bbox": [
+        132,
+        449,
+        176,
+        40
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1Small Entreo",
+      "confidence": 64.62,
+      "bbox": [
+        62,
+        474,
+        209,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CON ECOROLL 2.00",
+      "confidence": 61.79,
+      "bbox": [
+        131,
+        502,
+        452,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "SHALL DRTNK 2.80",
+      "confidence": 65.03,
+      "bbox": [
+        63,
+        528,
+        518,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "iPlato",
+      "confidence": 74.7,
+      "bbox": [
+        65,
+        558,
+        106,
+        34
+      ]
+    },
+    {
+      "region": 16,
+      "text": "ORANCE CIN",
+      "confidence": 80.91,
+      "bbox": [
+        132,
+        640,
+        151,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "1HEDTU ORINK 3.10",
+      "confidence": 78.61,
+      "bbox": [
+        63,
+        692,
+        520,
+        45
+      ]
+    },
+    {
+      "region": 18,
+      "text": "SoTotal",
+      "confidence": 61.66,
+      "bbox": [
+        237,
+        744,
+        122,
+        43
+      ]
+    },
+    {
+      "region": 19,
+      "text": "TAK",
+      "confidence": 56.48,
+      "bbox": [
+        242,
+        775,
+        55,
+        35
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Total 36.03",
+      "confidence": 81.77,
+      "bbox": [
+        235,
+        800,
+        352,
+        72
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MasterCard 36.03",
+      "confidence": 80.28,
+      "bbox": [
+        236,
+        878,
+        350,
+        71
+      ]
+    },
+    {
+      "region": 22,
+      "text": "NcCt:N000000014702",
+      "confidence": 71.02,
+      "bbox": [
+        241,
+        931,
+        240,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Crd details belas",
+      "confidence": 77.8,
+      "bbox": [
+        242,
+        988,
+        267,
+        35
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Ew:Contactless",
+      "confidence": 78.4,
+      "bbox": [
+        22,
+        1039,
+        227,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "AL:CDEBIT HASTERCARO",
+      "confidence": 75.35,
+      "bbox": [
+        22,
+        1064,
+        295,
+        39
+      ]
+    },
+    {
+      "region": 26,
+      "text": "ATD:N0000000041010",
+      "confidence": 82.92,
+      "bbox": [
+        21,
+        1092,
+        270,
+        38
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ME'DLOVETO",
+      "confidence": 72.75,
+      "bbox": [
+        223,
+        1202,
+        183,
+        58
+      ]
+    },
+    {
+      "region": 28,
+      "text": "HEARFRONYOU!",
+      "confidence": 79.74,
+      "bbox": [
+        209,
+        1256,
+        207,
+        57
+      ]
+    },
+    {
+      "region": 29,
+      "text": "vasthaughtsndrecelve",
+      "confidence": 71.55,
+      "bbox": [
+        172,
+        1305,
+        363,
+        35
+      ]
+    },
+    {
+      "region": 30,
+      "text": "FreeSmallALoCrtoEntree",
+      "confidence": 68.85,
+      "bbox": [
+        101,
+        1332,
+        425,
+        37
+      ]
+    },
+    {
+      "region": 31,
+      "text": "rchaof2-entreoPlate.",
+      "confidence": 70.02,
+      "bbox": [
+        102,
+        1359,
+        432,
+        38
+      ]
+    },
+    {
+      "region": 32,
+      "text": "within2dan.@to",
+      "confidence": 74.75,
+      "bbox": [
+        168,
+        1388,
+        288,
+        36
+      ]
+    },
+    {
+      "region": 33,
+      "text": "pandaepress.costeedback,",
+      "confidence": 76.16,
+      "bbox": [
+        143,
+        1416,
+        362,
+        33
+      ]
+    },
+    {
+      "region": 34,
+      "text": "sEsall adress ls reauired to",
+      "confidence": 68.9,
+      "bbox": [
+        116,
+        1542,
+        407,
+        40
+      ]
+    },
+    {
+      "region": 35,
+      "text": "receivethecaponcode far",
+      "confidence": 69.98,
+      "bbox": [
+        123,
+        1574,
+        386,
+        33
+      ]
+    },
+    {
+      "region": 36,
+      "text": "prtieipatino in tho srvey.",
+      "confidence": 75.13,
+      "bbox": [
+        114,
+        1602,
+        392,
+        31
+      ]
+    },
+    {
+      "region": 37,
+      "text": "89898889998896 8888888888888888888888",
+      "confidence": 64.41,
+      "bbox": [
+        61,
+        1629,
+        514,
+        27
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Join thePerdoteant",
+      "confidence": 66.55,
+      "bbox": [
+        184,
+        1707,
+        279,
+        31
+      ]
+    },
+    {
+      "region": 39,
+      "text": "General Hereocth S10oxbotential",
+      "confidence": 68.98,
+      "bbox": [
+        62,
+        1730,
+        528,
+        41
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Perdscrer.con",
+      "confidence": 68.89,
+      "bbox": [
+        208,
+        1761,
+        231,
+        35
+      ]
+    },
+    {
+      "region": 41,
+      "text": "1889899",
+      "confidence": 53.73,
+      "bbox": [
+        494,
+        1793,
+        92,
+        22
+      ]
+    },
+    {
+      "region": 42,
+      "text": "+CustomerCopy",
+      "confidence": 75.74,
+      "bbox": [
+        187,
+        1836,
+        258,
+        68
+      ]
+    }
+  ]
+}

@@ -1,0 +1,603 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "time_s": 0.087
+  },
+  "text": "WHOLE FOODS.\n\nMARKET Frarkin FRK\n\n1765 Californfa St\n\nSan Francisco.CA 94109 415-674-0500 BERRY AN MANGO\n\n0.78 88.99 /lb 87.01F\n\nSOHG SCONE RSPBRY 85.99 F HOT BAR\n\n0.94 . 9.99/1b 89.39 T\n\nTare Meigpt..11 lb Suototal: 2.39 Net Sales: $22.39 Tax 8.50% 80.80 Total: $23.19 Sold Items: 3 Pald: MasterCard 3.19 0-/08/2019 15:53:20 MED:001899896 TID: / 201246 CREDIT CARD PURCHASE CARD 000002825 Chtp Card: Debtt MesterCard Chtp Card AID: A0000000041010 ATC: 0206 IC: DES24908A030CAF1 TSE800 ARC:NZUDIY INVOICE: 500100364 Agprovel Code: NZUDIY Eniry Nethod: Ontct less Hode: Issuer SALE AMOUNT $23.19 APPROVED BY ISSUER Save 810 an your next 20 purchse ahen you sign-p for a free Anazon Prime tria at amazan.com/who lefoods10 by Apr11 30th Earm Ss Back at ole Foods Merket w1th the Aaszon Pr ime Rewerds Visa.\n\nLeern sore et amazon.coe/amazonvisa HS YORHPPG EXPERENCE Goto:http://-.fa.com/feetac ENTER FOR A OHANCE TO MIN A ZSO GIFT CARD 2187757)10044 201807704/08/201903:53PM 351H22YVLH Thanks for shopp ing at Mole Foods Herket MholefoodsMerket.com",
+  "text_raw": "WHOLE\nFOODS.\nMARKET\nFrarkin FRK\n1765 Californfa St\nSan Francisco.CA 94109\n415-674-0500\nBERRY AN MANGO\n0.78 88.99 /lb 87.01F\nSOHG SCONE RSPBRY 85.99 F\nHOT BAR\n0.94 . 9.99/1b 89.39 T\nTare Meigpt..11 lb\nSuototal: 2.39\nNet Sales: $22.39\nTax 8.50% 80.80\nTotal: $23.19\nSold Items: 3\nPald:\nMasterCard 3.19\n0-/08/2019 15:53:20\nMED:001899896 TID: /\n201246\nCREDIT CARD\nPURCHASE\nCARD 000002825\nChtp Card: Debtt MesterCard\nChtp Card AID: A0000000041010\nATC: 0206\nIC: DES24908A030CAF1\nTSE800 ARC:NZUDIY\nINVOICE: 500100364\nAgprovel Code: NZUDIY\nEniry Nethod: Ontct less\nHode: Issuer\nSALE AMOUNT $23.19\nAPPROVED BY ISSUER\nSave 810 an your next 20 purchse ahen\nyou sign-p for a free Anazon Prime tria\nat amazan.com/who lefoods10 by Apr11 30th\nEarm Ss Back at ole Foods Merket\nw1th the Aaszon Pr ime Rewerds Visa.\nLeern sore et amazon.coe/amazonvisa\nHS YORHPPG EXPERENCE\nGoto:http://-.fa.com/feetac\nENTER FOR A OHANCE TO MIN A ZSO GIFT CARD\n2187757)10044\n201807704/08/201903:53PM\n351H22YVLH\nThanks for shopp ing at Mole Foods Herket\nMholefoodsMerket.com",
+  "n_regions": 51,
+  "n_accepted": 51,
+  "n_rejected": 0,
+  "mean_conf": 87.32,
+  "ocr_time_s": 3.868,
+  "prep_time_s": 0.087,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.87,
+      "bbox": [
+        112,
+        48,
+        307,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 98.98,
+      "bbox": [
+        121,
+        115,
+        309,
+        107
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 99.7,
+      "bbox": [
+        161,
+        202,
+        203,
+        47
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Frarkin FRK",
+      "confidence": 74.19,
+      "bbox": [
+        187,
+        269,
+        147,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 Californfa St",
+      "confidence": 85.51,
+      "bbox": [
+        159,
+        295,
+        210,
+        43
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San Francisco.CA 94109",
+      "confidence": 86.93,
+      "bbox": [
+        125,
+        321,
+        265,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 97.7,
+      "bbox": [
+        193,
+        347,
+        145,
+        35
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AN MANGO",
+      "confidence": 77.91,
+      "bbox": [
+        24,
+        389,
+        178,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0.78 88.99 /lb 87.01F",
+      "confidence": 83.6,
+      "bbox": [
+        36,
+        419,
+        445,
+        43
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SOHG SCONE RSPBRY 85.99 F",
+      "confidence": 91.18,
+      "bbox": [
+        26,
+        446,
+        455,
+        42
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HOT BAR",
+      "confidence": 92.72,
+      "bbox": [
+        28,
+        472,
+        85,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.94 . 9.99/1b 89.39 T",
+      "confidence": 82.83,
+      "bbox": [
+        46,
+        495,
+        435,
+        43
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tare Meigpt..11 lb",
+      "confidence": 67.76,
+      "bbox": [
+        46,
+        516,
+        226,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Suototal: 2.39",
+      "confidence": 85.76,
+      "bbox": [
+        135,
+        548,
+        324,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net Sales: $22.39",
+      "confidence": 89.16,
+      "bbox": [
+        134,
+        567,
+        325,
+        44
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.50% 80.80",
+      "confidence": 87.6,
+      "bbox": [
+        136,
+        594,
+        323,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Total: $23.19",
+      "confidence": 89.88,
+      "bbox": [
+        181,
+        618,
+        278,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold Items: 3",
+      "confidence": 92.97,
+      "bbox": [
+        175,
+        644,
+        284,
+        41
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Pald:",
+      "confidence": 85.85,
+      "bbox": [
+        135,
+        668,
+        70,
+        37
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard 3.19",
+      "confidence": 96.98,
+      "bbox": [
+        135,
+        692,
+        326,
+        43
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0-/08/2019 15:53:20",
+      "confidence": 92.83,
+      "bbox": [
+        24,
+        717,
+        455,
+        42
+      ]
+    },
+    {
+      "region": 22,
+      "text": "MED:001899896 TID: /",
+      "confidence": 79.73,
+      "bbox": [
+        24,
+        743,
+        458,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 98.39,
+      "bbox": [
+        24,
+        771,
+        77,
+        30
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREDIT CARD",
+      "confidence": 96.57,
+      "bbox": [
+        193,
+        819,
+        129,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PURCHASE",
+      "confidence": 95.8,
+      "bbox": [
+        191,
+        867,
+        99,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CARD 000002825",
+      "confidence": 77.48,
+      "bbox": [
+        19,
+        913,
+        456,
+        41
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Chtp Card: Debtt MesterCard",
+      "confidence": 82.76,
+      "bbox": [
+        22,
+        941,
+        455,
+        37
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chtp Card AID: A0000000041010",
+      "confidence": 92.69,
+      "bbox": [
+        22,
+        963,
+        457,
+        43
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ATC: 0206",
+      "confidence": 97.26,
+      "bbox": [
+        23,
+        987,
+        454,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "IC: DES24908A030CAF1",
+      "confidence": 84.28,
+      "bbox": [
+        28,
+        1011,
+        449,
+        41
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TSE800 ARC:NZUDIY",
+      "confidence": 80.65,
+      "bbox": [
+        22,
+        1036,
+        453,
+        42
+      ]
+    },
+    {
+      "region": 32,
+      "text": "INVOICE: 500100364",
+      "confidence": 94.72,
+      "bbox": [
+        22,
+        1059,
+        457,
+        43
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Agprovel Code: NZUDIY",
+      "confidence": 84.24,
+      "bbox": [
+        24,
+        1086,
+        456,
+        43
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Eniry Nethod: Ontct less",
+      "confidence": 86.55,
+      "bbox": [
+        22,
+        1112,
+        457,
+        40
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Hode: Issuer",
+      "confidence": 92.63,
+      "bbox": [
+        19,
+        1134,
+        460,
+        46
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALE AMOUNT $23.19",
+      "confidence": 87.9,
+      "bbox": [
+        24,
+        1188,
+        455,
+        40
+      ]
+    },
+    {
+      "region": 37,
+      "text": "APPROVED BY ISSUER",
+      "confidence": 92.96,
+      "bbox": [
+        133,
+        1210,
+        209,
+        39
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Save 810 an your next 20 purchse ahen",
+      "confidence": 79.83,
+      "bbox": [
+        40,
+        1359,
+        447,
+        38
+      ]
+    },
+    {
+      "region": 39,
+      "text": "you sign-p for a free Anazon Prime tria",
+      "confidence": 83.32,
+      "bbox": [
+        38,
+        1389,
+        453,
+        28
+      ]
+    },
+    {
+      "region": 40,
+      "text": "at amazan.com/who lefoods10 by Apr11 30th",
+      "confidence": 86.51,
+      "bbox": [
+        36,
+        1411,
+        457,
+        36
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Earm Ss Back at ole Foods Merket",
+      "confidence": 80.96,
+      "bbox": [
+        66,
+        1457,
+        385,
+        36
+      ]
+    },
+    {
+      "region": 42,
+      "text": "w1th the Aaszon Pr ime Rewerds Visa.",
+      "confidence": 79.72,
+      "bbox": [
+        70,
+        1489,
+        387,
+        29
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Leern sore et amazon.coe/amazonvisa",
+      "confidence": 86.62,
+      "bbox": [
+        66,
+        1511,
+        395,
+        31
+      ]
+    },
+    {
+      "region": 44,
+      "text": "HS YORHPPG EXPERENCE",
+      "confidence": 77.47,
+      "bbox": [
+        74,
+        1578,
+        379,
+        38
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Goto:http://-.fa.com/feetac",
+      "confidence": 75.16,
+      "bbox": [
+        68,
+        1606,
+        381,
+        32
+      ]
+    },
+    {
+      "region": 46,
+      "text": "ENTER FOR A OHANCE TO MIN A ZSO GIFT CARD",
+      "confidence": 84.62,
+      "bbox": [
+        32,
+        1632,
+        465,
+        28
+      ]
+    },
+    {
+      "region": 47,
+      "text": "2187757)10044",
+      "confidence": 96.36,
+      "bbox": [
+        173,
+        1676,
+        175,
+        34
+      ]
+    },
+    {
+      "region": 48,
+      "text": "201807704/08/201903:53PM",
+      "confidence": 92.99,
+      "bbox": [
+        105,
+        1698,
+        318,
+        36
+      ]
+    },
+    {
+      "region": 49,
+      "text": "351H22YVLH",
+      "confidence": 74.69,
+      "bbox": [
+        205,
+        1795,
+        121,
+        34
+      ]
+    },
+    {
+      "region": 50,
+      "text": "Thanks for shopp ing at Mole Foods Herket",
+      "confidence": 83.24,
+      "bbox": [
+        34,
+        1841,
+        461,
+        36
+      ]
+    },
+    {
+      "region": 51,
+      "text": "MholefoodsMerket.com",
+      "confidence": 87.25,
+      "bbox": [
+        149,
+        1869,
+        235,
+        32
+      ]
+    }
+  ]
+}

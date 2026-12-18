@@ -1,0 +1,251 @@
+{
+  "image_id": "neg_03_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.922,
+    "method": "faint_edges",
+    "corners": [
+      [
+        634.9,
+        163.8
+      ],
+      [
+        1310.7,
+        197.1
+      ],
+      [
+        937.0,
+        2045.4
+      ],
+      [
+        102.4,
+        1705.0
+      ]
+    ],
+    "time_s": 0.147
+  },
+  "text": "12/09/2022 QPA: 12 : 37 METPHTA € 4,70 HMEP AP Anod ECOOQN: 000021 APIAMOE MhtpqoY CCH 19001341 96OB8CEB42B1S9A2F6DA EYHAPIETOYME THANK YOU",
+  "text_raw": "@OpOnOFIR  HOOEL-h EMAPEH\nKOINOOEAE:EnixE IpHCH\nQhOS  KALEAPIANHE\nnzmA 03. RAAOnOYAA ANAMYKTHPIO\nEOpA : @IAALEOOEIAE 3 BPYOYOON 125\nAOM: 090069706  OY . BYPONA\n12/09/2022 QPA: 12 : 37\nLIAOOPA 2,50 13,00*\nQIAwOPA 2,20 13,00*\nMepIkO EyNOAD 4,70€\nCVNOND 04,70\nMETPHTA € 4,70\nHMEP AP Anod ECOOQN: 000021\nnpooo Ap Anoo EEuOIN  00066525\nAPIAMOE   MhtpqoY CCH 19001341\nMAHWE : 202f2559F€ 166495E460\n96OB8CEB42B1S9A2F6DA\n@oponocikh AnOAEIzH AHEH\nEYHAPIETOYME THANK  YOU",
+  "n_regions": 19,
+  "n_accepted": 6,
+  "n_rejected": 13,
+  "mean_conf": 59.31,
+  "ocr_time_s": 11.625,
+  "prep_time_s": 0.147,
+  "regions": [
+    {
+      "region": 1,
+      "text": "@OpOnOFIR  HOOEL-h EMAPEH",
+      "confidence": 20.43,
+      "bbox": [
+        99,
+        45,
+        722,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "KOINOOEAE:EnixE IpHCH",
+      "confidence": 3.86,
+      "bbox": [
+        173,
+        111,
+        546,
+        66
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QhOS  KALEAPIANHE",
+      "confidence": 12.3,
+      "bbox": [
+        225,
+        176,
+        444,
+        67
+      ]
+    },
+    {
+      "region": 4,
+      "text": "nzmA 03. RAAOnOYAA ANAMYKTHPIO",
+      "confidence": 4.0,
+      "bbox": [
+        73,
+        245,
+        774,
+        64
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EOpA : @IAALEOOEIAE 3 BPYOYOON 125",
+      "confidence": 25.53,
+      "bbox": [
+        47,
+        308,
+        826,
+        70
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706  OY . BYPONA",
+      "confidence": 20.93,
+      "bbox": [
+        149,
+        377,
+        622,
+        66
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 QPA: 12 : 37",
+      "confidence": 58.01,
+      "bbox": [
+        49,
+        461,
+        820,
+        70
+      ]
+    },
+    {
+      "region": 8,
+      "text": "LIAOOPA 2,50 13,00*",
+      "confidence": 39.77,
+      "bbox": [
+        47,
+        597,
+        826,
+        70
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QIAwOPA 2,20 13,00*",
+      "confidence": 40.24,
+      "bbox": [
+        45,
+        663,
+        829,
+        77
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MepIkO EyNOAD 4,70€",
+      "confidence": 29.4,
+      "bbox": [
+        45,
+        733,
+        828,
+        68
+      ]
+    },
+    {
+      "region": 11,
+      "text": "CVNOND 04,70",
+      "confidence": 40.96,
+      "bbox": [
+        40,
+        858,
+        836,
+        116
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTA € 4,70",
+      "confidence": 50.96,
+      "bbox": [
+        36,
+        955,
+        842,
+        115
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP Anod ECOOQN: 000021",
+      "confidence": 66.65,
+      "bbox": [
+        45,
+        1061,
+        824,
+        72
+      ]
+    },
+    {
+      "region": 14,
+      "text": "npooo Ap Anoo EEuOIN  00066525",
+      "confidence": 41.51,
+      "bbox": [
+        45,
+        1125,
+        829,
+        77
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIAMOE   MhtpqoY CCH 19001341",
+      "confidence": 52.14,
+      "bbox": [
+        71,
+        1192,
+        745,
+        76
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MAHWE : 202f2559F€ 166495E460",
+      "confidence": 34.37,
+      "bbox": [
+        44,
+        1260,
+        700,
+        74
+      ]
+    },
+    {
+      "region": 17,
+      "text": "96OB8CEB42B1S9A2F6DA",
+      "confidence": 72.66,
+      "bbox": [
+        217,
+        1322,
+        529,
+        79
+      ]
+    },
+    {
+      "region": 18,
+      "text": "@oponocikh AnOAEIzH AHEH",
+      "confidence": 19.08,
+      "bbox": [
+        116,
+        1741,
+        679,
+        84
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EYHAPIETOYME THANK  YOU",
+      "confidence": 55.45,
+      "bbox": [
+        141,
+        1806,
+        629,
+        82
+      ]
+    }
+  ]
+}

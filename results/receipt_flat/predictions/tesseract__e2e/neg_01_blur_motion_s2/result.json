@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "time_s": 0.115
+  },
+  "text": "WHOLE FOODS MARKET",
+  "text_raw": "WHOLE FOODS\nMARKET\ni, ent NN a\naL fs i\n\"\nRi AH yt ht,\nWi, inti (i RR Ini eat \\\\\\\\\nmn at AW, sn wi = \" aM i\nS 2 KI\nHanna nia Fal nf Fait Nay hal",
+  "n_regions": 10,
+  "n_accepted": 2,
+  "n_rejected": 8,
+  "mean_conf": 95.0,
+  "ocr_time_s": 1.058,
+  "prep_time_s": 0.115,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 96.0,
+      "bbox": [
+        87,
+        0,
+        771,
+        160
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 94.0,
+      "bbox": [
+        297,
+        168,
+        354,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "i, ent NN a",
+      "confidence": 37.75,
+      "bbox": [
+        193,
+        260,
+        604,
+        184
+      ]
+    },
+    {
+      "region": 4,
+      "text": "aL fs i",
+      "confidence": 28.33,
+      "bbox": [
+        27,
+        314,
+        782,
+        430
+      ]
+    },
+    {
+      "region": 5,
+      "text": "\"",
+      "confidence": 0.0,
+      "bbox": [
+        213,
+        440,
+        159,
+        482
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Ri AH yt ht,",
+      "confidence": 31.75,
+      "bbox": [
+        249,
+        780,
+        600,
+        200
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Wi, inti (i RR Ini eat \\\\\\\\",
+      "confidence": 26.0,
+      "bbox": [
+        62,
+        933,
+        777,
+        216
+      ]
+    },
+    {
+      "region": 8,
+      "text": "mn at AW, sn wi = \" aM i",
+      "confidence": 21.44,
+      "bbox": [
+        31,
+        1072,
+        855,
+        360
+      ]
+    },
+    {
+      "region": 9,
+      "text": "S 2 KI",
+      "confidence": 20.33,
+      "bbox": [
+        103,
+        1207,
+        451,
+        450
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Hanna nia Fal nf Fait Nay hal",
+      "confidence": 27.86,
+      "bbox": [
+        45,
+        1569,
+        833,
+        321
+      ]
+    }
+  ]
+}

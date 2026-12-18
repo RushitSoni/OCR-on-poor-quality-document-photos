@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "time_s": 0.11
+  },
+  "text": "EDNE A",
+  "text_raw": "EDNE\nA",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 63.05,
+  "ocr_time_s": 4.968,
+  "prep_time_s": 0.11,
+  "regions": [
+    {
+      "region": 1,
+      "text": "EDNE",
+      "confidence": 73.71,
+      "bbox": [
+        226,
+        1204,
+        175,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "A",
+      "confidence": 52.38,
+      "bbox": [
+        53,
+        1729,
+        534,
+        36
+      ]
+    }
+  ]
+}

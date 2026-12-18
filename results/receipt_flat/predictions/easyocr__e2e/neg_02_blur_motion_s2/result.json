@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "time_s": 0.134
+  },
+  "text": "WHOLE FOODS\n\n[Page number: 3]",
+  "text_raw": "WHOLE\nFOODS\nC4SNt\nE0\n4am\n3\n3\nSAaQn\nLnond Ba\nTn Tateeenteoe Aeneeeos @na",
+  "n_regions": 10,
+  "n_accepted": 3,
+  "n_rejected": 7,
+  "mean_conf": 91.73,
+  "ocr_time_s": 7.781,
+  "prep_time_s": 0.134,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 91.34,
+      "bbox": [
+        116,
+        31,
+        305,
+        108
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 94.53,
+      "bbox": [
+        122,
+        113,
+        310,
+        97
+      ]
+    },
+    {
+      "region": 3,
+      "text": "C4SNt",
+      "confidence": 0.78,
+      "bbox": [
+        163,
+        201,
+        204,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "E0",
+      "confidence": 0.4,
+      "bbox": [
+        246,
+        420,
+        114,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "4am",
+      "confidence": 0.61,
+      "bbox": [
+        246,
+        492,
+        114,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "3",
+      "confidence": 16.81,
+      "bbox": [
+        212,
+        570,
+        38,
+        24
+      ]
+    },
+    {
+      "region": 7,
+      "text": "3",
+      "confidence": 89.32,
+      "bbox": [
+        281,
+        883,
+        206,
+        306
+      ]
+    },
+    {
+      "region": 8,
+      "text": "SAaQn",
+      "confidence": 0.03,
+      "bbox": [
+        22,
+        1180,
+        132,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Lnond Ba",
+      "confidence": 2.63,
+      "bbox": [
+        134,
+        1206,
+        214,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Tn Tateeenteoe Aeneeeos @na",
+      "confidence": 0.0,
+      "bbox": [
+        30,
+        1840,
+        468,
+        32
+      ]
+    }
+  ]
+}

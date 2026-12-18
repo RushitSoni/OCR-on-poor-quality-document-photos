@@ -1,0 +1,625 @@
+{
+  "image_id": "neg_02_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.959,
+    "method": "edges",
+    "corners": [
+      [
+        369.7,
+        47.6
+      ],
+      [
+        735.7,
+        27.4
+      ],
+      [
+        711.9,
+        1392.6
+      ],
+      [
+        356.8,
+        1365.2
+      ]
+    ],
+    "time_s": 0.076
+  },
+  "text": "WHOLE FOODS MARKET FrankIin FRK\n\n1765 California St\n\nSan Fraricisco_ CA 94109 415-674-0500 BERRY AND MANGO\n\n0.78 58.99 / Ib 57.01\n\nSCHG SCONE RSPBRY 35.99\n\n0.94 59.99 /Ib 59.39\n\nTare Weight 0.11 Ib Subtota 92.39 Tax 8.508 50.80 Jota) \"itens: 93.19 Sold Paid; MasterCard 623.19 04/08/2019 15.53.20 MLD:001899898 TID: 201246 PURCHASE CARD XXXXXXXXXXK282S Chip Card: Debit MasterCard Chip Card AID: A0000000041010 AIC: 0206 TC: DES2490BA(ZOCAF | KoDgoCE; 500100364 Enerovaetfode Code; NZUDIY Cntctless Mode: Issuer SALE AMOUNT 523. 19 APPROVED BY [SSUER Save $10 0 your next 320 purchase when you sign-up for free Aqazon Pr Ime trial at amazon.con/wholefoous10 by Apri1 3oth Eam 5x Back at Whole Foods Market (2187757) 10044\n\n201 0077 04/08/2019 03.53\n\n2901004420 0820 1\n\nThanks for shopping at Whole Foorls Market",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nFrankIin FRK\n1765 California St\nSan Fraricisco_ CA 94109\n415-674-0500\nBERRY AND MANGO\n0.78 58.99 / Ib 57.01\nSCHG SCONE RSPBRY 35.99\nHoT BAR\n0.94 59.99 /Ib 59.39\nTare Weight 0.11 Ib\nSubtota 92.39\nNet  Sales 922.39\nTax 8.508 50.80\nJota) \"itens: 93.19\nSold\nPaid;\nMasterCard 623.19\n04/08/2019 15.53.20\nMLD:001899898 TID:\n201246\nCREdit CARD\nPURCHASE\nCARD XXXXXXXXXXK282S\nChip Card: Debit MasterCard\nChip Card AID: A0000000041010\nAIC: 0206\nTC: DES2490BA(ZOCAF |\nISI E8uO ARC; NZUDIY\nKoDgoCE; 500100364\nEnerovaetfode Code; NZUDIY\nCntctless\nMode: Issuer\nSALE AMOUNT 523. 19\nAPPROVED BY  [SSUER\nSave $10 0 your next 320 purchase when\nyou sign-up for free Aqazon Pr Ime trial\nat amazon.con/wholefoous10 by Apri1 3oth\nEam 5x Back at Whole Foods Market\nwith the Anazon Prine Rewards Visa _\nLearn more at amazon .con/amazunvIsa\n1144444+11+1[40+#\nHow WaS YOUR ShioppinG EXPERIENCE?\nGo t0: hCFRRLE\"to' wfi,COM/ feedback\nENTER FOR A TO WIM 8250 GIFT CARD\n(2187757)    10044\n201 0077 04/08/2019 03.53\n2901004420 0820 1\n3S1HZZYVLH\nThanks for shopping at Whole Foorls Market\nWholefoodsmarket.COM",
+  "n_regions": 53,
+  "n_accepted": 41,
+  "n_rejected": 12,
+  "mean_conf": 74.27,
+  "ocr_time_s": 7.209,
+  "prep_time_s": 0.076,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 94.43,
+      "bbox": [
+        83,
+        17,
+        216,
+        84
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 99.39,
+      "bbox": [
+        91,
+        89,
+        206,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 86.94,
+      "bbox": [
+        118,
+        145,
+        139,
+        26
+      ]
+    },
+    {
+      "region": 4,
+      "text": "FrankIin FRK",
+      "confidence": 86.8,
+      "bbox": [
+        136,
+        194,
+        104,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 California St",
+      "confidence": 82.31,
+      "bbox": [
+        114,
+        212,
+        150,
+        24
+      ]
+    },
+    {
+      "region": 6,
+      "text": "San Fraricisco_ CA 94109",
+      "confidence": 94.1,
+      "bbox": [
+        88,
+        228,
+        192,
+        26
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 83.94,
+      "bbox": [
+        137,
+        249,
+        104,
+        20
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AND MANGO",
+      "confidence": 57.24,
+      "bbox": [
+        16,
+        282,
+        130,
+        24
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0.78 58.99 / Ib 57.01",
+      "confidence": 59.67,
+      "bbox": [
+        36,
+        300,
+        289,
+        24
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SCHG SCONE RSPBRY 35.99",
+      "confidence": 83.02,
+      "bbox": [
+        16,
+        316,
+        311,
+        26
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HoT BAR",
+      "confidence": 48.16,
+      "bbox": [
+        17,
+        337,
+        64,
+        20
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.94 59.99 /Ib 59.39",
+      "confidence": 77.03,
+      "bbox": [
+        37,
+        354,
+        290,
+        24
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tare Weight 0.11 Ib",
+      "confidence": 66.87,
+      "bbox": [
+        34,
+        370,
+        158,
+        24
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Subtota 92.39",
+      "confidence": 75.41,
+      "bbox": [
+        97,
+        390,
+        229,
+        24
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net  Sales 922.39",
+      "confidence": 39.44,
+      "bbox": [
+        99,
+        406,
+        227,
+        24
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.508 50.80",
+      "confidence": 70.32,
+      "bbox": [
+        101,
+        424,
+        224,
+        24
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Jota) \"itens: 93.19",
+      "confidence": 54.12,
+      "bbox": [
+        128,
+        442,
+        199,
+        43
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold",
+      "confidence": 98.41,
+      "bbox": [
+        128,
+        460,
+        40,
+        24
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Paid;",
+      "confidence": 88.33,
+      "bbox": [
+        96,
+        476,
+        48,
+        24
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard 623.19",
+      "confidence": 71.45,
+      "bbox": [
+        97,
+        496,
+        231,
+        24
+      ]
+    },
+    {
+      "region": 21,
+      "text": "04/08/2019 15.53.20",
+      "confidence": 78.13,
+      "bbox": [
+        16,
+        510,
+        326,
+        26
+      ]
+    },
+    {
+      "region": 22,
+      "text": "MLD:001899898 TID:",
+      "confidence": 68.28,
+      "bbox": [
+        16,
+        530,
+        270,
+        24
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 99.96,
+      "bbox": [
+        16,
+        546,
+        56,
+        24
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREdit CARD",
+      "confidence": 19.19,
+      "bbox": [
+        136,
+        582,
+        96,
+        24
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PURCHASE",
+      "confidence": 99.95,
+      "bbox": [
+        136,
+        616,
+        72,
+        24
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CARD XXXXXXXXXXK282S",
+      "confidence": 56.26,
+      "bbox": [
+        16,
+        652,
+        326,
+        26
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Chip Card: Debit MasterCard",
+      "confidence": 95.72,
+      "bbox": [
+        14,
+        669,
+        328,
+        27
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Chip Card AID: A0000000041010",
+      "confidence": 65.91,
+      "bbox": [
+        16,
+        688,
+        326,
+        24
+      ]
+    },
+    {
+      "region": 29,
+      "text": "AIC: 0206",
+      "confidence": 59.15,
+      "bbox": [
+        16,
+        706,
+        326,
+        24
+      ]
+    },
+    {
+      "region": 30,
+      "text": "TC: DES2490BA(ZOCAF |",
+      "confidence": 57.88,
+      "bbox": [
+        19,
+        723,
+        321,
+        24
+      ]
+    },
+    {
+      "region": 31,
+      "text": "ISI E8uO ARC; NZUDIY",
+      "confidence": 34.79,
+      "bbox": [
+        17,
+        742,
+        325,
+        24
+      ]
+    },
+    {
+      "region": 32,
+      "text": "KoDgoCE; 500100364",
+      "confidence": 50.7,
+      "bbox": [
+        15,
+        757,
+        327,
+        40
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Enerovaetfode Code; NZUDIY",
+      "confidence": 61.1,
+      "bbox": [
+        15,
+        776,
+        327,
+        45
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Cntctless",
+      "confidence": 97.88,
+      "bbox": [
+        263,
+        797,
+        78,
+        20
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Mode: Issuer",
+      "confidence": 77.59,
+      "bbox": [
+        16,
+        812,
+        325,
+        24
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALE AMOUNT 523. 19",
+      "confidence": 73.53,
+      "bbox": [
+        16,
+        846,
+        326,
+        26
+      ]
+    },
+    {
+      "region": 37,
+      "text": "APPROVED BY  [SSUER",
+      "confidence": 56.4,
+      "bbox": [
+        96,
+        864,
+        152,
+        24
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Save $10 0 your next 320 purchase when",
+      "confidence": 68.3,
+      "bbox": [
+        30,
+        970,
+        320,
+        26
+      ]
+    },
+    {
+      "region": 39,
+      "text": "you sign-up for free Aqazon Pr Ime trial",
+      "confidence": 60.53,
+      "bbox": [
+        23,
+        991,
+        332,
+        20
+      ]
+    },
+    {
+      "region": 40,
+      "text": "at amazon.con/wholefoous10 by Apri1 3oth",
+      "confidence": 50.98,
+      "bbox": [
+        26,
+        1006,
+        328,
+        24
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Eam 5x Back at Whole Foods Market",
+      "confidence": 85.34,
+      "bbox": [
+        49,
+        1043,
+        276,
+        20
+      ]
+    },
+    {
+      "region": 42,
+      "text": "with the Anazon Prine Rewards Visa _",
+      "confidence": 49.45,
+      "bbox": [
+        46,
+        1058,
+        280,
+        24
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Learn more at amazon .con/amazunvIsa",
+      "confidence": 48.49,
+      "bbox": [
+        47,
+        1079,
+        284,
+        20
+      ]
+    },
+    {
+      "region": 44,
+      "text": "1144444+11+1[40+#",
+      "confidence": 0.78,
+      "bbox": [
+        74,
+        1114,
+        232,
+        16
+      ]
+    },
+    {
+      "region": 45,
+      "text": "How WaS YOUR ShioppinG EXPERIENCE?",
+      "confidence": 19.0,
+      "bbox": [
+        55,
+        1129,
+        270,
+        20
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Go t0: hCFRRLE\"to' wfi,COM/ feedback",
+      "confidence": 43.42,
+      "bbox": [
+        53,
+        1145,
+        274,
+        44
+      ]
+    },
+    {
+      "region": 47,
+      "text": "ENTER FOR A TO WIM 8250 GIFT CARD",
+      "confidence": 41.39,
+      "bbox": [
+        18,
+        1162,
+        342,
+        24
+      ]
+    },
+    {
+      "region": 48,
+      "text": "(2187757)    10044",
+      "confidence": 60.59,
+      "bbox": [
+        124,
+        1196,
+        126,
+        24
+      ]
+    },
+    {
+      "region": 49,
+      "text": "201 0077 04/08/2019 03.53",
+      "confidence": 51.97,
+      "bbox": [
+        74,
+        1214,
+        208,
+        24
+      ]
+    },
+    {
+      "region": 50,
+      "text": "2901004420 0820 1",
+      "confidence": 62.23,
+      "bbox": [
+        103,
+        1265,
+        176,
+        22
+      ]
+    },
+    {
+      "region": 51,
+      "text": "3S1HZZYVLH",
+      "confidence": 41.91,
+      "bbox": [
+        146,
+        1280,
+        88,
+        24
+      ]
+    },
+    {
+      "region": 52,
+      "text": "Thanks for shopping at Whole Foorls Market",
+      "confidence": 77.09,
+      "bbox": [
+        22,
+        1316,
+        334,
+        24
+      ]
+    },
+    {
+      "region": 53,
+      "text": "Wholefoodsmarket.COM",
+      "confidence": 42.6,
+      "bbox": [
+        107,
+        1335,
+        166,
+        20
+      ]
+    }
+  ]
+}

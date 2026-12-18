@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "time_s": 0.095
+  },
+  "text": "",
+  "text_raw": "SSSA\nSEAS\nOt\nHM\nMB\nAAS\nAMMA AHHHAAAAAAAAG",
+  "n_regions": 7,
+  "n_accepted": 0,
+  "n_rejected": 7,
+  "mean_conf": null,
+  "ocr_time_s": 0.531,
+  "prep_time_s": 0.095,
+  "regions": [
+    {
+      "region": 1,
+      "text": "SSSA",
+      "confidence": 12.0,
+      "bbox": [
+        26,
+        1024,
+        576,
+        11
+      ]
+    },
+    {
+      "region": 2,
+      "text": "SEAS",
+      "confidence": 6.0,
+      "bbox": [
+        23,
+        1132,
+        579,
+        10
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Ot",
+      "confidence": 43.0,
+      "bbox": [
+        61,
+        1217,
+        19,
+        24
+      ]
+    },
+    {
+      "region": 4,
+      "text": "HM",
+      "confidence": 35.0,
+      "bbox": [
+        556,
+        1219,
+        18,
+        76
+      ]
+    },
+    {
+      "region": 5,
+      "text": "MB",
+      "confidence": 47.0,
+      "bbox": [
+        61,
+        1269,
+        18,
+        24
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AAS",
+      "confidence": 0.0,
+      "bbox": [
+        55,
+        1313,
+        33,
+        67
+      ]
+    },
+    {
+      "region": 7,
+      "text": "AMMA AHHHAAAAAAAAG",
+      "confidence": 0.0,
+      "bbox": [
+        59,
+        1312,
+        514,
+        310
+      ]
+    }
+  ]
+}

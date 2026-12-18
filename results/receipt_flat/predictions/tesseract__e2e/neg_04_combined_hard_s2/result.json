@@ -1,0 +1,251 @@
+{
+  "image_id": "neg_04_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.909,
+    "method": "edges",
+    "corners": [
+      [
+        371.2,
+        87.0
+      ],
+      [
+        739.8,
+        140.8
+      ],
+      [
+        1223.7,
+        1720.3
+      ],
+      [
+        824.3,
+        1991.7
+      ]
+    ],
+    "time_s": 0.09
+  },
+  "text": "Hugendubel.de Hugendubel in Leipzig Petersstrasse 12-14\n\n04109 Leipzig\n\nTel.: 089 - 30 75 75 75 WhatsApp 0171 - 75:75 777\n\n24 Stunden flir Sie gedffnet:\n\nRECHNUNG Pollatschek, Nele Kleine Probleme 978-3-86971-240-6 23,00 1 Master: 23,00 EUR 0,00 EUR MHSt Netto Brutto 1,50 21,50 23,00 * * Kundenbeleg * *",
+  "text_raw": "Hugendubel.de\nHugendubel in Leipzig\nPetersstrasse 12-14\n04109 Leipzig\nTel.: 089 - 30 75 75 75\nWhatsApp 0171 - 75:75 777\n24 Stunden flir Sie gedffnet:\nwaw .hugendubeT .de\nRECHNUNG\nPollatschek, Nele\nKleine Probleme\n978-3-86971-240-6 23,00 1\n:\nfoil: 200 BR\nMaster: 23,00 EUR\n0,00 EUR\nMHSt Netto Brutto\n1,50 21,50 23,00\n* * Kundenbeleg * *",
+  "n_regions": 19,
+  "n_accepted": 16,
+  "n_rejected": 3,
+  "mean_conf": 86.63,
+  "ocr_time_s": 0.584,
+  "prep_time_s": 0.09,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 90.0,
+      "bbox": [
+        28,
+        31,
+        423,
+        86
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Hugendubel in Leipzig",
+      "confidence": 94.0,
+      "bbox": [
+        114,
+        113,
+        216,
+        21
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Petersstrasse 12-14",
+      "confidence": 94.0,
+      "bbox": [
+        125,
+        135,
+        195,
+        20
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Leipzig",
+      "confidence": 96.0,
+      "bbox": [
+        156,
+        159,
+        133,
+        19
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Tel.: 089 - 30 75 75 75",
+      "confidence": 88.29,
+      "bbox": [
+        107,
+        177,
+        234,
+        31
+      ]
+    },
+    {
+      "region": 6,
+      "text": "WhatsApp 0171 - 75:75 777",
+      "confidence": 77.4,
+      "bbox": [
+        95,
+        203,
+        256,
+        21
+      ]
+    },
+    {
+      "region": 7,
+      "text": "24 Stunden flir Sie gedffnet:",
+      "confidence": 84.4,
+      "bbox": [
+        86,
+        248,
+        285,
+        21
+      ]
+    },
+    {
+      "region": 8,
+      "text": "waw .hugendubeT .de",
+      "confidence": 38.0,
+      "bbox": [
+        133,
+        267,
+        182,
+        32
+      ]
+    },
+    {
+      "region": 9,
+      "text": "RECHNUNG",
+      "confidence": 88.0,
+      "bbox": [
+        148,
+        318,
+        154,
+        33
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pollatschek, Nele",
+      "confidence": 82.5,
+      "bbox": [
+        25,
+        354,
+        174,
+        20
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Kleine Probleme",
+      "confidence": 95.5,
+      "bbox": [
+        25,
+        378,
+        154,
+        19
+      ]
+    },
+    {
+      "region": 12,
+      "text": "978-3-86971-240-6 23,00 1",
+      "confidence": 74.0,
+      "bbox": [
+        25,
+        399,
+        410,
+        20
+      ]
+    },
+    {
+      "region": 13,
+      "text": ":",
+      "confidence": 11.0,
+      "bbox": [
+        6,
+        423,
+        5,
+        4
+      ]
+    },
+    {
+      "region": 14,
+      "text": "foil: 200 BR",
+      "confidence": 43.0,
+      "bbox": [
+        26,
+        423,
+        401,
+        49
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Master: 23,00 EUR",
+      "confidence": 94.33,
+      "bbox": [
+        21,
+        479,
+        407,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "0,00 EUR",
+      "confidence": 95.0,
+      "bbox": [
+        345,
+        527,
+        83,
+        19
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MHSt Netto Brutto",
+      "confidence": 62.0,
+      "bbox": [
+        166,
+        569,
+        262,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "1,50 21,50 23,00",
+      "confidence": 94.33,
+      "bbox": [
+        173,
+        597,
+        256,
+        19
+      ]
+    },
+    {
+      "region": 19,
+      "text": "* * Kundenbeleg * *",
+      "confidence": 76.4,
+      "bbox": [
+        139,
+        665,
+        216,
+        20
+      ]
+    }
+  ]
+}

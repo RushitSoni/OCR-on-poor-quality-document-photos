@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "time_s": 0.108
+  },
+  "text": "Hugendubelde RECNNUNG",
+  "text_raw": "Hugendubelde\nRECNNUNG",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 78.8,
+  "ocr_time_s": 2.117,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubelde",
+      "confidence": 87.25,
+      "bbox": [
+        22,
+        25,
+        383,
+        74
+      ]
+    },
+    {
+      "region": 2,
+      "text": "RECNNUNG",
+      "confidence": 70.34,
+      "bbox": [
+        131,
+        299,
+        145,
+        53
+      ]
+    }
+  ]
+}

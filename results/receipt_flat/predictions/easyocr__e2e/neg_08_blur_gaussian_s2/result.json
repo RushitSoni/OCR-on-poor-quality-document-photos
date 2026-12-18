@@ -1,0 +1,350 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "time_s": 0.13
+  },
+  "text": "STARBUCKS ColdBreu:v 844.0 Blueberry Huffin Not Hot S0.0 Dine In 60.0",
+  "text_raw": "STARBUCKS\nJu uaaal\nColdBreu:v 844.0\nBlueberry Huffin\n820.0\nNot Hot S0.0\nDine In 60.0\n040\nVehk\nMa Im 0 00\n(0\n(aior Latio\n188e Kia\naa t\nSD *anu\nAutntul #e\nMio Qulaleli @ Ailcliio\n4 GGatu 8\nAainon e\nMaA C h (o\ne\nSua 8\nVue Woaiu eiet4 Dl\n10 O Ce\nUloisasmia.\n70aen\n(te (nata ne Malted\nUJ Niold Vr a",
+  "n_regions": 28,
+  "n_accepted": 5,
+  "n_rejected": 23,
+  "mean_conf": 75.7,
+  "ocr_time_s": 11.389,
+  "prep_time_s": 0.13,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 73.51,
+      "bbox": [
+        202,
+        83,
+        433,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ju uaaal",
+      "confidence": 3.91,
+      "bbox": [
+        235,
+        181,
+        168,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBreu:v 844.0",
+      "confidence": 62.09,
+      "bbox": [
+        91,
+        242,
+        552,
+        72
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Huffin",
+      "confidence": 98.39,
+      "bbox": [
+        89,
+        348,
+        471,
+        72
+      ]
+    },
+    {
+      "region": 5,
+      "text": "820.0",
+      "confidence": 47.07,
+      "bbox": [
+        487,
+        417,
+        156,
+        64
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot S0.0",
+      "confidence": 64.01,
+      "bbox": [
+        147,
+        485,
+        496,
+        66
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In 60.0",
+      "confidence": 80.49,
+      "bbox": [
+        146,
+        552,
+        497,
+        67
+      ]
+    },
+    {
+      "region": 8,
+      "text": "040",
+      "confidence": 27.16,
+      "bbox": [
+        563,
+        723,
+        78,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Vehk",
+      "confidence": 18.56,
+      "bbox": [
+        18,
+        825,
+        139,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ma Im 0 00",
+      "confidence": 8.23,
+      "bbox": [
+        18,
+        857,
+        625,
+        40
+      ]
+    },
+    {
+      "region": 11,
+      "text": "(0",
+      "confidence": 4.21,
+      "bbox": [
+        566,
+        894,
+        74,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "(aior Latio",
+      "confidence": 3.08,
+      "bbox": [
+        39,
+        1029,
+        571,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "188e Kia",
+      "confidence": 1.1,
+      "bbox": [
+        130,
+        1063,
+        355,
+        31
+      ]
+    },
+    {
+      "region": 14,
+      "text": "aa t",
+      "confidence": 4.18,
+      "bbox": [
+        43,
+        1093,
+        580,
+        40
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SD *anu",
+      "confidence": 1.59,
+      "bbox": [
+        167,
+        1161,
+        304,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Autntul #e",
+      "confidence": 0.13,
+      "bbox": [
+        153,
+        1195,
+        362,
+        38
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Mio Qulaleli @ Ailcliio",
+      "confidence": 0.09,
+      "bbox": [
+        18,
+        1261,
+        613,
+        40
+      ]
+    },
+    {
+      "region": 18,
+      "text": "4 GGatu 8",
+      "confidence": 3.08,
+      "bbox": [
+        127,
+        1297,
+        425,
+        36
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Aainon e",
+      "confidence": 3.56,
+      "bbox": [
+        99,
+        1329,
+        351,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MaA C h (o",
+      "confidence": 10.67,
+      "bbox": [
+        200,
+        1355,
+        307,
+        42
+      ]
+    },
+    {
+      "region": 21,
+      "text": "e",
+      "confidence": 3.75,
+      "bbox": [
+        72,
+        1466,
+        88,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Sua 8",
+      "confidence": 9.23,
+      "bbox": [
+        72,
+        1498,
+        398,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Vue Woaiu eiet4 Dl",
+      "confidence": 1.28,
+      "bbox": [
+        142,
+        1593,
+        456,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "10 O Ce",
+      "confidence": 10.78,
+      "bbox": [
+        224,
+        1632,
+        220,
+        28
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Uloisasmia.",
+      "confidence": 1.02,
+      "bbox": [
+        89,
+        1695,
+        238,
+        38
+      ]
+    },
+    {
+      "region": 26,
+      "text": "70aen",
+      "confidence": 0.3,
+      "bbox": [
+        343,
+        1763,
+        159,
+        31
+      ]
+    },
+    {
+      "region": 27,
+      "text": "(te (nata ne Malted",
+      "confidence": 6.41,
+      "bbox": [
+        71,
+        1827,
+        501,
+        38
+      ]
+    },
+    {
+      "region": 28,
+      "text": "UJ Niold Vr a",
+      "confidence": 12.4,
+      "bbox": [
+        58,
+        1861,
+        552,
+        36
+      ]
+    }
+  ]
+}

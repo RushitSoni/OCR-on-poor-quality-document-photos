@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "time_s": 0.092
+  },
+  "text": "TRADERJOES\n\n00 Front Street\n\nSanta CruCA 95060 Store #0193-831-425-0140 OPEN 8:CJAM TO9OOPM DATLY ALE TRANSACTION WRAP ORG SO.THWEST CHICK $5.99 CUT FRUITEUL MEDLEY160 $3.99 Items in Transaction2 Balance to pay $9.98 MasterCard $9.98 PAYMENI CAF PURCHASE TRANSACN CLSTOMER COPY DEBI MASERCA0 ***********4702 Type: CONTACT.ESS Auth CodeN64K4H MID*******013 TIO: **6000 TOTAL PURCHASE $9.98 Please ratain for your records N.Natalie STORE TILI TRANS. DATE\n\n0193 2 393512 09-01-2316:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S ww.traderjoes.comn",
+  "text_raw": "TRADERJOES\n00 Front Street\nSanta CruCA 95060\nStore #0193-831-425-0140\nOPEN 8:CJAM TO9OOPM DATLY\nALE TRANSACTION\nWRAP ORG SO.THWEST CHICK $5.99\nCUT FRUITEUL MEDLEY160 $3.99\nItems in Transaction2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENI CAF PURCHASE TRANSACN\nCLSTOMER COPY\nDEBI MASERCA0 ***********4702\nType: CONTACT.ESS Auth CodeN64K4H\nMID*******013 TIO: **6000\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN.Natalie\nSTORE TILI TRANS. DATE\n0193 2 393512 09-01-2316:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nww.traderjoes.comn",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 92.0,
+  "ocr_time_s": 2.935,
+  "prep_time_s": 0.092,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADERJOES",
+      "confidence": 93.38,
+      "bbox": [
+        27,
+        14,
+        312,
+        32
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 92.99,
+      "bbox": [
+        120,
+        107,
+        131,
+        20
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa CruCA 95060",
+      "confidence": 96.96,
+      "bbox": [
+        52,
+        126,
+        228,
+        16
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193-831-425-0140",
+      "confidence": 96.03,
+      "bbox": [
+        76,
+        139,
+        215,
+        19
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO9OOPM DATLY",
+      "confidence": 83.01,
+      "bbox": [
+        62,
+        174,
+        218,
+        16
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 94.84,
+      "bbox": [
+        119,
+        206,
+        133,
+        17
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SO.THWEST CHICK $5.99",
+      "confidence": 92.23,
+      "bbox": [
+        29,
+        253,
+        327,
+        19
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITEUL MEDLEY160 $3.99",
+      "confidence": 88.31,
+      "bbox": [
+        29,
+        268,
+        328,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction2",
+      "confidence": 94.75,
+      "bbox": [
+        14,
+        304,
+        177,
+        17
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 95.86,
+      "bbox": [
+        11,
+        317,
+        344,
+        22
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.46,
+      "bbox": [
+        13,
+        335,
+        343,
+        19
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAF PURCHASE TRANSACN",
+      "confidence": 88.55,
+      "bbox": [
+        35,
+        384,
+        269,
+        17
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 95.28,
+      "bbox": [
+        108,
+        402,
+        108,
+        14
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBI MASERCA0 ***********4702",
+      "confidence": 87.34,
+      "bbox": [
+        14,
+        434,
+        339,
+        13
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACT.ESS Auth CodeN64K4H",
+      "confidence": 90.21,
+      "bbox": [
+        12,
+        447,
+        342,
+        19
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******013 TIO: **6000",
+      "confidence": 81.96,
+      "bbox": [
+        14,
+        464,
+        340,
+        19
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 96.27,
+      "bbox": [
+        15,
+        480,
+        339,
+        18
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain for your records",
+      "confidence": 93.88,
+      "bbox": [
+        62,
+        530,
+        241,
+        16
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N.Natalie",
+      "confidence": 93.23,
+      "bbox": [
+        11,
+        593,
+        85,
+        18
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILI TRANS. DATE",
+      "confidence": 90.94,
+      "bbox": [
+        18,
+        607,
+        248,
+        21
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 393512 09-01-2316:56",
+      "confidence": 87.3,
+      "bbox": [
+        26,
+        626,
+        319,
+        19
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 93.46,
+      "bbox": [
+        84,
+        657,
+        202,
+        18
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 94.9,
+      "bbox": [
+        133,
+        674,
+        102,
+        17
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderjoes.comn",
+      "confidence": 86.76,
+      "bbox": [
+        112,
+        694,
+        146,
+        13
+      ]
+    }
+  ]
+}

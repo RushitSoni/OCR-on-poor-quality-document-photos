@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_06_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        112.6
+      ],
+      [
+        1154.6,
+        71.7
+      ],
+      [
+        1195.5,
+        1976.3
+      ],
+      [
+        414.7,
+        1958.4
+      ]
+    ],
+    "time_s": 0.141
+  },
+  "text": "",
+  "text_raw": "3.4.23 3 tei! 3\n‘oom |\nem Dek:\n&f Wiederecten\nOff_n. m-So 1! Wr-Z3 Ur\nIhr Sel rer: Hel) .3\nSie benchten we of §©.6.2023",
+  "n_regions": 7,
+  "n_accepted": 0,
+  "n_rejected": 7,
+  "mean_conf": null,
+  "ocr_time_s": 0.685,
+  "prep_time_s": 0.141,
+  "regions": [
+    {
+      "region": 1,
+      "text": "3.4.23 3 tei! 3",
+      "confidence": 30.5,
+      "bbox": [
+        35,
+        1561,
+        310,
+        34
+      ]
+    },
+    {
+      "region": 2,
+      "text": "‘oom |",
+      "confidence": 35.5,
+      "bbox": [
+        33,
+        1605,
+        119,
+        32
+      ]
+    },
+    {
+      "region": 3,
+      "text": "em Dek:",
+      "confidence": 46.0,
+      "bbox": [
+        297,
+        1645,
+        197,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "&f Wiederecten",
+      "confidence": 16.5,
+      "bbox": [
+        259,
+        1687,
+        258,
+        35
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Off_n. m-So 1! Wr-Z3 Ur",
+      "confidence": 44.2,
+      "bbox": [
+        171,
+        1729,
+        430,
+        34
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Ihr Sel rer: Hel) .3",
+      "confidence": 34.2,
+      "bbox": [
+        227,
+        1807,
+        328,
+        48
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Sie benchten we of §©.6.2023",
+      "confidence": 35.0,
+      "bbox": [
+        137,
+        1855,
+        518,
+        34
+      ]
+    }
+  ]
+}

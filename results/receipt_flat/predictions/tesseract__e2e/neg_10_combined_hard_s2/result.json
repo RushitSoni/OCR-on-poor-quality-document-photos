@@ -1,0 +1,317 @@
+{
+  "image_id": "neg_10_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.969,
+    "method": "edges",
+    "corners": [
+      [
+        798.7,
+        10.2
+      ],
+      [
+        1226.2,
+        273.9
+      ],
+      [
+        880.6,
+        1897.0
+      ],
+      [
+        209.9,
+        1871.4
+      ]
+    ],
+    "time_s": 0.095
+  },
+  "text": "xx PURCHASE xx Panda Express #0833 Las V (702)369- 1108\" 11/29/2022 6:12:48 PM 1 BO Order: 502320 Server :; Brenda M\n\n1 Bigger Plate 12.80\n\nFRIED RICE-1/2 FRIED RICE-1/2 BROCCOLI BEEF HNY WLT SHRIMP & CKN EGG ROLL ea\n\n1 Smal! Entree\n\nCKN EGG Ri 8838\n\n1 SMALL DRINK\n\n1 Plate =e setae\n\nFRIED RICE-1/2 ee RICE-1/2 CKN BROCCOL BEEF\n\n1 MEDIUM DRINK o roar oO\n\n< SubTotal TAX",
+  "text_raw": "xx PURCHASE xx\nPanda Express #0833\nLas V\n(702)369- 1108\"\n11/29/2022 6:12:48 PM 1 BO\nOrder: 502320 Server :; Brenda M\n1 Bigger Plate 12.80\nFRIED RICE-1/2\nFRIED RICE-1/2\nBROCCOLI BEEF\nHNY WLT SHRIMP &\nCKN EGG ROLL ea\n1 Smal! Entree\nCKN EGG Ri\n8838\n1 SMALL DRINK\n1 Plate =e setae\nFRIED RICE-1/2\nee RICE-1/2\nCKN\nBROCCOL BEEF\n1 MEDIUM DRINK o roar oO\n< SubTotal\nTAX\nBwB Say",
+  "n_regions": 25,
+  "n_accepted": 24,
+  "n_rejected": 1,
+  "mean_conf": 79.15,
+  "ocr_time_s": 0.709,
+  "prep_time_s": 0.095,
+  "regions": [
+    {
+      "region": 1,
+      "text": "xx PURCHASE xx",
+      "confidence": 93.67,
+      "bbox": [
+        258,
+        32,
+        213,
+        45
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0833",
+      "confidence": 81.33,
+      "bbox": [
+        211,
+        111,
+        293,
+        84
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Las V",
+      "confidence": 84.5,
+      "bbox": [
+        257,
+        162,
+        80,
+        37
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(702)369- 1108\"",
+      "confidence": 59.5,
+      "bbox": [
+        261,
+        162,
+        211,
+        64
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/2022 6:12:48 PM 1 BO",
+      "confidence": 66.6,
+      "bbox": [
+        28,
+        249,
+        612,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order: 502320 Server :; Brenda M",
+      "confidence": 71.83,
+      "bbox": [
+        26,
+        273,
+        616,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Bigger Plate 12.80",
+      "confidence": 92.0,
+      "bbox": [
+        74,
+        333,
+        567,
+        26
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2",
+      "confidence": 92.0,
+      "bbox": [
+        148,
+        360,
+        215,
+        24
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-1/2",
+      "confidence": 82.5,
+      "bbox": [
+        148,
+        389,
+        215,
+        23
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLI BEEF",
+      "confidence": 79.5,
+      "bbox": [
+        148,
+        415,
+        200,
+        25
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HNY WLT SHRIMP &",
+      "confidence": 91.25,
+      "bbox": [
+        148,
+        443,
+        493,
+        25
+      ]
+    },
+    {
+      "region": 12,
+      "text": "CKN EGG ROLL ea",
+      "confidence": 75.75,
+      "bbox": [
+        148,
+        445,
+        457,
+        99
+      ]
+    },
+    {
+      "region": 13,
+      "text": "1 Smal! Entree",
+      "confidence": 88.0,
+      "bbox": [
+        73,
+        499,
+        213,
+        24
+      ]
+    },
+    {
+      "region": 14,
+      "text": "CKN EGG Ri",
+      "confidence": 88.33,
+      "bbox": [
+        148,
+        527,
+        138,
+        24
+      ]
+    },
+    {
+      "region": 15,
+      "text": "8838",
+      "confidence": 90.0,
+      "bbox": [
+        610,
+        500,
+        31,
+        106
+      ]
+    },
+    {
+      "region": 16,
+      "text": "1 SMALL DRINK",
+      "confidence": 93.33,
+      "bbox": [
+        73,
+        555,
+        197,
+        24
+      ]
+    },
+    {
+      "region": 17,
+      "text": "1 Plate =e setae",
+      "confidence": 51.5,
+      "bbox": [
+        73,
+        554,
+        545,
+        57
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FRIED RICE-1/2",
+      "confidence": 92.0,
+      "bbox": [
+        147,
+        610,
+        215,
+        24
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ee RICE-1/2",
+      "confidence": 60.0,
+      "bbox": [
+        147,
+        634,
+        215,
+        55
+      ]
+    },
+    {
+      "region": 20,
+      "text": "CKN",
+      "confidence": 93.0,
+      "bbox": [
+        255,
+        666,
+        46,
+        23
+      ]
+    },
+    {
+      "region": 21,
+      "text": "BROCCOL BEEF",
+      "confidence": 51.5,
+      "bbox": [
+        143,
+        662,
+        204,
+        68
+      ]
+    },
+    {
+      "region": 22,
+      "text": "1 MEDIUM DRINK o roar oO",
+      "confidence": 67.0,
+      "bbox": [
+        73,
+        722,
+        567,
+        24
+      ]
+    },
+    {
+      "region": 23,
+      "text": "< SubTotal",
+      "confidence": 58.5,
+      "bbox": [
+        224,
+        773,
+        163,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "TAX",
+      "confidence": 96.0,
+      "bbox": [
+        271,
+        805,
+        45,
+        24
+      ]
+    },
+    {
+      "region": 25,
+      "text": "BwB Say",
+      "confidence": 39.5,
+      "bbox": [
+        563,
+        779,
+        77,
+        101
+      ]
+    }
+  ]
+}

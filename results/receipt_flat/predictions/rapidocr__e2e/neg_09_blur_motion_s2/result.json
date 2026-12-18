@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "time_s": 0.097
+  },
+  "text": "16tra8644-46 22102 Esbed1ente Sle Ke11ner Pre1s 91,806 10,50 # 12,461 1,50b SUMEEUR 221, BAf-Lahlung T：52721",
+  "text_raw": "16tra8644-46\n22102\nEsbed1ente Sle Ke11ner\nPre1s\n91,806\n10,50 #\n12,461\n1,50b\nSUMEEUR 221,\nBAf-Lahlung\nT：52721",
+  "n_regions": 11,
+  "n_accepted": 11,
+  "n_rejected": 0,
+  "mean_conf": 65.53,
+  "ocr_time_s": 1.594,
+  "prep_time_s": 0.097,
+  "regions": [
+    {
+      "region": 1,
+      "text": "16tra8644-46",
+      "confidence": 73.38,
+      "bbox": [
+        94,
+        122,
+        190,
+        54
+      ]
+    },
+    {
+      "region": 2,
+      "text": "22102",
+      "confidence": 64.39,
+      "bbox": [
+        142,
+        334,
+        93,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Esbed1ente Sle Ke11ner",
+      "confidence": 74.07,
+      "bbox": [
+        32,
+        407,
+        298,
+        33
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pre1s",
+      "confidence": 74.34,
+      "bbox": [
+        398,
+        453,
+        69,
+        37
+      ]
+    },
+    {
+      "region": 5,
+      "text": "91,806",
+      "confidence": 51.24,
+      "bbox": [
+        398,
+        498,
+        92,
+        43
+      ]
+    },
+    {
+      "region": 6,
+      "text": "10,50 #",
+      "confidence": 68.4,
+      "bbox": [
+        401,
+        692,
+        90,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12,461",
+      "confidence": 57.88,
+      "bbox": [
+        142,
+        761,
+        105,
+        38
+      ]
+    },
+    {
+      "region": 8,
+      "text": "1,50b",
+      "confidence": 65.4,
+      "bbox": [
+        411,
+        811,
+        79,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "SUMEEUR 221,",
+      "confidence": 73.66,
+      "bbox": [
+        27,
+        858,
+        441,
+        64
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BAf-Lahlung",
+      "confidence": 66.42,
+      "bbox": [
+        28,
+        1024,
+        135,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "T：52721",
+      "confidence": 51.66,
+      "bbox": [
+        49,
+        1160,
+        118,
+        40
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "time_s": 0.157
+  },
+  "text": "sades os pee sta nns ils d s sn tess",
+  "text_raw": "sades os\npee sta\nnns\nils\nd s\nsn tess",
+  "n_regions": 6,
+  "n_accepted": 6,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 11.94,
+  "prep_time_s": 0.157,
+  "regions": [
+    {
+      "region": 1,
+      "text": "sades os",
+      "confidence": null,
+      "bbox": [
+        81,
+        34,
+        859,
+        97
+      ]
+    },
+    {
+      "region": 2,
+      "text": "pee sta",
+      "confidence": null,
+      "bbox": [
+        417,
+        295,
+        261,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "nns",
+      "confidence": null,
+      "bbox": [
+        487,
+        464,
+        278,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ils",
+      "confidence": null,
+      "bbox": [
+        445,
+        553,
+        232,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "d s",
+      "confidence": null,
+      "bbox": [
+        167,
+        1412,
+        289,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "sn tess",
+      "confidence": null,
+      "bbox": [
+        629,
+        1643,
+        304,
+        65
+      ]
+    }
+  ]
+}

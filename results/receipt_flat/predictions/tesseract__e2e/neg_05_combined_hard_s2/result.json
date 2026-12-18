@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "edges",
+    "corners": [
+      [
+        174.1,
+        378.9
+      ],
+      [
+        862.7,
+        53.8
+      ],
+      [
+        1474.6,
+        1830.4
+      ],
+      [
+        460.8,
+        1958.4
+      ]
+    ],
+    "time_s": 0.169
+  },
+  "text": "1 Code: N64K4H\n\n$9.98 Please ratain for your records N, Natalie THANK YGU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "kaa] U2\n1 Code: N64K4H\n“ck#*HOOO\n$9.98\nPlease ratain for your records\nN, Natalie\nPBIORE JIll TRANS. GATE :\n0193 fs 393012 — U9-G)-2Z3 16:56 :\nTHANK YGU FOR SHOPPING AT\nTRADER JOE'S\nWw. traderjoes com",
+  "n_regions": 11,
+  "n_accepted": 6,
+  "n_rejected": 5,
+  "mean_conf": 82.39,
+  "ocr_time_s": 0.877,
+  "prep_time_s": 0.169,
+  "regions": [
+    {
+      "region": 1,
+      "text": "kaa] U2",
+      "confidence": 26.5,
+      "bbox": [
+        646,
+        1137,
+        350,
+        53
+      ]
+    },
+    {
+      "region": 2,
+      "text": "1 Code: N64K4H",
+      "confidence": 65.67,
+      "bbox": [
+        645,
+        1184,
+        349,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "“ck#*HOOO",
+      "confidence": 2.0,
+      "bbox": [
+        814,
+        1227,
+        180,
+        37
+      ]
+    },
+    {
+      "region": 4,
+      "text": "$9.98",
+      "confidence": 67.0,
+      "bbox": [
+        882,
+        1269,
+        112,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Please ratain for your records",
+      "confidence": 92.8,
+      "bbox": [
+        174,
+        1397,
+        683,
+        42
+      ]
+    },
+    {
+      "region": 6,
+      "text": "N, Natalie",
+      "confidence": 93.0,
+      "bbox": [
+        39,
+        1567,
+        222,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "PBIORE JIll TRANS. GATE :",
+      "confidence": 17.6,
+      "bbox": [
+        60,
+        1611,
+        681,
+        49
+      ]
+    },
+    {
+      "region": 8,
+      "text": "0193 fs 393012 — U9-G)-2Z3 16:56 :",
+      "confidence": 49.29,
+      "bbox": [
+        82,
+        1649,
+        889,
+        56
+      ]
+    },
+    {
+      "region": 9,
+      "text": "THANK YGU FOR SHOPPING AT",
+      "confidence": 86.4,
+      "bbox": [
+        240,
+        1737,
+        564,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "TRADER JOE'S",
+      "confidence": 89.5,
+      "bbox": [
+        386,
+        1778,
+        271,
+        41
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Ww. traderjoes com",
+      "confidence": 17.33,
+      "bbox": [
+        316,
+        1823,
+        410,
+        42
+      ]
+    }
+  ]
+}

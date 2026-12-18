@@ -1,0 +1,321 @@
+{
+  "image_id": "pos_07",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "time_s": 0.042
+  },
+  "text": "Ba | ] indamm 40\n\n20095 Hamburg\n\nUst , -Id . :DE 282311424 Rechnungsnummer : 164109 Rechnungsdatum: 20,02.2019 19;03:24 Ausrufnummer : 295 Es bediente Sie Alisa # 9\n\n1 X Lachs Avocado Bow] 10,95\n\nRechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1,75 10,95 Wir danken fur Ihren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIghTV Rabal( Dein\n\n166 tcode:\n\nauf Ceine Saftkur be; Uns ITi Webshcp 'Gullig bis 30.03.19 {u; die ersle Bestal lung;: nur i01 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean ad david HH Jungfernstieg Gubh\nBa | ] indamm 40\n20095 Hamburg\n##rrrttt strttttr+rrt\nUst , -Id . :DE 282311424\n#t++ RECHNUNG #t*+\nRechnungsnummer : 164109\nRechnungsdatum: 20,02.2019 19;03:24\nAusrufnummer : 295\nPagerwmer'_\nEs bediente Sie Alisa # 9\n1 X Lachs Avocado Bow] 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1,75 10,95\nWir danken fur  Ihren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIghTV Rabal( Dein\n166 tcode:\nEinmaliger Kenrienlerm-Raball\nauf Ceine Saftkur be; Uns ITi Webshcp\ndeananddavid.de/snop\n'Gullig bis 30.03.19 {u; die ersle Bestal lung;: nur i01\nOnlireetiap eintocbar_ 50 {ange der Vorral reicht\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 27,
+  "n_accepted": 20,
+  "n_rejected": 7,
+  "mean_conf": 80.05,
+  "ocr_time_s": 11.857,
+  "prep_time_s": 0.042,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean ad david HH Jungfernstieg Gubh",
+      "confidence": 41.08,
+      "bbox": [
+        74,
+        14,
+        716,
+        100
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ba | ] indamm 40",
+      "confidence": 68.76,
+      "bbox": [
+        290,
+        142,
+        260,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 75.39,
+      "bbox": [
+        308,
+        187,
+        263,
+        55
+      ]
+    },
+    {
+      "region": 4,
+      "text": "##rrrttt strttttr+rrt",
+      "confidence": 0.1,
+      "bbox": [
+        83,
+        243,
+        693,
+        38
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust , -Id . :DE 282311424",
+      "confidence": 73.44,
+      "bbox": [
+        212,
+        282,
+        416,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "#t++ RECHNUNG #t*+",
+      "confidence": 21.41,
+      "bbox": [
+        254,
+        330,
+        354,
+        48
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer : 164109",
+      "confidence": 89.87,
+      "bbox": [
+        20,
+        422,
+        455,
+        61
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 20,02.2019 19;03:24",
+      "confidence": 69.33,
+      "bbox": [
+        22,
+        474,
+        684,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer : 295",
+      "confidence": 95.36,
+      "bbox": [
+        24,
+        567,
+        468,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagerwmer'_",
+      "confidence": 39.68,
+      "bbox": [
+        11,
+        613,
+        259,
+        108
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie Alisa # 9",
+      "confidence": 75.33,
+      "bbox": [
+        24,
+        690,
+        775,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 X Lachs Avocado Bow] 10,95",
+      "confidence": 62.91,
+      "bbox": [
+        69,
+        785,
+        767,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 99.93,
+      "bbox": [
+        22,
+        879,
+        812,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.23,
+      "bbox": [
+        22,
+        928,
+        814,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 97.3,
+      "bbox": [
+        22,
+        1024,
+        812,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19% Mwst 9,20 1,75 10,95",
+      "confidence": 93.09,
+      "bbox": [
+        45,
+        1069,
+        793,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken fur  Ihren Besuch!",
+      "confidence": 64.77,
+      "bbox": [
+        156,
+        1165,
+        544,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 72.64,
+      "bbox": [
+        84,
+        1286,
+        648,
+        120
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RABATT",
+      "confidence": 99.5,
+      "bbox": [
+        548,
+        1343,
+        219,
+        110
+      ]
+    },
+    {
+      "region": 20,
+      "text": "YEAR RIghTV Rabal( Dein",
+      "confidence": 63.84,
+      "bbox": [
+        84,
+        1390,
+        596,
+        124
+      ]
+    },
+    {
+      "region": 21,
+      "text": "166 tcode:",
+      "confidence": 89.76,
+      "bbox": [
+        604,
+        1453,
+        106,
+        68
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Einmaliger Kenrienlerm-Raball",
+      "confidence": 46.24,
+      "bbox": [
+        92,
+        1517,
+        393,
+        41
+      ]
+    },
+    {
+      "region": 23,
+      "text": "auf Ceine Saftkur be; Uns ITi Webshcp",
+      "confidence": 60.74,
+      "bbox": [
+        95,
+        1546,
+        475,
+        39
+      ]
+    },
+    {
+      "region": 24,
+      "text": "deananddavid.de/snop",
+      "confidence": 44.07,
+      "bbox": [
+        93,
+        1578,
+        287,
+        39
+      ]
+    },
+    {
+      "region": 25,
+      "text": "'Gullig bis 30.03.19 {u; die ersle Bestal lung;: nur i01",
+      "confidence": 69.69,
+      "bbox": [
+        61,
+        1627,
+        613,
+        40
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Onlireetiap eintocbar_ 50 {ange der Vorral reicht",
+      "confidence": 40.67,
+      "bbox": [
+        50,
+        1657,
+        579,
+        40
+      ]
+    },
+    {
+      "region": 27,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 80.21,
+      "bbox": [
+        192,
+        1830,
+        472,
+        48
+      ]
+    }
+  ]
+}

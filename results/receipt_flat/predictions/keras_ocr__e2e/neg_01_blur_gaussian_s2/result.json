@@ -1,0 +1,405 @@
+{
+  "image_id": "neg_01_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "colour",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1195.5,
+        94.7
+      ],
+      [
+        1193.0,
+        1986.6
+      ],
+      [
+        281.6,
+        1966.1
+      ]
+    ],
+    "time_s": 0.131
+  },
+  "text": "whole foods mar set resn ls cro bl stelooud c sliot otto col cles l oo ts cie alssic ts cass se la cie oes s sototos e ee sale lotal sola pald estercra card doll ustu lo cb cord lid doosioio eues all eluns eat ot otns oo duen t oar for orol iot or od luts ole fooos lel leoine loco ic or laton con stine e t ole fua tol ud prie ie ls ol co ob tod cote fo os 0 gift co oo iot urn 01 lo tans ole foos tan so e oo t coa",
+  "text_raw": "whole foods\nmar set\nresn ls cro bl\nstelooud\nc sliot\notto col cles\nl oo ts\ncie alssic ts cass\nse la cie oes s\nsototos e\nee sale\nlotal\nsola\npald\nestercra\ncard doll ustu lo\ncb cord lid doosioio\neues all eluns eat ot\notns oo duen t\noar for orol iot or od\nluts\nole fooos lel\nleoine loco ic or\nlaton con stine\ne t ole fua tol\nud prie ie\nls\nol\nco ob tod\ncote fo os 0 gift co\noo iot urn 01\nlo tans ole foos tan\nso e oo t coa",
+  "n_regions": 33,
+  "n_accepted": 33,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 18.647,
+  "prep_time_s": 0.131,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole foods",
+      "confidence": null,
+      "bbox": [
+        96,
+        28,
+        778,
+        127
+      ]
+    },
+    {
+      "region": 2,
+      "text": "mar set",
+      "confidence": null,
+      "bbox": [
+        292,
+        164,
+        376,
+        55
+      ]
+    },
+    {
+      "region": 3,
+      "text": "resn ls cro bl",
+      "confidence": null,
+      "bbox": [
+        192,
+        261,
+        421,
+        55
+      ]
+    },
+    {
+      "region": 4,
+      "text": "stelooud",
+      "confidence": null,
+      "bbox": [
+        246,
+        297,
+        308,
+        69
+      ]
+    },
+    {
+      "region": 5,
+      "text": "c sliot",
+      "confidence": null,
+      "bbox": [
+        481,
+        351,
+        173,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "otto col cles",
+      "confidence": null,
+      "bbox": [
+        128,
+        386,
+        405,
+        54
+      ]
+    },
+    {
+      "region": 7,
+      "text": "l oo ts",
+      "confidence": null,
+      "bbox": [
+        154,
+        438,
+        251,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cie alssic ts cass",
+      "confidence": null,
+      "bbox": [
+        59,
+        436,
+        488,
+        89
+      ]
+    },
+    {
+      "region": 9,
+      "text": "se la cie oes s",
+      "confidence": null,
+      "bbox": [
+        107,
+        404,
+        710,
+        292
+      ]
+    },
+    {
+      "region": 10,
+      "text": "sototos e",
+      "confidence": null,
+      "bbox": [
+        231,
+        438,
+        528,
+        263
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ee sale",
+      "confidence": null,
+      "bbox": [
+        235,
+        608,
+        189,
+        54
+      ]
+    },
+    {
+      "region": 12,
+      "text": "lotal",
+      "confidence": null,
+      "bbox": [
+        319,
+        653,
+        104,
+        46
+      ]
+    },
+    {
+      "region": 13,
+      "text": "sola",
+      "confidence": null,
+      "bbox": [
+        315,
+        699,
+        89,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "pald",
+      "confidence": null,
+      "bbox": [
+        231,
+        742,
+        108,
+        41
+      ]
+    },
+    {
+      "region": 15,
+      "text": "estercra",
+      "confidence": null,
+      "bbox": [
+        235,
+        787,
+        210,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "card doll ustu lo",
+      "confidence": null,
+      "bbox": [
+        375,
+        825,
+        442,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "cb cord lid doosioio",
+      "confidence": null,
+      "bbox": [
+        268,
+        828,
+        591,
+        90
+      ]
+    },
+    {
+      "region": 18,
+      "text": "eues all eluns eat ot",
+      "confidence": null,
+      "bbox": [
+        60,
+        930,
+        810,
+        54
+      ]
+    },
+    {
+      "region": 19,
+      "text": "otns oo duen t",
+      "confidence": null,
+      "bbox": [
+        167,
+        951,
+        676,
+        110
+      ]
+    },
+    {
+      "region": 20,
+      "text": "oar for orol iot or od",
+      "confidence": null,
+      "bbox": [
+        163,
+        1021,
+        668,
+        46
+      ]
+    },
+    {
+      "region": 21,
+      "text": "luts",
+      "confidence": null,
+      "bbox": [
+        624,
+        1075,
+        126,
+        31
+      ]
+    },
+    {
+      "region": 22,
+      "text": "ole fooos lel",
+      "confidence": null,
+      "bbox": [
+        528,
+        1164,
+        350,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "leoine loco ic or",
+      "confidence": null,
+      "bbox": [
+        340,
+        1201,
+        543,
+        47
+      ]
+    },
+    {
+      "region": 24,
+      "text": "laton con stine",
+      "confidence": null,
+      "bbox": [
+        376,
+        1248,
+        472,
+        41
+      ]
+    },
+    {
+      "region": 25,
+      "text": "e t ole fua tol",
+      "confidence": null,
+      "bbox": [
+        104,
+        1295,
+        709,
+        89
+      ]
+    },
+    {
+      "region": 26,
+      "text": "ud prie ie",
+      "confidence": null,
+      "bbox": [
+        348,
+        1342,
+        470,
+        47
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ls",
+      "confidence": null,
+      "bbox": [
+        740,
+        1394,
+        61,
+        33
+      ]
+    },
+    {
+      "region": 28,
+      "text": "ol",
+      "confidence": null,
+      "bbox": [
+        300,
+        1481,
+        74,
+        35
+      ]
+    },
+    {
+      "region": 29,
+      "text": "co ob tod",
+      "confidence": null,
+      "bbox": [
+        115,
+        1524,
+        257,
+        44
+      ]
+    },
+    {
+      "region": 30,
+      "text": "cote fo os 0 gift co",
+      "confidence": null,
+      "bbox": [
+        33,
+        1562,
+        877,
+        54
+      ]
+    },
+    {
+      "region": 31,
+      "text": "oo iot urn 01",
+      "confidence": null,
+      "bbox": [
+        162,
+        1609,
+        472,
+        44
+      ]
+    },
+    {
+      "region": 32,
+      "text": "lo tans ole foos tan",
+      "confidence": null,
+      "bbox": [
+        190,
+        1797,
+        658,
+        51
+      ]
+    },
+    {
+      "region": 33,
+      "text": "so e oo t coa",
+      "confidence": null,
+      "bbox": [
+        257,
+        1833,
+        416,
+        49
+      ]
+    }
+  ]
+}

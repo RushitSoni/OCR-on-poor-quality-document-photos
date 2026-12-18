@@ -1,0 +1,449 @@
+{
+  "image_id": "neg_06_skew_rotation_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        225.3,
+        281.6
+      ],
+      [
+        898.6,
+        71.7
+      ],
+      [
+        1377.3,
+        1802.2
+      ],
+      [
+        665.6,
+        1966.1
+      ]
+    ],
+    "time_s": 0.155
+  },
+  "text": "Pho Viet UG & Co _ KG Restaurant & Bar Katharinenstr.15\n\n04109 Leipzig\n\nTelefor:0341-99 39 1747 Fax _ 0341-99 39 1748 St . Nr . : 231/161/23606 Rechnung Nr 51854 Tisch #24 #916 Himbeere Limonade 4,80 #9 Vg Nem cuon chay dau phu 6,90 #211 RI1 Bo xao Sa ot 18,90 Tota] 30,60 Euro Nettoumsatz 28 ,14 Euro Verkaufe I9% ink] . 4,80 Euro Mwst 19% 0,77 Euro Verkaufe 7% ink] , 25,80 Euro Mwst 7% 1,69 Euro EC 30 60 Euro Datum und Zeit: 30 , 86.2023 18:51:13 Umsatz Bruttoumsatz Beginn/Ende: 30.6.2023 18:16 30,6,2023 18;51 Transaktion; 126467 Signaturzahler: 332145 nAPnR-dTEbv-GVQG+-SLbEw-LZukf-kKeLQ-NBAx/ 28Wi+-uQBfL-TLzo]-de/km-z9o\n\n30.6.2023 3 Kel}.3 51854\n\nKasse 1 Vieien Dank!\n\nAuf Wiedersehen Offn. Mo-So 11 Uhr-23 Uhr Ihr Kel Iner: Kell,3 Sie besuchten uns am 30,6,2023",
+  "text_raw": "Pho Viet UG & Co _ KG\nRestaurant & Bar\nKatharinenstr.15\n04109 Leipzig\nTelefor:0341-99 39 1747\nFax _ 0341-99 39 1748\nSt . Nr . : 231/161/23606\nRechnung Nr 51854\nTisch #24\n#916 Himbeere Limonade 4,80\n#9 Vg Nem cuon chay dau phu 6,90\n#211 RI1 Bo xao Sa ot 18,90\nTota] 30,60 Euro\nNettoumsatz 28 ,14 Euro\nVerkaufe I9%  ink] . 4,80 Euro\nMwst 19% 0,77 Euro\nVerkaufe 7% ink] , 25,80 Euro\nMwst 7% 1,69 Euro\nEC 30 60 Euro\nDatum und Zeit: 30 , 86.2023 18:51:13\nUmsatz Bruttoumsatz\nSeq . -Nr . : 126779 S/N: 2691712\nBeginn/Ende: 30.6.2023 18:16 30,6,2023\n18;51\nTransaktion; 126467 Signaturzahler:\n332145\nUGmY8-q43uw-rJnkP-arM4y-ZZLFi-iXayl-gqJWS-\nnAPnR-dTEbv-GVQG+-SLbEw-LZukf-kKeLQ-NBAx/\nq3Xie-Wtale-ywKZa-dOxJj-q7zSF-BxZnc-4qwUJ-\n28Wi+-uQBfL-TLzo]-de/km-z9o\n30.6.2023 3 Kel}.3 51854\nKasse 1\nVieien Dank!\nAuf Wiedersehen\nOffn. Mo-So 11 Uhr-23 Uhr\nIhr Kel Iner: Kell,3\nSie besuchten uns am 30,6,2023",
+  "n_regions": 37,
+  "n_accepted": 34,
+  "n_rejected": 3,
+  "mean_conf": 78.5,
+  "ocr_time_s": 13.323,
+  "prep_time_s": 0.155,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho Viet UG & Co _ KG",
+      "confidence": 91.59,
+      "bbox": [
+        199,
+        25,
+        340,
+        42
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Restaurant & Bar",
+      "confidence": 90.88,
+      "bbox": [
+        233,
+        67,
+        272,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Katharinenstr.15",
+      "confidence": 73.24,
+      "bbox": [
+        233,
+        107,
+        272,
+        42
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Leipzig",
+      "confidence": 95.17,
+      "bbox": [
+        249,
+        147,
+        224,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Telefor:0341-99 39 1747",
+      "confidence": 84.16,
+      "bbox": [
+        169,
+        186,
+        386,
+        45
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax _ 0341-99 39 1748",
+      "confidence": 88.62,
+      "bbox": [
+        183,
+        227,
+        356,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "St . Nr . : 231/161/23606",
+      "confidence": 61.86,
+      "bbox": [
+        184,
+        262,
+        356,
+        51
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnung Nr 51854",
+      "confidence": 94.86,
+      "bbox": [
+        51,
+        304,
+        602,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Tisch #24",
+      "confidence": 92.68,
+      "bbox": [
+        23,
+        387,
+        302,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "#916 Himbeere Limonade 4,80",
+      "confidence": 92.1,
+      "bbox": [
+        19,
+        509,
+        700,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "#9 Vg Nem cuon chay dau phu 6,90",
+      "confidence": 89.55,
+      "bbox": [
+        19,
+        548,
+        700,
+        48
+      ]
+    },
+    {
+      "region": 12,
+      "text": "#211 RI1 Bo xao Sa ot 18,90",
+      "confidence": 73.17,
+      "bbox": [
+        19,
+        591,
+        700,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tota] 30,60 Euro",
+      "confidence": 99.06,
+      "bbox": [
+        21,
+        671,
+        698,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Nettoumsatz 28 ,14 Euro",
+      "confidence": 72.52,
+      "bbox": [
+        21,
+        711,
+        600,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Verkaufe I9%  ink] . 4,80 Euro",
+      "confidence": 66.77,
+      "bbox": [
+        21,
+        746,
+        601,
+        50
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Mwst 19% 0,77 Euro",
+      "confidence": 75.19,
+      "bbox": [
+        21,
+        791,
+        600,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Verkaufe 7% ink] , 25,80 Euro",
+      "confidence": 78.95,
+      "bbox": [
+        19,
+        829,
+        602,
+        48
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Mwst 7% 1,69 Euro",
+      "confidence": 68.36,
+      "bbox": [
+        20,
+        869,
+        602,
+        48
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EC 30 60 Euro",
+      "confidence": 99.96,
+      "bbox": [
+        25,
+        911,
+        690,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Datum und Zeit: 30 , 86.2023 18:51:13",
+      "confidence": 51.03,
+      "bbox": [
+        23,
+        991,
+        582,
+        44
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Umsatz Bruttoumsatz",
+      "confidence": 60.34,
+      "bbox": [
+        21,
+        1033,
+        320,
+        42
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Seq . -Nr . : 126779 S/N: 2691712",
+      "confidence": 48.22,
+      "bbox": [
+        21,
+        1071,
+        518,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Beginn/Ende: 30.6.2023 18:16 30,6,2023",
+      "confidence": 69.02,
+      "bbox": [
+        21,
+        1110,
+        664,
+        48
+      ]
+    },
+    {
+      "region": 24,
+      "text": "18;51",
+      "confidence": 97.55,
+      "bbox": [
+        23,
+        1153,
+        88,
+        40
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Transaktion; 126467 Signaturzahler:",
+      "confidence": 71.5,
+      "bbox": [
+        23,
+        1190,
+        609,
+        44
+      ]
+    },
+    {
+      "region": 26,
+      "text": "332145",
+      "confidence": 97.6,
+      "bbox": [
+        21,
+        1231,
+        108,
+        42
+      ]
+    },
+    {
+      "region": 27,
+      "text": "UGmY8-q43uw-rJnkP-arM4y-ZZLFi-iXayl-gqJWS-",
+      "confidence": 45.3,
+      "bbox": [
+        23,
+        1273,
+        692,
+        44
+      ]
+    },
+    {
+      "region": 28,
+      "text": "nAPnR-dTEbv-GVQG+-SLbEw-LZukf-kKeLQ-NBAx/",
+      "confidence": 55.72,
+      "bbox": [
+        22,
+        1311,
+        681,
+        44
+      ]
+    },
+    {
+      "region": 29,
+      "text": "q3Xie-Wtale-ywKZa-dOxJj-q7zSF-BxZnc-4qwUJ-",
+      "confidence": 24.02,
+      "bbox": [
+        21,
+        1351,
+        696,
+        44
+      ]
+    },
+    {
+      "region": 30,
+      "text": "28Wi+-uQBfL-TLzo]-de/km-z9o",
+      "confidence": 67.77,
+      "bbox": [
+        21,
+        1390,
+        452,
+        44
+      ]
+    },
+    {
+      "region": 31,
+      "text": "30.6.2023 3 Kel}.3 51854",
+      "confidence": 98.69,
+      "bbox": [
+        23,
+        1469,
+        695,
+        43
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Kasse 1",
+      "confidence": 75.94,
+      "bbox": [
+        21,
+        1513,
+        118,
+        38
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Vieien Dank!",
+      "confidence": 67.94,
+      "bbox": [
+        265,
+        1547,
+        204,
+        44
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Auf Wiedersehen",
+      "confidence": 60.42,
+      "bbox": [
+        233,
+        1587,
+        256,
+        44
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Offn. Mo-So 11 Uhr-23 Uhr",
+      "confidence": 68.83,
+      "bbox": [
+        151,
+        1630,
+        420,
+        41
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Ihr Kel Iner: Kell,3",
+      "confidence": 57.65,
+      "bbox": [
+        201,
+        1707,
+        322,
+        42
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Sie besuchten uns am 30,6,2023",
+      "confidence": 80.36,
+      "bbox": [
+        119,
+        1749,
+        502,
+        40
+      ]
+    }
+  ]
+}

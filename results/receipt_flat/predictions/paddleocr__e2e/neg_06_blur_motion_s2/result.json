@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "time_s": 0.109
+  },
+  "text": "M EC",
+  "text_raw": "M\nEC",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 59.93,
+  "ocr_time_s": 3.167,
+  "prep_time_s": 0.109,
+  "regions": [
+    {
+      "region": 1,
+      "text": "M",
+      "confidence": 67.34,
+      "bbox": [
+        31,
+        628,
+        383,
+        49
+      ]
+    },
+    {
+      "region": 2,
+      "text": "EC",
+      "confidence": 52.52,
+      "bbox": [
+        31,
+        966,
+        78,
+        48
+      ]
+    }
+  ]
+}

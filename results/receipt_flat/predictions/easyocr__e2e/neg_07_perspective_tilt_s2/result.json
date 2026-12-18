@@ -1,0 +1,350 @@
+{
+  "image_id": "neg_07_perspective_tilt_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        463.4,
+        166.4
+      ],
+      [
+        1177.6,
+        76.8
+      ],
+      [
+        1228.8,
+        1968.6
+      ],
+      [
+        332.8,
+        1845.8
+      ]
+    ],
+    "time_s": 0.138
+  },
+  "text": "Ba | ] indamm 40\n\n20095 Hamburg\n\nUst , -Id. :DE 282311424 Rechnungsnummer : 164109 Ausrufnummer : 295 Pagerqumner'_ 6 Es bediente Sie A]isa # 9\n\n1 X Lachs Avocado Bow] 10,95\n\nRechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1,75 10,95 Hir danken fur Ihren Besuch!\n\nSTART YOuR 25% RABATT YEAR RIghT! Rabaltcode: Dein\n\n[Page number: 166]\n\ndeananadavid.de/snop 'Gullig bis 30.03.19 Iur d e ersle Bestel lung: nur i01 Onlireshop eimlocbar_ S0 {anga der Vorral reicht 8d9ca178bebaf95925c79527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg Gbh\nBa | ] indamm 40\n20095 Hamburg\n#Krrrtrrtttrtttrrttttttrtttttt\nUst , -Id. :DE 282311424\n#t++ RECHNUNG #++*\nRechnungsnummer : 164109\nRechnungsdatum: 20,02.2019 19;03;24\nAusrufnummer : 295\nPagerqumner'_ 6\nEs bediente Sie A]isa # 9\n1 X Lachs Avocado Bow] 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\n===\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1,75 10,95\nHir danken fur  Ihren Besuch!\nSTART  YOuR 25%\nRABATT\nYEAR RIghT! Rabaltcode: Dein\n166\nEinmaliger Kenrienleri-Rabali\nauf Ceine Saftkur be; Uns IIT; Webshcp;\ndeananadavid.de/snop\n'Gullig bis 30.03.19 Iur d e ersle Bestel lung: nur i01\nOnlireshop eimlocbar_ S0 {anga der Vorral reicht\n8d9ca178bebaf95925c79527d6e6b655",
+  "n_regions": 28,
+  "n_accepted": 21,
+  "n_rejected": 7,
+  "mean_conf": 78.22,
+  "ocr_time_s": 12.582,
+  "prep_time_s": 0.138,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg Gbh",
+      "confidence": 45.84,
+      "bbox": [
+        84,
+        22,
+        754,
+        98
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ba | ] indamm 40",
+      "confidence": 59.26,
+      "bbox": [
+        310,
+        146,
+        276,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 73.62,
+      "bbox": [
+        332,
+        191,
+        275,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "#Krrrtrrtttrtttrrttttttrtttttt",
+      "confidence": 2.14,
+      "bbox": [
+        93,
+        249,
+        709,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust , -Id. :DE 282311424",
+      "confidence": 52.35,
+      "bbox": [
+        230,
+        288,
+        438,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "#t++ RECHNUNG #++*",
+      "confidence": 40.51,
+      "bbox": [
+        272,
+        336,
+        374,
+        48
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer : 164109",
+      "confidence": 81.41,
+      "bbox": [
+        27,
+        430,
+        476,
+        57
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 20,02.2019 19;03;24",
+      "confidence": 38.55,
+      "bbox": [
+        28,
+        478,
+        722,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer : 295",
+      "confidence": 97.92,
+      "bbox": [
+        28,
+        572,
+        496,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagerqumner'_ 6",
+      "confidence": 67.32,
+      "bbox": [
+        15,
+        615,
+        465,
+        113
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie A]isa # 9",
+      "confidence": 76.06,
+      "bbox": [
+        30,
+        692,
+        819,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 X Lachs Avocado Bow] 10,95",
+      "confidence": 53.01,
+      "bbox": [
+        77,
+        789,
+        811,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 97.92,
+      "bbox": [
+        26,
+        886,
+        860,
+        52
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 100.0,
+      "bbox": [
+        27,
+        932,
+        863,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "===",
+      "confidence": 59.09,
+      "bbox": [
+        820,
+        994,
+        64,
+        24
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 96.95,
+      "bbox": [
+        26,
+        1027,
+        861,
+        49
+      ]
+    },
+    {
+      "region": 17,
+      "text": "19% Mwst 9,20 1,75 10,95",
+      "confidence": 91.54,
+      "bbox": [
+        48,
+        1074,
+        842,
+        52
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Hir danken fur  Ihren Besuch!",
+      "confidence": 73.03,
+      "bbox": [
+        166,
+        1170,
+        578,
+        48
+      ]
+    },
+    {
+      "region": 19,
+      "text": "START  YOuR 25%",
+      "confidence": 73.81,
+      "bbox": [
+        92,
+        1288,
+        685,
+        122
+      ]
+    },
+    {
+      "region": 20,
+      "text": "RABATT",
+      "confidence": 99.38,
+      "bbox": [
+        582,
+        1348,
+        232,
+        114
+      ]
+    },
+    {
+      "region": 21,
+      "text": "YEAR RIghT! Rabaltcode: Dein",
+      "confidence": 80.23,
+      "bbox": [
+        92,
+        1395,
+        663,
+        124
+      ]
+    },
+    {
+      "region": 22,
+      "text": "166",
+      "confidence": 99.98,
+      "bbox": [
+        642,
+        1487,
+        60,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Einmaliger Kenrienleri-Rabali",
+      "confidence": 47.3,
+      "bbox": [
+        99,
+        1525,
+        416,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "auf Ceine Saftkur be; Uns IIT; Webshcp;",
+      "confidence": 42.82,
+      "bbox": [
+        97,
+        1553,
+        507,
+        40
+      ]
+    },
+    {
+      "region": 25,
+      "text": "deananadavid.de/snop",
+      "confidence": 63.79,
+      "bbox": [
+        99,
+        1584,
+        304,
+        41
+      ]
+    },
+    {
+      "region": 26,
+      "text": "'Gullig bis 30.03.19 Iur d e ersle Bestel lung: nur i01",
+      "confidence": 63.92,
+      "bbox": [
+        53,
+        1632,
+        663,
+        45
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Onlireshop eimlocbar_ S0 {anga der Vorral reicht",
+      "confidence": 56.83,
+      "bbox": [
+        52,
+        1662,
+        615,
+        43
+      ]
+    },
+    {
+      "region": 28,
+      "text": "8d9ca178bebaf95925c79527d6e6b655",
+      "confidence": 84.29,
+      "bbox": [
+        203,
+        1840,
+        503,
+        48
+      ]
+    }
+  ]
+}

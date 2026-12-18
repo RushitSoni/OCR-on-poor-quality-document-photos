@@ -1,0 +1,416 @@
+{
+  "image_id": "neg_08_low_light_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        471.0,
+        76.8
+      ],
+      [
+        1123.8,
+        89.6
+      ],
+      [
+        1103.4,
+        1971.2
+      ],
+      [
+        468.5,
+        1973.8
+      ]
+    ],
+    "time_s": 0.312
+  },
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:yv $44.0\n\n1 Blueberry Muffin\n\n$20.0 | Not Hot $0.0\n\n1 Dine In $0.0\n\nnn 2 Hi ($100.0 $64.0 Enjoy a 30-minute free cs] Wi-Fi service by entering below activation code.\n\nSSIG; StarbucksHK WiFi Activation Code: fx6Bfd82 Activation code 1s only valid on 2019/07/10.\n\nVisit ww.cslwifi.com for more details.\n\nPlease note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:yv $44.0\n1 Blueberry Muffin\n$20.0\n| Not Hot $0.0\n1 Dine In $0.0\nOe Minihe ee |\nso4n $64.0\n0\nnn 2\n(teerist\nHi ($100.0 $64.0\nlal: $36.0\nEnjoy a 30-minute free cs] Wi-Fi service\nby entering below activation code.\na ADL ERs 8 S305) $8 Rees] W1-F Ras\nSSIG; StarbucksHK WiFi\nActivation Code: fx6Bfd82\nActivation code 1s only valid on 2019/07/10.\nVisit ww.cslwifi.com for more details.\nRAHSZOIG/OP/IOE AIPA, MUAH\nSHEARS waw.cslwifi.com\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard. starbucks. com. hk\n12019265 HV ELE, BELGE BBR AEIEE*\nHe RA Hat = eS.\neee Wl Par d. starbucks .com.hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 34,
+  "n_accepted": 22,
+  "n_rejected": 12,
+  "mean_conf": 86.21,
+  "ocr_time_s": 1.999,
+  "prep_time_s": 0.312,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 94.0,
+      "bbox": [
+        210,
+        86,
+        414,
+        45
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        241,
+        179,
+        153,
+        26
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:yv $44.0",
+      "confidence": 67.67,
+      "bbox": [
+        19,
+        245,
+        611,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 89.33,
+      "bbox": [
+        19,
+        348,
+        527,
+        53
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        495,
+        416,
+        135,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "| Not Hot $0.0",
+      "confidence": 69.5,
+      "bbox": [
+        77,
+        482,
+        582,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 92.0,
+      "bbox": [
+        76,
+        550,
+        555,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Oe Minihe ee |",
+      "confidence": 31.25,
+      "bbox": [
+        208,
+        673,
+        450,
+        45
+      ]
+    },
+    {
+      "region": 9,
+      "text": "so4n $64.0",
+      "confidence": 42.0,
+      "bbox": [
+        18,
+        719,
+        615,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "0",
+      "confidence": 16.0,
+      "bbox": [
+        185,
+        770,
+        83,
+        4
+      ]
+    },
+    {
+      "region": 11,
+      "text": "nn 2",
+      "confidence": 66.0,
+      "bbox": [
+        19,
+        785,
+        615,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "(teerist",
+      "confidence": 0.0,
+      "bbox": [
+        19,
+        823,
+        110,
+        26
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Hi ($100.0 $64.0",
+      "confidence": 60.67,
+      "bbox": [
+        19,
+        853,
+        615,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "lal: $36.0",
+      "confidence": 47.0,
+      "bbox": [
+        18,
+        868,
+        616,
+        58
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Enjoy a 30-minute free cs] Wi-Fi service",
+      "confidence": 91.57,
+      "bbox": [
+        45,
+        1022,
+        562,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "by entering below activation code.",
+      "confidence": 95.6,
+      "bbox": [
+        87,
+        1056,
+        473,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "a ADL ERs 8 S305) $8 Rees] W1-F Ras",
+      "confidence": 28.0,
+      "bbox": [
+        46,
+        1085,
+        575,
+        42
+      ]
+    },
+    {
+      "region": 18,
+      "text": "SSIG; StarbucksHK WiFi",
+      "confidence": 57.67,
+      "bbox": [
+        172,
+        1157,
+        305,
+        26
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Activation Code: fx6Bfd82",
+      "confidence": 80.33,
+      "bbox": [
+        158,
+        1190,
+        351,
+        27
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Activation code 1s only valid on 2019/07/10.",
+      "confidence": 92.71,
+      "bbox": [
+        18,
+        1257,
+        613,
+        29
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Visit ww.cslwifi.com for more details.",
+      "confidence": 86.4,
+      "bbox": [
+        46,
+        1290,
+        543,
+        29
+      ]
+    },
+    {
+      "region": 22,
+      "text": "RAHSZOIG/OP/IOE AIPA, MUAH",
+      "confidence": 0.0,
+      "bbox": [
+        49,
+        1324,
+        545,
+        30
+      ]
+    },
+    {
+      "region": 23,
+      "text": "SHEARS waw.cslwifi.com",
+      "confidence": 17.5,
+      "bbox": [
+        147,
+        1358,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 93.71,
+      "bbox": [
+        75,
+        1457,
+        514,
+        28
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 95.6,
+      "bbox": [
+        76,
+        1491,
+        490,
+        28
+      ]
+    },
+    {
+      "region": 26,
+      "text": "three years after the date of the",
+      "confidence": 96.0,
+      "bbox": [
+        104,
+        1525,
+        462,
+        28
+      ]
+    },
+    {
+      "region": 27,
+      "text": "last transaction.",
+      "confidence": 92.0,
+      "bbox": [
+        219,
+        1558,
+        230,
+        26
+      ]
+    },
+    {
+      "region": 28,
+      "text": "For further information, please visit",
+      "confidence": 95.8,
+      "bbox": [
+        75,
+        1591,
+        518,
+        28
+      ]
+    },
+    {
+      "region": 29,
+      "text": "card. starbucks. com. hk",
+      "confidence": 12.5,
+      "bbox": [
+        188,
+        1621,
+        295,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "12019265 HV ELE, BELGE BBR AEIEE*",
+      "confidence": 21.33,
+      "bbox": [
+        93,
+        1687,
+        476,
+        42
+      ]
+    },
+    {
+      "region": 31,
+      "text": "He RA Hat = eS.",
+      "confidence": 43.2,
+      "bbox": [
+        121,
+        1725,
+        396,
+        29
+      ]
+    },
+    {
+      "region": 32,
+      "text": "eee Wl Par d. starbucks .com.hk",
+      "confidence": 41.67,
+      "bbox": [
+        106,
+        1754,
+        435,
+        39
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 95.4,
+      "bbox": [
+        75,
+        1825,
+        492,
+        27
+      ]
+    },
+    {
+      "region": 34,
+      "text": "0200622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 93.75,
+      "bbox": [
+        19,
+        1857,
+        618,
+        28
+      ]
+    }
+  ]
+}

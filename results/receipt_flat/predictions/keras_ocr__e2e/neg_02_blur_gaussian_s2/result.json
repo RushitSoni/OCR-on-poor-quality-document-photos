@@ -1,0 +1,471 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "time_s": 0.129
+  },
+  "text": "whole foods marser irodlin tsoend s so oclos a sos cis coo ad on aae sot c os so sae dss sad sron solotols s s lotoll ala ite j poe cood ad crd ssa ids oudit co pros on ce oe cd lids sioio c oo s emes coo to toia aored cuo to once as cod m s mond sud o lo so ola con re cooel co",
+  "text_raw": "whole\nfoods\nmarser\nirodlin\ntsoend s\nso oclos a sos\ncis coo\nad\non aae sot c\nos so sae\ndss sad\nsron\nsolotols\ns\ns\nlotoll\nala ite j\npoe\ncood ad\ncrd ssa\nids\noudit co\npros\non\nce\noe cd lids sioio\nc oo\ns emes\ncoo to\ntoia\naored cuo to\nonce as\ncod m s\nmond sud\no\nlo\nso\nola con re\ncooel co",
+  "n_regions": 39,
+  "n_accepted": 39,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 11.948,
+  "prep_time_s": 0.129,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole",
+      "confidence": null,
+      "bbox": [
+        129,
+        39,
+        281,
+        91
+      ]
+    },
+    {
+      "region": 2,
+      "text": "foods",
+      "confidence": null,
+      "bbox": [
+        131,
+        116,
+        298,
+        95
+      ]
+    },
+    {
+      "region": 3,
+      "text": "marser",
+      "confidence": null,
+      "bbox": [
+        165,
+        203,
+        197,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "irodlin",
+      "confidence": null,
+      "bbox": [
+        195,
+        276,
+        97,
+        26
+      ]
+    },
+    {
+      "region": 5,
+      "text": "tsoend s",
+      "confidence": null,
+      "bbox": [
+        165,
+        301,
+        205,
+        28
+      ]
+    },
+    {
+      "region": 6,
+      "text": "so oclos a sos",
+      "confidence": null,
+      "bbox": [
+        129,
+        325,
+        263,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "cis coo",
+      "confidence": null,
+      "bbox": [
+        238,
+        351,
+        95,
+        24
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ad",
+      "confidence": null,
+      "bbox": [
+        143,
+        402,
+        54,
+        20
+      ]
+    },
+    {
+      "region": 9,
+      "text": "on aae sot c",
+      "confidence": null,
+      "bbox": [
+        48,
+        423,
+        429,
+        30
+      ]
+    },
+    {
+      "region": 10,
+      "text": "os so sae",
+      "confidence": null,
+      "bbox": [
+        30,
+        447,
+        449,
+        31
+      ]
+    },
+    {
+      "region": 11,
+      "text": "dss sad",
+      "confidence": null,
+      "bbox": [
+        249,
+        497,
+        230,
+        34
+      ]
+    },
+    {
+      "region": 12,
+      "text": "sron",
+      "confidence": null,
+      "bbox": [
+        107,
+        508,
+        129,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "solotols",
+      "confidence": null,
+      "bbox": [
+        143,
+        551,
+        101,
+        22
+      ]
+    },
+    {
+      "region": 14,
+      "text": "s",
+      "confidence": null,
+      "bbox": [
+        186,
+        577,
+        26,
+        18
+      ]
+    },
+    {
+      "region": 15,
+      "text": "s",
+      "confidence": null,
+      "bbox": [
+        383,
+        547,
+        75,
+        107
+      ]
+    },
+    {
+      "region": 16,
+      "text": "lotoll",
+      "confidence": null,
+      "bbox": [
+        184,
+        624,
+        73,
+        24
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ala ite j",
+      "confidence": null,
+      "bbox": [
+        182,
+        649,
+        272,
+        24
+      ]
+    },
+    {
+      "region": 18,
+      "text": "poe",
+      "confidence": null,
+      "bbox": [
+        137,
+        671,
+        62,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "cood ad",
+      "confidence": null,
+      "bbox": [
+        143,
+        698,
+        314,
+        30
+      ]
+    },
+    {
+      "region": 20,
+      "text": "crd ssa",
+      "confidence": null,
+      "bbox": [
+        26,
+        722,
+        454,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ids",
+      "confidence": null,
+      "bbox": [
+        349,
+        747,
+        52,
+        30
+      ]
+    },
+    {
+      "region": 22,
+      "text": "oudit co",
+      "confidence": null,
+      "bbox": [
+        193,
+        820,
+        129,
+        26
+      ]
+    },
+    {
+      "region": 23,
+      "text": "pros",
+      "confidence": null,
+      "bbox": [
+        191,
+        869,
+        95,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "on",
+      "confidence": null,
+      "bbox": [
+        22,
+        914,
+        56,
+        56
+      ]
+    },
+    {
+      "region": 25,
+      "text": "ce",
+      "confidence": null,
+      "bbox": [
+        80,
+        944,
+        60,
+        24
+      ]
+    },
+    {
+      "region": 26,
+      "text": "oe cd lids sioio",
+      "confidence": null,
+      "bbox": [
+        25,
+        967,
+        450,
+        27
+      ]
+    },
+    {
+      "region": 27,
+      "text": "c oo",
+      "confidence": null,
+      "bbox": [
+        30,
+        993,
+        445,
+        26
+      ]
+    },
+    {
+      "region": 28,
+      "text": "s emes",
+      "confidence": null,
+      "bbox": [
+        28,
+        1016,
+        444,
+        50
+      ]
+    },
+    {
+      "region": 29,
+      "text": "coo to",
+      "confidence": null,
+      "bbox": [
+        105,
+        1044,
+        368,
+        28
+      ]
+    },
+    {
+      "region": 30,
+      "text": "toia",
+      "confidence": null,
+      "bbox": [
+        28,
+        1067,
+        79,
+        26
+      ]
+    },
+    {
+      "region": 31,
+      "text": "aored cuo to",
+      "confidence": null,
+      "bbox": [
+        30,
+        1093,
+        444,
+        26
+      ]
+    },
+    {
+      "region": 32,
+      "text": "once as",
+      "confidence": null,
+      "bbox": [
+        369,
+        1118,
+        102,
+        27
+      ]
+    },
+    {
+      "region": 33,
+      "text": "cod m s",
+      "confidence": null,
+      "bbox": [
+        82,
+        1191,
+        395,
+        28
+      ]
+    },
+    {
+      "region": 34,
+      "text": "mond sud",
+      "confidence": null,
+      "bbox": [
+        142,
+        1211,
+        202,
+        31
+      ]
+    },
+    {
+      "region": 35,
+      "text": "o",
+      "confidence": null,
+      "bbox": [
+        310,
+        1417,
+        24,
+        20
+      ]
+    },
+    {
+      "region": 36,
+      "text": "lo",
+      "confidence": null,
+      "bbox": [
+        453,
+        1633,
+        48,
+        22
+      ]
+    },
+    {
+      "region": 37,
+      "text": "so",
+      "confidence": null,
+      "bbox": [
+        297,
+        1706,
+        56,
+        22
+      ]
+    },
+    {
+      "region": 38,
+      "text": "ola con re",
+      "confidence": null,
+      "bbox": [
+        297,
+        1846,
+        195,
+        22
+      ]
+    },
+    {
+      "region": 39,
+      "text": "cooel co",
+      "confidence": null,
+      "bbox": [
+        197,
+        1874,
+        171,
+        18
+      ]
+    }
+  ]
+}

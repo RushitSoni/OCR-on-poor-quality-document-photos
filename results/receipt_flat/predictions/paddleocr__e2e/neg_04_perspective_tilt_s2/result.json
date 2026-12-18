@@ -1,0 +1,647 @@
+{
+  "image_id": "neg_04_perspective_tilt_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.9,
+    "method": "edges",
+    "corners": [
+      [
+        611.8,
+        138.2
+      ],
+      [
+        1047.0,
+        51.2
+      ],
+      [
+        906.2,
+        1943.0
+      ],
+      [
+        578.6,
+        1820.2
+      ]
+    ],
+    "time_s": 0.096
+  },
+  "text": "Hugendubel.de Hugendubel in Leipzig Petersstrasse 12-14\n\n04109 Leipzig\n\nTel.:089-30757575 WhatsApp 0171-7575 777\n\n24 Stunden fur Sie geoffnet\n\nwww.hugendubel.de RECHNUNG Pollatschek, Nele Kleine Probleme 978-3-86971-240-6 23,00 Total: 23,00 EUR Master: 23,00 EUR Zuruck: 0,00 EUR Typ MWSt Netto Brutto 1:7,00% 1,50 21,50 23,00 **Kundenbeleg Datun: 25.10.2023 Uhrzeit: 16:12:45Uhr Beleg-Nr. 9265 Trace-Nr. 093361 Bezahlung Contactless DEBIT MASTERCARD Nr.\n\n47020000 VU-Nr. 158818107 Genehnigungs-Nr.591221 Terninal-ID 69085549 Pos-Info 0007500 AS-Zeit 25.10.16:12 Uhr EMV-Daten 0000008001/ /3F0002///0181BCFC/80 Betrag EUR 23.00 Autorisierung erfolgt Bitte Beleg aufbewahren Steuernummer: 143/528/10038 USt-Idnr.: 130499587 Kassen-ID: /SNt8CmTRgan4iSA26xZHw==\n\n25.10.2023 16:12:45 223-3-2974\n\n0008 TSEDaten Transaktion 326362 Start 25.10.202316:12:44 Ende 25.10.2023 16:12:44 Signaturzahler 1963876 Seriennummer 5D4254AEC1DF2ED207144681B9067 58963321482690799AF11D9189254544436 Signatur 6p8CAo7wbrT9TcGpMYcV86sYNVxMmesSJ 1DqcQZaufq13B1xqHvA2SHa8ZgIkXx8B63w9F5Ux9C xAYfVG08MKA== D Mit diesem Einkauf hatten Sie\n\n230 Lesepunkte",
+  "text_raw": "Hugendubel.de\nHugendubel in Leipzig\nPetersstrasse 12-14\n04109 Leipzig\nTel.:089-30757575\nWhatsApp 0171-7575 777\n24 Stunden fur Sie geoffnet\nwww.hugendubel.de\nRECHNUNG\nPollatschek, Nele\nKleine Probleme\n978-3-86971-240-6 23,00\nTotal: 23,00 EUR\nMaster: 23,00 EUR\nZuruck: 0,00 EUR\nTyp MWSt Netto Brutto\n1:7,00% 1,50 21,50 23,00\n**Kundenbeleg\nDatun: 25.10.2023\nUhrzeit: 16:12:45Uhr\nBeleg-Nr. 9265\nTrace-Nr. 093361\nBezahlung\nContactless\nDEBIT MASTERCARD\nNr.\n47020000\nVU-Nr. 158818107\nGenehnigungs-Nr.591221\nTerninal-ID 69085549\nPos-Info 0007500\nAS-Zeit 25.10.16:12 Uhr\nEMV-Daten 0000008001/\n/3F0002///0181BCFC/80\nBetrag EUR 23.00\nAutorisierung erfolgt\nBitte Beleg aufbewahren\nSteuernummer: 143/528/10038\nUSt-Idnr.: 130499587\nKassen-ID: /SNt8CmTRgan4iSA26xZHw==\n25.10.2023 16:12:45 223-3-2974\n0008\nTSEDaten\nTransaktion 326362\nStart 25.10.202316:12:44\nEnde 25.10.2023 16:12:44\nSignaturzahler 1963876\nSeriennummer 5D4254AEC1DF2ED207144681B9067\n58963321482690799AF11D9189254544436\nSignatur 6p8CAo7wbrT9TcGpMYcV86sYNVxMmesSJ\n1DqcQZaufq13B1xqHvA2SHa8ZgIkXx8B63w9F5Ux9C\nxAYfVG08MKA==\nD\nMit diesem Einkauf hatten Sie\n230 Lesepunkte",
+  "n_regions": 55,
+  "n_accepted": 55,
+  "n_rejected": 0,
+  "mean_conf": 95.85,
+  "ocr_time_s": 3.416,
+  "prep_time_s": 0.096,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Hugendubel.de",
+      "confidence": 99.87,
+      "bbox": [
+        18,
+        20,
+        408,
+        56
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Hugendubel in Leipzig",
+      "confidence": 95.87,
+      "bbox": [
+        98,
+        94,
+        218,
+        30
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Petersstrasse 12-14",
+      "confidence": 96.02,
+      "bbox": [
+        110,
+        118,
+        196,
+        24
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Leipzig",
+      "confidence": 94.71,
+      "bbox": [
+        142,
+        144,
+        136,
+        20
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Tel.:089-30757575",
+      "confidence": 93.48,
+      "bbox": [
+        90,
+        160,
+        240,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "WhatsApp 0171-7575 777",
+      "confidence": 94.71,
+      "bbox": [
+        84,
+        181,
+        250,
+        31
+      ]
+    },
+    {
+      "region": 7,
+      "text": "24 Stunden fur Sie geoffnet",
+      "confidence": 97.63,
+      "bbox": [
+        72,
+        225,
+        284,
+        31
+      ]
+    },
+    {
+      "region": 8,
+      "text": "www.hugendubel.de",
+      "confidence": 97.2,
+      "bbox": [
+        122,
+        251,
+        174,
+        25
+      ]
+    },
+    {
+      "region": 9,
+      "text": "RECHNUNG",
+      "confidence": 99.37,
+      "bbox": [
+        132,
+        297,
+        156,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pollatschek, Nele",
+      "confidence": 88.9,
+      "bbox": [
+        14,
+        329,
+        178,
+        30
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Kleine Probleme",
+      "confidence": 96.49,
+      "bbox": [
+        18,
+        357,
+        154,
+        24
+      ]
+    },
+    {
+      "region": 12,
+      "text": "978-3-86971-240-6 23,00",
+      "confidence": 97.11,
+      "bbox": [
+        16,
+        371,
+        356,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Total: 23,00 EUR",
+      "confidence": 92.6,
+      "bbox": [
+        16,
+        393,
+        396,
+        48
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master: 23,00 EUR",
+      "confidence": 95.08,
+      "bbox": [
+        13,
+        454,
+        395,
+        34
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Zuruck: 0,00 EUR",
+      "confidence": 92.02,
+      "bbox": [
+        16,
+        497,
+        396,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Typ MWSt Netto Brutto",
+      "confidence": 99.47,
+      "bbox": [
+        18,
+        543,
+        392,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "1:7,00% 1,50 21,50 23,00",
+      "confidence": 94.2,
+      "bbox": [
+        16,
+        562,
+        395,
+        35
+      ]
+    },
+    {
+      "region": 18,
+      "text": "**Kundenbeleg",
+      "confidence": 98.2,
+      "bbox": [
+        128,
+        637,
+        166,
+        20
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Datun: 25.10.2023",
+      "confidence": 97.42,
+      "bbox": [
+        86,
+        679,
+        184,
+        22
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Uhrzeit: 16:12:45Uhr",
+      "confidence": 96.1,
+      "bbox": [
+        86,
+        701,
+        184,
+        23
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Beleg-Nr. 9265",
+      "confidence": 98.89,
+      "bbox": [
+        86,
+        722,
+        186,
+        24
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Trace-Nr. 093361",
+      "confidence": 99.68,
+      "bbox": [
+        86,
+        744,
+        186,
+        24
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Bezahlung",
+      "confidence": 98.05,
+      "bbox": [
+        184,
+        790,
+        98,
+        29
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Contactless",
+      "confidence": 99.69,
+      "bbox": [
+        178,
+        816,
+        116,
+        22
+      ]
+    },
+    {
+      "region": 25,
+      "text": "DEBIT MASTERCARD",
+      "confidence": 94.98,
+      "bbox": [
+        152,
+        836,
+        164,
+        26
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Nr.",
+      "confidence": 99.74,
+      "bbox": [
+        88,
+        884,
+        26,
+        18
+      ]
+    },
+    {
+      "region": 27,
+      "text": "47020000",
+      "confidence": 97.65,
+      "bbox": [
+        88,
+        904,
+        162,
+        20
+      ]
+    },
+    {
+      "region": 28,
+      "text": "VU-Nr. 158818107",
+      "confidence": 91.63,
+      "bbox": [
+        86,
+        926,
+        186,
+        22
+      ]
+    },
+    {
+      "region": 29,
+      "text": "Genehnigungs-Nr.591221",
+      "confidence": 96.59,
+      "bbox": [
+        86,
+        946,
+        184,
+        24
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Terninal-ID 69085549",
+      "confidence": 96.3,
+      "bbox": [
+        88,
+        970,
+        184,
+        22
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Pos-Info 0007500",
+      "confidence": 98.18,
+      "bbox": [
+        88,
+        992,
+        184,
+        24
+      ]
+    },
+    {
+      "region": 32,
+      "text": "AS-Zeit 25.10.16:12 Uhr",
+      "confidence": 94.4,
+      "bbox": [
+        88,
+        1014,
+        182,
+        24
+      ]
+    },
+    {
+      "region": 33,
+      "text": "EMV-Daten 0000008001/",
+      "confidence": 92.4,
+      "bbox": [
+        86,
+        1060,
+        188,
+        26
+      ]
+    },
+    {
+      "region": 34,
+      "text": "/3F0002///0181BCFC/80",
+      "confidence": 93.96,
+      "bbox": [
+        88,
+        1082,
+        164,
+        26
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Betrag EUR 23.00",
+      "confidence": 95.08,
+      "bbox": [
+        88,
+        1128,
+        186,
+        24
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Autorisierung erfolgt",
+      "confidence": 98.84,
+      "bbox": [
+        128,
+        1176,
+        212,
+        39
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Bitte Beleg aufbewahren",
+      "confidence": 97.44,
+      "bbox": [
+        118,
+        1233,
+        234,
+        26
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Steuernummer: 143/528/10038",
+      "confidence": 99.36,
+      "bbox": [
+        22,
+        1317,
+        392,
+        33
+      ]
+    },
+    {
+      "region": 39,
+      "text": "USt-Idnr.: 130499587",
+      "confidence": 98.02,
+      "bbox": [
+        22,
+        1347,
+        390,
+        24
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Kassen-ID: /SNt8CmTRgan4iSA26xZHw==",
+      "confidence": 96.86,
+      "bbox": [
+        20,
+        1369,
+        394,
+        26
+      ]
+    },
+    {
+      "region": 41,
+      "text": "25.10.2023 16:12:45 223-3-2974",
+      "confidence": 96.76,
+      "bbox": [
+        22,
+        1393,
+        390,
+        22
+      ]
+    },
+    {
+      "region": 42,
+      "text": "0008",
+      "confidence": 96.72,
+      "bbox": [
+        366,
+        1415,
+        46,
+        24
+      ]
+    },
+    {
+      "region": 43,
+      "text": "TSEDaten",
+      "confidence": 99.01,
+      "bbox": [
+        18,
+        1457,
+        96,
+        30
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Transaktion 326362",
+      "confidence": 99.78,
+      "bbox": [
+        20,
+        1481,
+        394,
+        28
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Start 25.10.202316:12:44",
+      "confidence": 97.82,
+      "bbox": [
+        16,
+        1505,
+        398,
+        28
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Ende 25.10.2023 16:12:44",
+      "confidence": 96.48,
+      "bbox": [
+        18,
+        1529,
+        396,
+        26
+      ]
+    },
+    {
+      "region": 47,
+      "text": "Signaturzahler 1963876",
+      "confidence": 99.67,
+      "bbox": [
+        18,
+        1553,
+        394,
+        22
+      ]
+    },
+    {
+      "region": 48,
+      "text": "Seriennummer 5D4254AEC1DF2ED207144681B9067",
+      "confidence": 95.31,
+      "bbox": [
+        14,
+        1571,
+        428,
+        30
+      ]
+    },
+    {
+      "region": 49,
+      "text": "58963321482690799AF11D9189254544436",
+      "confidence": 97.5,
+      "bbox": [
+        16,
+        1597,
+        356,
+        26
+      ]
+    },
+    {
+      "region": 50,
+      "text": "Signatur 6p8CAo7wbrT9TcGpMYcV86sYNVxMmesSJ",
+      "confidence": 97.26,
+      "bbox": [
+        14,
+        1617,
+        426,
+        30
+      ]
+    },
+    {
+      "region": 51,
+      "text": "1DqcQZaufq13B1xqHvA2SHa8ZgIkXx8B63w9F5Ux9C",
+      "confidence": 97.59,
+      "bbox": [
+        16,
+        1641,
+        422,
+        28
+      ]
+    },
+    {
+      "region": 52,
+      "text": "xAYfVG08MKA==",
+      "confidence": 94.71,
+      "bbox": [
+        18,
+        1667,
+        130,
+        19
+      ]
+    },
+    {
+      "region": 53,
+      "text": "D",
+      "confidence": 61.55,
+      "bbox": [
+        152,
+        1698,
+        26,
+        14
+      ]
+    },
+    {
+      "region": 54,
+      "text": "Mit diesem Einkauf hatten Sie",
+      "confidence": 94.63,
+      "bbox": [
+        60,
+        1866,
+        296,
+        32
+      ]
+    },
+    {
+      "region": 55,
+      "text": "230 Lesepunkte",
+      "confidence": 93.04,
+      "bbox": [
+        82,
+        1892,
+        158,
+        20
+      ]
+    }
+  ]
+}

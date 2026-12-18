@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "time_s": 0.099
+  },
+  "text": "TKADER JOE'S\n\n00 Frant Street\n\nSanta Cru.CA 9060 Store#0193 - 831-425-0140 OPEN 8:CA TO 9:OOPM DAILY ALE IRARSACTION APRGSHSOHCK CUTTRUITFULMEDLFY160 Ites in Irarc sctlon:2 Balance to pc) MasterCard PAMEN CFPE IRAAC CSTOMER COPY .\n\nDEBIT MASTENCA ********42 XEe:_CONTACTLESS Auth Code: NA01 wib:**22313 TLD: TOTAL PURCHACE $9.98 Please rstatn for yaur records \".Ntalte \"STORE TEANS, DATE\n\n0193 2 39.512 09-01-2316:56\n\nTHAK YOUFORSHOPPNG AT TRADER JOE'S mw.treler joes.cum",
+  "text_raw": "TKADER JOE'S\n00 Frant Street\nSanta Cru.CA 9060\nStore#0193 - 831-425-0140\nOPEN 8:CA TO 9:OOPM DAILY\nALE IRARSACTION\nAPRGSHSOHCK\nCUTTRUITFULMEDLFY160\nItes in Irarc sctlon:2\nBalance to pc)\nMasterCard\nPAMEN CFPE IRAAC\nCSTOMER COPY .\nDEBIT MASTENCA ********42\nXEe:_CONTACTLESS Auth Code: NA01\nwib:**22313 TLD:\nTOTAL PURCHACE $9.98\nPlease rstatn for yaur records\n\".Ntalte\n\"STORE TEANS, DATE\n0193 2 39.512 09-01-2316:56\nTHAK YOUFORSHOPPNG AT\nTRADER JOE'S\nmw.treler joes.cum",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 80.93,
+  "ocr_time_s": 2.276,
+  "prep_time_s": 0.099,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 92.03,
+      "bbox": [
+        58,
+        26,
+        866,
+        128
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Frant Street",
+      "confidence": 90.06,
+      "bbox": [
+        307,
+        278,
+        362,
+        71
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru.CA 9060",
+      "confidence": 79.34,
+      "bbox": [
+        137,
+        331,
+        605,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store#0193 - 831-425-0140",
+      "confidence": 90.99,
+      "bbox": [
+        200,
+        372,
+        574,
+        60
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CA TO 9:OOPM DAILY",
+      "confidence": 78.6,
+      "bbox": [
+        160,
+        460,
+        588,
+        60
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE IRARSACTION",
+      "confidence": 88.82,
+      "bbox": [
+        309,
+        541,
+        362,
+        65
+      ]
+    },
+    {
+      "region": 7,
+      "text": "APRGSHSOHCK",
+      "confidence": 62.03,
+      "bbox": [
+        77,
+        673,
+        515,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUTTRUITFULMEDLFY160",
+      "confidence": 81.57,
+      "bbox": [
+        77,
+        729,
+        519,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ites in Irarc sctlon:2",
+      "confidence": 72.17,
+      "bbox": [
+        30,
+        803,
+        481,
+        59
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pc)",
+      "confidence": 81.04,
+      "bbox": [
+        30,
+        844,
+        308,
+        67
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 90.96,
+      "bbox": [
+        26,
+        892,
+        235,
+        60
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAMEN CFPE IRAAC",
+      "confidence": 69.59,
+      "bbox": [
+        89,
+        1012,
+        721,
+        67
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CSTOMER COPY .",
+      "confidence": 85.35,
+      "bbox": [
+        283,
+        1068,
+        513,
+        81
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTENCA ********42",
+      "confidence": 68.97,
+      "bbox": [
+        26,
+        1139,
+        914,
+        64
+      ]
+    },
+    {
+      "region": 15,
+      "text": "XEe:_CONTACTLESS Auth Code: NA01",
+      "confidence": 71.89,
+      "bbox": [
+        30,
+        1186,
+        912,
+        65
+      ]
+    },
+    {
+      "region": 16,
+      "text": "wib:**22313 TLD:",
+      "confidence": 72.14,
+      "bbox": [
+        32,
+        1228,
+        590,
+        67
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHACE $9.98",
+      "confidence": 91.93,
+      "bbox": [
+        32,
+        1271,
+        914,
+        67
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please rstatn for yaur records",
+      "confidence": 90.18,
+      "bbox": [
+        162,
+        1406,
+        642,
+        54
+      ]
+    },
+    {
+      "region": 19,
+      "text": "\".Ntalte",
+      "confidence": 65.32,
+      "bbox": [
+        24,
+        1567,
+        251,
+        69
+      ]
+    },
+    {
+      "region": 20,
+      "text": "\"STORE TEANS, DATE",
+      "confidence": 86.93,
+      "bbox": [
+        23,
+        1601,
+        690,
+        86
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 39.512 09-01-2316:56",
+      "confidence": 91.35,
+      "bbox": [
+        61,
+        1653,
+        859,
+        76
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAK YOUFORSHOPPNG AT",
+      "confidence": 72.32,
+      "bbox": [
+        220,
+        1739,
+        546,
+        66
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 91.64,
+      "bbox": [
+        357,
+        1784,
+        274,
+        61
+      ]
+    },
+    {
+      "region": 24,
+      "text": "mw.treler joes.cum",
+      "confidence": 77.11,
+      "bbox": [
+        291,
+        1830,
+        402,
+        68
+      ]
+    }
+  ]
+}

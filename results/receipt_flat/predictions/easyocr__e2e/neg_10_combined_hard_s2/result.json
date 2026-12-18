@@ -1,0 +1,603 @@
+{
+  "image_id": "neg_10_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.969,
+    "method": "edges",
+    "corners": [
+      [
+        798.7,
+        10.2
+      ],
+      [
+        1226.2,
+        273.9
+      ],
+      [
+        880.6,
+        1897.0
+      ],
+      [
+        209.9,
+        1871.4
+      ]
+    ],
+    "time_s": 0.09
+  },
+  "text": "Las Vegas NV (702)369-1108 11/29/2022 6:12.48 PM ~To GO- Order : 502320 Server Brenda M\n\n1 Bigger Plate 12.80\n\nFRIED RICE-1/2 FRIED RICE-1/2 HNY WLT SHRIMP 1.25 CKN EGG ROLL Smal Entree 0.00 CKN EGG ROLL 2.00 SMALL DRINK 2.80 Plate 11.30 FRIED RICE-1/2 FRIED RICE-1/2 ORANGE CKN BROCCOLI BEEF\n\n1 MEDIUM DRINK 3.10\n\nSubTotal 33.25 TaX 2 78 Total 96,08 Master Card 36,08 Acct : XXXXXXXX4702 EMV Contectless APL DEBIT MASTERCARD AID: A0000000041010",
+  "text_raw": "XX PUROHASE xx\nPanda Express H0833\nLas Vegas NV\n(702)369-1108\n11/29/2022 6:12.48 PM ~To GO-\nOrder : 502320 Server Brenda M\n1 Bigger Plate 12.80\nFRIED RICE-1/2\nFRIED RICE-1/2\nBROCCOLI   BEEF\nHNY WLT  SHRIMP 1.25\nCKN EGG ROLL\nSmal Entree 0.00\nCKN EGG ROLL 2.00\nSMALL DRINK 2.80\nPlate 11.30\nFRIED RICE-1/2\nFRIED RICE-1/2\nORANGE  CKN\nBROCCOLI  BEEF\n1 MEDIUM DRINK 3.10\nSubTotal 33.25\nTaX 2 78\nTotal 96,08\nMaster Card 36,08\nAcct : XXXXXXXX4702\nAuthCode : NGLCCT\nXCard detai [sbelow\nEMV Contectless\nAPL DEBIT MASTERCARD\nAID: A0000000041010\nUa 3ds 3e 3\nEYD LOVE TO\nU HEAR FROM Voul\nSherce Voule houehie ano neceive\n10 eee Suel Ala Carate_Entree\nWpulachase 0T eentnee Plate\nHecatn 2adays clo 4de}\npaleeen9ness eolarreecacke\nSunvey Coeerr\n2922-028285830-008131812408\nEmei | aeeless Js eeclinnee 120\neceie aehe eepeoh eoee Hroa\neelat| c fateie-nethe uleely\nAauie Lehlaenetnenncenanennenehnne\nUat4eesitrere neaoeinee souaei\nJoin aerPance Mesman\nAGenerel Managen Mith Sok-potential\nPeldacereens otol\nSeene 5n Seeeen\nQustomer Copy U",
+  "n_regions": 51,
+  "n_accepted": 26,
+  "n_rejected": 25,
+  "mean_conf": 81.01,
+  "ocr_time_s": 15.686,
+  "prep_time_s": 0.09,
+  "regions": [
+    {
+      "region": 1,
+      "text": "XX PUROHASE xx",
+      "confidence": 35.23,
+      "bbox": [
+        254,
+        26,
+        224,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express H0833",
+      "confidence": 49.47,
+      "bbox": [
+        203,
+        107,
+        310,
+        62
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Las Vegas NV",
+      "confidence": 78.73,
+      "bbox": [
+        253,
+        160,
+        223,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "(702)369-1108",
+      "confidence": 91.83,
+      "bbox": [
+        255,
+        181,
+        208,
+        42
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/2022 6:12.48 PM ~To GO-",
+      "confidence": 54.53,
+      "bbox": [
+        24,
+        246,
+        618,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order : 502320 Server Brenda M",
+      "confidence": 90.7,
+      "bbox": [
+        22,
+        274,
+        624,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Bigger Plate 12.80",
+      "confidence": 88.23,
+      "bbox": [
+        73,
+        329,
+        573,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2",
+      "confidence": 93.93,
+      "bbox": [
+        144,
+        357,
+        224,
+        33
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-1/2",
+      "confidence": 99.35,
+      "bbox": [
+        144,
+        386,
+        224,
+        32
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLI   BEEF",
+      "confidence": 44.66,
+      "bbox": [
+        146,
+        412,
+        206,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HNY WLT  SHRIMP 1.25",
+      "confidence": 79.29,
+      "bbox": [
+        144,
+        440,
+        502,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "CKN EGG ROLL",
+      "confidence": 86.45,
+      "bbox": [
+        144,
+        468,
+        192,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Smal Entree 0.00",
+      "confidence": 91.96,
+      "bbox": [
+        96,
+        494,
+        550,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "CKN EGG ROLL 2.00",
+      "confidence": 77.37,
+      "bbox": [
+        144,
+        524,
+        502,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SMALL DRINK 2.80",
+      "confidence": 84.53,
+      "bbox": [
+        98,
+        552,
+        548,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Plate 11.30",
+      "confidence": 79.32,
+      "bbox": [
+        98,
+        580,
+        548,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "FRIED RICE-1/2",
+      "confidence": 93.62,
+      "bbox": [
+        144,
+        608,
+        222,
+        30
+      ]
+    },
+    {
+      "region": 18,
+      "text": "FRIED RICE-1/2",
+      "confidence": 96.75,
+      "bbox": [
+        143,
+        633,
+        224,
+        36
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ORANGE  CKN",
+      "confidence": 53.56,
+      "bbox": [
+        144,
+        662,
+        162,
+        32
+      ]
+    },
+    {
+      "region": 20,
+      "text": "BROCCOLI  BEEF",
+      "confidence": 65.05,
+      "bbox": [
+        144,
+        690,
+        206,
+        32
+      ]
+    },
+    {
+      "region": 21,
+      "text": "1 MEDIUM DRINK 3.10",
+      "confidence": 64.87,
+      "bbox": [
+        73,
+        718,
+        571,
+        32
+      ]
+    },
+    {
+      "region": 22,
+      "text": "SubTotal 33.25",
+      "confidence": 85.57,
+      "bbox": [
+        268,
+        774,
+        376,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TaX 2 78",
+      "confidence": 83.1,
+      "bbox": [
+        268,
+        802,
+        376,
+        32
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Total 96,08",
+      "confidence": 82.88,
+      "bbox": [
+        264,
+        832,
+        382,
+        54
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Master Card 36,08",
+      "confidence": 69.67,
+      "bbox": [
+        261,
+        909,
+        385,
+        60
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Acct : XXXXXXXX4702",
+      "confidence": 64.15,
+      "bbox": [
+        268,
+        964,
+        268,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "AuthCode : NGLCCT",
+      "confidence": 46.97,
+      "bbox": [
+        268,
+        992,
+        236,
+        32
+      ]
+    },
+    {
+      "region": 28,
+      "text": "XCard detai [sbelow",
+      "confidence": 24.17,
+      "bbox": [
+        266,
+        1020,
+        300,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "EMV Contectless",
+      "confidence": 80.51,
+      "bbox": [
+        22,
+        1076,
+        250,
+        28
+      ]
+    },
+    {
+      "region": 30,
+      "text": "APL DEBIT MASTERCARD",
+      "confidence": 94.9,
+      "bbox": [
+        22,
+        1099,
+        329,
+        39
+      ]
+    },
+    {
+      "region": 31,
+      "text": "AID: A0000000041010",
+      "confidence": 75.32,
+      "bbox": [
+        22,
+        1130,
+        298,
+        32
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Ua 3ds 3e 3",
+      "confidence": 0.46,
+      "bbox": [
+        69,
+        1221,
+        568,
+        18
+      ]
+    },
+    {
+      "region": 33,
+      "text": "EYD LOVE TO",
+      "confidence": 40.64,
+      "bbox": [
+        245,
+        1239,
+        200,
+        60
+      ]
+    },
+    {
+      "region": 34,
+      "text": "U HEAR FROM Voul",
+      "confidence": 11.43,
+      "bbox": [
+        67,
+        1294,
+        391,
+        56
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Sherce Voule houehie ano neceive",
+      "confidence": 24.49,
+      "bbox": [
+        112,
+        1347,
+        483,
+        36
+      ]
+    },
+    {
+      "region": 36,
+      "text": "10 eee Suel Ala Carate_Entree",
+      "confidence": 23.55,
+      "bbox": [
+        113,
+        1374,
+        468,
+        36
+      ]
+    },
+    {
+      "region": 37,
+      "text": "Wpulachase 0T eentnee Plate",
+      "confidence": 22.93,
+      "bbox": [
+        112,
+        1403,
+        472,
+        33
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Hecatn 2adays clo 4de}",
+      "confidence": 7.5,
+      "bbox": [
+        188,
+        1429,
+        314,
+        38
+      ]
+    },
+    {
+      "region": 39,
+      "text": "paleeen9ness eolarreecacke",
+      "confidence": 4.51,
+      "bbox": [
+        158,
+        1459,
+        392,
+        30
+      ]
+    },
+    {
+      "region": 40,
+      "text": "Sunvey Coeerr",
+      "confidence": 19.06,
+      "bbox": [
+        248,
+        1513,
+        188,
+        32
+      ]
+    },
+    {
+      "region": 41,
+      "text": "2922-028285830-008131812408",
+      "confidence": 13.4,
+      "bbox": [
+        142,
+        1540,
+        422,
+        32
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Emei | aeeless Js eeclinnee 120",
+      "confidence": 8.46,
+      "bbox": [
+        125,
+        1592,
+        453,
+        33
+      ]
+    },
+    {
+      "region": 43,
+      "text": "eceie aehe eepeoh eoee Hroa",
+      "confidence": 16.56,
+      "bbox": [
+        140,
+        1624,
+        420,
+        28
+      ]
+    },
+    {
+      "region": 44,
+      "text": "eelat| c fateie-nethe uleely",
+      "confidence": 4.74,
+      "bbox": [
+        123,
+        1649,
+        425,
+        36
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Aauie Lehlaenetnenncenanennenehnne",
+      "confidence": 0.0,
+      "bbox": [
+        68,
+        1682,
+        567,
+        21
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Uat4eesitrere neaoeinee souaei",
+      "confidence": 0.0,
+      "bbox": [
+        67,
+        1734,
+        585,
+        27
+      ]
+    },
+    {
+      "region": 47,
+      "text": "Join aerPance Mesman",
+      "confidence": 16.76,
+      "bbox": [
+        202,
+        1758,
+        310,
+        32
+      ]
+    },
+    {
+      "region": 48,
+      "text": "AGenerel Managen Mith Sok-potential",
+      "confidence": 20.2,
+      "bbox": [
+        65,
+        1784,
+        590,
+        38
+      ]
+    },
+    {
+      "region": 49,
+      "text": "Peldacereens otol",
+      "confidence": 12.47,
+      "bbox": [
+        232,
+        1814,
+        252,
+        32
+      ]
+    },
+    {
+      "region": 50,
+      "text": "Seene 5n Seeeen",
+      "confidence": 0.13,
+      "bbox": [
+        69,
+        1847,
+        582,
+        20
+      ]
+    },
+    {
+      "region": 51,
+      "text": "Qustomer Copy U",
+      "confidence": 26.34,
+      "bbox": [
+        241,
+        1894,
+        240,
+        63
+      ]
+    }
+  ]
+}

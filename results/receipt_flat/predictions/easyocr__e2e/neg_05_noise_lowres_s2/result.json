@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "time_s": 0.108
+  },
+  "text": "TKAIJER JOES\n\n00 Front Street\n\nALE TRANSACT LON ance to pay S9 Mastei Card 59,98 T8h Code: N64KAH PURLHASE {9.98 Natal ie TRADER",
+  "text_raw": "TKAIJER JOES\n00 Front Street\nSamta Cru' CA 9506(\nSture #ui9} 831-425*-0140\nOpen 8:{ Jam T0 9;UOPM DSILY\nALE TRANSACT LON\nWRAP ORG   Scul THHEST  ChICK\nCut FRUItfUL ` MELFY 16 0 43.99\nItems   In Trars IcT Tun: 2\nance to pay S9\nMastei Card 59,98\nPAYHENI Cfk ) PUKCHASE [RANSAL: ,  (HN\nGL STOMER cofy'\nDEBIT MCSTERGG Lss +++*+40004414702\nT8h Code: N64KAH\n3 444++++21j13 24+#60u0\nPURLHASE {9.98\nP'lease retamn for yuur records\nNatal ie\n'STORE TIL J58512 Date\n'0193 (9-01-23 16;56\nTHAAK   YQ FOR JueppinG AI\nTRADER\nWv w.tailerjoes Cul",
+  "n_regions": 24,
+  "n_accepted": 9,
+  "n_rejected": 15,
+  "mean_conf": 66.23,
+  "ocr_time_s": 5.12,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKAIJER JOES",
+      "confidence": 83.83,
+      "bbox": [
+        20,
+        6,
+        330,
+        48
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 67.26,
+      "bbox": [
+        124,
+        104,
+        130,
+        24
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Samta Cru' CA 9506(",
+      "confidence": 29.15,
+      "bbox": [
+        49,
+        123,
+        232,
+        20
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Sture #ui9} 831-425*-0140",
+      "confidence": 46.61,
+      "bbox": [
+        77,
+        136,
+        217,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Open 8:{ Jam T0 9;UOPM DSILY",
+      "confidence": 11.38,
+      "bbox": [
+        58,
+        168,
+        226,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACT LON",
+      "confidence": 61.69,
+      "bbox": [
+        126,
+        202,
+        128,
+        24
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG   Scul THHEST  ChICK",
+      "confidence": 23.57,
+      "bbox": [
+        27,
+        253,
+        198,
+        20
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Cut FRUItfUL ` MELFY 16 0 43.99",
+      "confidence": 13.31,
+      "bbox": [
+        26,
+        266,
+        330,
+        24
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items   In Trars IcT Tun: 2",
+      "confidence": 23.56,
+      "bbox": [
+        13,
+        303,
+        180,
+        20
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ance to pay S9",
+      "confidence": 55.92,
+      "bbox": [
+        36,
+        318,
+        295,
+        24
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Mastei Card 59,98",
+      "confidence": 53.88,
+      "bbox": [
+        10,
+        332,
+        345,
+        24
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYHENI Cfk ) PUKCHASE [RANSAL: ,  (HN",
+      "confidence": 11.37,
+      "bbox": [
+        35,
+        383,
+        272,
+        20
+      ]
+    },
+    {
+      "region": 13,
+      "text": "GL STOMER cofy'",
+      "confidence": 18.97,
+      "bbox": [
+        106,
+        395,
+        115,
+        26
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MCSTERGG Lss +++*+40004414702",
+      "confidence": 37.14,
+      "bbox": [
+        9,
+        429,
+        346,
+        44
+      ]
+    },
+    {
+      "region": 15,
+      "text": "T8h Code: N64KAH",
+      "confidence": 51.59,
+      "bbox": [
+        195,
+        445,
+        160,
+        42
+      ]
+    },
+    {
+      "region": 16,
+      "text": "3 444++++21j13 24+#60u0",
+      "confidence": 15.0,
+      "bbox": [
+        6,
+        442,
+        349,
+        62
+      ]
+    },
+    {
+      "region": 17,
+      "text": "PURLHASE {9.98",
+      "confidence": 57.2,
+      "bbox": [
+        59,
+        476,
+        297,
+        24
+      ]
+    },
+    {
+      "region": 18,
+      "text": "P'lease retamn for yuur records",
+      "confidence": 48.47,
+      "bbox": [
+        58,
+        526,
+        250,
+        24
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Natal ie",
+      "confidence": 70.87,
+      "bbox": [
+        35,
+        593,
+        62,
+        20
+      ]
+    },
+    {
+      "region": 20,
+      "text": "'STORE TIL J58512 Date",
+      "confidence": 48.08,
+      "bbox": [
+        16,
+        602,
+        250,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "'0193 (9-01-23 16;56",
+      "confidence": 47.87,
+      "bbox": [
+        24,
+        622,
+        324,
+        24
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK   YQ FOR JueppinG AI",
+      "confidence": 39.17,
+      "bbox": [
+        81,
+        653,
+        208,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER",
+      "confidence": 93.83,
+      "bbox": [
+        133,
+        673,
+        56,
+        20
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Wv w.tailerjoes Cul",
+      "confidence": 44.36,
+      "bbox": [
+        111,
+        692,
+        150,
+        17
+      ]
+    }
+  ]
+}

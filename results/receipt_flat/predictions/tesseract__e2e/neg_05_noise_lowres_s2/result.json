@@ -1,0 +1,317 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "time_s": 0.097
+  },
+  "text": "TRADER JOE'S\n\n00 Front Street.\n\nSanta Cruz, CA Store #0193 - 831-425 140 OPEN 8:CJAM TO 9:00PM DAILY SALE TRANSACTION WRAP ORG SOLTHHEST CHICK CUT FRUITFUL MEDLEY 16 0 Items in Transactiun:2 Balance to pay MasterCard PAYMENT CAR) PURCHASE TRANSAC LGN DEBIT MASTERCE 2D deepened 702 TOTAL PURCHASE $9.98 N, Natalie STORE TRANS. DATE\n\n0193 “ 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S wo. traderjoes.com",
+  "text_raw": "TRADER JOE'S\n00 Front Street.\nSanta Cruz, CA\nStore #0193 - 831-425 140\nOPEN 8:CJAM TO 9:00PM DAILY\nSALE TRANSACTION\nWRAP ORG SOLTHHEST CHICK\nCUT FRUITFUL MEDLEY 16 0\nItems in Transactiun:2\nBalance to pay\nMasterCard\nPAYMENT CAR) PURCHASE TRANSAC LGN\nCLSTOMER COPY\nf\nDEBIT MASTERCE 2D deepened 702\nCONTACTLESS Auth Code: — N64K4H\nype:\n908k 7713 TiO: sh46000\nTOTAL PURCHASE $9.98\nN, Natalie\nSTORE TRANS. DATE\n0193 “ 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nwo. traderjoes.com",
+  "n_regions": 25,
+  "n_accepted": 20,
+  "n_rejected": 5,
+  "mean_conf": 77.77,
+  "ocr_time_s": 0.53,
+  "prep_time_s": 0.097,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 91.5,
+      "bbox": [
+        27,
+        13,
+        318,
+        35
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street.",
+      "confidence": 83.67,
+      "bbox": [
+        129,
+        110,
+        120,
+        14
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz, CA",
+      "confidence": 81.33,
+      "bbox": [
+        53,
+        127,
+        112,
+        15
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425 140",
+      "confidence": 66.6,
+      "bbox": [
+        81,
+        128,
+        209,
+        29
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO 9:00PM DAILY",
+      "confidence": 77.0,
+      "bbox": [
+        62,
+        175,
+        217,
+        14
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SALE TRANSACTION",
+      "confidence": 77.0,
+      "bbox": [
+        122,
+        207,
+        129,
+        15
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHHEST CHICK",
+      "confidence": 68.0,
+      "bbox": [
+        30,
+        256,
+        192,
+        15
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 0",
+      "confidence": 84.2,
+      "bbox": [
+        30,
+        272,
+        193,
+        15
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transactiun:2",
+      "confidence": 78.33,
+      "bbox": [
+        15,
+        305,
+        175,
+        15
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay",
+      "confidence": 90.33,
+      "bbox": [
+        14,
+        321,
+        110,
+        16
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 94.0,
+      "bbox": [
+        14,
+        337,
+        80,
+        15
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAR) PURCHASE TRANSAC LGN",
+      "confidence": 74.4,
+      "bbox": [
+        38,
+        381,
+        266,
+        28
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 36.5,
+      "bbox": [
+        111,
+        402,
+        104,
+        14
+      ]
+    },
+    {
+      "region": 14,
+      "text": "f",
+      "confidence": 35.0,
+      "bbox": [
+        286,
+        421,
+        6,
+        3
+      ]
+    },
+    {
+      "region": 15,
+      "text": "DEBIT MASTERCE 2D deepened 702",
+      "confidence": 51.0,
+      "bbox": [
+        14,
+        428,
+        341,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "CONTACTLESS Auth Code: — N64K4H",
+      "confidence": 41.4,
+      "bbox": [
+        70,
+        446,
+        282,
+        26
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ype:",
+      "confidence": 0.0,
+      "bbox": [
+        14,
+        446,
+        37,
+        38
+      ]
+    },
+    {
+      "region": 18,
+      "text": "908k 7713 TiO: sh46000",
+      "confidence": 16.25,
+      "bbox": [
+        55,
+        466,
+        297,
+        14
+      ]
+    },
+    {
+      "region": 19,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 88.67,
+      "bbox": [
+        14,
+        482,
+        338,
+        15
+      ]
+    },
+    {
+      "region": 20,
+      "text": "N, Natalie",
+      "confidence": 70.5,
+      "bbox": [
+        14,
+        596,
+        79,
+        15
+      ]
+    },
+    {
+      "region": 21,
+      "text": "STORE TRANS. DATE",
+      "confidence": 83.0,
+      "bbox": [
+        22,
+        608,
+        241,
+        26
+      ]
+    },
+    {
+      "region": 22,
+      "text": "0193 “ 393512 09-01-23 16:56",
+      "confidence": 64.8,
+      "bbox": [
+        30,
+        628,
+        314,
+        14
+      ]
+    },
+    {
+      "region": 23,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 92.6,
+      "bbox": [
+        86,
+        659,
+        198,
+        15
+      ]
+    },
+    {
+      "region": 24,
+      "text": "TRADER JOE'S",
+      "confidence": 84.5,
+      "bbox": [
+        137,
+        675,
+        96,
+        16
+      ]
+    },
+    {
+      "region": 25,
+      "text": "wo. traderjoes.com",
+      "confidence": 54.0,
+      "bbox": [
+        113,
+        692,
+        145,
+        16
+      ]
+    }
+  ]
+}

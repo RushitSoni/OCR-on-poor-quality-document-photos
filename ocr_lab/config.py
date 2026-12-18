@@ -82,6 +82,8 @@ class DatasetConfig:
     debug_stages: bool     # save all stage_1..stage_8 diagnostic figures?
     apply_deskew: bool = False  # estimate+correct real skew (original: demo only)
     column_aware: bool = False  # read multi-column pages column by column
+    flatten: bool = False       # Stage 2: find the receipt border and flatten first
+    base: str = ""              # reuse images + gold of this other dataset
 
 
 DATASETS = {
@@ -96,7 +98,15 @@ DATASETS = {
     # prices must stay on the same line.
     "receipt_test": DatasetConfig("receipt_test", scale_params=True, crop_upscale=2,
                                   debug_stages=False, column_aware=False),
+    # Same 110 photos and gold, but flattened before OCR (compare with receipt_test).
+    "receipt_flat": DatasetConfig("receipt_flat", scale_params=True, crop_upscale=2,
+                                  debug_stages=False, flatten=True, base="receipt_test"),
 }
+
+
+def base_dataset(name: str) -> str:
+    """Dataset whose images and gold text `name` uses."""
+    return DATASETS[name].base or name
 
 # ---- Receipts dataset (Hugging Face) ----
 HF_REPO = "prithivMLmods/Openpdf-MultiReceipt-1K"

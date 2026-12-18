@@ -1,0 +1,251 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "time_s": 0.101
+  },
+  "text": "OOPONOrIKII RIGEIH- NRPH KOINDOENE ENIHEIPHEH OHMOY KAIERPIANHE YVMA03NDYAANNYKIHPIO EOPA QINAOENOEIREBPYOYNON125 ROM-090069706 00Y-BYPONA 12/09/2022 QPA12-37 DIAQOPA 2,5013,00 DIAQOPA 2,2013,00 MEPIKOYNONO 4,70E EYNONO 4.70 METPHTA E4.70 HMEP AP.ANOO EEOOON 000021 NPO00APANOE000N00066525 AP1OMOEMHTPQ0YCCH19001341 255916649460 96088CEB42815982F60A COPONOr IKH ANODEIEH - AHEH EYHAPIETOYME-THANKYOU",
+  "text_raw": "OOPONOrIKII RIGEIH- NRPH\nKOINDOENE ENIHEIPHEH\nOHMOY KAIERPIANHE\nYVMA03NDYAANNYKIHPIO\nEOPA QINAOENOEIREBPYOYNON125\nROM-090069706 00Y-BYPONA\n12/09/2022 QPA12-37\nDIAQOPA 2,5013,00\nDIAQOPA 2,2013,00\nMEPIKOYNONO 4,70E\nEYNONO 4.70\nMETPHTA E4.70\nHMEP AP.ANOO EEOOON 000021\nNPO00APANOE000N00066525\nAP1OMOEMHTPQ0YCCH19001341\n255916649460\n96088CEB42815982F60A\nCOPONOr IKH ANODEIEH - AHEH\nEYHAPIETOYME-THANKYOU",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": 83.01,
+  "ocr_time_s": 1.76,
+  "prep_time_s": 0.101,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OOPONOrIKII RIGEIH- NRPH",
+      "confidence": 64.69,
+      "bbox": [
+        96,
+        46,
+        657,
+        60
+      ]
+    },
+    {
+      "region": 2,
+      "text": "KOINDOENE ENIHEIPHEH",
+      "confidence": 83.82,
+      "bbox": [
+        164,
+        116,
+        495,
+        61
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHMOY KAIERPIANHE",
+      "confidence": 85.09,
+      "bbox": [
+        210,
+        185,
+        399,
+        56
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YVMA03NDYAANNYKIHPIO",
+      "confidence": 77.76,
+      "bbox": [
+        74,
+        255,
+        697,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EOPA QINAOENOEIREBPYOYNON125",
+      "confidence": 74.18,
+      "bbox": [
+        44,
+        311,
+        751,
+        69
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ROM-090069706 00Y-BYPONA",
+      "confidence": 85.21,
+      "bbox": [
+        136,
+        381,
+        569,
+        67
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 QPA12-37",
+      "confidence": 94.0,
+      "bbox": [
+        46,
+        468,
+        753,
+        72
+      ]
+    },
+    {
+      "region": 8,
+      "text": "DIAQOPA 2,5013,00",
+      "confidence": 82.77,
+      "bbox": [
+        38,
+        602,
+        763,
+        72
+      ]
+    },
+    {
+      "region": 9,
+      "text": "DIAQOPA 2,2013,00",
+      "confidence": 85.09,
+      "bbox": [
+        38,
+        670,
+        767,
+        77
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKOYNONO 4,70E",
+      "confidence": 88.24,
+      "bbox": [
+        40,
+        737,
+        767,
+        84
+      ]
+    },
+    {
+      "region": 11,
+      "text": "EYNONO 4.70",
+      "confidence": 84.56,
+      "bbox": [
+        30,
+        862,
+        784,
+        130
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTA E4.70",
+      "confidence": 86.2,
+      "bbox": [
+        33,
+        965,
+        778,
+        125
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP.ANOO EEOOON 000021",
+      "confidence": 77.04,
+      "bbox": [
+        42,
+        1071,
+        758,
+        74
+      ]
+    },
+    {
+      "region": 14,
+      "text": "NPO00APANOE000N00066525",
+      "confidence": 70.58,
+      "bbox": [
+        40,
+        1142,
+        757,
+        64
+      ]
+    },
+    {
+      "region": 15,
+      "text": "AP1OMOEMHTPQ0YCCH19001341",
+      "confidence": 87.16,
+      "bbox": [
+        66,
+        1210,
+        679,
+        63
+      ]
+    },
+    {
+      "region": 16,
+      "text": "255916649460",
+      "confidence": 88.34,
+      "bbox": [
+        46,
+        1283,
+        631,
+        54
+      ]
+    },
+    {
+      "region": 17,
+      "text": "96088CEB42815982F60A",
+      "confidence": 89.78,
+      "bbox": [
+        208,
+        1347,
+        467,
+        60
+      ]
+    },
+    {
+      "region": 18,
+      "text": "COPONOr IKH ANODEIEH - AHEH",
+      "confidence": 77.52,
+      "bbox": [
+        116,
+        1758,
+        607,
+        69
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EYHAPIETOYME-THANKYOU",
+      "confidence": 95.1,
+      "bbox": [
+        134,
+        1831,
+        567,
+        64
+      ]
+    }
+  ]
+}

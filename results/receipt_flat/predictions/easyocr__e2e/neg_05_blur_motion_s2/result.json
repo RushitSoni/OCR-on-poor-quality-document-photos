@@ -1,0 +1,97 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "time_s": 0.151
+  },
+  "text": "",
+  "text_raw": "TKADER Jors\nJe\nF SaALa\nDeae\n3",
+  "n_regions": 5,
+  "n_accepted": 0,
+  "n_rejected": 5,
+  "mean_conf": null,
+  "ocr_time_s": 11.681,
+  "prep_time_s": 0.151,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER Jors",
+      "confidence": 10.76,
+      "bbox": [
+        75,
+        24,
+        860,
+        116
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Je",
+      "confidence": 5.02,
+      "bbox": [
+        557,
+        293,
+        116,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "F SaALa",
+      "confidence": 0.36,
+      "bbox": [
+        261,
+        457,
+        503,
+        54
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Deae",
+      "confidence": 13.34,
+      "bbox": [
+        178,
+        1407,
+        137,
+        49
+      ]
+    },
+    {
+      "region": 5,
+      "text": "3",
+      "confidence": 37.69,
+      "bbox": [
+        811,
+        1654,
+        125,
+        55
+      ]
+    }
+  ]
+}

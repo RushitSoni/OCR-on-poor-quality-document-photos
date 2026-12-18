@@ -1,0 +1,229 @@
+{
+  "image_id": "neg_07_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        401.9,
+        64.0
+      ],
+      [
+        1251.8,
+        94.7
+      ],
+      [
+        1190.4,
+        1961.0
+      ],
+      [
+        355.8,
+        1937.9
+      ]
+    ],
+    "time_s": 0.107
+  },
+  "text": "‘HH dungfernstieg Gab lindamm 40\n\n095 Hamburg\n\n}.:DE 282311424 RECHNUNG #### 164109 n fiir Ihren Besuch!\n\nbe: uns iti Webshop: snop so lange der Vorral eicht.",
+  "text_raw": "‘HH dungfernstieg Gab\nlindamm 40\n095 Hamburg\nPAKAKARKEARE RARER\n}.:DE 282311424\nRECHNUNG ####\n164109\ne MuSt Brutto\nme O,75 10,95\nn fiir Ihren Besuch!\nMleri-Rabalt\nbe: uns iti Webshop:\nsnop\nif die erste Bestallung, nur in\nso lange der Vorral eicht.\nSeeeererererveree Crs Oeeeeseures ,\n$be6at95925¢79527d6e6b655",
+  "n_regions": 17,
+  "n_accepted": 10,
+  "n_rejected": 7,
+  "mean_conf": 75.77,
+  "ocr_time_s": 0.735,
+  "prep_time_s": 0.107,
+  "regions": [
+    {
+      "region": 1,
+      "text": "‘HH dungfernstieg Gab",
+      "confidence": 65.67,
+      "bbox": [
+        355,
+        27,
+        419,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "lindamm 40",
+      "confidence": 89.0,
+      "bbox": [
+        357,
+        151,
+        187,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "095 Hamburg",
+      "confidence": 91.0,
+      "bbox": [
+        352,
+        199,
+        210,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "PAKAKARKEARE RARER",
+      "confidence": 0.0,
+      "bbox": [
+        352,
+        248,
+        420,
+        31
+      ]
+    },
+    {
+      "region": 5,
+      "text": "}.:DE 282311424",
+      "confidence": 67.0,
+      "bbox": [
+        351,
+        293,
+        270,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "RECHNUNG ####",
+      "confidence": 68.5,
+      "bbox": [
+        357,
+        341,
+        244,
+        32
+      ]
+    },
+    {
+      "region": 7,
+      "text": "164109",
+      "confidence": 63.0,
+      "bbox": [
+        348,
+        434,
+        119,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "e MuSt Brutto",
+      "confidence": 49.0,
+      "bbox": [
+        354,
+        1026,
+        477,
+        35
+      ]
+    },
+    {
+      "region": 9,
+      "text": "me O,75 10,95",
+      "confidence": 38.33,
+      "bbox": [
+        331,
+        1073,
+        501,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "n fiir Ihren Besuch!",
+      "confidence": 90.25,
+      "bbox": [
+        335,
+        1167,
+        360,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Mleri-Rabalt",
+      "confidence": 6.0,
+      "bbox": [
+        321,
+        1514,
+        159,
+        34
+      ]
+    },
+    {
+      "region": 12,
+      "text": "be: uns iti Webshop:",
+      "confidence": 73.5,
+      "bbox": [
+        320,
+        1548,
+        245,
+        32
+      ]
+    },
+    {
+      "region": 13,
+      "text": "snop",
+      "confidence": 88.0,
+      "bbox": [
+        320,
+        1585,
+        57,
+        22
+      ]
+    },
+    {
+      "region": 14,
+      "text": "if die erste Bestallung, nur in",
+      "confidence": 40.17,
+      "bbox": [
+        319,
+        1627,
+        354,
+        27
+      ]
+    },
+    {
+      "region": 15,
+      "text": "so lange der Vorral eicht.",
+      "confidence": 61.8,
+      "bbox": [
+        316,
+        1656,
+        313,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Seeeererererveree Crs Oeeeeseures ,",
+      "confidence": 7.0,
+      "bbox": [
+        337,
+        1686,
+        467,
+        13
+      ]
+    },
+    {
+      "region": 17,
+      "text": "$be6at95925¢79527d6e6b655",
+      "confidence": 1.0,
+      "bbox": [
+        312,
+        1832,
+        349,
+        31
+      ]
+    }
+  ]
+}

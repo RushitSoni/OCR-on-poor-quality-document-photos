@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_03_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        125.4
+      ],
+      [
+        1134.1,
+        69.1
+      ],
+      [
+        1182.7,
+        1976.3
+      ],
+      [
+        358.4,
+        1963.5
+      ]
+    ],
+    "time_s": 0.103
+  },
+  "text": "QHMOY KAIZAPTANHE EAPA:OINAQENGEIAZ & BPYOYNON 120 12/09/2022 QPA: 12:37 AIAGOPA",
+  "text_raw": "QOPONOT TH ANUOEL=H ~ EHAPZH\n~ -ROTNQOENHE ENTHEIPH2H\nQHMOY KAIZAPTANHE\nYI/MA O3-KANONOYAA ANAWYRTHP IU\nEAPA:OINAQENGEIAZ & BPYOYNON 120\nAOM: 090069706 O0Y : BYPONA\n12/09/2022 QPA: 12:37\nAIAGOPA\nQTAQOPA\nMEPIKO £YNONO\nWd)",
+  "n_regions": 11,
+  "n_accepted": 4,
+  "n_rejected": 7,
+  "mean_conf": 59.5,
+  "ocr_time_s": 0.64,
+  "prep_time_s": 0.103,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QOPONOT TH ANUOEL=H ~ EHAPZH",
+      "confidence": 19.6,
+      "bbox": [
+        96,
+        46,
+        648,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ -ROTNQOENHE ENTHEIPH2H",
+      "confidence": 22.67,
+      "bbox": [
+        117,
+        117,
+        534,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KAIZAPTANHE",
+      "confidence": 64.5,
+      "bbox": [
+        213,
+        184,
+        391,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YI/MA O3-KANONOYAA ANAWYRTHP IU",
+      "confidence": 11.0,
+      "bbox": [
+        73,
+        247,
+        718,
+        72
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINAQENGEIAZ & BPYOYNON 120",
+      "confidence": 52.5,
+      "bbox": [
+        49,
+        317,
+        742,
+        51
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 O0Y : BYPONA",
+      "confidence": 37.8,
+      "bbox": [
+        142,
+        380,
+        556,
+        73
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 QPA: 12:37",
+      "confidence": 69.0,
+      "bbox": [
+        52,
+        473,
+        739,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "AIAGOPA",
+      "confidence": 52.0,
+      "bbox": [
+        48,
+        610,
+        161,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QTAQOPA",
+      "confidence": 36.0,
+      "bbox": [
+        48,
+        677,
+        161,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO £YNONO",
+      "confidence": 40.0,
+      "bbox": [
+        48,
+        745,
+        300,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Wd)",
+      "confidence": 25.0,
+      "bbox": [
+        47,
+        878,
+        300,
+        83
+      ]
+    }
+  ]
+}

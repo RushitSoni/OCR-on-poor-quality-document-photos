@@ -121,6 +121,7 @@ def gold_paths(dataset: str, image_id: str) -> tuple[Path, Path]:
 
 def load_gold(dataset: str, image_id: str) -> str | None:
     """Gold text for evaluation, or None if no gold exists yet."""
+    dataset = config.base_dataset(dataset)
     if dataset == "study5" and classify(image_id)[0] == "negative":
         return ""                       # true no-text image
     if dataset == "receipt_test":
@@ -137,6 +138,7 @@ def load_gold(dataset: str, image_id: str) -> str | None:
 
 def ensure_gold(dataset: str, items: list[Item], force: bool = False) -> dict:
     """Create (or reuse cached) VLM gold for every item."""
+    dataset = config.base_dataset(dataset)
     api_key = os.getenv("GROQ_API_KEY")
     client = None
     stats = {"cached": 0, "created": 0, "failed": 0, "stopped_daily_limit": False}

@@ -1,0 +1,130 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "time_s": 0.104
+  },
+  "text": "fs bediente Sie Hel lner 2 art tae! Prets\n\n[Page number: 233]",
+  "text_raw": "—\nfs bediente Sie Hel lner 2\nart tae! Prets\nNd\n233\noedied\nnH\neat",
+  "n_regions": 8,
+  "n_accepted": 3,
+  "n_rejected": 5,
+  "mean_conf": 63.45,
+  "ocr_time_s": 0.778,
+  "prep_time_s": 0.104,
+  "regions": [
+    {
+      "region": 1,
+      "text": "—",
+      "confidence": 61.0,
+      "bbox": [
+        30,
+        343,
+        120,
+        45
+      ]
+    },
+    {
+      "region": 2,
+      "text": "fs bediente Sie Hel lner 2",
+      "confidence": 62.67,
+      "bbox": [
+        26,
+        409,
+        303,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "art tae! Prets",
+      "confidence": 73.67,
+      "bbox": [
+        25,
+        456,
+        437,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Nd",
+      "confidence": 30.0,
+      "bbox": [
+        404,
+        509,
+        83,
+        22
+      ]
+    },
+    {
+      "region": 5,
+      "text": "233",
+      "confidence": 54.0,
+      "bbox": [
+        402,
+        747,
+        84,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "oedied",
+      "confidence": 0.0,
+      "bbox": [
+        417,
+        815,
+        69,
+        44
+      ]
+    },
+    {
+      "region": 7,
+      "text": "nH",
+      "confidence": 20.0,
+      "bbox": [
+        389,
+        867,
+        73,
+        45
+      ]
+    },
+    {
+      "region": 8,
+      "text": "eat",
+      "confidence": 23.0,
+      "bbox": [
+        238,
+        936,
+        212,
+        71
+      ]
+    }
+  ]
+}

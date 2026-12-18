@@ -1,0 +1,196 @@
+{
+  "image_id": "neg_09_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.965,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        58.9
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "time_s": 0.114
+  },
+  "text": "loseohstrasse44-46 04177Lolpzig Gaststatte Rechnung=NF61461 Es bediente sie Keliner AFEAKe1 Preis ATVARTOFFELR 91,00 OINESS 10140\n\n033 10,50\n\nRAEDAveFS 150 SUMME EUR 221,30 BAR=1ahtung 310.356wedershien @36se=pde 18g116h ge6ffnet 1",
+  "text_raw": "loseohstrasse44-46\n04177Lolpzig\nGaststatte\nRechnung=NF61461\nEs bediente sie Keliner\nAFEAKe1 Preis\nATVARTOFFELR 91,00\nOINESS 10140\n033 10,50\nRAEDAveFS 150\nSUMME EUR 221,30\nBAR=1ahtung\n310.356wedershien\n@36se=pde 18g116h ge6ffnet 1",
+  "n_regions": 14,
+  "n_accepted": 14,
+  "n_rejected": 0,
+  "mean_conf": 71.28,
+  "ocr_time_s": 1.835,
+  "prep_time_s": 0.114,
+  "regions": [
+    {
+      "region": 1,
+      "text": "loseohstrasse44-46",
+      "confidence": 74.83,
+      "bbox": [
+        35,
+        122,
+        251,
+        50
+      ]
+    },
+    {
+      "region": 2,
+      "text": "04177Lolpzig",
+      "confidence": 76.51,
+      "bbox": [
+        31,
+        172,
+        160,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Gaststatte",
+      "confidence": 63.22,
+      "bbox": [
+        29,
+        216,
+        124,
+        35
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Rechnung=NF61461",
+      "confidence": 79.04,
+      "bbox": [
+        25,
+        285,
+        222,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Es bediente sie Keliner",
+      "confidence": 76.23,
+      "bbox": [
+        27,
+        405,
+        305,
+        34
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AFEAKe1 Preis",
+      "confidence": 72.62,
+      "bbox": [
+        29,
+        453,
+        438,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ATVARTOFFELR 91,00",
+      "confidence": 66.05,
+      "bbox": [
+        85,
+        501,
+        405,
+        36
+      ]
+    },
+    {
+      "region": 8,
+      "text": "OINESS 10140",
+      "confidence": 82.13,
+      "bbox": [
+        131,
+        641,
+        352,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "033 10,50",
+      "confidence": 66.76,
+      "bbox": [
+        114,
+        685,
+        380,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "RAEDAveFS 150",
+      "confidence": 69.97,
+      "bbox": [
+        30,
+        805,
+        462,
+        41
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SUMME EUR 221,30",
+      "confidence": 87.7,
+      "bbox": [
+        27,
+        856,
+        444,
+        64
+      ]
+    },
+    {
+      "region": 12,
+      "text": "BAR=1ahtung",
+      "confidence": 69.43,
+      "bbox": [
+        25,
+        1020,
+        143,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "310.356wedershien",
+      "confidence": 55.89,
+      "bbox": [
+        22,
+        1132,
+        402,
+        73
+      ]
+    },
+    {
+      "region": 14,
+      "text": "@36se=pde 18g116h ge6ffnet 1",
+      "confidence": 57.49,
+      "bbox": [
+        39,
+        1192,
+        448,
+        35
+      ]
+    }
+  ]
+}

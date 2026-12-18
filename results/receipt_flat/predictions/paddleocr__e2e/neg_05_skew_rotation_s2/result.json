@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        542.7,
+        112.6
+      ],
+      [
+        1392.6,
+        330.2
+      ],
+      [
+        934.4,
+        2007.0
+      ],
+      [
+        102.4,
+        1771.5
+      ]
+    ],
+    "time_s": 0.092
+  },
+  "text": "TRADER JOE'S\n\n00 Front Street\n\nSanta Cru?,CA 95060 Store #0193 -831-425-0140 OPEN8:CAM TO 9:OOPM DAILY ALE TRANSACTION WRAP ORG STHWEST CHICK $5.99 CUT FRUITFUL MEDLEY 160 $3.99 Items in Transaction:2 Balance to pay $9.98 MasterCard $9.98 PAYMENI CAE PURCHASE IRANSACON CL STOMER COPY DEBIT MASTERCARD ***********4702 Type:CONTACTLESS Auth Code: N64K4H MID *******1313 TID: **6000 TOTAL. PURCHASE $9.98 Please retain for your records NNatalie STORE TILI. TRANS. DATE\n\n0193 2 393512 09-01-2316:56\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S w.traderjoes.Comn",
+  "text_raw": "TRADER JOE'S\n00 Front Street\nSanta Cru?,CA 95060\nStore #0193 -831-425-0140\nOPEN8:CAM TO 9:OOPM DAILY\nALE TRANSACTION\nWRAP ORG STHWEST CHICK $5.99\nCUT FRUITFUL MEDLEY 160 $3.99\nItems in Transaction:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENI CAE PURCHASE IRANSACON\nCL STOMER COPY\nDEBIT MASTERCARD ***********4702\nType:CONTACTLESS Auth Code: N64K4H\nMID *******1313 TID: **6000\nTOTAL. PURCHASE $9.98\nPlease retain for your records\nNNatalie\nSTORE TILI. TRANS. DATE\n0193 2 393512 09-01-2316:56\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nw.traderjoes.Comn",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 93.41,
+  "ocr_time_s": 2.277,
+  "prep_time_s": 0.092,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 89.29,
+      "bbox": [
+        61,
+        26,
+        775,
+        86
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 95.03,
+      "bbox": [
+        286,
+        262,
+        318,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?,CA 95060",
+      "confidence": 95.63,
+      "bbox": [
+        124,
+        302,
+        555,
+        38
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 -831-425-0140",
+      "confidence": 95.71,
+      "bbox": [
+        188,
+        340,
+        517,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN8:CAM TO 9:OOPM DAILY",
+      "confidence": 82.27,
+      "bbox": [
+        150,
+        424,
+        527,
+        31
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALE TRANSACTION",
+      "confidence": 97.42,
+      "bbox": [
+        286,
+        499,
+        323,
+        41
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG STHWEST CHICK $5.99",
+      "confidence": 95.27,
+      "bbox": [
+        68,
+        618,
+        792,
+        40
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 160 $3.99",
+      "confidence": 94.48,
+      "bbox": [
+        66,
+        652,
+        798,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 95.53,
+      "bbox": [
+        30,
+        741,
+        431,
+        36
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 96.5,
+      "bbox": [
+        25,
+        773,
+        838,
+        50
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 97.34,
+      "bbox": [
+        26,
+        816,
+        838,
+        46
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENI CAE PURCHASE IRANSACON",
+      "confidence": 89.69,
+      "bbox": [
+        89,
+        937,
+        649,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 93.81,
+      "bbox": [
+        258,
+        975,
+        265,
+        42
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCARD ***********4702",
+      "confidence": 82.99,
+      "bbox": [
+        28,
+        1055,
+        828,
+        37
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type:CONTACTLESS Auth Code: N64K4H",
+      "confidence": 95.83,
+      "bbox": [
+        26,
+        1094,
+        834,
+        40
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID *******1313 TID: **6000",
+      "confidence": 91.11,
+      "bbox": [
+        26,
+        1132,
+        830,
+        42
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL. PURCHASE $9.98",
+      "confidence": 96.32,
+      "bbox": [
+        30,
+        1169,
+        834,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please retain for your records",
+      "confidence": 95.3,
+      "bbox": [
+        148,
+        1293,
+        588,
+        37
+      ]
+    },
+    {
+      "region": 19,
+      "text": "NNatalie",
+      "confidence": 98.87,
+      "bbox": [
+        24,
+        1451,
+        201,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TILI. TRANS. DATE",
+      "confidence": 95.84,
+      "bbox": [
+        41,
+        1481,
+        603,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 2 393512 09-01-2316:56",
+      "confidence": 93.91,
+      "bbox": [
+        63,
+        1522,
+        775,
+        53
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 93.02,
+      "bbox": [
+        205,
+        1606,
+        491,
+        38
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 95.56,
+      "bbox": [
+        328,
+        1644,
+        243,
+        43
+      ]
+    },
+    {
+      "region": 24,
+      "text": "w.traderjoes.Comn",
+      "confidence": 85.12,
+      "bbox": [
+        269,
+        1690,
+        360,
+        37
+      ]
+    }
+  ]
+}

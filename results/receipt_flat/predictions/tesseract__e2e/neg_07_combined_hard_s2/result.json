@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_07_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.91,
+    "method": "edges",
+    "corners": [
+      [
+        148.5,
+        348.2
+      ],
+      [
+        1001.0,
+        0.0
+      ],
+      [
+        1372.2,
+        1845.8
+      ],
+      [
+        681.0,
+        1884.2
+      ]
+    ],
+    "time_s": 0.099
+  },
+  "text": "dean and david HH Jungfemnstieg Gxbl Ballindamm 40\n\n20095 Hamburg\n\nUst.-Id.:DE 282311424 Rechnungsnummer: 164109 Rechnungsdatum: 20.02.2019 19:03: Ausrufnummer : 295 Pagernunner' 6 Es bediente Sie Alisa",
+  "text_raw": "dean and david HH Jungfemnstieg Gxbl\nBallindamm 40\n20095 Hamburg\nHORAK RRA A RAR AAA ARR\nUst.-Id.:DE 282311424\nRechnungsnummer: 164109\nRechnungsdatum: 20.02.2019 19:03:\nAusrufnummer : 295\nPagernunner' 6\nEs bediente Sie Alisa\n|",
+  "n_regions": 11,
+  "n_accepted": 9,
+  "n_rejected": 2,
+  "mean_conf": 84.14,
+  "ocr_time_s": 0.821,
+  "prep_time_s": 0.099,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfemnstieg Gxbl",
+      "confidence": 71.83,
+      "bbox": [
+        97,
+        0,
+        739,
+        112
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindamm 40",
+      "confidence": 92.0,
+      "bbox": [
+        321,
+        149,
+        266,
+        40
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 95.0,
+      "bbox": [
+        342,
+        196,
+        265,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "HORAK RRA A RAR AAA ARR",
+      "confidence": 21.67,
+      "bbox": [
+        98,
+        234,
+        735,
+        53
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.:DE 282311424",
+      "confidence": 79.5,
+      "bbox": [
+        240,
+        289,
+        430,
+        43
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 91.5,
+      "bbox": [
+        38,
+        433,
+        467,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsdatum: 20.02.2019 19:03:",
+      "confidence": 93.33,
+      "bbox": [
+        38,
+        478,
+        668,
+        48
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ausrufnummer : 295",
+      "confidence": 88.33,
+      "bbox": [
+        38,
+        574,
+        488,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Pagernunner' 6",
+      "confidence": 52.0,
+      "bbox": [
+        38,
+        624,
+        447,
+        83
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Es bediente Sie Alisa",
+      "confidence": 93.75,
+      "bbox": [
+        40,
+        699,
+        424,
+        41
+      ]
+    },
+    {
+      "region": 11,
+      "text": "|",
+      "confidence": 75.0,
+      "bbox": [
+        1,
+        755,
+        2,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "image_id": "neg_07_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "unsaturated",
+    "corners": [
+      [
+        166.8,
+        25.4
+      ],
+      [
+        530.3,
+        34.4
+      ],
+      [
+        510.5,
+        832.0
+      ],
+      [
+        147.1,
+        823.1
+      ]
+    ],
+    "time_s": 0.09
+  },
+  "text": "dean and david HH ungfernstieg Gath Ballindamm 40\n\n20095 Hamburg\n\nUst.-Id.:DE 282311424 Rechnungsnummer; 164109 Rechnungsdatum: 20.02.2019 19:03:24 Ausrufnunmer : 295 Pagernumner 6 Es bediente Sie Alisa 1x Lachs Avocado Bow) Brutto Steuersatz Netto MuSt 19% Mast 9,20 1,75 10,95 Wir danken fr Thren Besuch!\n\nSTART YOUR YEAR RIT Bulli big 30.03.19 ur de",
+  "text_raw": "dean and david HH ungfernstieg Gath\nBallindamm 40\n20095 Hamburg\nEEA EE RES ACEE ER OO\nUst.-Id.:DE 282311424\nRechnungsnummer; 164109\nRechnungsdatum: 20.02.2019 19:03:24\nAusrufnunmer : 295\nPagernumner 6\nEs bediente Sie Alisa\n1x Lachs Avocado Bow)\nBrutto\nSteuersatz Netto MuSt\n19% Mast 9,20 1,75 10,95\nWir danken fr Thren Besuch!\nSTART YOUR\nYEAR RIT\ndavid. de/snep\nBulli big 30.03.19 ur de\nnliaethop\nd9cat 7Bbe6af95925c79527d6e6D655.",
+  "n_regions": 21,
+  "n_accepted": 17,
+  "n_rejected": 4,
+  "mean_conf": 75.42,
+  "ocr_time_s": 0.443,
+  "prep_time_s": 0.09,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH ungfernstieg Gath",
+      "confidence": 83.67,
+      "bbox": [
+        40,
+        16,
+        289,
+        34
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindamm 40",
+      "confidence": 80.0,
+      "bbox": [
+        128,
+        69,
+        104,
+        15
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 88.0,
+      "bbox": [
+        136,
+        89,
+        104,
+        17
+      ]
+    },
+    {
+      "region": 4,
+      "text": "EEA EE RES ACEE ER OO",
+      "confidence": 6.0,
+      "bbox": [
+        40,
+        101,
+        288,
+        31
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.:DE 282311424",
+      "confidence": 50.0,
+      "bbox": [
+        96,
+        129,
+        168,
+        15
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnungsnummer; 164109",
+      "confidence": 74.5,
+      "bbox": [
+        16,
+        189,
+        183,
+        17
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsdatum: 20.02.2019 19:03:24",
+      "confidence": 93.33,
+      "bbox": [
+        16,
+        209,
+        280,
+        17
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ausrufnunmer : 295",
+      "confidence": 59.67,
+      "bbox": [
+        16,
+        249,
+        192,
+        15
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Pagernumner 6",
+      "confidence": 60.0,
+      "bbox": [
+        16,
+        266,
+        175,
+        42
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Es bediente Sie Alisa",
+      "confidence": 73.75,
+      "bbox": [
+        16,
+        301,
+        167,
+        30
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1x Lachs Avocado Bow)",
+      "confidence": 78.5,
+      "bbox": [
+        34,
+        329,
+        180,
+        28
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Brutto",
+      "confidence": 65.0,
+      "bbox": [
+        303,
+        430,
+        47,
+        25
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Steuersatz Netto MuSt",
+      "confidence": 89.0,
+      "bbox": [
+        16,
+        437,
+        238,
+        28
+      ]
+    },
+    {
+      "region": 14,
+      "text": "19% Mast 9,20 1,75 10,95",
+      "confidence": 87.0,
+      "bbox": [
+        26,
+        457,
+        324,
+        28
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Wir danken fr Thren Besuch!",
+      "confidence": 77.2,
+      "bbox": [
+        72,
+        500,
+        221,
+        15
+      ]
+    },
+    {
+      "region": 16,
+      "text": "START YOUR",
+      "confidence": 95.5,
+      "bbox": [
+        46,
+        553,
+        149,
+        39
+      ]
+    },
+    {
+      "region": 17,
+      "text": "YEAR RIT",
+      "confidence": 75.5,
+      "bbox": [
+        46,
+        596,
+        151,
+        71
+      ]
+    },
+    {
+      "region": 18,
+      "text": "david. de/snep",
+      "confidence": 10.5,
+      "bbox": [
+        89,
+        672,
+        71,
+        11
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Bulli big 30.03.19 ur de",
+      "confidence": 51.6,
+      "bbox": [
+        36,
+        692,
+        122,
+        12
+      ]
+    },
+    {
+      "region": 20,
+      "text": "nliaethop",
+      "confidence": 0.0,
+      "bbox": [
+        35,
+        705,
+        55,
+        11
+      ]
+    },
+    {
+      "region": 21,
+      "text": "d9cat 7Bbe6af95925c79527d6e6D655.",
+      "confidence": 2.5,
+      "bbox": [
+        88,
+        778,
+        189,
+        12
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "image_id": "neg_01_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        317.4,
+        105.0
+      ],
+      [
+        1198.1,
+        94.7
+      ],
+      [
+        1193.0,
+        1994.2
+      ],
+      [
+        281.6,
+        1968.6
+      ]
+    ],
+    "time_s": 0.098
+  },
+  "text": "WHOLE FOODS MARKET Pasadena 626-351-5994\n\n3751 E Foothill Blvd\n\nPasadena, CA 91107 OPPY COTTON CANDY GRAPES ANNIE WHT CHDR MAC CHEESE ANNIE CLASSIC MAC CHEESE TER SWEET APL CINNA CHIPS Subtotal: Net Sales: Total: Sold Items: Paid: MasterCard *5562 $13.16 Chip Card:DEBIT MASTERCARD Chip Card AID:A0000000041010",
+  "text_raw": "WHOLE\nFOODS\nMARKET\nPasadena 626-351-5994\nRi\n3751 E Foothill Blvd\nPasadena, CA 91107\nOPPY COTTON CANDY GRAPES\nANNIE WHT CHDR MAC CHEESE\nANNIE CLASSIC MAC CHEESE\nTER SWEET APL CINNA CHIPS\nSubtotal:\nNet Sales:\nTotal:\nSold Items:\nPaid:\nMasterCard *5562 $13.16\nChip Card:DEBIT MASTERCARD\nChip Card AID:A0000000041010\nCO al All foturhs te a receipt.",
+  "n_regions": 20,
+  "n_accepted": 18,
+  "n_rejected": 2,
+  "mean_conf": 91.82,
+  "ocr_time_s": 0.8,
+  "prep_time_s": 0.098,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 96.0,
+      "bbox": [
+        85,
+        19,
+        385,
+        132
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS",
+      "confidence": 96.0,
+      "bbox": [
+        509,
+        67,
+        350,
+        86
+      ]
+    },
+    {
+      "region": 3,
+      "text": "MARKET",
+      "confidence": 95.0,
+      "bbox": [
+        299,
+        174,
+        351,
+        43
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Pasadena 626-351-5994",
+      "confidence": 95.5,
+      "bbox": [
+        195,
+        268,
+        516,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ri",
+      "confidence": 24.0,
+      "bbox": [
+        362,
+        270,
+        80,
+        80
+      ]
+    },
+    {
+      "region": 6,
+      "text": "3751 E Foothill Blvd",
+      "confidence": 88.0,
+      "bbox": [
+        257,
+        307,
+        410,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Pasadena, CA 91107",
+      "confidence": 96.0,
+      "bbox": [
+        277,
+        356,
+        371,
+        41
+      ]
+    },
+    {
+      "region": 8,
+      "text": "OPPY COTTON CANDY GRAPES",
+      "confidence": 94.5,
+      "bbox": [
+        30,
+        399,
+        493,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ANNIE WHT CHDR MAC CHEESE",
+      "confidence": 93.8,
+      "bbox": [
+        29,
+        442,
+        514,
+        38
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ANNIE CLASSIC MAC CHEESE",
+      "confidence": 95.75,
+      "bbox": [
+        29,
+        485,
+        493,
+        39
+      ]
+    },
+    {
+      "region": 11,
+      "text": "TER SWEET APL CINNA CHIPS",
+      "confidence": 93.4,
+      "bbox": [
+        30,
+        529,
+        513,
+        38
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Subtotal:",
+      "confidence": 74.0,
+      "bbox": [
+        235,
+        573,
+        179,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Net Sales:",
+      "confidence": 95.5,
+      "bbox": [
+        237,
+        616,
+        196,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Total:",
+      "confidence": 96.0,
+      "bbox": [
+        319,
+        660,
+        116,
+        37
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Sold Items:",
+      "confidence": 96.0,
+      "bbox": [
+        317,
+        702,
+        222,
+        37
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Paid:",
+      "confidence": 96.0,
+      "bbox": [
+        234,
+        745,
+        97,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MasterCard *5562 $13.16",
+      "confidence": 88.33,
+      "bbox": [
+        234,
+        789,
+        597,
+        42
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Chip Card:DEBIT MASTERCARD",
+      "confidence": 94.0,
+      "bbox": [
+        276,
+        832,
+        535,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Chip Card AID:A0000000041010",
+      "confidence": 69.0,
+      "bbox": [
+        276,
+        874,
+        576,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "CO al All foturhs te a receipt.",
+      "confidence": 47.71,
+      "bbox": [
+        65,
+        938,
+        799,
+        86
+      ]
+    }
+  ]
+}

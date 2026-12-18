@@ -1,0 +1,240 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "time_s": 0.104
+  },
+  "text": "KOINOOENE ENIHEIPHEH OHDY KARIEAPIANIE YIVNA 03-NNONOYIA ANNPYKIHPIO EOPR:OINROENEIREBPYOYNON125 ROM-090069706 00Y-BYPONA 12/09/2022 OPA: 12-37 QIAOOPA 2,5013,00 OIAOOPA 2,20 13,00 MEPIKO EYNONO 4,70E ZYNOO E 4.70 METPHTA E 4.70 HMEPAP.A000EZ00ON. 120000 IP000PH000E200ON00066525 AP1BMOEMHTPQ0Y.CCH19001341 IHZ：202F2559FE166495E460 1092365182683388096 HEHU-HE130OUHHHIJOUOSO0 EYHAPIETOYNE-THANKYOU",
+  "text_raw": "KOINOOENE ENIHEIPHEH\nOHDY KARIEAPIANIE\nYIVNA 03-NNONOYIA ANNPYKIHPIO\nEOPR:OINROENEIREBPYOYNON125\nROM-090069706 00Y-BYPONA\n12/09/2022 OPA: 12-37\nQIAOOPA 2,5013,00\nOIAOOPA 2,20 13,00\nMEPIKO EYNONO 4,70E\nZYNOO E 4.70\nMETPHTA E 4.70\nHMEPAP.A000EZ00ON. 120000\nIP000PH000E200ON00066525\nAP1BMOEMHTPQ0Y.CCH19001341\nIHZ：202F2559FE166495E460\n1092365182683388096\nHEHU-HE130OUHHHIJOUOSO0\nEYHAPIETOYNE-THANKYOU",
+  "n_regions": 18,
+  "n_accepted": 18,
+  "n_rejected": 0,
+  "mean_conf": 75.31,
+  "ocr_time_s": 1.881,
+  "prep_time_s": 0.104,
+  "regions": [
+    {
+      "region": 1,
+      "text": "KOINOOENE ENIHEIPHEH",
+      "confidence": 75.97,
+      "bbox": [
+        158,
+        114,
+        505,
+        67
+      ]
+    },
+    {
+      "region": 2,
+      "text": "OHDY KARIEAPIANIE",
+      "confidence": 71.9,
+      "bbox": [
+        207,
+        181,
+        404,
+        66
+      ]
+    },
+    {
+      "region": 3,
+      "text": "YIVNA 03-NNONOYIA ANNPYKIHPIO",
+      "confidence": 75.0,
+      "bbox": [
+        68,
+        249,
+        711,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "EOPR:OINROENEIREBPYOYNON125",
+      "confidence": 77.84,
+      "bbox": [
+        38,
+        311,
+        766,
+        78
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ROM-090069706 00Y-BYPONA",
+      "confidence": 85.05,
+      "bbox": [
+        134,
+        383,
+        575,
+        71
+      ]
+    },
+    {
+      "region": 6,
+      "text": "12/09/2022 OPA: 12-37",
+      "confidence": 85.75,
+      "bbox": [
+        44,
+        468,
+        754,
+        77
+      ]
+    },
+    {
+      "region": 7,
+      "text": "QIAOOPA 2,5013,00",
+      "confidence": 75.55,
+      "bbox": [
+        37,
+        597,
+        765,
+        81
+      ]
+    },
+    {
+      "region": 8,
+      "text": "OIAOOPA 2,20 13,00",
+      "confidence": 76.66,
+      "bbox": [
+        38,
+        668,
+        767,
+        87
+      ]
+    },
+    {
+      "region": 9,
+      "text": "MEPIKO EYNONO 4,70E",
+      "confidence": 74.52,
+      "bbox": [
+        40,
+        742,
+        766,
+        79
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ZYNOO E 4.70",
+      "confidence": 60.09,
+      "bbox": [
+        34,
+        867,
+        779,
+        119
+      ]
+    },
+    {
+      "region": 11,
+      "text": "METPHTA E 4.70",
+      "confidence": 78.32,
+      "bbox": [
+        33,
+        971,
+        781,
+        116
+      ]
+    },
+    {
+      "region": 12,
+      "text": "HMEPAP.A000EZ00ON. 120000",
+      "confidence": 70.81,
+      "bbox": [
+        35,
+        1071,
+        767,
+        74
+      ]
+    },
+    {
+      "region": 13,
+      "text": "IP000PH000E200ON00066525",
+      "confidence": 82.88,
+      "bbox": [
+        35,
+        1139,
+        767,
+        72
+      ]
+    },
+    {
+      "region": 14,
+      "text": "AP1BMOEMHTPQ0Y.CCH19001341",
+      "confidence": 83.36,
+      "bbox": [
+        59,
+        1205,
+        692,
+        75
+      ]
+    },
+    {
+      "region": 15,
+      "text": "IHZ：202F2559FE166495E460",
+      "confidence": 78.74,
+      "bbox": [
+        38,
+        1279,
+        647,
+        69
+      ]
+    },
+    {
+      "region": 16,
+      "text": "1092365182683388096",
+      "confidence": 70.1,
+      "bbox": [
+        205,
+        1346,
+        478,
+        69
+      ]
+    },
+    {
+      "region": 17,
+      "text": "HEHU-HE130OUHHHIJOUOSO0",
+      "confidence": 51.81,
+      "bbox": [
+        112,
+        1764,
+        615,
+        67
+      ]
+    },
+    {
+      "region": 18,
+      "text": "EYHAPIETOYNE-THANKYOU",
+      "confidence": 81.28,
+      "bbox": [
+        133,
+        1836,
+        573,
+        65
+      ]
+    }
+  ]
+}

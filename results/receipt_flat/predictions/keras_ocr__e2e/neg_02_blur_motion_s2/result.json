@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "time_s": 0.109
+  },
+  "text": "whole foods nsnes to s e s ee se sons roeos se oats sis soes s s",
+  "text_raw": "whole\nfoods\nnsnes\nto\ns e s\nee\nse sons\nroeos se\noats sis soes\ns s",
+  "n_regions": 10,
+  "n_accepted": 10,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 6.943,
+  "prep_time_s": 0.109,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole",
+      "confidence": null,
+      "bbox": [
+        127,
+        43,
+        284,
+        84
+      ]
+    },
+    {
+      "region": 2,
+      "text": "foods",
+      "confidence": null,
+      "bbox": [
+        132,
+        125,
+        291,
+        78
+      ]
+    },
+    {
+      "region": 3,
+      "text": "nsnes",
+      "confidence": null,
+      "bbox": [
+        165,
+        204,
+        198,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "to",
+      "confidence": null,
+      "bbox": [
+        319,
+        421,
+        39,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "s e s",
+      "confidence": null,
+      "bbox": [
+        246,
+        494,
+        178,
+        26
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ee",
+      "confidence": null,
+      "bbox": [
+        301,
+        903,
+        169,
+        246
+      ]
+    },
+    {
+      "region": 7,
+      "text": "se sons",
+      "confidence": null,
+      "bbox": [
+        20,
+        1181,
+        127,
+        26
+      ]
+    },
+    {
+      "region": 8,
+      "text": "roeos se",
+      "confidence": null,
+      "bbox": [
+        133,
+        1208,
+        210,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "oats sis soes",
+      "confidence": null,
+      "bbox": [
+        31,
+        1844,
+        383,
+        27
+      ]
+    },
+    {
+      "region": 10,
+      "text": "s s",
+      "confidence": null,
+      "bbox": [
+        190,
+        1874,
+        107,
+        16
+      ]
+    }
+  ]
+}

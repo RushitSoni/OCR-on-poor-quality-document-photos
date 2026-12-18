@@ -1,0 +1,328 @@
+{
+  "image_id": "neg_01_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.871,
+    "method": "edges",
+    "corners": [
+      [
+        161.3,
+        217.6
+      ],
+      [
+        883.2,
+        169.0
+      ],
+      [
+        1418.2,
+        1694.7
+      ],
+      [
+        519.7,
+        2045.4
+      ]
+    ],
+    "time_s": 0.107
+  },
+  "text": "Card:DEBIT MASTERCARD Card AID:40000000041010 urns require a receipt.\n\ntens purchased after dditional information it wim.com/returns.\n\nve at Whole Foods Market, pping, Video, Music & more amazon.com/Pr imeSav ings at Whole Foods Market on Prime Rewards Visa.\n\n+t amazon.com/wfmvisa SHOPPING EXPERIENCE?\n\nA $250 GIFT CARD\n\n7 a a 1 07:41 PM\n\ning at Whole Foods Market ‘oodsMarket .com",
+  "text_raw": "oid\nOwows\nto 4\nPAA\neid = #5562 ~=—s $13.16\nCard:DEBIT MASTERCARD\nCard AID:40000000041010\nurns require a receipt.\ntens purchased after\ndditional information\nit wim.com/returns.\nKARA RRERAER EERE AEE\nve at Whole Foods Market,\npping, Video, Music & more\namazon.com/Pr imeSav ings\nat Whole Foods Market\non Prime Rewards Visa.\n+t amazon.com/wfmvisa\nAKA AK AAKAEAEEEE EK\nSHOPPING EXPERIENCE?\nww. wfm.com/feedback\nA $250 GIFT CARD\n7 a a 1 07:41 PM\nma\ning at Whole Foods Market\n‘oodsMarket .com",
+  "n_regions": 26,
+  "n_accepted": 17,
+  "n_rejected": 9,
+  "mean_conf": 85.28,
+  "ocr_time_s": 1.146,
+  "prep_time_s": 0.107,
+  "regions": [
+    {
+      "region": 1,
+      "text": "oid",
+      "confidence": 39.0,
+      "bbox": [
+        800,
+        403,
+        33,
+        84
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Owows",
+      "confidence": 0.0,
+      "bbox": [
+        813,
+        403,
+        52,
+        153
+      ]
+    },
+    {
+      "region": 3,
+      "text": "to 4",
+      "confidence": 39.0,
+      "bbox": [
+        795,
+        403,
+        50,
+        288
+      ]
+    },
+    {
+      "region": 4,
+      "text": "PAA",
+      "confidence": 0.0,
+      "bbox": [
+        835,
+        594,
+        22,
+        139
+      ]
+    },
+    {
+      "region": 5,
+      "text": "eid = #5562 ~=—s $13.16",
+      "confidence": 27.8,
+      "bbox": [
+        402,
+        778,
+        474,
+        57
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Card:DEBIT MASTERCARD",
+      "confidence": 93.5,
+      "bbox": [
+        402,
+        824,
+        453,
+        40
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Card AID:40000000041010",
+      "confidence": 78.0,
+      "bbox": [
+        403,
+        866,
+        495,
+        49
+      ]
+    },
+    {
+      "region": 8,
+      "text": "urns require a receipt.",
+      "confidence": 95.0,
+      "bbox": [
+        421,
+        928,
+        489,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "tens purchased after",
+      "confidence": 94.0,
+      "bbox": [
+        443,
+        970,
+        429,
+        43
+      ]
+    },
+    {
+      "region": 10,
+      "text": "dditional information",
+      "confidence": 93.5,
+      "bbox": [
+        421,
+        1013,
+        452,
+        40
+      ]
+    },
+    {
+      "region": 11,
+      "text": "it wim.com/returns.",
+      "confidence": 68.5,
+      "bbox": [
+        403,
+        1055,
+        401,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "KARA RRERAER EERE AEE",
+      "confidence": 0.0,
+      "bbox": [
+        411,
+        1087,
+        409,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ve at Whole Foods Market,",
+      "confidence": 95.8,
+      "bbox": [
+        399,
+        1146,
+        533,
+        49
+      ]
+    },
+    {
+      "region": 14,
+      "text": "pping, Video, Music & more",
+      "confidence": 93.6,
+      "bbox": [
+        387,
+        1190,
+        562,
+        45
+      ]
+    },
+    {
+      "region": 15,
+      "text": "amazon.com/Pr imeSav ings",
+      "confidence": 71.33,
+      "bbox": [
+        399,
+        1231,
+        497,
+        42
+      ]
+    },
+    {
+      "region": 16,
+      "text": "at Whole Foods Market",
+      "confidence": 95.75,
+      "bbox": [
+        398,
+        1282,
+        454,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "on Prime Rewards Visa.",
+      "confidence": 95.75,
+      "bbox": [
+        399,
+        1325,
+        472,
+        43
+      ]
+    },
+    {
+      "region": 18,
+      "text": "+t amazon.com/wfmvisa",
+      "confidence": 61.0,
+      "bbox": [
+        410,
+        1366,
+        433,
+        43
+      ]
+    },
+    {
+      "region": 19,
+      "text": "AKA AK AAKAEAEEEE EK",
+      "confidence": 4.5,
+      "bbox": [
+        399,
+        1411,
+        416,
+        53
+      ]
+    },
+    {
+      "region": 20,
+      "text": "SHOPPING EXPERIENCE?",
+      "confidence": 78.0,
+      "bbox": [
+        407,
+        1460,
+        446,
+        43
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ww. wfm.com/feedback",
+      "confidence": 40.5,
+      "bbox": [
+        407,
+        1498,
+        456,
+        54
+      ]
+    },
+    {
+      "region": 22,
+      "text": "A $250 GIFT CARD",
+      "confidence": 95.75,
+      "bbox": [
+        607,
+        1541,
+        343,
+        45
+      ]
+    },
+    {
+      "region": 23,
+      "text": "7 a a 1 07:41 PM",
+      "confidence": 63.33,
+      "bbox": [
+        412,
+        1549,
+        389,
+        85
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ma",
+      "confidence": 31.0,
+      "bbox": [
+        393,
+        1591,
+        429,
+        187
+      ]
+    },
+    {
+      "region": 25,
+      "text": "ing at Whole Foods Market",
+      "confidence": 96.0,
+      "bbox": [
+        407,
+        1767,
+        531,
+        53
+      ]
+    },
+    {
+      "region": 26,
+      "text": "‘oodsMarket .com",
+      "confidence": 81.0,
+      "bbox": [
+        411,
+        1817,
+        304,
+        42
+      ]
+    }
+  ]
+}

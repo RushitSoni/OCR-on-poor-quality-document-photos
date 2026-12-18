@@ -1,0 +1,130 @@
+{
+  "image_id": "neg_08_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.996,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1111.0,
+        1973.8
+      ],
+      [
+        465.9,
+        1981.4
+      ]
+    ],
+    "time_s": 0.187
+  },
+  "text": "ae STARBUCKS Jordan Road\n\n1 ColdBrew:v $44.0\n\n1 Blueberry Muffin\n\n$20.0\n\n1 Not Hot $0.0\n\n1 Dine In $0.0",
+  "text_raw": "ae STARBUCKS\nJordan Road\n1 ColdBrew:v $44.0\n1 Blueberry Muffin\n$20.0\n1 Not Hot $0.0\n1 Dine In $0.0\ndite",
+  "n_regions": 8,
+  "n_accepted": 7,
+  "n_rejected": 1,
+  "mean_conf": 88.57,
+  "ocr_time_s": 0.713,
+  "prep_time_s": 0.187,
+  "regions": [
+    {
+      "region": 1,
+      "text": "ae STARBUCKS",
+      "confidence": 73.5,
+      "bbox": [
+        28,
+        32,
+        601,
+        154
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        245,
+        185,
+        154,
+        26
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:v $44.0",
+      "confidence": 89.33,
+      "bbox": [
+        24,
+        252,
+        610,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 86.67,
+      "bbox": [
+        24,
+        355,
+        526,
+        53
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        499,
+        423,
+        135,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Not Hot $0.0",
+      "confidence": 91.75,
+      "bbox": [
+        81,
+        490,
+        553,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 87.75,
+      "bbox": [
+        80,
+        558,
+        554,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "dite",
+      "confidence": 10.0,
+      "bbox": [
+        277,
+        693,
+        149,
+        28
+      ]
+    }
+  ]
+}

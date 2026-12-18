@@ -1,0 +1,251 @@
+{
+  "image_id": "neg_06_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.984,
+    "method": "edges",
+    "corners": [
+      [
+        148.5,
+        212.5
+      ],
+      [
+        983.0,
+        145.9
+      ],
+      [
+        1295.4,
+        1735.7
+      ],
+      [
+        747.5,
+        2030.1
+      ]
+    ],
+    "time_s": 0.116
+  },
+  "text": "Pho Viet UG & Co. KG Restaurant & Bar Katharinenstr.15\n\n04109 Leipzig\n\nTelefon:0341-99 39 1747 Fax.: 0341-99 39 1748 St.Nr.: 231/161/23606 Rechnung Nr. 51854 Tisch #24 V9 Nem cuon chay dau phu 6,90 R11 Bo xao sa ot 18,90 | 30,60 Euro | 28,14 Euro 4,80 Euro 0,77 Euro 25,80 Euro 1,69 Euro\n\n60 Euro",
+  "text_raw": "Pho Viet UG & Co. KG\nRestaurant & Bar\nKatharinenstr.15\n04109 Leipzig\nTelefon:0341-99 39 1747\nFax.: 0341-99 39 1748\nSt.Nr.: 231/161/23606\nRechnung Nr. 51854\nTisch #24\nV9 Nem cuon chay dau phu 6,90\nR11 Bo xao sa ot 18,90 |\n30,60 Euro |\n28,14 Euro\n4,80 Euro\n0,77 Euro\n25,80 Euro\n1,69 Euro\n60 Euro\nae",
+  "n_regions": 19,
+  "n_accepted": 18,
+  "n_rejected": 1,
+  "mean_conf": 90.61,
+  "ocr_time_s": 0.734,
+  "prep_time_s": 0.116,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pho Viet UG & Co. KG",
+      "confidence": 94.67,
+      "bbox": [
+        233,
+        26,
+        374,
+        36
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Restaurant & Bar",
+      "confidence": 94.0,
+      "bbox": [
+        270,
+        70,
+        299,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Katharinenstr.15",
+      "confidence": 79.0,
+      "bbox": [
+        270,
+        112,
+        299,
+        36
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Leipzig",
+      "confidence": 96.0,
+      "bbox": [
+        289,
+        156,
+        244,
+        35
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Telefon:0341-99 39 1747",
+      "confidence": 93.67,
+      "bbox": [
+        196,
+        199,
+        430,
+        35
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax.: 0341-99 39 1748",
+      "confidence": 92.0,
+      "bbox": [
+        215,
+        241,
+        392,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "St.Nr.: 231/161/23606",
+      "confidence": 83.0,
+      "bbox": [
+        214,
+        283,
+        393,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnung Nr. 51854",
+      "confidence": 90.67,
+      "bbox": [
+        64,
+        325,
+        676,
+        40
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Tisch #24",
+      "confidence": 95.0,
+      "bbox": [
+        28,
+        416,
+        333,
+        34
+      ]
+    },
+    {
+      "region": 10,
+      "text": "V9 Nem cuon chay dau phu 6,90",
+      "confidence": 76.57,
+      "bbox": [
+        140,
+        583,
+        706,
+        38
+      ]
+    },
+    {
+      "region": 11,
+      "text": "R11 Bo xao sa ot 18,90 |",
+      "confidence": 88.57,
+      "bbox": [
+        139,
+        622,
+        706,
+        55
+      ]
+    },
+    {
+      "region": 12,
+      "text": "30,60 Euro |",
+      "confidence": 78.33,
+      "bbox": [
+        629,
+        712,
+        217,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "28,14 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        516,
+        756,
+        187,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "4,80 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        534,
+        799,
+        169,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "0,77 Euro",
+      "confidence": 95.0,
+      "bbox": [
+        534,
+        842,
+        169,
+        36
+      ]
+    },
+    {
+      "region": 16,
+      "text": "25,80 Euro",
+      "confidence": 96.0,
+      "bbox": [
+        516,
+        884,
+        187,
+        36
+      ]
+    },
+    {
+      "region": 17,
+      "text": "1,69 Euro",
+      "confidence": 94.5,
+      "bbox": [
+        538,
+        929,
+        166,
+        35
+      ]
+    },
+    {
+      "region": 18,
+      "text": "60 Euro",
+      "confidence": 92.0,
+      "bbox": [
+        553,
+        952,
+        261,
+        52
+      ]
+    },
+    {
+      "region": 19,
+      "text": "ae",
+      "confidence": 30.0,
+      "bbox": [
+        430,
+        972,
+        109,
+        62
+      ]
+    }
+  ]
+}

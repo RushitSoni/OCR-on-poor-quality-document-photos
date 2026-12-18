@@ -1,0 +1,97 @@
+{
+  "image_id": "neg_07_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        396.1,
+        57.7
+      ],
+      [
+        1254.8,
+        81.6
+      ],
+      [
+        1202.2,
+        1973.0
+      ],
+      [
+        343.6,
+        1949.2
+      ]
+    ],
+    "time_s": 0.108
+  },
+  "text": "",
+  "text_raw": "MuM M AM H MMoUw UM\nM1) VMA\nIAU M\nWMoh\nY HR",
+  "n_regions": 5,
+  "n_accepted": 0,
+  "n_rejected": 5,
+  "mean_conf": null,
+  "ocr_time_s": 9.489,
+  "prep_time_s": 0.108,
+  "regions": [
+    {
+      "region": 1,
+      "text": "MuM M AM H MMoUw UM",
+      "confidence": 1.71,
+      "bbox": [
+        78,
+        24,
+        720,
+        104
+      ]
+    },
+    {
+      "region": 2,
+      "text": "M1) VMA",
+      "confidence": 7.51,
+      "bbox": [
+        387,
+        467,
+        330,
+        84
+      ]
+    },
+    {
+      "region": 3,
+      "text": "IAU M",
+      "confidence": 15.71,
+      "bbox": [
+        297,
+        799,
+        166,
+        62
+      ]
+    },
+    {
+      "region": 4,
+      "text": "WMoh",
+      "confidence": 15.82,
+      "bbox": [
+        239,
+        1173,
+        134,
+        62
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Y HR",
+      "confidence": 13.48,
+      "bbox": [
+        81,
+        1279,
+        424,
+        256
+      ]
+    }
+  ]
+}

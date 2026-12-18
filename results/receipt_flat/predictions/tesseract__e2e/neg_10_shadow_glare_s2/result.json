@@ -1,0 +1,328 @@
+{
+  "image_id": "neg_10_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.987,
+    "method": "edges",
+    "corners": [
+      [
+        460.8,
+        92.2
+      ],
+      [
+        1044.5,
+        58.9
+      ],
+      [
+        1100.8,
+        1950.7
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "time_s": 0.096
+  },
+  "text": "EMV: Contactless APL: DEBIT MASTERCARD AID: A0000000041010 HE HE'D LOVE 10 .\n\nDE HEAR FROM YOU! x Share your thoughts and receive * a Free Small A La Carte Entree « w/purchase of a 2-entree Plate. « Within 2 days, go to * OO pandaexpress .com/feedback . x Survey Code: *x HHH 2922-0232-5330-0081-1812-03 x xEmail address is required to x receive the coupon code for *x HHH participating in the survey. x Join the Panda team! oe “General Manager with $100K potential x Customer Cony x",
+  "text_raw": "EMV: Contactless\nAPL: DEBIT MASTERCARD\nAID: A0000000041010\nKKK KKK KKK KKK KR KKK KK KKK KK KK IK IR IKK,\nHE HE'D LOVE 10 .\nDE HEAR FROM YOU! x\neee\nShare your thoughts and receive *\na Free Small A La Carte Entree «\nw/purchase of a 2-entree Plate. «\nWithin 2 days, go to *\nOO pandaexpress .com/feedback . x\nx\nSurvey Code: *x\nHHH 2922-0232-5330-0081-1812-03 x\nx\nxEmail address is required to x\nreceive the coupon code for *x\nHHH participating in the survey. x\nKR KKK KK KKK KK RK KK IRR IRIE IOI IOK *\naera yin GE pain acaato eee\nJoin the Panda team! oe\n“General Manager with $100K potential\nPandaCareers .com\net i ge icabetabencntle ed arerealnreny\nx Customer Cony x",
+  "n_regions": 26,
+  "n_accepted": 18,
+  "n_rejected": 8,
+  "mean_conf": 82.37,
+  "ocr_time_s": 0.94,
+  "prep_time_s": 0.096,
+  "regions": [
+    {
+      "region": 1,
+      "text": "EMV: Contactless",
+      "confidence": 94.5,
+      "bbox": [
+        25,
+        1038,
+        219,
+        24
+      ]
+    },
+    {
+      "region": 2,
+      "text": "APL: DEBIT MASTERCARD",
+      "confidence": 96.0,
+      "bbox": [
+        24,
+        1065,
+        288,
+        25
+      ]
+    },
+    {
+      "region": 3,
+      "text": "AID: A0000000041010",
+      "confidence": 90.0,
+      "bbox": [
+        24,
+        1093,
+        260,
+        23
+      ]
+    },
+    {
+      "region": 4,
+      "text": "KKK KKK KKK KKK KR KKK KK KKK KK KK IK IR IKK,",
+      "confidence": 18.77,
+      "bbox": [
+        65,
+        1174,
+        510,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "HE HE'D LOVE 10 .",
+      "confidence": 61.0,
+      "bbox": [
+        59,
+        1202,
+        512,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "DE HEAR FROM YOU! x",
+      "confidence": 82.0,
+      "bbox": [
+        59,
+        1255,
+        512,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "eee",
+      "confidence": 35.0,
+      "bbox": [
+        64,
+        1213,
+        13,
+        162
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Share your thoughts and receive *",
+      "confidence": 85.0,
+      "bbox": [
+        105,
+        1304,
+        466,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "a Free Small A La Carte Entree «",
+      "confidence": 88.38,
+      "bbox": [
+        105,
+        1331,
+        465,
+        24
+      ]
+    },
+    {
+      "region": 10,
+      "text": "w/purchase of a 2-entree Plate. «",
+      "confidence": 86.83,
+      "bbox": [
+        105,
+        1359,
+        465,
+        24
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Within 2 days, go to *",
+      "confidence": 91.5,
+      "bbox": [
+        173,
+        1386,
+        397,
+        26
+      ]
+    },
+    {
+      "region": 12,
+      "text": "OO pandaexpress .com/feedback . x",
+      "confidence": 52.4,
+      "bbox": [
+        64,
+        1390,
+        506,
+        56
+      ]
+    },
+    {
+      "region": 13,
+      "text": "x",
+      "confidence": 45.0,
+      "bbox": [
+        559,
+        1447,
+        11,
+        12
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Survey Code: *x",
+      "confidence": 89.67,
+      "bbox": [
+        229,
+        1466,
+        341,
+        24
+      ]
+    },
+    {
+      "region": 15,
+      "text": "HHH 2922-0232-5330-0081-1812-03 x",
+      "confidence": 76.33,
+      "bbox": [
+        63,
+        1470,
+        507,
+        88
+      ]
+    },
+    {
+      "region": 16,
+      "text": "x",
+      "confidence": 48.0,
+      "bbox": [
+        558,
+        1527,
+        11,
+        12
+      ]
+    },
+    {
+      "region": 17,
+      "text": "xEmail address is required to x",
+      "confidence": 94.33,
+      "bbox": [
+        118,
+        1544,
+        451,
+        27
+      ]
+    },
+    {
+      "region": 18,
+      "text": "receive the coupon code for *x",
+      "confidence": 84.33,
+      "bbox": [
+        131,
+        1572,
+        438,
+        25
+      ]
+    },
+    {
+      "region": 19,
+      "text": "HHH participating in the survey. x",
+      "confidence": 82.67,
+      "bbox": [
+        62,
+        1576,
+        507,
+        64
+      ]
+    },
+    {
+      "region": 20,
+      "text": "KR KKK KK KKK KK RK KK IRR IRIE IOI IOK *",
+      "confidence": 36.67,
+      "bbox": [
+        76,
+        1625,
+        493,
+        25
+      ]
+    },
+    {
+      "region": 21,
+      "text": "aera yin GE pain acaato eee",
+      "confidence": 7.17,
+      "bbox": [
+        62,
+        1682,
+        479,
+        38
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Join the Panda team! oe",
+      "confidence": 81.0,
+      "bbox": [
+        185,
+        1686,
+        397,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "“General Manager with $100K potential",
+      "confidence": 61.4,
+      "bbox": [
+        62,
+        1705,
+        520,
+        78
+      ]
+    },
+    {
+      "region": 24,
+      "text": "PandaCareers .com",
+      "confidence": 32.0,
+      "bbox": [
+        213,
+        1758,
+        219,
+        24
+      ]
+    },
+    {
+      "region": 25,
+      "text": "et i ge icabetabencntle ed arerealnreny",
+      "confidence": 8.67,
+      "bbox": [
+        61,
+        1763,
+        521,
+        47
+      ]
+    },
+    {
+      "region": 26,
+      "text": "x Customer Cony x",
+      "confidence": 85.25,
+      "bbox": [
+        198,
+        1819,
+        232,
+        73
+      ]
+    }
+  ]
+}

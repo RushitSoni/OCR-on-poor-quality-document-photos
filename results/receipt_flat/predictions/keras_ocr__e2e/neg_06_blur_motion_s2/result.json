@@ -1,0 +1,163 @@
+{
+  "image_id": "neg_06_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        115.2
+      ],
+      [
+        1157.1,
+        66.6
+      ],
+      [
+        1195.5,
+        1973.8
+      ],
+      [
+        412.2,
+        1961.0
+      ]
+    ],
+    "time_s": 0.117
+  },
+  "text": "mann uanan wl ao ro aa mia amnt mnnuhn mmimns in m maiy ar",
+  "text_raw": "mann\nuanan wl\nao\nro\naa\nmia\namnt\nmnnuhn\nmmimns\nin\nm maiy ar",
+  "n_regions": 11,
+  "n_accepted": 11,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 8.4,
+  "prep_time_s": 0.117,
+  "regions": [
+    {
+      "region": 1,
+      "text": "mann",
+      "confidence": null,
+      "bbox": [
+        65,
+        327,
+        175,
+        48
+      ]
+    },
+    {
+      "region": 2,
+      "text": "uanan wl",
+      "confidence": null,
+      "bbox": [
+        33,
+        412,
+        320,
+        51
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ao",
+      "confidence": null,
+      "bbox": [
+        351,
+        600,
+        60,
+        28
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ro",
+      "confidence": null,
+      "bbox": [
+        703,
+        720,
+        60,
+        37
+      ]
+    },
+    {
+      "region": 5,
+      "text": "aa",
+      "confidence": null,
+      "bbox": [
+        257,
+        797,
+        88,
+        43
+      ]
+    },
+    {
+      "region": 6,
+      "text": "mia",
+      "confidence": null,
+      "bbox": [
+        190,
+        880,
+        143,
+        50
+      ]
+    },
+    {
+      "region": 7,
+      "text": "amnt",
+      "confidence": null,
+      "bbox": [
+        500,
+        1053,
+        144,
+        47
+      ]
+    },
+    {
+      "region": 8,
+      "text": "mnnuhn",
+      "confidence": null,
+      "bbox": [
+        411,
+        1143,
+        320,
+        89
+      ]
+    },
+    {
+      "region": 9,
+      "text": "mmimns",
+      "confidence": null,
+      "bbox": [
+        466,
+        1268,
+        208,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "in",
+      "confidence": null,
+      "bbox": [
+        169,
+        1725,
+        95,
+        47
+      ]
+    },
+    {
+      "region": 11,
+      "text": "m maiy ar",
+      "confidence": null,
+      "bbox": [
+        135,
+        1849,
+        519,
+        47
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "time_s": 0.099
+  },
+  "text": "IRADER JOES SR",
+  "text_raw": "IRADER JOES\nSR",
+  "n_regions": 2,
+  "n_accepted": 2,
+  "n_rejected": 0,
+  "mean_conf": 72.12,
+  "ocr_time_s": 2.277,
+  "prep_time_s": 0.099,
+  "regions": [
+    {
+      "region": 1,
+      "text": "IRADER JOES",
+      "confidence": 86.98,
+      "bbox": [
+        78,
+        36,
+        848,
+        96
+      ]
+    },
+    {
+      "region": 2,
+      "text": "SR",
+      "confidence": 57.25,
+      "bbox": [
+        209,
+        370,
+        574,
+        54
+      ]
+    }
+  ]
+}

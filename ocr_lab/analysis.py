@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
 def build_metrics(dataset: str) -> tuple[pd.DataFrame, dict]:
     pred_root = RESULTS_DIR / dataset / "predictions"
     rows, missing_gold = [], set()
-    test_info = receipt_test_info() if dataset == "receipt_test" else {}
+    test_info = receipt_test_info() if config.base_dataset(dataset) == "receipt_test" else {}
     for result_file in sorted(pred_root.glob("*__*/*/result.json")):
         res = json.loads(result_file.read_text(encoding="utf-8"))
         gold = load_gold(dataset, res["image_id"])
@@ -58,7 +58,7 @@ def build_metrics(dataset: str) -> tuple[pd.DataFrame, dict]:
         # split/condition come from the NAME (ignores stale flags in old result files)
         split, condition = (classify(res["image_id"]) if dataset == "study5"
                             else (res["split"], "clean"))
-        if dataset == "receipt_test":
+        if config.base_dataset(dataset) == "receipt_test":
             info = test_info.get(res["image_id"])
             condition = info["condition"] if info else "no_text"
             row["receipt"] = info["source"] if info else None

@@ -1,0 +1,75 @@
+{
+  "image_id": "neg_10_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.983,
+    "method": "bright",
+    "corners": [
+      [
+        460.8,
+        87.0
+      ],
+      [
+        1044.5,
+        56.3
+      ],
+      [
+        1100.8,
+        1953.3
+      ],
+      [
+        499.2,
+        1953.3
+      ]
+    ],
+    "time_s": 0.098
+  },
+  "text": "e n o",
+  "text_raw": "e\nn\no",
+  "n_regions": 3,
+  "n_accepted": 3,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 6.738,
+  "prep_time_s": 0.098,
+  "regions": [
+    {
+      "region": 1,
+      "text": "e",
+      "confidence": null,
+      "bbox": [
+        172,
+        432,
+        166,
+        277
+      ]
+    },
+    {
+      "region": 2,
+      "text": "n",
+      "confidence": null,
+      "bbox": [
+        514,
+        694,
+        67,
+        33
+      ]
+    },
+    {
+      "region": 3,
+      "text": "o",
+      "confidence": null,
+      "bbox": [
+        244,
+        748,
+        104,
+        34
+      ]
+    }
+  ]
+}

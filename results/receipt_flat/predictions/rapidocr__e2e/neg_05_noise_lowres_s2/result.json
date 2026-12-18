@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        108.4,
+        40.6
+      ],
+      [
+        472.1,
+        47.4
+      ],
+      [
+        449.9,
+        761.4
+      ],
+      [
+        91.9,
+        746.9
+      ]
+    ],
+    "time_s": 0.087
+  },
+  "text": "TKADER JOE'S .00 Front Street Santa Cru?CA 95060 Store#0193-831-425-0140 OPEN8:CJAMTO9:OOPMDAILY ALETRANSACTION WRAPORGSOLTHHEST CHICK $5.99 CUTFRUITFUL MEDLEY 160 66C宇 Itemsin Transactiun:2 Balance to pay $9.98 MasterCard $9.98 PAYMENT CAFD PURCHASE TRANSACGN GLSTOMERCOPY DEBITMASTERCARD *********本*4702 Type:CONTACTLESS Auth Code: N64K4H MID：*******27313 11O: #年*6000 TOTAL PURCHASE $9.98 Please ratain for your records N.Natalie STORE TRANS. DATE\n\n0193 393512 09-01-23 16:56\n\nTHAAK YOU FOR SHOPPINGAT TRADER JOE'S ww.traderjoes.coln",
+  "text_raw": "TKADER JOE'S\n.00 Front Street\nSanta Cru?CA 95060\nStore#0193-831-425-0140\nOPEN8:CJAMTO9:OOPMDAILY\nALETRANSACTION\nWRAPORGSOLTHHEST CHICK $5.99\nCUTFRUITFUL MEDLEY 160 66C宇\nItemsin Transactiun:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENT CAFD PURCHASE TRANSACGN\nGLSTOMERCOPY\nDEBITMASTERCARD *********本*4702\nType:CONTACTLESS Auth Code: N64K4H\nMID：*******27313 11O: #年*6000\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN.Natalie\nSTORE TRANS. DATE\n0193 393512 09-01-23 16:56\nTHAAK YOU FOR SHOPPINGAT\nTRADER JOE'S\nww.traderjoes.coln",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 81.08,
+  "ocr_time_s": 2.625,
+  "prep_time_s": 0.087,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADER JOE'S",
+      "confidence": 79.38,
+      "bbox": [
+        24,
+        9,
+        322,
+        42
+      ]
+    },
+    {
+      "region": 2,
+      "text": ".00 Front Street",
+      "confidence": 83.41,
+      "bbox": [
+        121,
+        107,
+        129,
+        19
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cru?CA 95060",
+      "confidence": 81.69,
+      "bbox": [
+        51,
+        124,
+        229,
+        18
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store#0193-831-425-0140",
+      "confidence": 81.25,
+      "bbox": [
+        79,
+        140,
+        212,
+        17
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN8:CJAMTO9:OOPMDAILY",
+      "confidence": 82.84,
+      "bbox": [
+        62,
+        173,
+        218,
+        17
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALETRANSACTION",
+      "confidence": 90.26,
+      "bbox": [
+        120,
+        206,
+        131,
+        17
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAPORGSOLTHHEST CHICK $5.99",
+      "confidence": 81.6,
+      "bbox": [
+        30,
+        253,
+        325,
+        19
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUTFRUITFUL MEDLEY 160 66C宇",
+      "confidence": 73.83,
+      "bbox": [
+        30,
+        268,
+        326,
+        21
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Itemsin Transactiun:2",
+      "confidence": 84.19,
+      "bbox": [
+        15,
+        304,
+        176,
+        16
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 78.11,
+      "bbox": [
+        12,
+        317,
+        342,
+        23
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 80.88,
+      "bbox": [
+        13,
+        335,
+        341,
+        18
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAFD PURCHASE TRANSACGN",
+      "confidence": 80.31,
+      "bbox": [
+        37,
+        384,
+        267,
+        17
+      ]
+    },
+    {
+      "region": 13,
+      "text": "GLSTOMERCOPY",
+      "confidence": 85.48,
+      "bbox": [
+        109,
+        400,
+        107,
+        18
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBITMASTERCARD *********本*4702",
+      "confidence": 72.49,
+      "bbox": [
+        13,
+        432,
+        340,
+        16
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type:CONTACTLESS Auth Code: N64K4H",
+      "confidence": 84.29,
+      "bbox": [
+        12,
+        447,
+        343,
+        19
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID：*******27313 11O: #年*6000",
+      "confidence": 65.15,
+      "bbox": [
+        11,
+        463,
+        343,
+        20
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 84.72,
+      "bbox": [
+        14,
+        479,
+        341,
+        20
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain for your records",
+      "confidence": 85.37,
+      "bbox": [
+        62,
+        530,
+        242,
+        17
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N.Natalie",
+      "confidence": 78.71,
+      "bbox": [
+        12,
+        594,
+        82,
+        17
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TRANS. DATE",
+      "confidence": 77.59,
+      "bbox": [
+        19,
+        607,
+        247,
+        21
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 79.05,
+      "bbox": [
+        27,
+        626,
+        317,
+        18
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK YOU FOR SHOPPINGAT",
+      "confidence": 87.43,
+      "bbox": [
+        85,
+        657,
+        202,
+        18
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 83.48,
+      "bbox": [
+        136,
+        674,
+        99,
+        18
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww.traderjoes.coln",
+      "confidence": 84.4,
+      "bbox": [
+        112,
+        692,
+        147,
+        16
+      ]
+    }
+  ]
+}

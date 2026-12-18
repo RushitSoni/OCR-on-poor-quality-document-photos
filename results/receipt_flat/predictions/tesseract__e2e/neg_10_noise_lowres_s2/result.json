@@ -1,0 +1,570 @@
+{
+  "image_id": "neg_10_noise_lowres_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "colour",
+    "corners": [
+      [
+        275.4,
+        53.5
+      ],
+      [
+        625.8,
+        33.7
+      ],
+      [
+        657.9,
+        1167.4
+      ],
+      [
+        296.8,
+        1167.4
+      ]
+    ],
+    "time_s": 0.088
+  },
+  "text": "x PURCHASE 2x Panda Express #0333 a 11/29/2022 6:12:48 PM -T0 GO- Order: 502320\n\n1 Bigger Plate 12.80 —\n\nFRIED RICE-1/2 | FRIED RICE-1/2 BROCCOLI 1.25 0.00 GG ROLL 2.00 2.80 1.30 FRIED RICE-1/2 FRIED RICE-1/2 ORANGE CKN BEEF\n\n1 MEDIUM ORINK 3.10\n\nSubTotal 33.25 Total $6.03 $.03 x HEAR FROM YOU! te Share your thoughts and receive x @ Free Small A La Carte Entree w/purchase of a 2-entree Plate.\n\nWithin 2 days, go to Survey Code: 2922-0232-5330-0081-1812-03 Email address 1s required to x receive the coupon code for participating in the survey.\n\nJoin the Panda team: * *coneral with $100K Tatereian x Custoner Copy x",
+  "text_raw": "x PURCHASE 2x\nPanda Express #0333\na\nrine riod.\n11/29/2022 6:12:48 PM -T0 GO-\nOrder: 502320\n1 Bigger Plate 12.80 —\nFRIED RICE-1/2 |\nFRIED RICE-1/2\nBROCCOLI\n1.25\n0.00\nGG ROLL 2.00\n2.80\n1.30\nFRIED RICE-1/2\nFRIED RICE-1/2\nORANGE CKN\nBROCCOLI\nBEEF\n1 MEDIUM ORINK 3.10\n|\nSubTotal 33.25\n2.78\nTotal $6.03\n$.03\nERR REN ARERR ARE RRR RNR ERE\nt HE'D LOVE 10 me\nx HEAR FROM YOU! te\nShare your thoughts and receive\nx @ Free Small A La Carte Entree\nw/purchase of a 2-entree Plate.\nWithin 2 days, go to\npandaexpress.com/f\nMO\nSurvey Code:\n2922-0232-5330-0081-1812-03\nEmail address 1s required to\nx receive the coupon code for\nparticipating in the survey.\n* FRI III III I IIE\npuree rene pesenser reser sster trees\nJoin the Panda team: *\n*coneral with $100K Tatereian\nMog a\nScanners andaCareers ,com ®\nrenee tel eatnanie\nx Custoner Copy x",
+  "n_regions": 48,
+  "n_accepted": 35,
+  "n_rejected": 13,
+  "mean_conf": 81.82,
+  "ocr_time_s": 0.884,
+  "prep_time_s": 0.088,
+  "regions": [
+    {
+      "region": 1,
+      "text": "x PURCHASE 2x",
+      "confidence": 56.0,
+      "bbox": [
+        141,
+        19,
+        113,
+        26
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Panda Express #0333",
+      "confidence": 59.67,
+      "bbox": [
+        116,
+        62,
+        157,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "a",
+      "confidence": 70.0,
+      "bbox": [
+        141,
+        96,
+        14,
+        13
+      ]
+    },
+    {
+      "region": 4,
+      "text": "rine riod.",
+      "confidence": 17.0,
+      "bbox": [
+        141,
+        93,
+        114,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "11/29/2022 6:12:48 PM -T0 GO-",
+      "confidence": 72.8,
+      "bbox": [
+        19,
+        143,
+        325,
+        15
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Order: 502320",
+      "confidence": 94.5,
+      "bbox": [
+        17,
+        159,
+        107,
+        14
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Bigger Plate 12.80 —",
+      "confidence": 76.4,
+      "bbox": [
+        43,
+        189,
+        321,
+        26
+      ]
+    },
+    {
+      "region": 8,
+      "text": "FRIED RICE-1/2 |",
+      "confidence": 86.33,
+      "bbox": [
+        82,
+        195,
+        282,
+        37
+      ]
+    },
+    {
+      "region": 9,
+      "text": "FRIED RICE-1/2",
+      "confidence": 90.0,
+      "bbox": [
+        82,
+        224,
+        115,
+        14
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BROCCOLI",
+      "confidence": 68.0,
+      "bbox": [
+        82,
+        240,
+        65,
+        14
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1.25",
+      "confidence": 94.0,
+      "bbox": [
+        313,
+        258,
+        31,
+        13
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.00",
+      "confidence": 93.0,
+      "bbox": [
+        312,
+        289,
+        32,
+        13
+      ]
+    },
+    {
+      "region": 13,
+      "text": "GG ROLL 2.00",
+      "confidence": 85.0,
+      "bbox": [
+        123,
+        305,
+        221,
+        13
+      ]
+    },
+    {
+      "region": 14,
+      "text": "2.80",
+      "confidence": 84.0,
+      "bbox": [
+        312,
+        322,
+        32,
+        13
+      ]
+    },
+    {
+      "region": 15,
+      "text": "1.30",
+      "confidence": 96.0,
+      "bbox": [
+        313,
+        338,
+        31,
+        13
+      ]
+    },
+    {
+      "region": 16,
+      "text": "FRIED RICE-1/2",
+      "confidence": 92.0,
+      "bbox": [
+        82,
+        352,
+        114,
+        14
+      ]
+    },
+    {
+      "region": 17,
+      "text": "FRIED RICE-1/2",
+      "confidence": 76.0,
+      "bbox": [
+        82,
+        368,
+        114,
+        14
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ORANGE CKN",
+      "confidence": 83.0,
+      "bbox": [
+        82,
+        384,
+        81,
+        14
+      ]
+    },
+    {
+      "region": 19,
+      "text": "BROCCOLI",
+      "confidence": 0.0,
+      "bbox": [
+        78,
+        381,
+        69,
+        40
+      ]
+    },
+    {
+      "region": 20,
+      "text": "BEEF",
+      "confidence": 94.0,
+      "bbox": [
+        151,
+        397,
+        40,
+        24
+      ]
+    },
+    {
+      "region": 21,
+      "text": "1 MEDIUM ORINK 3.10",
+      "confidence": 87.25,
+      "bbox": [
+        42,
+        417,
+        302,
+        14
+      ]
+    },
+    {
+      "region": 22,
+      "text": "|",
+      "confidence": 47.0,
+      "bbox": [
+        360,
+        415,
+        3,
+        33
+      ]
+    },
+    {
+      "region": 23,
+      "text": "SubTotal 33.25",
+      "confidence": 82.0,
+      "bbox": [
+        144,
+        445,
+        200,
+        24
+      ]
+    },
+    {
+      "region": 24,
+      "text": "2.78",
+      "confidence": 49.0,
+      "bbox": [
+        311,
+        466,
+        33,
+        13
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Total $6.03",
+      "confidence": 52.5,
+      "bbox": [
+        147,
+        483,
+        197,
+        25
+      ]
+    },
+    {
+      "region": 26,
+      "text": "$.03",
+      "confidence": 72.0,
+      "bbox": [
+        303,
+        531,
+        40,
+        24
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ERR REN ARERR ARE RRR RNR ERE",
+      "confidence": 4.29,
+      "bbox": [
+        40,
+        696,
+        302,
+        28
+      ]
+    },
+    {
+      "region": 28,
+      "text": "t HE'D LOVE 10 me",
+      "confidence": 45.0,
+      "bbox": [
+        40,
+        720,
+        302,
+        27
+      ]
+    },
+    {
+      "region": 29,
+      "text": "x HEAR FROM YOU! te",
+      "confidence": 73.4,
+      "bbox": [
+        40,
+        752,
+        310,
+        25
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Share your thoughts and receive",
+      "confidence": 95.2,
+      "bbox": [
+        64,
+        782,
+        254,
+        15
+      ]
+    },
+    {
+      "region": 31,
+      "text": "x @ Free Small A La Carte Entree",
+      "confidence": 91.25,
+      "bbox": [
+        40,
+        798,
+        270,
+        14
+      ]
+    },
+    {
+      "region": 32,
+      "text": "w/purchase of a 2-entree Plate.",
+      "confidence": 93.2,
+      "bbox": [
+        64,
+        814,
+        251,
+        15
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Within 2 days, go to",
+      "confidence": 94.8,
+      "bbox": [
+        105,
+        830,
+        163,
+        15
+      ]
+    },
+    {
+      "region": 34,
+      "text": "pandaexpress.com/f",
+      "confidence": 31.0,
+      "bbox": [
+        88,
+        847,
+        147,
+        14
+      ]
+    },
+    {
+      "region": 35,
+      "text": "MO",
+      "confidence": 40.0,
+      "bbox": [
+        334,
+        760,
+        8,
+        208
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Survey Code:",
+      "confidence": 96.0,
+      "bbox": [
+        138,
+        878,
+        95,
+        14
+      ]
+    },
+    {
+      "region": 37,
+      "text": "2922-0232-5330-0081-1812-03",
+      "confidence": 82.0,
+      "bbox": [
+        80,
+        894,
+        221,
+        13
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Email address 1s required to",
+      "confidence": 71.2,
+      "bbox": [
+        72,
+        925,
+        237,
+        15
+      ]
+    },
+    {
+      "region": 39,
+      "text": "x receive the coupon code for",
+      "confidence": 88.67,
+      "bbox": [
+        39,
+        942,
+        262,
+        14
+      ]
+    },
+    {
+      "region": 40,
+      "text": "participating in the survey.",
+      "confidence": 95.25,
+      "bbox": [
+        71,
+        957,
+        227,
+        16
+      ]
+    },
+    {
+      "region": 41,
+      "text": "* FRI III III I IIE",
+      "confidence": 26.0,
+      "bbox": [
+        39,
+        976,
+        302,
+        8
+      ]
+    },
+    {
+      "region": 42,
+      "text": "puree rene pesenser reser sster trees",
+      "confidence": 10.67,
+      "bbox": [
+        39,
+        997,
+        310,
+        41
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Join the Panda team: *",
+      "confidence": 77.4,
+      "bbox": [
+        112,
+        1021,
+        237,
+        13
+      ]
+    },
+    {
+      "region": 44,
+      "text": "*coneral with $100K Tatereian",
+      "confidence": 50.75,
+      "bbox": [
+        35,
+        1018,
+        314,
+        49
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Mog a",
+      "confidence": 23.5,
+      "bbox": [
+        108,
+        1033,
+        69,
+        38
+      ]
+    },
+    {
+      "region": 46,
+      "text": "Scanners andaCareers ,com ®",
+      "confidence": 29.25,
+      "bbox": [
+        38,
+        1053,
+        311,
+        27
+      ]
+    },
+    {
+      "region": 47,
+      "text": "renee tel eatnanie",
+      "confidence": 12.33,
+      "bbox": [
+        200,
+        1073,
+        149,
+        7
+      ]
+    },
+    {
+      "region": 48,
+      "text": "x Custoner Copy x",
+      "confidence": 90.0,
+      "bbox": [
+        120,
+        1098,
+        142,
+        38
+      ]
+    }
+  ]
+}

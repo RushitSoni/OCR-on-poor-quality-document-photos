@@ -1,0 +1,207 @@
+{
+  "image_id": "neg_09_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "time_s": 0.09
+  },
+  "text": "JOSEPH PUB Olaf Winkler dosephstrasse 44 - 46\n\n04177 Leipzig\n\nGaststatte Rechnung-Nr. 67461\n\n20.12.2023 22:02 1-2\n\nTisch 34 Es bediente Sie Kellner 2 Artikel HH BRATKARTOFFELN JOSEPHSCHMAUS SCHNITZEL \"AU FOUR",
+  "text_raw": "JOSEPH PUB\nOlaf Winkler\ndosephstrasse 44 - 46\n04177 Leipzig\nGaststatte\nRechnung-Nr. 67461\n20.12.2023 22:02 1-2\nTisch 34\nEs bediente Sie Kellner 2\nArtikel\nHH BRATKARTOFFELN\n2x 15,90\nJOSEPHSCHMAUS\n_ WORZFLETSCH GROSS\nSCHNITZEL \"AU FOUR",
+  "n_regions": 15,
+  "n_accepted": 13,
+  "n_rejected": 2,
+  "mean_conf": 81.84,
+  "ocr_time_s": 0.541,
+  "prep_time_s": 0.09,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 89.5,
+      "bbox": [
+        30,
+        29,
+        121,
+        65
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Winkler",
+      "confidence": 71.0,
+      "bbox": [
+        30,
+        81,
+        143,
+        43
+      ]
+    },
+    {
+      "region": 3,
+      "text": "dosephstrasse 44 - 46",
+      "confidence": 78.0,
+      "bbox": [
+        30,
+        128,
+        251,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04177 Leipzig",
+      "confidence": 61.0,
+      "bbox": [
+        30,
+        177,
+        155,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 90.0,
+      "bbox": [
+        30,
+        224,
+        119,
+        21
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr. 67461",
+      "confidence": 93.5,
+      "bbox": [
+        30,
+        295,
+        212,
+        25
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20.12.2023 22:02 1-2",
+      "confidence": 79.33,
+      "bbox": [
+        30,
+        343,
+        287,
+        21
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Tisch 34",
+      "confidence": 86.0,
+      "bbox": [
+        30,
+        366,
+        119,
+        22
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kellner 2",
+      "confidence": 92.2,
+      "bbox": [
+        30,
+        413,
+        299,
+        22
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel",
+      "confidence": 94.0,
+      "bbox": [
+        29,
+        460,
+        81,
+        22
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HH BRATKARTOFFELN",
+      "confidence": 86.0,
+      "bbox": [
+        29,
+        508,
+        204,
+        22
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x 15,90",
+      "confidence": 44.0,
+      "bbox": [
+        41,
+        532,
+        96,
+        22
+      ]
+    },
+    {
+      "region": 13,
+      "text": "JOSEPHSCHMAUS",
+      "confidence": 86.0,
+      "bbox": [
+        29,
+        548,
+        156,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "_ WORZFLETSCH GROSS",
+      "confidence": 34.33,
+      "bbox": [
+        11,
+        579,
+        222,
+        23
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SCHNITZEL \"AU FOUR",
+      "confidence": 57.33,
+      "bbox": [
+        23,
+        603,
+        222,
+        37
+      ]
+    }
+  ]
+}

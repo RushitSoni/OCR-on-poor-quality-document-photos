@@ -195,13 +195,13 @@ def receipt_test_info() -> dict[str, dict]:
                           "source": r["source_positive"]} for r in csv.DictReader(f)}
 
 
-def receipt_test_items() -> list[Item]:
+def receipt_test_items(dataset: str = "receipt_test") -> list[Item]:
     items = []
     for image_id, info in receipt_test_info().items():
         path = config.RECEIPT_TEST_DIR / info["file"]
         if not path.exists():
             raise FileNotFoundError(f"Listed in manifest.csv but missing: {path}")
-        items.append(Item(image_id, path, "positive", "receipt_test"))
+        items.append(Item(image_id, path, "positive", dataset))
     return items
 
 
@@ -210,6 +210,6 @@ def get_items(dataset: str, n_receipts: int = config.RECEIPT_DEFAULT_N) -> list[
         return study5_items()
     if dataset == "receipts":
         return receipt_items(n_receipts)
-    if dataset == "receipt_test":
-        return receipt_test_items()
+    if config.base_dataset(dataset) == "receipt_test":
+        return receipt_test_items(dataset)
     raise ValueError(f"Unknown dataset: {dataset}")

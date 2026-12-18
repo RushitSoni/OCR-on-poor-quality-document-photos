@@ -1,0 +1,97 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "easyocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "time_s": 0.117
+  },
+  "text": "",
+  "text_raw": "WIOIEixXuS\nMWNNN\nW\nUNI UAM|\nWuo Y Vwhu A Knl",
+  "n_regions": 5,
+  "n_accepted": 0,
+  "n_rejected": 5,
+  "mean_conf": null,
+  "ocr_time_s": 9.915,
+  "prep_time_s": 0.117,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WIOIEixXuS",
+      "confidence": 3.3,
+      "bbox": [
+        87,
+        31,
+        786,
+        141
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MWNNN",
+      "confidence": 16.87,
+      "bbox": [
+        55,
+        923,
+        160,
+        64
+      ]
+    },
+    {
+      "region": 3,
+      "text": "W",
+      "confidence": 7.45,
+      "bbox": [
+        208,
+        1282,
+        448,
+        148
+      ]
+    },
+    {
+      "region": 4,
+      "text": "UNI UAM|",
+      "confidence": 13.34,
+      "bbox": [
+        25,
+        1557,
+        880,
+        66
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Wuo Y Vwhu A Knl",
+      "confidence": 13.58,
+      "bbox": [
+        27,
+        1782,
+        867,
+        78
+      ]
+    }
+  ]
+}

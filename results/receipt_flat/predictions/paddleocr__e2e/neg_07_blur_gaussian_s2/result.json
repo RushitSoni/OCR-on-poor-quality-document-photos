@@ -1,0 +1,262 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "time_s": 0.112
+  },
+  "text": "dean and david HH Jungfernstieg GnH Ballindamm 40\n\n20095 Hanburg\n\nUst.-Id.DE282311424 HRDNNO Rechnurgsnummer:164109 Rechnungsdatum:20.02.201919:03:24 Ausrufnusner: 295 Pagernumer: 6 Es bedtente S1e Alisa #9\n\n1 x Lachs Avocado Bow1 10,95\n\nRechnungsbetrag EUR 10,95 Mester 10,95 Steuersatz Netto MGt Brutto 19%Most 9,20 1,75 10,95 Wir darken fur Ihren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT!\n\nNdica178eler95525c79527de60635",
+  "text_raw": "dean and david HH Jungfernstieg GnH\nBallindamm 40\n20095 Hanburg\nUst.-Id.DE282311424\nHRDNNO\nRechnurgsnummer:164109\nRechnungsdatum:20.02.201919:03:24\nAusrufnusner: 295\nPagernumer: 6\nEs bedtente S1e Alisa #9\n1 x Lachs Avocado Bow1 10,95\nRechnungsbetrag EUR 10,95\nMester 10,95\nSteuersatz Netto MGt Brutto\n19%Most 9,20 1,75 10,95\nWir darken fur Ihren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT!\nNdica178eler95525c79527de60635",
+  "n_regions": 20,
+  "n_accepted": 20,
+  "n_rejected": 0,
+  "mean_conf": 89.13,
+  "ocr_time_s": 2.57,
+  "prep_time_s": 0.112,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg GnH",
+      "confidence": 92.06,
+      "bbox": [
+        91,
+        40,
+        694,
+        87
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindamm 40",
+      "confidence": 82.84,
+      "bbox": [
+        295,
+        155,
+        264,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hanburg",
+      "confidence": 92.13,
+      "bbox": [
+        312,
+        206,
+        263,
+        57
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Ust.-Id.DE282311424",
+      "confidence": 92.43,
+      "bbox": [
+        221,
+        302,
+        410,
+        52
+      ]
+    },
+    {
+      "region": 5,
+      "text": "HRDNNO",
+      "confidence": 50.13,
+      "bbox": [
+        264,
+        358,
+        346,
+        41
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnurgsnummer:164109",
+      "confidence": 94.31,
+      "bbox": [
+        31,
+        439,
+        449,
+        60
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsdatum:20.02.201919:03:24",
+      "confidence": 95.59,
+      "bbox": [
+        29,
+        493,
+        678,
+        55
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ausrufnusner: 295",
+      "confidence": 94.07,
+      "bbox": [
+        29,
+        576,
+        476,
+        70
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Pagernumer: 6",
+      "confidence": 83.27,
+      "bbox": [
+        25,
+        632,
+        445,
+        92
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Es bedtente S1e Alisa #9",
+      "confidence": 89.19,
+      "bbox": [
+        33,
+        703,
+        779,
+        68
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1 x Lachs Avocado Bow1 10,95",
+      "confidence": 95.16,
+      "bbox": [
+        66,
+        799,
+        779,
+        67
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 94.07,
+      "bbox": [
+        31,
+        892,
+        808,
+        67
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Mester 10,95",
+      "confidence": 94.45,
+      "bbox": [
+        31,
+        944,
+        812,
+        61
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Steuersatz Netto MGt Brutto",
+      "confidence": 87.88,
+      "bbox": [
+        29,
+        1035,
+        814,
+        62
+      ]
+    },
+    {
+      "region": 15,
+      "text": "19%Most 9,20 1,75 10,95",
+      "confidence": 91.98,
+      "bbox": [
+        50,
+        1083,
+        795,
+        69
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Wir darken fur Ihren Besuch!",
+      "confidence": 95.36,
+      "bbox": [
+        169,
+        1180,
+        532,
+        54
+      ]
+    },
+    {
+      "region": 17,
+      "text": "START YOUR 25%",
+      "confidence": 96.56,
+      "bbox": [
+        99,
+        1303,
+        641,
+        111
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RABATT",
+      "confidence": 99.39,
+      "bbox": [
+        551,
+        1360,
+        214,
+        105
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIGHT!",
+      "confidence": 95.43,
+      "bbox": [
+        95,
+        1404,
+        395,
+        126
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Ndica178eler95525c79527de60635",
+      "confidence": 66.26,
+      "bbox": [
+        210,
+        1837,
+        450,
+        42
+      ]
+    }
+  ]
+}

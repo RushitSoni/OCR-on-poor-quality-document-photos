@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_08_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.973,
+    "method": "edges",
+    "corners": [
+      [
+        796.2,
+        17.9
+      ],
+      [
+        1262.1,
+        289.3
+      ],
+      [
+        924.2,
+        1922.6
+      ],
+      [
+        204.8,
+        1881.6
+      ]
+    ],
+    "time_s": 0.118
+  },
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:yv $44.0\n\n1 Blueberry Muffin\n\n$20.0\n\n1 Not Hot $0.0\n\n1 Dine In $0.0",
+  "text_raw": "STARBUCKS\nJordan Road\n1 ColdBrew:yv $44.0\n1 Blueberry Muffin\n$20.0\n1 Not Hot $0.0\n1 Dine In $0.0\nedie\n30 47 fi cs] W1- F ilRi®\nrbucksHK WiFi",
+  "n_regions": 10,
+  "n_accepted": 7,
+  "n_rejected": 3,
+  "mean_conf": 89.73,
+  "ocr_time_s": 0.599,
+  "prep_time_s": 0.118,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        230,
+        101,
+        468,
+        46
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        263,
+        196,
+        170,
+        26
+      ]
+    },
+    {
+      "region": 3,
+      "text": "1 ColdBrew:yv $44.0",
+      "confidence": 76.0,
+      "bbox": [
+        18,
+        264,
+        675,
+        55
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 Blueberry Muffin",
+      "confidence": 86.33,
+      "bbox": [
+        19,
+        368,
+        581,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 96.0,
+      "bbox": [
+        543,
+        440,
+        150,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "1 Not Hot $0.0",
+      "confidence": 90.75,
+      "bbox": [
+        81,
+        507,
+        612,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 88.0,
+      "bbox": [
+        80,
+        576,
+        613,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "edie",
+      "confidence": 0.0,
+      "bbox": [
+        283,
+        704,
+        196,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "30 47 fi cs] W1- F ilRi®",
+      "confidence": 40.86,
+      "bbox": [
+        319,
+        1109,
+        362,
+        56
+      ]
+    },
+    {
+      "region": 10,
+      "text": "rbucksHK WiFi",
+      "confidence": 22.0,
+      "bbox": [
+        323,
+        1189,
+        199,
+        39
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "image_id": "neg_02_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.957,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        64.0
+      ],
+      [
+        1031.7,
+        41.0
+      ],
+      [
+        998.4,
+        1948.2
+      ],
+      [
+        506.9,
+        1912.3
+      ]
+    ],
+    "time_s": 0.085
+  },
+  "text": "WHOLE FOODS.\n\nNARKET S ERBRDHSE De S",
+  "text_raw": "WHOLE\nFOODS.\nNARKET\nS\nERBRDHSE\nDe\nS",
+  "n_regions": 7,
+  "n_accepted": 7,
+  "n_rejected": 0,
+  "mean_conf": 74.54,
+  "ocr_time_s": 4.016,
+  "prep_time_s": 0.085,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.88,
+      "bbox": [
+        120,
+        62,
+        288,
+        64
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 95.21,
+      "bbox": [
+        128,
+        128,
+        299,
+        79
+      ]
+    },
+    {
+      "region": 3,
+      "text": "NARKET",
+      "confidence": 93.87,
+      "bbox": [
+        162,
+        205,
+        200,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "S",
+      "confidence": 50.29,
+      "bbox": [
+        124,
+        323,
+        266,
+        26
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ERBRDHSE",
+      "confidence": 55.68,
+      "bbox": [
+        187,
+        859,
+        103,
+        32
+      ]
+    },
+    {
+      "region": 6,
+      "text": "De",
+      "confidence": 51.45,
+      "bbox": [
+        20,
+        935,
+        120,
+        29
+      ]
+    },
+    {
+      "region": 7,
+      "text": "S",
+      "confidence": 75.39,
+      "bbox": [
+        18,
+        1180,
+        132,
+        28
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "image_id": "neg_07_combined_hard_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.91,
+    "method": "edges",
+    "corners": [
+      [
+        148.5,
+        348.2
+      ],
+      [
+        1001.0,
+        0.0
+      ],
+      [
+        1372.2,
+        1845.8
+      ],
+      [
+        681.0,
+        1884.2
+      ]
+    ],
+    "time_s": 0.107
+  },
+  "text": "dean and david hh jungfernstieg gribh ba i l indamm 40\n\n20095 hamburg\n\nnizz ust ids ide 282311 424 tit rechnung xitt rechnungsnummers 164109 rechnungsdatum 20102 2019 19103124 ausrufnummert 295 pagernuner 6 es bediente sie alisa h9 i x lachs avocado bow s 10195 rechnungsbetrag eur 10 s 95 master 10 95 bseaae ne steuersatz netto mwst brutto\n\n194 mwst 95 20 t 75 100 95\n\nwir danken fur ihren besuchi start your 2500 rabatt year righti denn rabattcode\n\n[Page number: 186]\n\neinnaliger kennenerng haball auf beine saltkur be lins tni websher deananddavic delsnop gullig dis 80 g5 l9 fin dee erste beste luns ais m onlineshap ealge rat so ange del vortat reicti sdcabeasssnenss",
+  "text_raw": "dean and david hh jungfernstieg gribh\nba i l indamm 40\n20095 hamburg\nnizz\nust ids ide 282311 424\ntit rechnung xitt\nrechnungsnummers 164109\nrechnungsdatum 20102 2019 19103124\nausrufnummert 295\npagernuner 6\nes bediente sie alisa h9\ni x lachs avocado bow s 10195\nrechnungsbetrag eur 10 s 95\nmaster 10 95\nbseaae ne\nsteuersatz netto mwst brutto\n194 mwst 95 20 t 75 100 95\nwir danken fur ihren besuchi\nstart your 2500\nrabatt\nyear righti denn\nrabattcode\n186\neinnaliger kennenerng haball\nauf beine saltkur be lins tni websher\ndeananddavic delsnop\ngullig dis 80 g5 l9 fin dee erste beste luns ais m\nonlineshap ealge rat so ange del vortat reicti\nsdcabeasssnenss",
+  "n_regions": 29,
+  "n_accepted": 29,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 19.07,
+  "prep_time_s": 0.107,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david hh jungfernstieg gribh",
+      "confidence": null,
+      "bbox": [
+        92,
+        16,
+        748,
+        91
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ba i l indamm 40",
+      "confidence": null,
+      "bbox": [
+        319,
+        144,
+        269,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 hamburg",
+      "confidence": null,
+      "bbox": [
+        339,
+        191,
+        269,
+        47
+      ]
+    },
+    {
+      "region": 4,
+      "text": "nizz",
+      "confidence": null,
+      "bbox": [
+        96,
+        239,
+        740,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ust ids ide 282311 424",
+      "confidence": null,
+      "bbox": [
+        234,
+        286,
+        437,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "tit rechnung xitt",
+      "confidence": null,
+      "bbox": [
+        280,
+        334,
+        373,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "rechnungsnummers 164109",
+      "confidence": null,
+      "bbox": [
+        35,
+        428,
+        475,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "rechnungsdatum 20102 2019 19103124",
+      "confidence": null,
+      "bbox": [
+        34,
+        473,
+        721,
+        57
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ausrufnummert 295",
+      "confidence": null,
+      "bbox": [
+        37,
+        571,
+        491,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "pagernuner 6",
+      "confidence": null,
+      "bbox": [
+        31,
+        630,
+        455,
+        85
+      ]
+    },
+    {
+      "region": 11,
+      "text": "es bediente sie alisa h9",
+      "confidence": null,
+      "bbox": [
+        37,
+        692,
+        820,
+        50
+      ]
+    },
+    {
+      "region": 12,
+      "text": "i x lachs avocado bow s 10195",
+      "confidence": null,
+      "bbox": [
+        83,
+        785,
+        814,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "rechnungsbetrag eur 10 s 95",
+      "confidence": null,
+      "bbox": [
+        36,
+        878,
+        861,
+        55
+      ]
+    },
+    {
+      "region": 14,
+      "text": "master 10 95",
+      "confidence": null,
+      "bbox": [
+        35,
+        926,
+        861,
+        50
+      ]
+    },
+    {
+      "region": 15,
+      "text": "bseaae ne",
+      "confidence": null,
+      "bbox": [
+        39,
+        986,
+        854,
+        27
+      ]
+    },
+    {
+      "region": 16,
+      "text": "steuersatz netto mwst brutto",
+      "confidence": null,
+      "bbox": [
+        35,
+        1023,
+        861,
+        46
+      ]
+    },
+    {
+      "region": 17,
+      "text": "194 mwst 95 20 t 75 100 95",
+      "confidence": null,
+      "bbox": [
+        61,
+        1069,
+        835,
+        48
+      ]
+    },
+    {
+      "region": 18,
+      "text": "wir danken fur ihren besuchi",
+      "confidence": null,
+      "bbox": [
+        178,
+        1166,
+        572,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "start your 2500",
+      "confidence": null,
+      "bbox": [
+        113,
+        1292,
+        669,
+        100
+      ]
+    },
+    {
+      "region": 20,
+      "text": "rabatt",
+      "confidence": null,
+      "bbox": [
+        601,
+        1345,
+        218,
+        97
+      ]
+    },
+    {
+      "region": 21,
+      "text": "year righti denn",
+      "confidence": null,
+      "bbox": [
+        113,
+        1396,
+        615,
+        102
+      ]
+    },
+    {
+      "region": 22,
+      "text": "rabattcode",
+      "confidence": null,
+      "bbox": [
+        604,
+        1434,
+        158,
+        60
+      ]
+    },
+    {
+      "region": 23,
+      "text": "186",
+      "confidence": null,
+      "bbox": [
+        656,
+        1477,
+        55,
+        37
+      ]
+    },
+    {
+      "region": 24,
+      "text": "einnaliger kennenerng haball",
+      "confidence": null,
+      "bbox": [
+        111,
+        1517,
+        410,
+        31
+      ]
+    },
+    {
+      "region": 25,
+      "text": "auf beine saltkur be lins tni websher",
+      "confidence": null,
+      "bbox": [
+        113,
+        1543,
+        498,
+        34
+      ]
+    },
+    {
+      "region": 26,
+      "text": "deananddavic delsnop",
+      "confidence": null,
+      "bbox": [
+        113,
+        1576,
+        296,
+        32
+      ]
+    },
+    {
+      "region": 27,
+      "text": "gullig dis 80 g5 l9 fin dee erste beste luns ais m",
+      "confidence": null,
+      "bbox": [
+        77,
+        1622,
+        648,
+        37
+      ]
+    },
+    {
+      "region": 28,
+      "text": "onlineshap ealge rat so ange del vortat reicti",
+      "confidence": null,
+      "bbox": [
+        66,
+        1653,
+        606,
+        34
+      ]
+    },
+    {
+      "region": 29,
+      "text": "sdcabeasssnenss",
+      "confidence": null,
+      "bbox": [
+        219,
+        1829,
+        494,
+        35
+      ]
+    }
+  ]
+}

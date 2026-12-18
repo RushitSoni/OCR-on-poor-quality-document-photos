@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_perspective_tilt_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        240.6,
+        97.3
+      ],
+      [
+        1262.1,
+        217.6
+      ],
+      [
+        1136.6,
+        1904.6
+      ],
+      [
+        330.2,
+        1999.4
+      ]
+    ],
+    "time_s": 0.103
+  },
+  "text": "TRADER JOE'S ~ 00 Front Street Senta Cruz, CA ant 060 Store #0193 - 831-425-0140 OPEN 8:C 3AM TO 9:00PM DAILY {ALE TRANSACTION WRAP ORG _SOLTHWEST CHICK $5.99 CUT FRUITFUL MEDLEY 16 O $3.99 Items in Transaction:2 Balance to pay $9 98 MasterCard $9 .98 PAYMENT CAR) PURCHASE TRANGAC UN CLSTOMER COPY DEBIT MASTERCA 20 A RRA A 72 Type: CONTACTLESS Auth Code: N64K4H TOTAL PURCHASE $9.98 Please ratain for your records N, Natalie\n\n0193 “ 393512 09-01-23 16:56 ;\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "TRADER JOE'S\n~ 00 Front Street\nSenta Cruz, CA ant 060\nStore #0193 - 831-425-0140\nOPEN 8:C 3AM TO 9:00PM DAILY\n{ALE TRANSACTION\nWRAP ORG _SOLTHWEST CHICK $5.99\nCUT FRUITFUL MEDLEY 16 O $3.99\nItems in Transaction:2\nBalance to pay $9 98\nMasterCard $9 .98\nPAYMENT CAR) PURCHASE TRANGAC UN\nCLSTOMER COPY\nDEBIT MASTERCA 20 A RRA A 72\nType: CONTACTLESS Auth Code: N64K4H\nMID: eaRREKET 13 TID: “kK H OOO\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN, Natalie\nSTORE TRANS. OATE e\n0193 “ 393512 09-01-23 16:56 ;\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nwhew. traderjoes cut",
+  "n_regions": 24,
+  "n_accepted": 21,
+  "n_rejected": 3,
+  "mean_conf": 75.76,
+  "ocr_time_s": 1.141,
+  "prep_time_s": 0.103,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 57.0,
+      "bbox": [
+        75,
+        33,
+        903,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ 00 Front Street",
+      "confidence": 59.75,
+      "bbox": [
+        346,
+        290,
+        361,
+        63
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Senta Cruz, CA ant 060",
+      "confidence": 58.0,
+      "bbox": [
+        151,
+        337,
+        637,
+        61
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 92.5,
+      "bbox": [
+        231,
+        366,
+        592,
+        52
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C 3AM TO 9:00PM DAILY",
+      "confidence": 72.67,
+      "bbox": [
+        178,
+        466,
+        614,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "{ALE TRANSACTION",
+      "confidence": 70.0,
+      "bbox": [
+        346,
+        554,
+        365,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG _SOLTHWEST CHICK $5.99",
+      "confidence": 68.8,
+      "bbox": [
+        85,
+        683,
+        913,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 O $3.99",
+      "confidence": 83.83,
+      "bbox": [
+        85,
+        725,
+        913,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 79.33,
+      "bbox": [
+        43,
+        816,
+        498,
+        37
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9 98",
+      "confidence": 77.6,
+      "bbox": [
+        40,
+        856,
+        958,
+        45
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9 .98",
+      "confidence": 86.33,
+      "bbox": [
+        40,
+        898,
+        958,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAR) PURCHASE TRANGAC UN",
+      "confidence": 58.2,
+      "bbox": [
+        110,
+        1026,
+        752,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 93.0,
+      "bbox": [
+        316,
+        1073,
+        295,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA 20 A RRA A 72",
+      "confidence": 53.43,
+      "bbox": [
+        41,
+        1151,
+        957,
+        60
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 82.2,
+      "bbox": [
+        41,
+        1199,
+        957,
+        47
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID: eaRREKET 13 TID: “kK H OOO",
+      "confidence": 23.43,
+      "bbox": [
+        40,
+        1236,
+        958,
+        59
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 77.67,
+      "bbox": [
+        48,
+        1277,
+        949,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain for your records",
+      "confidence": 94.0,
+      "bbox": [
+        178,
+        1415,
+        683,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 92.0,
+      "bbox": [
+        42,
+        1590,
+        223,
+        43
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TRANS. OATE e",
+      "confidence": 31.5,
+      "bbox": [
+        63,
+        1630,
+        682,
+        41
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 “ 393512 09-01-23 16:56 ;",
+      "confidence": 54.0,
+      "bbox": [
+        86,
+        1671,
+        888,
+        43
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 90.2,
+      "bbox": [
+        245,
+        1757,
+        564,
+        54
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 90.5,
+      "bbox": [
+        391,
+        1801,
+        271,
+        40
+      ]
+    },
+    {
+      "region": 24,
+      "text": "whew. traderjoes cut",
+      "confidence": 43.33,
+      "bbox": [
+        322,
+        1841,
+        413,
+        50
+      ]
+    }
+  ]
+}

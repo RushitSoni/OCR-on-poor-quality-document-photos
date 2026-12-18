@@ -1,0 +1,152 @@
+{
+  "image_id": "neg_05_shadow_glare_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "time_s": 0.141
+  },
+  "text": "TRADER JOE'S ~00 Front Street Santa Cruz, CA 95060 Store #0199 - 831-425-0140 OPEN 8:CIJAM TO 9:00PM DATLY {ALE TRANSACTION WRAP ORG SCLTHWEST CHICK CUT FRUITFUL MEDLEY 16 U Items in Transaction; 2 Ba lane to pay",
+  "text_raw": "TRADER JOE'S\n~00 Front Street\nSanta Cruz, CA 95060\nStore #0199 - 831-425-0140\nOPEN 8:CIJAM TO 9:00PM DATLY\n{ALE TRANSACTION\nWRAP ORG SCLTHWEST CHICK\nCUT FRUITFUL MEDLEY 16 U\nItems in Transaction; 2\nBa lane to pay",
+  "n_regions": 10,
+  "n_accepted": 10,
+  "n_rejected": 0,
+  "mean_conf": 78.98,
+  "ocr_time_s": 0.722,
+  "prep_time_s": 0.141,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 66.5,
+      "bbox": [
+        71,
+        37,
+        845,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~00 Front Street",
+      "confidence": 63.33,
+      "bbox": [
+        324,
+        294,
+        338,
+        38
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz, CA 95060",
+      "confidence": 85.25,
+      "bbox": [
+        141,
+        326,
+        597,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0199 - 831-425-0140",
+      "confidence": 90.0,
+      "bbox": [
+        216,
+        366,
+        555,
+        52
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CIJAM TO 9:00PM DATLY",
+      "confidence": 72.4,
+      "bbox": [
+        167,
+        466,
+        575,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "{ALE TRANSACTION",
+      "confidence": 79.5,
+      "bbox": [
+        324,
+        552,
+        342,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SCLTHWEST CHICK",
+      "confidence": 85.5,
+      "bbox": [
+        80,
+        682,
+        512,
+        37
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 U",
+      "confidence": 89.6,
+      "bbox": [
+        80,
+        724,
+        512,
+        39
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction; 2",
+      "confidence": 86.75,
+      "bbox": [
+        40,
+        811,
+        467,
+        58
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Ba lane to pay",
+      "confidence": 71.0,
+      "bbox": [
+        37,
+        852,
+        290,
+        82
+      ]
+    }
+  ]
+}

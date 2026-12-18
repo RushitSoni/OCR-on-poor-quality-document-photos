@@ -1,0 +1,130 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.6,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.7,
+        1941.1
+      ],
+      [
+        575.5,
+        1940.5
+      ]
+    ],
+    "time_s": 0.109
+  },
+  "text": "hugondubolde mo tn en t r innnnn ane aen ren ason",
+  "text_raw": "hugondubolde\nmo\ntn\nen\nt\nr\ninnnnn ane\naen ren ason",
+  "n_regions": 8,
+  "n_accepted": 8,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 5.452,
+  "prep_time_s": 0.109,
+  "regions": [
+    {
+      "region": 1,
+      "text": "hugondubolde",
+      "confidence": null,
+      "bbox": [
+        25,
+        27,
+        378,
+        69
+      ]
+    },
+    {
+      "region": 2,
+      "text": "mo",
+      "confidence": null,
+      "bbox": [
+        291,
+        381,
+        95,
+        65
+      ]
+    },
+    {
+      "region": 3,
+      "text": "tn",
+      "confidence": null,
+      "bbox": [
+        349,
+        462,
+        35,
+        28
+      ]
+    },
+    {
+      "region": 4,
+      "text": "en",
+      "confidence": null,
+      "bbox": [
+        349,
+        505,
+        31,
+        22
+      ]
+    },
+    {
+      "region": 5,
+      "text": "t",
+      "confidence": null,
+      "bbox": [
+        78,
+        576,
+        33,
+        18
+      ]
+    },
+    {
+      "region": 6,
+      "text": "r",
+      "confidence": null,
+      "bbox": [
+        110,
+        898,
+        148,
+        152
+      ]
+    },
+    {
+      "region": 7,
+      "text": "innnnn ane",
+      "confidence": null,
+      "bbox": [
+        121,
+        1177,
+        202,
+        42
+      ]
+    },
+    {
+      "region": 8,
+      "text": "aen ren ason",
+      "confidence": null,
+      "bbox": [
+        114,
+        1234,
+        176,
+        26
+      ]
+    }
+  ]
+}

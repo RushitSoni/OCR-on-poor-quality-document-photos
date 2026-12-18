@@ -1,0 +1,306 @@
+{
+  "image_id": "neg_05_skew_rotation_s2",
+  "dataset": "receipt_flat",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        542.7,
+        112.6
+      ],
+      [
+        1392.6,
+        330.2
+      ],
+      [
+        934.4,
+        2007.0
+      ],
+      [
+        102.4,
+        1771.5
+      ]
+    ],
+    "time_s": 0.112
+  },
+  "text": "traiden soe as o0 front street santa cruz ca 95060 store ho192 ss 83104170140 open becoam to gruopm daily g ale transaci ion wrap org sol thuest chick a99 cut fruitful iedlfy 16 o s3 99 itens in trans act ioniz ba lance to pcy 59 90 mastercard s9 88 payment cafd purchiase transac lin cl stomer copy debit masterca ed tattaoz contact less auth coder nbakah miye faltahi 913 tids cckaftbgooo total purchase s9 9b please retain for your records n natalie store till trans date\n\n0195 3955 12 0901 23 18156\n\nthank yon for shopping at trader joe s il wtraerjoes culs",
+  "text_raw": "traiden soe as\no0 front street\nsanta cruz ca 95060\nstore ho192 ss 83104170140\nopen becoam to gruopm daily\ng ale transaci ion\nwrap org sol thuest chick a99\ncut fruitful iedlfy 16 o s3 99\nitens in trans act ioniz\nba lance to pcy 59 90\nmastercard s9 88\npayment cafd purchiase transac lin\ncl stomer copy\ndebit masterca ed tattaoz\ncontact less auth coder nbakah\nmiye faltahi 913 tids cckaftbgooo\ntotal purchase s9 9b\nplease retain for your records\nn natalie\nstore till trans date\n0195 3955 12 0901 23 18156\nthank yon for shopping at\ntrader joe s\nil wtraerjoes culs",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 18.01,
+  "prep_time_s": 0.112,
+  "regions": [
+    {
+      "region": 1,
+      "text": "traiden soe as",
+      "confidence": null,
+      "bbox": [
+        58,
+        29,
+        783,
+        89
+      ]
+    },
+    {
+      "region": 2,
+      "text": "o0 front street",
+      "confidence": null,
+      "bbox": [
+        306,
+        262,
+        301,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa cruz ca 95060",
+      "confidence": null,
+      "bbox": [
+        120,
+        303,
+        559,
+        39
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store ho192 ss 83104170140",
+      "confidence": null,
+      "bbox": [
+        186,
+        341,
+        521,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "open becoam to gruopm daily",
+      "confidence": null,
+      "bbox": [
+        141,
+        419,
+        540,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "g ale transaci ion",
+      "confidence": null,
+      "bbox": [
+        289,
+        499,
+        322,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "wrap org sol thuest chick a99",
+      "confidence": null,
+      "bbox": [
+        62,
+        619,
+        796,
+        43
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cut fruitful iedlfy 16 o s3 99",
+      "confidence": null,
+      "bbox": [
+        63,
+        660,
+        797,
+        42
+      ]
+    },
+    {
+      "region": 9,
+      "text": "itens in trans act ioniz",
+      "confidence": null,
+      "bbox": [
+        26,
+        739,
+        439,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ba lance to pcy 59 90",
+      "confidence": null,
+      "bbox": [
+        25,
+        778,
+        835,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mastercard s9 88",
+      "confidence": null,
+      "bbox": [
+        24,
+        817,
+        836,
+        42
+      ]
+    },
+    {
+      "region": 12,
+      "text": "payment cafd purchiase transac lin",
+      "confidence": null,
+      "bbox": [
+        85,
+        938,
+        659,
+        41
+      ]
+    },
+    {
+      "region": 13,
+      "text": "cl stomer copy",
+      "confidence": null,
+      "bbox": [
+        260,
+        977,
+        264,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "debit masterca ed tattaoz",
+      "confidence": null,
+      "bbox": [
+        25,
+        1056,
+        835,
+        39
+      ]
+    },
+    {
+      "region": 15,
+      "text": "contact less auth coder nbakah",
+      "confidence": null,
+      "bbox": [
+        162,
+        1094,
+        699,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "miye faltahi 913 tids cckaftbgooo",
+      "confidence": null,
+      "bbox": [
+        24,
+        1094,
+        835,
+        82
+      ]
+    },
+    {
+      "region": 17,
+      "text": "total purchase s9 9b",
+      "confidence": null,
+      "bbox": [
+        27,
+        1172,
+        833,
+        42
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please retain for your records",
+      "confidence": null,
+      "bbox": [
+        142,
+        1291,
+        599,
+        44
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n natalie",
+      "confidence": null,
+      "bbox": [
+        27,
+        1450,
+        200,
+        41
+      ]
+    },
+    {
+      "region": 20,
+      "text": "store till trans date",
+      "confidence": null,
+      "bbox": [
+        44,
+        1478,
+        600,
+        51
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0195 3955 12 0901 23 18156",
+      "confidence": null,
+      "bbox": [
+        63,
+        1527,
+        778,
+        41
+      ]
+    },
+    {
+      "region": 22,
+      "text": "thank yon for shopping at",
+      "confidence": null,
+      "bbox": [
+        202,
+        1606,
+        495,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trader joe s",
+      "confidence": null,
+      "bbox": [
+        329,
+        1646,
+        240,
+        42
+      ]
+    },
+    {
+      "region": 24,
+      "text": "il wtraerjoes culs",
+      "confidence": null,
+      "bbox": [
+        267,
+        1689,
+        361,
+        39
+      ]
+    }
+  ]
+}
