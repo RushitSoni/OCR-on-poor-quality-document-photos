@@ -1,0 +1,613 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 15.7,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 515
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.217
+  },
+  "text": "WHOLE FOODS.\n\nMarket Frarklin FRK\n\n1765 Californta St\n\nSanFrarcisco.CAS4109 415-674-0500 BERRY AN MANGO\n\n0.781 $8.99/1b $7.01F\n\nSOG SCONERSPORY $5.99F HOT BAR 0.941b 89.99/1 $9.39T Tare Weight 0.1! 1b S.btotal: 122.39 Net Sa les: $22.39 Tax 8.50% $0.80 Total: 23.19 Sold Itens: 3 Paid: MasterCard 23.19 0-/08/2019 15:53:20 1D:001899890 TID: 201246 CREDIT CARD PURCHASE CARO: x000000000X2825 Chtp Card: Debit MasterCard Ohtp CardAID: A0000000041010 ATC: 0206 IC: DES249AC30CAF1 TSI: E800 ARC:ZUDIY INVOICE: 500100364 Acprova1 Code: NZLDIY Entry Method: Cntct less Mode: Issuer SALE AMOUNT $23.19 APPROVED BY ISSUER Save $10 on your next s20 purchese when you slgn-up for a free Anazon Prime trial at anazon.com/wholetoods10 by Aor1130th Earn Ss Back at Wole Foods Market ith the Aaszon Priee Rewards Visa Learn more at asazon.coe/anazunvisa HOMMAS YOUR SOPPIG EXPERIENCE Go to:http//.wfs.com/teea ENTER FORAONCETOWNASSOGIFT CARO 2187757)10044 201807704/08/201903:53P 351HZZYVLH Tharks for shopotng at tole Foods Market wholefoodsarket.cos",
+  "text_raw": "WHOLE\nFOODS.\nMarket\nFrarklin FRK\n1765 Californta St\nSanFrarcisco.CAS4109\n415-674-0500\nBERRY AN MANGO\n0.781 $8.99/1b $7.01F\nSOG SCONERSPORY $5.99F\nHOT BAR\n0.941b 89.99/1 $9.39T\nTare Weight 0.1! 1b\nS.btotal: 122.39\nNet Sa les: $22.39\nTax 8.50% $0.80\nTotal: 23.19\nSold Itens: 3\nPaid:\nMasterCard 23.19\n0-/08/2019 15:53:20\n1D:001899890 TID:\n201246\nCREDIT CARD\nPURCHASE\nCARO: x000000000X2825\nChtp Card: Debit MasterCard\nOhtp CardAID: A0000000041010\nATC: 0206\nIC: DES249AC30CAF1\nTSI: E800 ARC:ZUDIY\nINVOICE: 500100364\nAcprova1 Code: NZLDIY\nEntry Method: Cntct less\nMode: Issuer\nSALE AMOUNT $23.19\nAPPROVED BY ISSUER\nSave $10 on your next s20 purchese when\nyou slgn-up for a free Anazon Prime trial\nat anazon.com/wholetoods10 by Aor1130th\nEarn Ss Back at Wole Foods Market\nith the Aaszon Priee Rewards Visa\nLearn more at asazon.coe/anazunvisa\nHOMMAS YOUR SOPPIG EXPERIENCE\nGo to:http//.wfs.com/teea\nENTER FORAONCETOWNASSOGIFT CARO\n2187757)10044\n201807704/08/201903:53P\n351HZZYVLH\nTharks for shopotng at tole Foods Market\nwholefoodsarket.cos",
+  "n_regions": 51,
+  "n_accepted": 51,
+  "n_rejected": 0,
+  "mean_conf": 87.42,
+  "ocr_time_s": 3.741,
+  "prep_time_s": 0.217,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE",
+      "confidence": 99.93,
+      "bbox": [
+        125,
+        58,
+        283,
+        70
+      ]
+    },
+    {
+      "region": 2,
+      "text": "FOODS.",
+      "confidence": 99.17,
+      "bbox": [
+        132,
+        122,
+        283,
+        84
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Market",
+      "confidence": 75.98,
+      "bbox": [
+        165,
+        207,
+        195,
+        34
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Frarklin FRK",
+      "confidence": 83.29,
+      "bbox": [
+        193,
+        273,
+        141,
+        28
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1765 Californta St",
+      "confidence": 88.84,
+      "bbox": [
+        161,
+        297,
+        207,
+        35
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SanFrarcisco.CAS4109",
+      "confidence": 87.92,
+      "bbox": [
+        127,
+        323,
+        261,
+        30
+      ]
+    },
+    {
+      "region": 7,
+      "text": "415-674-0500",
+      "confidence": 98.22,
+      "bbox": [
+        195,
+        349,
+        139,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "BERRY AN MANGO",
+      "confidence": 88.69,
+      "bbox": [
+        28,
+        397,
+        171,
+        29
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0.781 $8.99/1b $7.01F",
+      "confidence": 89.41,
+      "bbox": [
+        44,
+        417,
+        435,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SOG SCONERSPORY $5.99F",
+      "confidence": 85.78,
+      "bbox": [
+        28,
+        448,
+        449,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HOT BAR",
+      "confidence": 91.96,
+      "bbox": [
+        28,
+        472,
+        85,
+        28
+      ]
+    },
+    {
+      "region": 12,
+      "text": "0.941b 89.99/1 $9.39T",
+      "confidence": 88.36,
+      "bbox": [
+        50,
+        500,
+        429,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Tare Weight 0.1! 1b",
+      "confidence": 72.32,
+      "bbox": [
+        46,
+        518,
+        224,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "S.btotal: 122.39",
+      "confidence": 83.41,
+      "bbox": [
+        137,
+        548,
+        320,
+        32
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Net Sa les: $22.39",
+      "confidence": 88.06,
+      "bbox": [
+        136,
+        568,
+        321,
+        36
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Tax 8.50% $0.80",
+      "confidence": 90.45,
+      "bbox": [
+        141,
+        598,
+        316,
+        30
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Total: 23.19",
+      "confidence": 95.49,
+      "bbox": [
+        183,
+        620,
+        274,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Sold Itens: 3",
+      "confidence": 95.0,
+      "bbox": [
+        181,
+        648,
+        276,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Paid:",
+      "confidence": 88.03,
+      "bbox": [
+        137,
+        670,
+        64,
+        31
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MasterCard 23.19",
+      "confidence": 84.83,
+      "bbox": [
+        139,
+        699,
+        320,
+        30
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0-/08/2019 15:53:20",
+      "confidence": 91.81,
+      "bbox": [
+        26,
+        719,
+        451,
+        34
+      ]
+    },
+    {
+      "region": 22,
+      "text": "1D:001899890 TID:",
+      "confidence": 76.19,
+      "bbox": [
+        24,
+        740,
+        384,
+        37
+      ]
+    },
+    {
+      "region": 23,
+      "text": "201246",
+      "confidence": 98.31,
+      "bbox": [
+        26,
+        769,
+        73,
+        28
+      ]
+    },
+    {
+      "region": 24,
+      "text": "CREDIT CARD",
+      "confidence": 94.28,
+      "bbox": [
+        193,
+        817,
+        129,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "PURCHASE",
+      "confidence": 94.94,
+      "bbox": [
+        193,
+        867,
+        95,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "CARO: x000000000X2825",
+      "confidence": 76.36,
+      "bbox": [
+        26,
+        917,
+        447,
+        31
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Chtp Card: Debit MasterCard",
+      "confidence": 91.37,
+      "bbox": [
+        22,
+        939,
+        455,
+        35
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Ohtp CardAID: A0000000041010",
+      "confidence": 90.63,
+      "bbox": [
+        26,
+        968,
+        451,
+        30
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ATC: 0206",
+      "confidence": 98.5,
+      "bbox": [
+        26,
+        990,
+        451,
+        34
+      ]
+    },
+    {
+      "region": 30,
+      "text": "IC: DES249AC30CAF1",
+      "confidence": 78.73,
+      "bbox": [
+        28,
+        1016,
+        447,
+        30
+      ]
+    },
+    {
+      "region": 31,
+      "text": "TSI: E800 ARC:ZUDIY",
+      "confidence": 73.95,
+      "bbox": [
+        28,
+        1040,
+        447,
+        32
+      ]
+    },
+    {
+      "region": 32,
+      "text": "INVOICE: 500100364",
+      "confidence": 97.08,
+      "bbox": [
+        28,
+        1066,
+        449,
+        30
+      ]
+    },
+    {
+      "region": 33,
+      "text": "Acprova1 Code: NZLDIY",
+      "confidence": 82.26,
+      "bbox": [
+        26,
+        1090,
+        451,
+        32
+      ]
+    },
+    {
+      "region": 34,
+      "text": "Entry Method: Cntct less",
+      "confidence": 85.13,
+      "bbox": [
+        26,
+        1114,
+        451,
+        35
+      ]
+    },
+    {
+      "region": 35,
+      "text": "Mode: Issuer",
+      "confidence": 93.45,
+      "bbox": [
+        24,
+        1140,
+        453,
+        32
+      ]
+    },
+    {
+      "region": 36,
+      "text": "SALE AMOUNT $23.19",
+      "confidence": 90.81,
+      "bbox": [
+        26,
+        1188,
+        451,
+        34
+      ]
+    },
+    {
+      "region": 37,
+      "text": "APPROVED BY ISSUER",
+      "confidence": 95.05,
+      "bbox": [
+        137,
+        1214,
+        203,
+        29
+      ]
+    },
+    {
+      "region": 38,
+      "text": "Save $10 on your next s20 purchese when",
+      "confidence": 83.05,
+      "bbox": [
+        44,
+        1361,
+        441,
+        32
+      ]
+    },
+    {
+      "region": 39,
+      "text": "you slgn-up for a free Anazon Prime trial",
+      "confidence": 80.31,
+      "bbox": [
+        36,
+        1387,
+        457,
+        30
+      ]
+    },
+    {
+      "region": 40,
+      "text": "at anazon.com/wholetoods10 by Aor1130th",
+      "confidence": 86.54,
+      "bbox": [
+        38,
+        1411,
+        453,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": "Earn Ss Back at Wole Foods Market",
+      "confidence": 84.25,
+      "bbox": [
+        68,
+        1459,
+        381,
+        30
+      ]
+    },
+    {
+      "region": 42,
+      "text": "ith the Aaszon Priee Rewards Visa",
+      "confidence": 83.62,
+      "bbox": [
+        68,
+        1483,
+        387,
+        33
+      ]
+    },
+    {
+      "region": 43,
+      "text": "Learn more at asazon.coe/anazunvisa",
+      "confidence": 86.8,
+      "bbox": [
+        66,
+        1509,
+        395,
+        31
+      ]
+    },
+    {
+      "region": 44,
+      "text": "HOMMAS YOUR SOPPIG EXPERIENCE",
+      "confidence": 80.94,
+      "bbox": [
+        78,
+        1580,
+        371,
+        30
+      ]
+    },
+    {
+      "region": 45,
+      "text": "Go to:http//.wfs.com/teea",
+      "confidence": 82.71,
+      "bbox": [
+        72,
+        1606,
+        373,
+        28
+      ]
+    },
+    {
+      "region": 46,
+      "text": "ENTER FORAONCETOWNASSOGIFT CARO",
+      "confidence": 83.68,
+      "bbox": [
+        30,
+        1628,
+        469,
+        30
+      ]
+    },
+    {
+      "region": 47,
+      "text": "2187757)10044",
+      "confidence": 95.24,
+      "bbox": [
+        175,
+        1678,
+        171,
+        28
+      ]
+    },
+    {
+      "region": 48,
+      "text": "201807704/08/201903:53P",
+      "confidence": 92.92,
+      "bbox": [
+        107,
+        1700,
+        314,
+        30
+      ]
+    },
+    {
+      "region": 49,
+      "text": "351HZZYVLH",
+      "confidence": 61.4,
+      "bbox": [
+        209,
+        1799,
+        113,
+        22
+      ]
+    },
+    {
+      "region": 50,
+      "text": "Tharks for shopotng at tole Foods Market",
+      "confidence": 85.49,
+      "bbox": [
+        34,
+        1839,
+        461,
+        36
+      ]
+    },
+    {
+      "region": 51,
+      "text": "wholefoodsarket.cos",
+      "confidence": 87.25,
+      "bbox": [
+        151,
+        1867,
+        229,
+        30
+      ]
+    }
+  ]
+}

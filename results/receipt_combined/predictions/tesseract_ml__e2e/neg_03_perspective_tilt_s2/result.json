@@ -1,0 +1,281 @@
+{
+  "image_id": "neg_03_perspective_tilt_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        396.8,
+        194.6
+      ],
+      [
+        1090.6,
+        84.5
+      ],
+      [
+        1187.8,
+        1978.9
+      ],
+      [
+        309.8,
+        1873.9
+      ]
+    ],
+    "quality": {
+      "blur": 822.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 893
+    },
+    "fixes": [],
+    "time_s": 0.206
+  },
+  "text": "~ ROTNQOENHE ΕΠΙΗΕ ΙΡΗΣΗ OHMOY KATZAPTANHE ΕΛΡβ:ΦΙΠΗΠΕΠΦΕΙΗ: & BPYUYNQN 125 AOM: 090069706 00Y :BYPQNR (Ift0hf 2,50 13,00% ΜΕΡΙΚΗ EYNONO 4.708 ΙΙ ) E410 ΗΜΕΡ AP. Rn00 εεΏΒΩΝ. O00021 IPUU6 AP ANU 上 zU6WN 000bb583 ΒΡΙΒΜΙΙΣ MHIPQUY. CCH 19001341 ΠΒΗΨΕ: Cer 2559FE 166495E 460 OOPONOFIKH =H - 1H:H EYHAPIZTOYME - THANK YOU",
+  "text_raw": "OQOPONGF TKI: ΒΠΟΛΕΙ-Η - ENAP=H\n~ ROTNQOENHE ΕΠΙΗΕ ΙΡΗΣΗ\nOHMOY KATZAPTANHE\nY/MA O3-RKANUMUYNA ANAYYRTHP TO .\nΕΛΡβ:ΦΙΠΗΠΕΠΦΕΙΗ: & BPYUYNQN 125\nAOM: 090069706 00Y :BYPQNR\n12/09/2022 OPA: 12:37\n(Ift0hf 2,50 13,00%\nOTROOPA 2,20 13,00\nΜΕΡΙΚΗ EYNONO 4.708\nΙΙ ) E410\nMETPHTR 4,0\nΗΜΕΡ AP. Rn00 εεΏΒΩΝ. O00021\nIPUU6 AP ANU 上 zU6WN 000bb583\nΒΡΙΒΜΙΙΣ MHIPQUY. CCH 19001341\n.\nΠΒΗΨΕ: Cer 2559FE 166495E 460\n960B8CEB42B159ACF BDA\nhnohEI\nOOPONOFIKH =H - 1H:H\nEYHAPIZTOYME - THANK YOU",
+  "n_regions": 21,
+  "n_accepted": 13,
+  "n_rejected": 8,
+  "mean_conf": 60.24,
+  "ocr_time_s": 3.988,
+  "prep_time_s": 0.206,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OQOPONGF TKI: ΒΠΟΛΕΙ-Η - ENAP=H",
+      "confidence": 27.4,
+      "bbox": [
+        102,
+        42,
+        696,
+        70
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ ROTNQOENHE ΕΠΙΗΕ ΙΡΗΣΗ",
+      "confidence": 51.5,
+      "bbox": [
+        124,
+        112,
+        572,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHMOY KATZAPTANHE",
+      "confidence": 60.0,
+      "bbox": [
+        227,
+        179,
+        420,
+        49
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Y/MA O3-RKANUMUYNA ANAYYRTHP TO .",
+      "confidence": 21.8,
+      "bbox": [
+        77,
+        242,
+        773,
+        71
+      ]
+    },
+    {
+      "region": 5,
+      "text": "ΕΛΡβ:ΦΙΠΗΠΕΠΦΕΙΗ: & BPYUYNQN 125",
+      "confidence": 61.5,
+      "bbox": [
+        51,
+        312,
+        797,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 00Y :BYPQNR",
+      "confidence": 50.5,
+      "bbox": [
+        151,
+        379,
+        597,
+        49
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 OPA: 12:37",
+      "confidence": 47.33,
+      "bbox": [
+        54,
+        467,
+        794,
+        96
+      ]
+    },
+    {
+      "region": 8,
+      "text": "(Ift0hf 2,50 13,00%",
+      "confidence": 68.0,
+      "bbox": [
+        49,
+        562,
+        800,
+        95
+      ]
+    },
+    {
+      "region": 9,
+      "text": "OTROOPA 2,20 13,00",
+      "confidence": 20.0,
+      "bbox": [
+        49,
+        670,
+        800,
+        55
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ΜΕΡΙΚΗ EYNONO 4.708",
+      "confidence": 53.0,
+      "bbox": [
+        49,
+        739,
+        800,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ΙΙ ) E410",
+      "confidence": 50.33,
+      "bbox": [
+        48,
+        872,
+        802,
+        91
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTR 4,0",
+      "confidence": 44.5,
+      "bbox": [
+        48,
+        972,
+        802,
+        91
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ΗΜΕΡ AP. Rn00 εεΏΒΩΝ. O00021",
+      "confidence": 70.6,
+      "bbox": [
+        48,
+        1071,
+        800,
+        49
+      ]
+    },
+    {
+      "region": 14,
+      "text": "IPUU6 AP ANU 上 zU6WN 000bb583",
+      "confidence": 52.0,
+      "bbox": [
+        47,
+        1137,
+        802,
+        51
+      ]
+    },
+    {
+      "region": 15,
+      "text": "ΒΡΙΒΜΙΙΣ MHIPQUY. CCH 19001341",
+      "confidence": 72.5,
+      "bbox": [
+        72,
+        1203,
+        721,
+        51
+      ]
+    },
+    {
+      "region": 16,
+      "text": ".",
+      "confidence": 47.0,
+      "bbox": [
+        845,
+        1252,
+        3,
+        3
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ΠΒΗΨΕ: Cer 2559FE 166495E 460",
+      "confidence": 50.4,
+      "bbox": [
+        47,
+        1273,
+        676,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "960B8CEB42B159ACF BDA",
+      "confidence": 37.5,
+      "bbox": [
+        223,
+        1336,
+        505,
+        71
+      ]
+    },
+    {
+      "region": 19,
+      "text": "hnohEI",
+      "confidence": 47.0,
+      "bbox": [
+        397,
+        1715,
+        174,
+        98
+      ]
+    },
+    {
+      "region": 20,
+      "text": "OOPONOFIKH =H - 1H:H",
+      "confidence": 60.25,
+      "bbox": [
+        120,
+        1767,
+        653,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "EYHAPIZTOYME - THANK YOU",
+      "confidence": 82.5,
+      "bbox": [
+        145,
+        1831,
+        602,
+        50
+      ]
+    }
+  ]
+}

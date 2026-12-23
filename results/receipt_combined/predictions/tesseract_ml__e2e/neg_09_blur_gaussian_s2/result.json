@@ -1,0 +1,185 @@
+{
+  "image_id": "neg_09_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        514.6,
+        56.3
+      ],
+      [
+        1021.4,
+        43.5
+      ],
+      [
+        998.4,
+        1950.7
+      ],
+      [
+        473.6,
+        1922.6
+      ]
+    ],
+    "quality": {
+      "blur": 15.4,
+      "brightness": 254.0,
+      "shade": 44.0,
+      "skew_deg": 0.0,
+      "width": 531
+    },
+    "fixes": [
+      "shadow",
+      "sharpen"
+    ],
+    "time_s": 0.204
+  },
+  "text": "SSH PR Qlaf Viekler Gaststatte Εν bediente Sie Kellner 2",
+  "text_raw": "SSH PR\nQlaf Viekler\ntr\nMIT? Leigaig\nGaststatte\nRectrurg-tr. 67461\n$432 79 σπα 1:2\nΕν bediente Sie Kellner 2\naM ag SE ES\nBR-Iahiurg\nEL\njet taglich gedffnet !",
+  "n_regions": 12,
+  "n_accepted": 4,
+  "n_rejected": 8,
+  "mean_conf": 67.78,
+  "ocr_time_s": 2.017,
+  "prep_time_s": 0.204,
+  "regions": [
+    {
+      "region": 1,
+      "text": "SSH PR",
+      "confidence": 51.5,
+      "bbox": [
+        30,
+        17,
+        125,
+        77
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Qlaf Viekler",
+      "confidence": 74.0,
+      "bbox": [
+        29,
+        80,
+        145,
+        45
+      ]
+    },
+    {
+      "region": 3,
+      "text": "tr",
+      "confidence": 29.0,
+      "bbox": [
+        29,
+        129,
+        157,
+        44
+      ]
+    },
+    {
+      "region": 4,
+      "text": "MIT? Leigaig",
+      "confidence": 39.5,
+      "bbox": [
+        29,
+        174,
+        157,
+        52
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 70.0,
+      "bbox": [
+        29,
+        224,
+        120,
+        22
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rectrurg-tr. 67461",
+      "confidence": 33.0,
+      "bbox": [
+        29,
+        295,
+        214,
+        26
+      ]
+    },
+    {
+      "region": 7,
+      "text": "$432 79 σπα 1:2",
+      "confidence": 44.5,
+      "bbox": [
+        29,
+        338,
+        289,
+        55
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Εν bediente Sie Kellner 2",
+      "confidence": 75.6,
+      "bbox": [
+        29,
+        412,
+        301,
+        24
+      ]
+    },
+    {
+      "region": 9,
+      "text": "aM ag SE ES",
+      "confidence": 29.0,
+      "bbox": [
+        29,
+        900,
+        421,
+        108
+      ]
+    },
+    {
+      "region": 10,
+      "text": "BR-Iahiurg",
+      "confidence": 42.0,
+      "bbox": [
+        28,
+        1030,
+        134,
+        27
+      ]
+    },
+    {
+      "region": 11,
+      "text": "EL",
+      "confidence": 11.0,
+      "bbox": [
+        28,
+        1079,
+        218,
+        119
+      ]
+    },
+    {
+      "region": 12,
+      "text": "jet taglich gedffnet !",
+      "confidence": 43.75,
+      "bbox": [
+        170,
+        1146,
+        313,
+        85
+      ]
+    }
+  ]
+}

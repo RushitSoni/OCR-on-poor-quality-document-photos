@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_04_blur_motion_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2023-10-25",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Hafenstraße 12-14, 48143 Münster",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "total": {
+    "value": 23.0,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"Hugendubel.de\",\n  \"date\": \"2023-10-25\",\n  \"address\": \"Hafenstraße 12-14, 48143 Münster\",\n  \"total\": 23.0,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 0.95,\n    \"address\": 0.9,\n    \"total\": 1.0\n  }\n}"
+}

@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.209
+  },
+  "text": "TRADER JOE'S\n\n00 Front Street\n\nSanta Cruf, CA 95060 Store 80193 -831-425-0140 OPEN B:CJAM TO 9:0OPM DAILY :ALE TRANSACTION MRAP ORG SUL THMEST CHICK 1.39 CUT FRUITFUL MEDLÉY 16 0 Items in Trane sct tun:2 Balance to péy 13.3 MasterCard PAYMENT CIS) PURDIASE TRANGAC.ON CLSTOMER COPY DEBIT MASTERCA 08868888>884702 Type: CONTACTLESS Auth Code: N64K4H MID:27313 :011 4**6000 TOTAL PURCHASE $9.98 Please ratatn for your reconds NNatalie STORE niu TRANS, DATE\n\n0193 395512 09-01-23 16:56\n\nTLH HN H HA TRADER JOE'S w.traderjoes.cum",
+  "text_raw": "TRADER JOE'S\n00 Front Street\nSanta Cruf, CA 95060\nStore 80193 -831-425-0140\nOPEN B:CJAM TO 9:0OPM DAILY\n:ALE TRANSACTION\nMRAP ORG SUL THMEST CHICK 1.39\nCUT FRUITFUL MEDLÉY 16 0\nItems in Trane sct tun:2\nBalance to péy 13.3\nMasterCard\nPAYMENT CIS) PURDIASE TRANGAC.ON\nCLSTOMER COPY\nDEBIT MASTERCA 08868888>884702\nType: CONTACTLESS Auth Code: N64K4H\nMID:27313 :011 4**6000\nTOTAL PURCHASE $9.98\nPlease ratatn for your reconds\nNNatalie\nSTORE niu TRANS, DATE\n0193 395512 09-01-23 16:56\nTLH HN H  HA\nTRADER JOE'S\nw.traderjoes.cum",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 89.69,
+  "ocr_time_s": 2.041,
+  "prep_time_s": 0.209,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 98.87,
+      "bbox": [
+        52,
+        17,
+        878,
+        135
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 95.6,
+      "bbox": [
+        325,
+        283,
+        342,
+        56
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruf, CA 95060",
+      "confidence": 94.87,
+      "bbox": [
+        131,
+        330,
+        615,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store 80193 -831-425-0140",
+      "confidence": 94.14,
+      "bbox": [
+        201,
+        368,
+        575,
+        57
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN B:CJAM TO 9:0OPM DAILY",
+      "confidence": 90.82,
+      "bbox": [
+        154,
+        455,
+        594,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": ":ALE TRANSACTION",
+      "confidence": 93.21,
+      "bbox": [
+        311,
+        543,
+        360,
+        52
+      ]
+    },
+    {
+      "region": 7,
+      "text": "MRAP ORG SUL THMEST CHICK 1.39",
+      "confidence": 75.49,
+      "bbox": [
+        68,
+        654,
+        894,
+        131
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLÉY 16 0",
+      "confidence": 96.33,
+      "bbox": [
+        69,
+        716,
+        531,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Trane sct tun:2",
+      "confidence": 82.25,
+      "bbox": [
+        29,
+        801,
+        485,
+        57
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to péy 13.3",
+      "confidence": 70.43,
+      "bbox": [
+        26,
+        829,
+        933,
+        122
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard",
+      "confidence": 99.15,
+      "bbox": [
+        26,
+        891,
+        233,
+        51
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CIS) PURDIASE TRANGAC.ON",
+      "confidence": 91.11,
+      "bbox": [
+        89,
+        1011,
+        726,
+        59
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 99.38,
+      "bbox": [
+        282,
+        1059,
+        295,
+        50
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA 08868888>884702",
+      "confidence": 76.92,
+      "bbox": [
+        26,
+        1143,
+        916,
+        53
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 96.07,
+      "bbox": [
+        25,
+        1184,
+        924,
+        60
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID:27313 :011 4**6000",
+      "confidence": 82.5,
+      "bbox": [
+        22,
+        1227,
+        924,
+        58
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 96.15,
+      "bbox": [
+        30,
+        1266,
+        919,
+        60
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratatn for your reconds",
+      "confidence": 96.29,
+      "bbox": [
+        155,
+        1397,
+        657,
+        56
+      ]
+    },
+    {
+      "region": 19,
+      "text": "NNatalie",
+      "confidence": 92.53,
+      "bbox": [
+        30,
+        1572,
+        227,
+        55
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE niu TRANS, DATE",
+      "confidence": 88.62,
+      "bbox": [
+        43,
+        1606,
+        667,
+        66
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 395512 09-01-23 16:56",
+      "confidence": 98.45,
+      "bbox": [
+        65,
+        1654,
+        855,
+        58
+      ]
+    },
+    {
+      "region": 22,
+      "text": "TLH HN H  HA",
+      "confidence": 53.44,
+      "bbox": [
+        218,
+        1739,
+        547,
+        57
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 95.83,
+      "bbox": [
+        356,
+        1782,
+        277,
+        55
+      ]
+    },
+    {
+      "region": 24,
+      "text": "w.traderjoes.cum",
+      "confidence": 94.23,
+      "bbox": [
+        288,
+        1829,
+        406,
+        55
+      ]
+    }
+  ]
+}

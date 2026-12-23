@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "dean and david HH Jungfernstieg GmbH",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2019-02-20",
+    "confidence": 0.99,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Ballindamm 40, 20095 Hamburg",
+    "confidence": 0.95,
+    "needs_review": false
+  },
+  "total": {
+    "value": 10.95,
+    "confidence": 0.99,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"dean and david HH Jungfernstieg GmbH\",\n  \"date\": \"2019-02-20\",\n  \"address\": \"Ballindamm 40, 20095 Hamburg\",\n  \"total\": 10.95,\n  \"confidence\": {\n    \"company\": 0.95,\n    \"date\": 0.99,\n    \"address\": 0.95,\n    \"total\": 0.99\n  }\n}"
+}

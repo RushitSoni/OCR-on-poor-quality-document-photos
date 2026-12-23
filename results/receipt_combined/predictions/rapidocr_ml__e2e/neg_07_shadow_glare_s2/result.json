@@ -1,0 +1,349 @@
+{
+  "image_id": "neg_07_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        401.9,
+        64.0
+      ],
+      [
+        1251.8,
+        94.7
+      ],
+      [
+        1190.4,
+        1961.0
+      ],
+      [
+        355.8,
+        1937.9
+      ]
+    ],
+    "quality": {
+      "blur": 610.9,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 859
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.221
+  },
+  "text": "dean and david HH Jungfernstieg GmbH Ballindamm 40\n\n20095 Hamburg\n\nUst.-Id.:DE 282311424 **** RECHNUNG **** Rechnungsnummer:164109 Rechnungsdatum:20.02.2019 19:03:24 Ausrufnummer: 295 Pagernummer: 9 Es bediente Sie Alisa #9\n\n1 x Lachs Avocado Bowl 10,95\n\nRechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1,75 10,95 Wir danken für Ihren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT! Rabattcode: Dein\n\n[Page number: 166]\n\nEinmaliger Kennenlern-Rabalt auf Deine Saftkur be: uns Iri Webshop deananddavid.de/snop *Güllig bis 30.03.19 für die ersle Bestallung. nur im Onlineshop eintosbar, so lange der Vorrat reicht.\n\n8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg GmbH\nBallindamm 40\n20095 Hamburg\n************************************\nUst.-Id.:DE 282311424\n**** RECHNUNG ****\nRechnungsnummer:164109\nRechnungsdatum:20.02.2019 19:03:24\nAusrufnummer: 295\nPagernummer: 9\nEs bediente Sie Alisa #9\n1 x Lachs Avocado Bowl 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1,75 10,95\nWir danken für Ihren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT! Rabattcode: Dein\n166\nEinmaliger Kennenlern-Rabalt\nauf Deine Saftkur be: uns Iri Webshop\ndeananddavid.de/snop\n*Güllig bis 30.03.19 für die ersle Bestallung. nur im\nOnlineshop eintosbar, so lange der Vorrat reicht.\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 27,
+  "n_accepted": 26,
+  "n_rejected": 1,
+  "mean_conf": 98.36,
+  "ocr_time_s": 2.097,
+  "prep_time_s": 0.221,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg GmbH",
+      "confidence": 98.28,
+      "bbox": [
+        72,
+        15,
+        716,
+        101
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindamm 40",
+      "confidence": 99.68,
+      "bbox": [
+        289,
+        143,
+        262,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 99.75,
+      "bbox": [
+        307,
+        189,
+        262,
+        54
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 82.69,
+      "bbox": [
+        80,
+        241,
+        698,
+        43
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.:DE 282311424",
+      "confidence": 97.78,
+      "bbox": [
+        212,
+        285,
+        414,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "**** RECHNUNG ****",
+      "confidence": 94.85,
+      "bbox": [
+        252,
+        333,
+        357,
+        46
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer:164109",
+      "confidence": 98.03,
+      "bbox": [
+        22,
+        425,
+        452,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum:20.02.2019 19:03:24",
+      "confidence": 98.33,
+      "bbox": [
+        22,
+        470,
+        683,
+        59
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.99,
+      "bbox": [
+        23,
+        565,
+        472,
+        56
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer: 9",
+      "confidence": 96.69,
+      "bbox": [
+        16,
+        614,
+        446,
+        94
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Es bediente Sie Alisa #9",
+      "confidence": 99.43,
+      "bbox": [
+        23,
+        684,
+        780,
+        59
+      ]
+    },
+    {
+      "region": 12,
+      "text": "1 x Lachs Avocado Bowl 10,95",
+      "confidence": 95.73,
+      "bbox": [
+        62,
+        779,
+        778,
+        59
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 99.98,
+      "bbox": [
+        23,
+        876,
+        814,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.99,
+      "bbox": [
+        21,
+        920,
+        819,
+        59
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.92,
+      "bbox": [
+        23,
+        1018,
+        816,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19% Mwst 9,20 1,75 10,95",
+      "confidence": 99.34,
+      "bbox": [
+        45,
+        1063,
+        795,
+        59
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir danken für Ihren Besuch!",
+      "confidence": 99.51,
+      "bbox": [
+        156,
+        1160,
+        546,
+        51
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 99.99,
+      "bbox": [
+        82,
+        1275,
+        657,
+        128
+      ]
+    },
+    {
+      "region": 19,
+      "text": "RABATT",
+      "confidence": 99.97,
+      "bbox": [
+        546,
+        1333,
+        223,
+        113
+      ]
+    },
+    {
+      "region": 20,
+      "text": "YEAR RIGHT! Rabattcode: Dein",
+      "confidence": 95.13,
+      "bbox": [
+        81,
+        1380,
+        643,
+        130
+      ]
+    },
+    {
+      "region": 21,
+      "text": "166",
+      "confidence": 99.94,
+      "bbox": [
+        605,
+        1471,
+        60,
+        45
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Einmaliger Kennenlern-Rabalt",
+      "confidence": 98.11,
+      "bbox": [
+        94,
+        1513,
+        390,
+        35
+      ]
+    },
+    {
+      "region": 23,
+      "text": "auf Deine Saftkur be: uns Iri Webshop",
+      "confidence": 95.65,
+      "bbox": [
+        97,
+        1544,
+        472,
+        33
+      ]
+    },
+    {
+      "region": 24,
+      "text": "deananddavid.de/snop",
+      "confidence": 99.91,
+      "bbox": [
+        95,
+        1574,
+        285,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "*Güllig bis 30.03.19 für die ersle Bestallung. nur im",
+      "confidence": 96.32,
+      "bbox": [
+        54,
+        1619,
+        624,
+        38
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Onlineshop eintosbar, so lange der Vorrat reicht.",
+      "confidence": 98.11,
+      "bbox": [
+        53,
+        1650,
+        581,
+        37
+      ]
+    },
+    {
+      "region": 27,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 96.85,
+      "bbox": [
+        197,
+        1827,
+        468,
+        42
+      ]
+    }
+  ]
+}

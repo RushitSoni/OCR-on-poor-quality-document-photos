@@ -1,0 +1,259 @@
+{
+  "image_id": "neg_03_low_contrast_bg_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        384.0,
+        51.2
+      ],
+      [
+        1236.5,
+        166.4
+      ],
+      [
+        1067.5,
+        1958.4
+      ],
+      [
+        291.8,
+        1948.2
+      ]
+    ],
+    "quality": {
+      "blur": 771.1,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 869
+    },
+    "fixes": [],
+    "time_s": 0.204
+  },
+  "text": "12/09/e0ee (PA: 12:37 o1AOOPA 2,50 13,00: APIOMUE MHTPOOY. CCH 19001341 | NAHYE ; eDeFeSS9FE 166495E 460 EYHAPIETOYME - THANK YOU",
+  "text_raw": "~—OPONOF IRA ANUOELZH ~ ENAPZH\n~ ROINQOENHE ENTHEIPHEH\nQHMOY KATZAPTANHE\nY/MA 03. KANUNOYNA ANAYYRTHP IU\nEAPA:OINANENOEIAZ & BPYUYAQN 129\nAOM: 090069706 AOY: BYPONA\n12/09/e0ee (PA: 12:37\no1AOOPA 2,50 13,00:\noTAOOPA 220 13,00\noa ihe\nNNO = £410\nMETPHTA E47)\nHMEP AP. ANOQ EZ0OON: 000021\nnPodd AP ANOA eEZOONN 00066520\nAPIOMUE MHTPOOY. CCH 19001341 |\nNAHYE ; eDeFeSS9FE 166495E 460\n960B8CEB42B1 SACK BDA\nGOPONOT IKH AnOne H - fH=H\nEYHAPIETOYME - THANK YOU",
+  "n_regions": 19,
+  "n_accepted": 5,
+  "n_rejected": 14,
+  "mean_conf": 58.78,
+  "ocr_time_s": 0.912,
+  "prep_time_s": 0.204,
+  "regions": [
+    {
+      "region": 1,
+      "text": "~—OPONOF IRA ANUOELZH ~ ENAPZH",
+      "confidence": 22.0,
+      "bbox": [
+        6,
+        5,
+        743,
+        103
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ ROINQOENHE ENTHEIPHEH",
+      "confidence": 0.0,
+      "bbox": [
+        122,
+        116,
+        555,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KATZAPTANHE",
+      "confidence": 36.0,
+      "bbox": [
+        222,
+        182,
+        407,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Y/MA 03. KANUNOYNA ANAYYRTHP IU",
+      "confidence": 10.4,
+      "bbox": [
+        76,
+        246,
+        747,
+        70
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINANENOEIAZ & BPYUYAQN 129",
+      "confidence": 46.75,
+      "bbox": [
+        51,
+        315,
+        772,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 AOY: BYPONA",
+      "confidence": 19.5,
+      "bbox": [
+        149,
+        382,
+        578,
+        50
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/e0ee (PA: 12:37",
+      "confidence": 56.33,
+      "bbox": [
+        55,
+        470,
+        768,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "o1AOOPA 2,50 13,00:",
+      "confidence": 50.33,
+      "bbox": [
+        51,
+        564,
+        773,
+        95
+      ]
+    },
+    {
+      "region": 9,
+      "text": "oTAOOPA 220 13,00",
+      "confidence": 22.67,
+      "bbox": [
+        51,
+        673,
+        773,
+        55
+      ]
+    },
+    {
+      "region": 10,
+      "text": "oa ihe",
+      "confidence": 18.0,
+      "bbox": [
+        51,
+        741,
+        773,
+        97
+      ]
+    },
+    {
+      "region": 11,
+      "text": "NNO = £410",
+      "confidence": 36.67,
+      "bbox": [
+        51,
+        873,
+        774,
+        91
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTA E47)",
+      "confidence": 15.5,
+      "bbox": [
+        51,
+        974,
+        775,
+        89
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. ANOQ EZ0OON: 000021",
+      "confidence": 42.0,
+      "bbox": [
+        51,
+        1072,
+        773,
+        54
+      ]
+    },
+    {
+      "region": 14,
+      "text": "nPodd AP ANOA eEZOONN 00066520",
+      "confidence": 33.2,
+      "bbox": [
+        51,
+        1138,
+        774,
+        53
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIOMUE MHTPOOY. CCH 19001341 |",
+      "confidence": 54.4,
+      "bbox": [
+        75,
+        1205,
+        749,
+        55
+      ]
+    },
+    {
+      "region": 16,
+      "text": "NAHYE ; eDeFeSS9FE 166495E 460",
+      "confidence": 50.6,
+      "bbox": [
+        51,
+        1269,
+        653,
+        73
+      ]
+    },
+    {
+      "region": 17,
+      "text": "960B8CEB42B1 SACK BDA",
+      "confidence": 33.0,
+      "bbox": [
+        222,
+        1337,
+        482,
+        72
+      ]
+    },
+    {
+      "region": 18,
+      "text": "GOPONOT IKH AnOne H - fH=H",
+      "confidence": 44.0,
+      "bbox": [
+        124,
+        1763,
+        628,
+        54
+      ]
+    },
+    {
+      "region": 19,
+      "text": "EYHAPIETOYME - THANK YOU",
+      "confidence": 82.25,
+      "bbox": [
+        148,
+        1824,
+        580,
+        75
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "image_id": "neg_03_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.922,
+    "method": "faint_edges",
+    "corners": [
+      [
+        634.9,
+        163.8
+      ],
+      [
+        1310.7,
+        197.1
+      ],
+      [
+        937.0,
+        2045.4
+      ],
+      [
+        102.4,
+        1705.0
+      ]
+    ],
+    "quality": {
+      "blur": 151.9,
+      "brightness": 75.0,
+      "shade": 29.0,
+      "skew_deg": 0.87,
+      "width": 910
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.18
+  },
+  "text": "EAPA: OINAQENGETA: & BPYOYNQN 125 HMEP AP. ANGO EZ0N0N: 000021 NPOGO AP ANUO FZ0O0N 00066525 EVHAPIZTOYME - THANK YOU",
+  "text_raw": "OOPONOF IK ANUOEL=H - ENAPZH\n——_ROTNQOENH? ENTHE IPH2H\nQHMOY KATZAPIANHE\nYAMA 03-RANONOYNA ANAYYRTHPIO .\nEAPA: OINAQENGETA: & BPYOYNQN 125\nAOM: 090069706 A0Y.BYPONA\n12/09/2022 OPA: 12:37\na1AeOPA 25\nQIAQOPA a0\nNEPIKO SyNOno\nSS (coe ee as A a ane NS ee oe ae oe ey ee me\nNNO = E4/\nMETPHTA E 4/0\nHMEP AP. ANGO EZ0N0N: 000021\nNPOGO AP ANUO FZ0O0N 00066525\nAPIGMU: MHTPOQOY. CCH 19001341\nNAHY2 : eD2F 2559FE 1664956 460\n960B8CEB42B1 SSA2FEDA\nPaes\nOOPONOT IKH\nEVHAPIZTOYME - THANK YOU",
+  "n_regions": 21,
+  "n_accepted": 4,
+  "n_rejected": 17,
+  "mean_conf": 67.22,
+  "ocr_time_s": 1.027,
+  "prep_time_s": 0.18,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OOPONOF IK ANUOEL=H - ENAPZH",
+      "confidence": 32.6,
+      "bbox": [
+        106,
+        48,
+        705,
+        73
+      ]
+    },
+    {
+      "region": 2,
+      "text": "——_ROTNQOENH? ENTHE IPH2H",
+      "confidence": 31.0,
+      "bbox": [
+        51,
+        115,
+        658,
+        54
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KATZAPIANHE",
+      "confidence": 43.0,
+      "bbox": [
+        232,
+        185,
+        426,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YAMA 03-RANONOYNA ANAYYRTHPIO .",
+      "confidence": 23.75,
+      "bbox": [
+        26,
+        245,
+        840,
+        75
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA: OINAQENGETA: & BPYOYNQN 125",
+      "confidence": 61.2,
+      "bbox": [
+        56,
+        318,
+        807,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 A0Y.BYPONA",
+      "confidence": 14.0,
+      "bbox": [
+        156,
+        384,
+        605,
+        55
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 OPA: 12:37",
+      "confidence": 45.33,
+      "bbox": [
+        60,
+        470,
+        803,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "a1AeOPA 25",
+      "confidence": 35.0,
+      "bbox": [
+        54,
+        572,
+        605,
+        91
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QIAQOPA a0",
+      "confidence": 28.0,
+      "bbox": [
+        55,
+        672,
+        604,
+        59
+      ]
+    },
+    {
+      "region": 10,
+      "text": "NEPIKO SyNOno",
+      "confidence": 30.5,
+      "bbox": [
+        44,
+        739,
+        337,
+        67
+      ]
+    },
+    {
+      "region": 11,
+      "text": "SS (coe ee as A a ane NS ee oe ae oe ey ee me",
+      "confidence": 27.93,
+      "bbox": [
+        57,
+        816,
+        784,
+        30
+      ]
+    },
+    {
+      "region": 12,
+      "text": "NNO = E4/",
+      "confidence": 36.33,
+      "bbox": [
+        54,
+        870,
+        810,
+        99
+      ]
+    },
+    {
+      "region": 13,
+      "text": "METPHTA E 4/0",
+      "confidence": 24.67,
+      "bbox": [
+        53,
+        969,
+        811,
+        100
+      ]
+    },
+    {
+      "region": 14,
+      "text": "HMEP AP. ANGO EZ0N0N: 000021",
+      "confidence": 64.0,
+      "bbox": [
+        53,
+        1068,
+        809,
+        58
+      ]
+    },
+    {
+      "region": 15,
+      "text": "NPOGO AP ANUO FZ0O0N 00066525",
+      "confidence": 57.2,
+      "bbox": [
+        53,
+        1133,
+        810,
+        61
+      ]
+    },
+    {
+      "region": 16,
+      "text": "APIGMU: MHTPOQOY. CCH 19001341",
+      "confidence": 41.5,
+      "bbox": [
+        78,
+        1199,
+        728,
+        59
+      ]
+    },
+    {
+      "region": 17,
+      "text": "NAHY2 : eD2F 2559FE 1664956 460",
+      "confidence": 42.67,
+      "bbox": [
+        52,
+        1262,
+        683,
+        76
+      ]
+    },
+    {
+      "region": 18,
+      "text": "960B8CEB42B1 SSA2FEDA",
+      "confidence": 49.0,
+      "bbox": [
+        229,
+        1335,
+        506,
+        57
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Paes",
+      "confidence": 10.0,
+      "bbox": [
+        299,
+        1428,
+        316,
+        76
+      ]
+    },
+    {
+      "region": 20,
+      "text": "OOPONOT IKH",
+      "confidence": 17.0,
+      "bbox": [
+        127,
+        1753,
+        250,
+        51
+      ]
+    },
+    {
+      "region": 21,
+      "text": "EVHAPIZTOYME - THANK YOU",
+      "confidence": 86.5,
+      "bbox": [
+        151,
+        1818,
+        608,
+        61
+      ]
+    }
+  ]
+}

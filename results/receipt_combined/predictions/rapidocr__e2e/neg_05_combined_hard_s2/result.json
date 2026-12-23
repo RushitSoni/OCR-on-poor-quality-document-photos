@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "edges",
+    "corners": [
+      [
+        174.1,
+        378.9
+      ],
+      [
+        862.7,
+        53.8
+      ],
+      [
+        1474.6,
+        1830.4
+      ],
+      [
+        460.8,
+        1958.4
+      ]
+    ],
+    "quality": {
+      "blur": 185.7,
+      "brightness": 77.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 1032
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.237
+  },
+  "text": "TRADER JOE'S\n\n00 Front Street\n\nSanta Lru? CA. 95060 store #0193 -- 831-425-0140 OPEN 8:C JAM TO 9:UOPM DAILY : ALE TRANSACTION WRAP ORG SOL IHWEST CHICK $5.09 CUT FRUITFUL MEDLFY 16 0 $3.99 Items in Irans act ion:2 Balance to pey $9.98 MasterCard $9.98 PAYMENT CAF PURCHASE TRANSACTIUN CL STOMER COPY DEBIT MASTERCA RD Type:CONTACTLESS Auth Code: N64K4H MID：*******2/13 ***6000 TOTAL PURCHASE $9.98 please ratain for your records N, Natalie STORE TRANS DATE\n\n0193 393512 09-01-23 16:56\n\nTHAAK YOU FOR SHOPPING AT TRADER JOE'S vt w.tr ader joes.culn",
+  "text_raw": "TRADER JOE'S\n00 Front Street\nSanta Lru? CA. 95060\nstore #0193 -- 831-425-0140\nOPEN 8:C JAM TO 9:UOPM DAILY\n: ALE TRANSACTION\nWRAP ORG SOL IHWEST CHICK $5.09\nCUT FRUITFUL MEDLFY 16 0 $3.99\nItems in Irans act ion:2\nBalance to pey $9.98\nMasterCard $9.98\nPAYMENT CAF PURCHASE TRANSACTIUN\nCL STOMER COPY\nDEBIT MASTERCA RD\nType:CONTACTLESS Auth Code: N64K4H\nMID：*******2/13 ***6000\nTOTAL PURCHASE $9.98\nplease ratain for your records\nN, Natalie\nSTORE TRANS DATE\n0193 393512 09-01-23 16:56\nTHAAK YOU FOR SHOPPING AT\nTRADER JOE'S\nvt w.tr ader joes.culn",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 82.16,
+  "ocr_time_s": 3.954,
+  "prep_time_s": 0.237,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 84.12,
+      "bbox": [
+        76,
+        31,
+        899,
+        111
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00 Front Street",
+      "confidence": 85.65,
+      "bbox": [
+        341,
+        286,
+        366,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Lru? CA. 95060",
+      "confidence": 79.67,
+      "bbox": [
+        150,
+        330,
+        638,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store #0193 -- 831-425-0140",
+      "confidence": 80.94,
+      "bbox": [
+        225,
+        370,
+        595,
+        50
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:C JAM TO 9:UOPM DAILY",
+      "confidence": 84.17,
+      "bbox": [
+        176,
+        459,
+        610,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": ": ALE TRANSACTION",
+      "confidence": 86.62,
+      "bbox": [
+        338,
+        544,
+        371,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOL IHWEST CHICK $5.09",
+      "confidence": 78.06,
+      "bbox": [
+        83,
+        670,
+        915,
+        45
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLFY 16 0 $3.99",
+      "confidence": 75.23,
+      "bbox": [
+        84,
+        710,
+        915,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Irans act ion:2",
+      "confidence": 84.29,
+      "bbox": [
+        39,
+        801,
+        500,
+        46
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pey $9.98",
+      "confidence": 83.24,
+      "bbox": [
+        36,
+        838,
+        962,
+        55
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 83.82,
+      "bbox": [
+        38,
+        881,
+        959,
+        50
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAF PURCHASE TRANSACTIUN",
+      "confidence": 85.15,
+      "bbox": [
+        105,
+        1011,
+        754,
+        46
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CL STOMER COPY",
+      "confidence": 87.3,
+      "bbox": [
+        308,
+        1058,
+        300,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERCA RD",
+      "confidence": 84.93,
+      "bbox": [
+        37,
+        1140,
+        365,
+        42
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type:CONTACTLESS Auth Code: N64K4H",
+      "confidence": 83.2,
+      "bbox": [
+        39,
+        1183,
+        958,
+        46
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID：*******2/13 ***6000",
+      "confidence": 71.9,
+      "bbox": [
+        35,
+        1225,
+        963,
+        42
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 79.18,
+      "bbox": [
+        38,
+        1265,
+        962,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please ratain for your records",
+      "confidence": 86.49,
+      "bbox": [
+        172,
+        1394,
+        686,
+        46
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 75.64,
+      "bbox": [
+        32,
+        1564,
+        233,
+        47
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TRANS DATE",
+      "confidence": 80.22,
+      "bbox": [
+        54,
+        1603,
+        693,
+        50
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-23 16:56",
+      "confidence": 81.57,
+      "bbox": [
+        73,
+        1647,
+        899,
+        50
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAK YOU FOR SHOPPING AT",
+      "confidence": 88.13,
+      "bbox": [
+        242,
+        1736,
+        563,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 84.85,
+      "bbox": [
+        383,
+        1777,
+        278,
+        43
+      ]
+    },
+    {
+      "region": 24,
+      "text": "vt w.tr ader joes.culn",
+      "confidence": 77.39,
+      "bbox": [
+        314,
+        1825,
+        416,
+        39
+      ]
+    }
+  ]
+}

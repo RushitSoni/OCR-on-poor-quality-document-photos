@@ -1,0 +1,537 @@
+{
+  "image_id": "neg_04_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.936,
+    "method": "unsaturated",
+    "corners": [
+      [
+        578.5,
+        35.7
+      ],
+      [
+        998.8,
+        36.4
+      ],
+      [
+        995.8,
+        1938.6
+      ],
+      [
+        575.5,
+        1937.9
+      ]
+    ],
+    "quality": {
+      "blur": 29.8,
+      "brightness": 255.0,
+      "shade": 4.0,
+      "skew_deg": 0.0,
+      "width": 424
+    },
+    "fixes": [
+      "sharpen",
+      "enlarge"
+    ],
+    "time_s": 0.221
+  },
+  "text": "hugendubelde neracel lo leosle nterastress m osics loorle lels des 9 aa ss ratclae on s s m\n\n20 stson pa sla eorets\n\nceo nemaiel e echiut follocot cale lon proie senzes noo ioalk qu f uosters noo ua cos oon us e ste eralo loc so mo woo roetelea osed uge aclse contosties con asrad wo our oo ba ltrisienng eriolg citte alca oearign scaneiers aons usbls ossen usscr d clist\n\n1 o c ong msn\n\ncoda doten ireestlo sor sionn one ino son sne sleatenole saa scrcmrser suciee mens sinate ecotic n atscosues ie loos ribien sla",
+  "text_raw": "hugendubelde\nneracel lo leosle\nnterastress m\nosics loorle\nlels des 9 aa ss\nratclae on s s m\n20 stson pa sla eorets\nceo nemaiel e\nechiut\nfollocot cale\nlon proie\nsenzes noo\nioalk qu f\nuosters noo ua\ncos oon us\ne ste eralo\nloc so mo woo\nroetelea\nosed\nuge\naclse\ncontosties\ncon asrad\nwo\nour\noo ba\nltrisienng eriolg\ncitte alca oearign\nscaneiers aons\nusbls ossen\nusscr d clist\n1 o c ong msn\ncoda\ndoten\nireestlo\nsor sionn one\nino son sne\nsleatenole saa\nscrcmrser suciee\nmens\nsinate ecotic\nn\natscosues\nie loos ribien sla",
+  "n_regions": 44,
+  "n_accepted": 44,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.399,
+  "prep_time_s": 0.221,
+  "regions": [
+    {
+      "region": 1,
+      "text": "hugendubelde",
+      "confidence": null,
+      "bbox": [
+        56,
+        63,
+        750,
+        116
+      ]
+    },
+    {
+      "region": 2,
+      "text": "neracel lo leosle",
+      "confidence": null,
+      "bbox": [
+        209,
+        213,
+        383,
+        47
+      ]
+    },
+    {
+      "region": 3,
+      "text": "nterastress m",
+      "confidence": null,
+      "bbox": [
+        225,
+        258,
+        352,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "osics loorle",
+      "confidence": null,
+      "bbox": [
+        281,
+        303,
+        240,
+        41
+      ]
+    },
+    {
+      "region": 5,
+      "text": "lels des 9 aa ss",
+      "confidence": null,
+      "bbox": [
+        195,
+        345,
+        420,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ratclae on s s m",
+      "confidence": null,
+      "bbox": [
+        176,
+        386,
+        453,
+        48
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20 stson pa sla eorets",
+      "confidence": null,
+      "bbox": [
+        157,
+        476,
+        506,
+        41
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ceo nemaiel e",
+      "confidence": null,
+      "bbox": [
+        251,
+        517,
+        307,
+        47
+      ]
+    },
+    {
+      "region": 9,
+      "text": "echiut",
+      "confidence": null,
+      "bbox": [
+        296,
+        607,
+        217,
+        71
+      ]
+    },
+    {
+      "region": 10,
+      "text": "follocot cale",
+      "confidence": null,
+      "bbox": [
+        52,
+        679,
+        311,
+        41
+      ]
+    },
+    {
+      "region": 11,
+      "text": "lon proie",
+      "confidence": null,
+      "bbox": [
+        52,
+        705,
+        273,
+        60
+      ]
+    },
+    {
+      "region": 12,
+      "text": "senzes noo",
+      "confidence": null,
+      "bbox": [
+        52,
+        761,
+        634,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ioalk qu f",
+      "confidence": null,
+      "bbox": [
+        48,
+        806,
+        716,
+        78
+      ]
+    },
+    {
+      "region": 14,
+      "text": "uosters noo ua",
+      "confidence": null,
+      "bbox": [
+        56,
+        919,
+        712,
+        52
+      ]
+    },
+    {
+      "region": 15,
+      "text": "cos oon us",
+      "confidence": null,
+      "bbox": [
+        56,
+        1009,
+        705,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "e ste eralo",
+      "confidence": null,
+      "bbox": [
+        56,
+        1099,
+        705,
+        45
+      ]
+    },
+    {
+      "region": 17,
+      "text": "loc so mo woo",
+      "confidence": null,
+      "bbox": [
+        123,
+        1142,
+        645,
+        57
+      ]
+    },
+    {
+      "region": 18,
+      "text": "roetelea",
+      "confidence": null,
+      "bbox": [
+        336,
+        1270,
+        208,
+        55
+      ]
+    },
+    {
+      "region": 19,
+      "text": "osed",
+      "confidence": null,
+      "bbox": [
+        363,
+        1365,
+        142,
+        33
+      ]
+    },
+    {
+      "region": 20,
+      "text": "uge",
+      "confidence": null,
+      "bbox": [
+        378,
+        1406,
+        127,
+        37
+      ]
+    },
+    {
+      "region": 21,
+      "text": "aclse",
+      "confidence": null,
+      "bbox": [
+        356,
+        1587,
+        172,
+        45
+      ]
+    },
+    {
+      "region": 22,
+      "text": "contosties",
+      "confidence": null,
+      "bbox": [
+        336,
+        1629,
+        211,
+        50
+      ]
+    },
+    {
+      "region": 23,
+      "text": "con asrad",
+      "confidence": null,
+      "bbox": [
+        292,
+        1677,
+        300,
+        41
+      ]
+    },
+    {
+      "region": 24,
+      "text": "wo",
+      "confidence": null,
+      "bbox": [
+        431,
+        2131,
+        60,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "our",
+      "confidence": null,
+      "bbox": [
+        360,
+        2176,
+        108,
+        30
+      ]
+    },
+    {
+      "region": 26,
+      "text": "oo ba",
+      "confidence": null,
+      "bbox": [
+        181,
+        2262,
+        325,
+        40
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ltrisienng eriolg",
+      "confidence": null,
+      "bbox": [
+        245,
+        2348,
+        396,
+        87
+      ]
+    },
+    {
+      "region": 28,
+      "text": "citte alca oearign",
+      "confidence": null,
+      "bbox": [
+        227,
+        2462,
+        425,
+        57
+      ]
+    },
+    {
+      "region": 29,
+      "text": "scaneiers aons",
+      "confidence": null,
+      "bbox": [
+        51,
+        2641,
+        714,
+        54
+      ]
+    },
+    {
+      "region": 30,
+      "text": "usbls ossen",
+      "confidence": null,
+      "bbox": [
+        48,
+        2693,
+        712,
+        45
+      ]
+    },
+    {
+      "region": 31,
+      "text": "usscr d clist",
+      "confidence": null,
+      "bbox": [
+        52,
+        2738,
+        709,
+        45
+      ]
+    },
+    {
+      "region": 32,
+      "text": "1 o c ong msn",
+      "confidence": null,
+      "bbox": [
+        48,
+        2783,
+        712,
+        48
+      ]
+    },
+    {
+      "region": 33,
+      "text": "coda",
+      "confidence": null,
+      "bbox": [
+        679,
+        2832,
+        82,
+        37
+      ]
+    },
+    {
+      "region": 34,
+      "text": "doten",
+      "confidence": null,
+      "bbox": [
+        116,
+        2922,
+        105,
+        41
+      ]
+    },
+    {
+      "region": 35,
+      "text": "ireestlo",
+      "confidence": null,
+      "bbox": [
+        48,
+        2967,
+        206,
+        41
+      ]
+    },
+    {
+      "region": 36,
+      "text": "sor sionn one",
+      "confidence": null,
+      "bbox": [
+        45,
+        3012,
+        716,
+        41
+      ]
+    },
+    {
+      "region": 37,
+      "text": "ino son sne",
+      "confidence": null,
+      "bbox": [
+        48,
+        3057,
+        712,
+        45
+      ]
+    },
+    {
+      "region": 38,
+      "text": "sleatenole saa",
+      "confidence": null,
+      "bbox": [
+        41,
+        3102,
+        716,
+        45
+      ]
+    },
+    {
+      "region": 39,
+      "text": "scrcmrser suciee",
+      "confidence": null,
+      "bbox": [
+        45,
+        3147,
+        769,
+        48
+      ]
+    },
+    {
+      "region": 40,
+      "text": "mens",
+      "confidence": null,
+      "bbox": [
+        44,
+        3192,
+        641,
+        46
+      ]
+    },
+    {
+      "region": 41,
+      "text": "sinate ecotic",
+      "confidence": null,
+      "bbox": [
+        41,
+        3241,
+        769,
+        41
+      ]
+    },
+    {
+      "region": 42,
+      "text": "n",
+      "confidence": null,
+      "bbox": [
+        45,
+        3286,
+        761,
+        41
+      ]
+    },
+    {
+      "region": 43,
+      "text": "atscosues",
+      "confidence": null,
+      "bbox": [
+        41,
+        3335,
+        240,
+        37
+      ]
+    },
+    {
+      "region": 44,
+      "text": "ie loos ribien sla",
+      "confidence": null,
+      "bbox": [
+        135,
+        3744,
+        521,
+        41
+      ]
+    }
+  ]
+}

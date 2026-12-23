@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_10_crease_wrinkle_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "Panda Express",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-11-29",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "address": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "total": {
+    "value": 36.03,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"Panda Express\",\n  \"date\": \"2022-11-29\",\n  \"address\": null,\n  \"total\": 36.03,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 1.0,\n    \"address\": 0.0,\n    \"total\": 1.0\n  }\n}"
+}

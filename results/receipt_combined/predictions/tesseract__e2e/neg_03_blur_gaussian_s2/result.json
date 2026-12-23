@@ -1,0 +1,195 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 10.5,
+      "brightness": 254.0,
+      "shade": 20.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.237
+  },
+  "text": "KOINOSEME ENIHEIPHEH EOPA.SINADENSEIAE & BPYOYNON 125 APIGMOE MHTPOOY. CCH 19001341 SE0BSCEB428 | SSACF BDA EYHAPIETOYME - THANK YOU",
+  "text_raw": "GUPONOTThit ANUOEL:H - CNAP:H\nKOINOSEME ENIHEIPHEH\nOHMDY KAITAPIANHE\nYIVMA 03. KANONOYNA ANAPYKTHPIO\nEOPA.SINADENSEIAE & BPYOYNON 125\nHEP FP ADO EX0OON. 00001\nMP00D AP ADO FE 000N 00066525\nAPIGMOE MHTPOOY. CCH 19001341\nNAHE. ef 2555 t 1664556 460\nSE0BSCEB428 | SSACF BDA\nON\nCOPONOTIKH ANOOEI=H - MH=H\nEYHAPIETOYME - THANK YOU",
+  "n_regions": 13,
+  "n_accepted": 5,
+  "n_rejected": 8,
+  "mean_conf": 65.95,
+  "ocr_time_s": 0.716,
+  "prep_time_s": 0.237,
+  "regions": [
+    {
+      "region": 1,
+      "text": "GUPONOTThit ANUOEL:H - CNAP:H",
+      "confidence": 14.25,
+      "bbox": [
+        95,
+        46,
+        653,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "KOINOSEME ENIHEIPHEH",
+      "confidence": 50.5,
+      "bbox": [
+        166,
+        116,
+        489,
+        51
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHMDY KAITAPIANHE",
+      "confidence": 28.5,
+      "bbox": [
+        212,
+        183,
+        393,
+        51
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YIVMA 03. KANONOYNA ANAPYKTHPIO",
+      "confidence": 14.0,
+      "bbox": [
+        72,
+        251,
+        700,
+        51
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EOPA.SINADENSEIAE & BPYOYNON 125",
+      "confidence": 59.25,
+      "bbox": [
+        48,
+        317,
+        747,
+        53
+      ]
+    },
+    {
+      "region": 6,
+      "text": "HEP FP ADO EX0OON. 00001",
+      "confidence": 46.6,
+      "bbox": [
+        47,
+        1078,
+        742,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "MP00D AP ADO FE 000N 00066525",
+      "confidence": 33.33,
+      "bbox": [
+        47,
+        1145,
+        747,
+        52
+      ]
+    },
+    {
+      "region": 8,
+      "text": "APIGMOE MHTPOOY. CCH 19001341",
+      "confidence": 74.75,
+      "bbox": [
+        70,
+        1211,
+        670,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "NAHE. ef 2555 t 1664556 460",
+      "confidence": 37.83,
+      "bbox": [
+        47,
+        1276,
+        635,
+        73
+      ]
+    },
+    {
+      "region": 10,
+      "text": "SE0BSCEB428 | SSACF BDA",
+      "confidence": 61.5,
+      "bbox": [
+        210,
+        1342,
+        471,
+        74
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ON",
+      "confidence": 23.0,
+      "bbox": [
+        286,
+        1637,
+        234,
+        96
+      ]
+    },
+    {
+      "region": 12,
+      "text": "COPONOTIKH ANOOEI=H - MH=H",
+      "confidence": 46.75,
+      "bbox": [
+        116,
+        1768,
+        605,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "EYHAPIETOYME - THANK YOU",
+      "confidence": 83.75,
+      "bbox": [
+        139,
+        1829,
+        559,
+        75
+      ]
+    }
+  ]
+}

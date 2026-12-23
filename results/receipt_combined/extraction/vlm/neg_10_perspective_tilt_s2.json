@@ -1,0 +1,26 @@
+{
+  "image_id": "neg_10_perspective_tilt_s2",
+  "method": "vlm",
+  "model": "qwen/qwen3.8-27b",
+  "company": {
+    "value": "Panda Express",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "date": {
+    "value": "2022-11-29",
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "address": {
+    "value": "Las Vegas, NV",
+    "confidence": 0.8,
+    "needs_review": false
+  },
+  "total": {
+    "value": 36.03,
+    "confidence": 1.0,
+    "needs_review": false
+  },
+  "raw": "{\n  \"company\": \"Panda Express\",\n  \"date\": \"2022-11-29\",\n  \"address\": \"Las Vegas, NV\",\n  \"total\": 36.03,\n  \"confidence\": {\n    \"company\": 1.0,\n    \"date\": 1.0,\n    \"address\": 0.8,\n    \"total\": 1.0\n  }\n}"
+}

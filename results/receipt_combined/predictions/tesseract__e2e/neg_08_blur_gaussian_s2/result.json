@@ -1,0 +1,393 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 662
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.172
+  },
+  "text": "STARBUCKS ColdBrew:v $44.0 Blueberry Muffin $20.0 Not Hot $0.0 Dine In $0.0\n\n4.08 2\n\nttm: $5.0 by entering below activetion cum.\n\nActivetion Code: fxGarai2 Activation code is only valid on 2019/07/10.\n\nVisit ww.csivifi.coe far acre details.\n\nStartecks Card Deleces will @oire tree years after the dite of Ue last transaction.\n\nFor fwtter information. cleave visit",
+  "text_raw": "STARBUCKS\nJoram fowd\nColdBrew:v $44.0\nBlueberry Muffin\n$20.0\nNot Hot $0.0\nDine In $0.0\nPert) Ce\n4.08 2\nUBAK:\nmr «$100.0 4.0\nttm: $5.0\nCnioy @ X-mirete free col Wi-fi service\nby entering below activetion cum.\nMAH FQ FOV eas! ie\nSSID: Startuckoee Wifi\nActivetion Code: fxGarai2\nActivation code is only valid on 2019/07/10.\nVisit ww.csivifi.coe far acre details.\nMPAA 10S APN. AeA\nMU we.cslvifi.coe\nStartecks Card Deleces will @oire\ntree years after the dite of Ue\nlast transaction.\nFor fwtter information. cleave visit\nCard. star teces .cCom. te\n(QOISSSN. SUR tees\nae x 72MUA Tanne\nTMU. Sar eks conte\nCoffee Concests org “org) | ini ted\nCAUEZA0ES 20IS/07/10 12:38 4422/1008?",
+  "n_regions": 31,
+  "n_accepted": 16,
+  "n_rejected": 15,
+  "mean_conf": 74.52,
+  "ocr_time_s": 1.021,
+  "prep_time_s": 0.172,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        211,
+        92,
+        414,
+        46
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Joram fowd",
+      "confidence": 25.0,
+      "bbox": [
+        238,
+        182,
+        161,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 56.0,
+      "bbox": [
+        98,
+        252,
+        533,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Muffin",
+      "confidence": 95.5,
+      "bbox": [
+        99,
+        355,
+        449,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        494,
+        423,
+        137,
+        52
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 95.0,
+      "bbox": [
+        155,
+        490,
+        476,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 95.33,
+      "bbox": [
+        155,
+        557,
+        477,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Pert) Ce",
+      "confidence": 14.0,
+      "bbox": [
+        229,
+        683,
+        246,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "4.08 2",
+      "confidence": 72.0,
+      "bbox": [
+        20,
+        794,
+        613,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "UBAK:",
+      "confidence": 49.0,
+      "bbox": [
+        20,
+        833,
+        126,
+        25
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mr «$100.0 4.0",
+      "confidence": 36.0,
+      "bbox": [
+        21,
+        863,
+        613,
+        29
+      ]
+    },
+    {
+      "region": 12,
+      "text": "ttm: $5.0",
+      "confidence": 56.0,
+      "bbox": [
+        20,
+        896,
+        614,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Cnioy @ X-mirete free col Wi-fi service",
+      "confidence": 35.57,
+      "bbox": [
+        46,
+        1032,
+        560,
+        29
+      ]
+    },
+    {
+      "region": 14,
+      "text": "by entering below activetion cum.",
+      "confidence": 80.0,
+      "bbox": [
+        87,
+        1067,
+        472,
+        28
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MAH FQ FOV eas! ie",
+      "confidence": 26.6,
+      "bbox": [
+        48,
+        1099,
+        571,
+        29
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SSID: Startuckoee Wifi",
+      "confidence": 30.33,
+      "bbox": [
+        172,
+        1166,
+        305,
+        27
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activetion Code: fxGarai2",
+      "confidence": 51.0,
+      "bbox": [
+        159,
+        1200,
+        350,
+        26
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Activation code is only valid on 2019/07/10.",
+      "confidence": 70.43,
+      "bbox": [
+        19,
+        1267,
+        611,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Visit ww.csivifi.coe far acre details.",
+      "confidence": 55.4,
+      "bbox": [
+        47,
+        1301,
+        541,
+        27
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MPAA 10S APN. AeA",
+      "confidence": 16.0,
+      "bbox": [
+        49,
+        1334,
+        528,
+        27
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MU we.cslvifi.coe",
+      "confidence": 24.5,
+      "bbox": [
+        147,
+        1367,
+        363,
+        28
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Startecks Card Deleces will @oire",
+      "confidence": 55.0,
+      "bbox": [
+        77,
+        1501,
+        487,
+        25
+      ]
+    },
+    {
+      "region": 23,
+      "text": "tree years after the dite of Ue",
+      "confidence": 76.43,
+      "bbox": [
+        105,
+        1530,
+        457,
+        38
+      ]
+    },
+    {
+      "region": 24,
+      "text": "last transaction.",
+      "confidence": 88.0,
+      "bbox": [
+        220,
+        1568,
+        228,
+        25
+      ]
+    },
+    {
+      "region": 25,
+      "text": "For fwtter information. cleave visit",
+      "confidence": 56.2,
+      "bbox": [
+        76,
+        1601,
+        515,
+        25
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Card. star teces .cCom. te",
+      "confidence": 20.2,
+      "bbox": [
+        187,
+        1629,
+        291,
+        39
+      ]
+    },
+    {
+      "region": 27,
+      "text": "(QOISSSN. SUR tees",
+      "confidence": 13.0,
+      "bbox": [
+        94,
+        1696,
+        466,
+        39
+      ]
+    },
+    {
+      "region": 28,
+      "text": "ae x 72MUA Tanne",
+      "confidence": 26.25,
+      "bbox": [
+        122,
+        1734,
+        388,
+        26
+      ]
+    },
+    {
+      "region": 29,
+      "text": "TMU. Sar eks conte",
+      "confidence": 28.5,
+      "bbox": [
+        107,
+        1762,
+        427,
+        38
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Coffee Concests org “org) | ini ted",
+      "confidence": 29.0,
+      "bbox": [
+        76,
+        1829,
+        494,
+        36
+      ]
+    },
+    {
+      "region": 31,
+      "text": "CAUEZA0ES 20IS/07/10 12:38 4422/1008?",
+      "confidence": 16.5,
+      "bbox": [
+        21,
+        1865,
+        614,
+        26
+      ]
+    }
+  ]
+}

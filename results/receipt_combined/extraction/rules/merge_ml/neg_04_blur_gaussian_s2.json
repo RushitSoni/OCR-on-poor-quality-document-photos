@@ -1,0 +1,64 @@
+{
+  "image_id": "neg_04_blur_gaussian_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "Hugendubel.de",
+    "confidence": 0.927,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "Hugendubel.de",
+      "paddleocr_ml": "Hugendubel.de",
+      "tesseract_ml": "Hugendubel.de"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-10-25",
+    "confidence": 0.757,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "2023-10-25",
+      "paddleocr_ml": "2023-10-25",
+      "tesseract_ml": "2022-10-03"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml='2022-10-03'"
+    ]
+  },
+  "address": {
+    "value": "Petersstrasse 12-14, 04109 Letpz 1g",
+    "confidence": 0.453,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "Petersstrasse 12-14, 04109 Letpz 1g",
+      "paddleocr_ml": "04109 Letpz1g",
+      "tesseract_ml": "04109 Leter ig"
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: paddleocr_ml='04109 Letpz1g'; tesseract_ml='04109 Leter ig'"
+    ]
+  },
+  "total": {
+    "value": 23.0,
+    "confidence": 0.673,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 23.0,
+      "paddleocr_ml": 23.0,
+      "tesseract_ml": 819.6
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml=819.6"
+    ]
+  }
+}

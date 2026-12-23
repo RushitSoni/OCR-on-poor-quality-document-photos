@@ -1,0 +1,413 @@
+{
+  "image_id": "neg_08_low_light_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        471.0,
+        76.8
+      ],
+      [
+        1123.8,
+        89.6
+      ],
+      [
+        1103.4,
+        1971.2
+      ],
+      [
+        468.5,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 103.0,
+      "brightness": 74.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 659
+    },
+    "fixes": [],
+    "time_s": 0.388
+  },
+  "text": "STARBUCIS Jordan Road ColdBrew:v $44.0 Blueberry Muffin $20.0 Not Hot $0.0 Dine In $0.0 總金额 $64.0 境金（$100.0 $64.0 找回： $36.0 Enjoy a 30-minute free csl Wi-fi service by entering below activation code 入以下敏動可享30分鐘免费cs1W1-Fi服务 SSID:StarbucksHK WiF1 ActivationCode:fx68fd82 Activationcode 1s only valid on 2019/07/10.\n\nVisit www.cslwifi.comfor more details 请於2019/07/10当天使用動码，否期無效， 详情请測魔www.cslwifi.com Please note that starting 1 May 2019 Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit card.starbucks.com.hk 由2019年5月1日起，星巴克卡餘额将放 详情清到镜card.starbucks.com.hk Coffee Concepts (Hong Kong)Limited\n\n0200622069 2019/07/1012:36 4422/1008852",
+  "text_raw": "STARBUCIS\nJordan Road\nColdBrew:v $44.0\nBlueberry Muffin\n$20.0\nNot Hot $0.0\nDine In $0.0\n+*！心活收擦***\n總金额 $64.0\n達品数量\n付款方式：\n境金（$100.0 $64.0\n找回： $36.0\nEnjoy a 30-minute free csl Wi-fi service\nby entering below activation code\n入以下敏動可享30分鐘免费cs1W1-Fi服务\nSSID:StarbucksHK WiF1\nActivationCode:fx68fd82\nActivationcode 1s only valid on 2019/07/10.\nVisit www.cslwifi.comfor more details\n请於2019/07/10当天使用動码，否期無效，\n详情请測魔www.cslwifi.com\nPlease note that starting 1 May 2019\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard.starbucks.com.hk\n由2019年5月1日起，星巴克卡餘额将放\n最俊一次交易日起计三年俊到期\n详情清到镜card.starbucks.com.hk\nCoffee Concepts (Hong Kong)Limited\n0200622069 2019/07/1012:36 4422/1008852",
+  "n_regions": 33,
+  "n_accepted": 29,
+  "n_rejected": 4,
+  "mean_conf": 83.43,
+  "ocr_time_s": 3.662,
+  "prep_time_s": 0.388,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCIS",
+      "confidence": 77.53,
+      "bbox": [
+        211,
+        85,
+        413,
+        46
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 88.1,
+      "bbox": [
+        238,
+        176,
+        160,
+        33
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 84.08,
+      "bbox": [
+        92,
+        240,
+        543,
+        60
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Muffin",
+      "confidence": 88.09,
+      "bbox": [
+        92,
+        346,
+        458,
+        54
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 83.14,
+      "bbox": [
+        490,
+        409,
+        146,
+        60
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 74.62,
+      "bbox": [
+        144,
+        474,
+        494,
+        65
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Dine In $0.0",
+      "confidence": 78.65,
+      "bbox": [
+        149,
+        543,
+        489,
+        63
+      ]
+    },
+    {
+      "region": 8,
+      "text": "+*！心活收擦***",
+      "confidence": 63.27,
+      "bbox": [
+        225,
+        680,
+        203,
+        38
+      ]
+    },
+    {
+      "region": 9,
+      "text": "總金额 $64.0",
+      "confidence": 73.41,
+      "bbox": [
+        14,
+        713,
+        626,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "達品数量",
+      "confidence": 65.03,
+      "bbox": [
+        16,
+        785,
+        115,
+        34
+      ]
+    },
+    {
+      "region": 11,
+      "text": "付款方式：",
+      "confidence": 75.51,
+      "bbox": [
+        17,
+        820,
+        133,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "境金（$100.0 $64.0",
+      "confidence": 79.69,
+      "bbox": [
+        16,
+        849,
+        624,
+        38
+      ]
+    },
+    {
+      "region": 13,
+      "text": "找回： $36.0",
+      "confidence": 74.26,
+      "bbox": [
+        13,
+        880,
+        628,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Enjoy a 30-minute free csl Wi-fi service",
+      "confidence": 86.89,
+      "bbox": [
+        42,
+        1018,
+        568,
+        35
+      ]
+    },
+    {
+      "region": 15,
+      "text": "by entering below activation code",
+      "confidence": 85.51,
+      "bbox": [
+        85,
+        1054,
+        472,
+        32
+      ]
+    },
+    {
+      "region": 16,
+      "text": "入以下敏動可享30分鐘免费cs1W1-Fi服务",
+      "confidence": 75.99,
+      "bbox": [
+        45,
+        1088,
+        576,
+        33
+      ]
+    },
+    {
+      "region": 17,
+      "text": "SSID:StarbucksHK WiF1",
+      "confidence": 81.53,
+      "bbox": [
+        170,
+        1154,
+        309,
+        32
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ActivationCode:fx68fd82",
+      "confidence": 89.8,
+      "bbox": [
+        157,
+        1188,
+        353,
+        32
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Activationcode 1s only valid on 2019/07/10.",
+      "confidence": 89.57,
+      "bbox": [
+        17,
+        1255,
+        613,
+        34
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Visit www.cslwifi.comfor more details",
+      "confidence": 88.1,
+      "bbox": [
+        46,
+        1289,
+        541,
+        32
+      ]
+    },
+    {
+      "region": 21,
+      "text": "请於2019/07/10当天使用動码，否期無效，",
+      "confidence": 74.16,
+      "bbox": [
+        46,
+        1322,
+        545,
+        33
+      ]
+    },
+    {
+      "region": 22,
+      "text": "详情请測魔www.cslwifi.com",
+      "confidence": 74.58,
+      "bbox": [
+        144,
+        1355,
+        369,
+        33
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Please note that starting 1 May 2019",
+      "confidence": 86.1,
+      "bbox": [
+        72,
+        1454,
+        515,
+        33
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 91.25,
+      "bbox": [
+        74,
+        1488,
+        493,
+        33
+      ]
+    },
+    {
+      "region": 25,
+      "text": "three years after the date of the",
+      "confidence": 89.57,
+      "bbox": [
+        103,
+        1522,
+        463,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "last transaction.",
+      "confidence": 89.13,
+      "bbox": [
+        216,
+        1557,
+        234,
+        29
+      ]
+    },
+    {
+      "region": 27,
+      "text": "For further information, please visit",
+      "confidence": 91.47,
+      "bbox": [
+        72,
+        1589,
+        523,
+        32
+      ]
+    },
+    {
+      "region": 28,
+      "text": "card.starbucks.com.hk",
+      "confidence": 92.06,
+      "bbox": [
+        185,
+        1624,
+        298,
+        30
+      ]
+    },
+    {
+      "region": 29,
+      "text": "由2019年5月1日起，星巴克卡餘额将放",
+      "confidence": 84.18,
+      "bbox": [
+        90,
+        1689,
+        475,
+        32
+      ]
+    },
+    {
+      "region": 30,
+      "text": "最俊一次交易日起计三年俊到期",
+      "confidence": 80.21,
+      "bbox": [
+        119,
+        1723,
+        396,
+        31
+      ]
+    },
+    {
+      "region": 31,
+      "text": "详情清到镜card.starbucks.com.hk",
+      "confidence": 78.52,
+      "bbox": [
+        105,
+        1757,
+        434,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Coffee Concepts (Hong Kong)Limited",
+      "confidence": 86.75,
+      "bbox": [
+        73,
+        1822,
+        497,
+        32
+      ]
+    },
+    {
+      "region": 33,
+      "text": "0200622069 2019/07/1012:36 4422/1008852",
+      "confidence": 82.74,
+      "bbox": [
+        17,
+        1853,
+        622,
+        35
+      ]
+    }
+  ]
+}

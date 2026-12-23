@@ -85,6 +85,7 @@ class DatasetConfig:
     flatten: bool = False       # find the receipt border and flatten first
     base: str = ""              # reuse images + gold of this other dataset
     clean: bool = False         # quality checks + fixes after flattening
+    motion_deblur: bool = False  # undo straight motion blur after flattening (ocr_lab/motion_deblur.py)
 
 
 DATASETS = {
@@ -106,6 +107,15 @@ DATASETS = {
     "receipt_clean": DatasetConfig("receipt_clean", scale_params=True, crop_upscale=2,
                                    debug_stages=False, flatten=True, clean=True,
                                    base="receipt_test"),
+    # Same as receipt_clean + motion-blur removal. Only used for the blur_motion photos
+    # (run_motion_pipeline.py); everything else keeps its receipt_clean result.
+    "receipt_motion": DatasetConfig("receipt_motion", scale_params=True, crop_upscale=2,
+                                    debug_stages=False, flatten=True, clean=True,
+                                    motion_deblur=True, base="receipt_test"),
+    # receipt_clean for every photo, receipt_motion for blur_motion photos (built by run_motion_pipeline.py).
+    "receipt_combined": DatasetConfig("receipt_combined", scale_params=True, crop_upscale=2,
+                                      debug_stages=False, flatten=True, clean=True,
+                                      base="receipt_test"),
 }
 
 

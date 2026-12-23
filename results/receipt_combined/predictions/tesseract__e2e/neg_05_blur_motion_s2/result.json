@@ -1,0 +1,320 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_motion",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "motion": {
+      "blur_len": 26.8,
+      "blur_dir": 26.6,
+      "strength": 20.6,
+      "deblurred": true
+    },
+    "quality": {
+      "blur": 378.6,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [],
+    "time_s": 0.853
+  },
+  "text": "TRAIIER JOE'S Santa Cruz, CA 95060 Store #0193 - 831-425-0140 OPEN 8:CJAN TO 9:00PM D&ILY ‘ALE TRANSACTION WRAP ORG SOQLTHWEST CHICK CUT FRUITRUL MEDLEY 16 U Ttems in Transaction:2 Balance to pay NasterCard CLSTOMER COPY Type: CONTACTLESS Auih Cade: NO4K4H TOTAL PURCHASE $9.98 Please ratain far your records N, Natalie THAM. YOU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "TRAIIER JOE'S\n~00 Frant Street\nSanta Cruz, CA 95060\nStore #0193 - 831-425-0140\nOPEN 8:CJAN TO 9:00PM D&ILY\n‘ALE TRANSACTION\nWRAP ORG SOQLTHWEST CHICK\nCUT FRUITRUL MEDLEY 16 U\nTtems in Transaction:2\nBalance to pay\nNasterCard\nPAYNENT CAR] PURCHASE TRANSAL AUN\nCLSTOMER COPY\nDEBIT MASTERGE eeenehees kee 7U2\nType: CONTACTLESS Auih Cade: NO4K4H\nMID: eee?) 13 TIO: ~okOO00\nTOTAL PURCHASE $9.98\nPlease ratain far your records\nN, Natalie\nSTORE Til TRANS. — OAIE\n0193 é 399512 09-07-23 16:56 iE\nTHAM. YOU FOR SHOPPING AT\nTRADER JOE'S\nww. trader joes cum",
+  "n_regions": 24,
+  "n_accepted": 17,
+  "n_rejected": 7,
+  "mean_conf": 77.34,
+  "ocr_time_s": 1.183,
+  "prep_time_s": 0.853,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRAIIER JOE'S",
+      "confidence": 55.0,
+      "bbox": [
+        76,
+        34,
+        846,
+        95
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~00 Frant Street",
+      "confidence": 39.0,
+      "bbox": [
+        329,
+        294,
+        338,
+        37
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz, CA 95060",
+      "confidence": 88.5,
+      "bbox": [
+        146,
+        337,
+        598,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831-425-0140",
+      "confidence": 79.5,
+      "bbox": [
+        221,
+        367,
+        556,
+        50
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAN TO 9:00PM D&ILY",
+      "confidence": 76.4,
+      "bbox": [
+        172,
+        464,
+        575,
+        40
+      ]
+    },
+    {
+      "region": 6,
+      "text": "‘ALE TRANSACTION",
+      "confidence": 60.5,
+      "bbox": [
+        329,
+        551,
+        343,
+        38
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOQLTHWEST CHICK",
+      "confidence": 78.0,
+      "bbox": [
+        86,
+        681,
+        511,
+        39
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITRUL MEDLEY 16 U",
+      "confidence": 77.2,
+      "bbox": [
+        85,
+        724,
+        513,
+        39
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ttems in Transaction:2",
+      "confidence": 91.67,
+      "bbox": [
+        45,
+        811,
+        467,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay",
+      "confidence": 95.67,
+      "bbox": [
+        43,
+        854,
+        294,
+        43
+      ]
+    },
+    {
+      "region": 11,
+      "text": "NasterCard",
+      "confidence": 90.0,
+      "bbox": [
+        43,
+        897,
+        212,
+        38
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYNENT CAR] PURCHASE TRANSAL AUN",
+      "confidence": 35.8,
+      "bbox": [
+        108,
+        1020,
+        705,
+        43
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 56.0,
+      "bbox": [
+        301,
+        1068,
+        275,
+        37
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBIT MASTERGE eeenehees kee 7U2",
+      "confidence": 37.2,
+      "bbox": [
+        43,
+        1150,
+        898,
+        41
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type: CONTACTLESS Auih Cade: NO4K4H",
+      "confidence": 56.8,
+      "bbox": [
+        44,
+        1193,
+        897,
+        44
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID: eee?) 13 TIO: ~okOO00",
+      "confidence": 33.2,
+      "bbox": [
+        42,
+        1217,
+        899,
+        71
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 67.0,
+      "bbox": [
+        44,
+        1277,
+        897,
+        42
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Please ratain far your records",
+      "confidence": 91.8,
+      "bbox": [
+        172,
+        1408,
+        640,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "N, Natalie",
+      "confidence": 94.0,
+      "bbox": [
+        43,
+        1581,
+        210,
+        49
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE Til TRANS. — OAIE",
+      "confidence": 43.4,
+      "bbox": [
+        64,
+        1617,
+        639,
+        58
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 é 399512 09-07-23 16:56 iE",
+      "confidence": 37.17,
+      "bbox": [
+        85,
+        1662,
+        835,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAM. YOU FOR SHOPPING AT",
+      "confidence": 71.8,
+      "bbox": [
+        233,
+        1748,
+        530,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADER JOE'S",
+      "confidence": 85.0,
+      "bbox": [
+        371,
+        1791,
+        254,
+        40
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ww. trader joes cum",
+      "confidence": 7.5,
+      "bbox": [
+        305,
+        1832,
+        385,
+        49
+      ]
+    }
+  ]
+}

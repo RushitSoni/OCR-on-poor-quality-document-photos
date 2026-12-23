@@ -1,0 +1,391 @@
+{
+  "image_id": "neg_08_perspective_tilt_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.976,
+    "method": "edges",
+    "corners": [
+      [
+        547.8,
+        76.8
+      ],
+      [
+        1072.6,
+        194.6
+      ],
+      [
+        1121.3,
+        1873.9
+      ],
+      [
+        440.3,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 589.7,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 695
+    },
+    "fixes": [],
+    "time_s": 0.197
+  },
+  "text": "STARBUCKS Jordan Road\n\n1 ColdBrew:yv $44.0\n\n1 Blueberry Muffin\n\n$20.0\n\n1 Not Hot $0.0\n\n1 Dine In $0.0\n\n現金 ($100.0 $64.0 找 回 : $36.0 Enjoy a 30-minute free cs] Wi-Fi service by entering below activation code.\n\n輸入 以 下 啟動 碼 可 享 30 分 鐘 免 費 CS] W1-F RAK SSID; StarbucksHK WiF1 Activation Code: fx68fd82 Activation code 15 only valid on 2019/07/10.\n\nVisit waw.cslwifi.com for more details.\n\n請 於 2019/07/10 當 大 使用 啟動 碼 , Μπ.\n\n詳情 請 瀏覽 www.CSlw1fl.Cc0fm Please note that starting 1 May 2019, Starbucks Card balances will expire three years after the date of the last transaction.\n\nFor further information, please visit card. starbucks.com.hk 由 2019 年 5 月 1 日 起 ， 星 巴克 BREET 詳情 請 瀏覽 -ard.Starbucks,.Com,.hk Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019/07/10 12:36 4422/1008852",
+  "text_raw": "|\nSTARBUCKS\nJordan Road\n1 ColdBrew:yv $44.0\n1 Blueberry Muffin\n$20.0\n1 Not Hot $0.0\n1 Dine In $0.0\n付款 方式 :\n現金 ($100.0 $64.0\n找 回 : $36.0\nEnjoy a 30-minute free cs] Wi-Fi service\nby entering below activation code.\n輸入 以 下 啟動 碼 可 享 30 分 鐘 免 費 CS] W1-F RAK\nSSID; StarbucksHK WiF1\nActivation Code: fx68fd82\nActivation code 15 only valid on 2019/07/10.\nVisit waw.cslwifi.com for more details.\n請 於 2019/07/10 當 大 使用 啟動 碼 , Μπ.\n詳情 請 瀏覽 www.CSlw1fl.Cc0fm\nPlease note that starting 1 May 2019,\nStarbucks Card balances will expire\nthree years after the date of the\nlast transaction.\nFor further information, please visit\ncard. starbucks.com.hk\n由 2019 年 5 月 1 日 起 ， 星 巴克 BREET\n最 後 一 次 交易 日 起 計 三 年 後 到 期 .\n詳情 請 瀏覽 -ard.Starbucks,.Com,.hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019/07/10 12:36 4422/1008852",
+  "n_regions": 31,
+  "n_accepted": 28,
+  "n_rejected": 3,
+  "mean_conf": 86.89,
+  "ocr_time_s": 3.752,
+  "prep_time_s": 0.197,
+  "regions": [
+    {
+      "region": 1,
+      "text": "|",
+      "confidence": 63.0,
+      "bbox": [
+        694,
+        40,
+        1,
+        29
+      ]
+    },
+    {
+      "region": 2,
+      "text": "STARBUCKS",
+      "confidence": 95.0,
+      "bbox": [
+        214,
+        83,
+        445,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Jordan Road",
+      "confidence": 96.0,
+      "bbox": [
+        246,
+        180,
+        165,
+        27
+      ]
+    },
+    {
+      "region": 4,
+      "text": "1 ColdBrew:yv $44.0",
+      "confidence": 85.0,
+      "bbox": [
+        10,
+        245,
+        654,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "1 Blueberry Muffin",
+      "confidence": 85.67,
+      "bbox": [
+        10,
+        350,
+        564,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "$20.0",
+      "confidence": 95.0,
+      "bbox": [
+        520,
+        417,
+        145,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Not Hot $0.0",
+      "confidence": 90.5,
+      "bbox": [
+        71,
+        484,
+        594,
+        55
+      ]
+    },
+    {
+      "region": 8,
+      "text": "1 Dine In $0.0",
+      "confidence": 88.0,
+      "bbox": [
+        71,
+        553,
+        594,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "付款 方式 :",
+      "confidence": 82.33,
+      "bbox": [
+        11,
+        801,
+        137,
+        66
+      ]
+    },
+    {
+      "region": 10,
+      "text": "現金 ($100.0 $64.0",
+      "confidence": 86.0,
+      "bbox": [
+        12,
+        858,
+        656,
+        32
+      ]
+    },
+    {
+      "region": 11,
+      "text": "找 回 : $36.0",
+      "confidence": 83.0,
+      "bbox": [
+        11,
+        892,
+        657,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Enjoy a 30-minute free cs] Wi-Fi service",
+      "confidence": 93.71,
+      "bbox": [
+        40,
+        1029,
+        599,
+        29
+      ]
+    },
+    {
+      "region": 13,
+      "text": "by entering below activation code.",
+      "confidence": 95.6,
+      "bbox": [
+        85,
+        1062,
+        504,
+        30
+      ]
+    },
+    {
+      "region": 14,
+      "text": "輸入 以 下 啟動 碼 可 享 30 分 鐘 免 費 CS] W1-F RAK",
+      "confidence": 78.47,
+      "bbox": [
+        42,
+        1092,
+        612,
+        41
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SSID; StarbucksHK WiF1",
+      "confidence": 66.33,
+      "bbox": [
+        175,
+        1164,
+        326,
+        26
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Activation Code: fx68fd82",
+      "confidence": 88.67,
+      "bbox": [
+        161,
+        1197,
+        373,
+        27
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activation code 15 only valid on 2019/07/10.",
+      "confidence": 94.71,
+      "bbox": [
+        12,
+        1264,
+        652,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Visit waw.cslwifi.com for more details.",
+      "confidence": 90.4,
+      "bbox": [
+        42,
+        1297,
+        578,
+        28
+      ]
+    },
+    {
+      "region": 19,
+      "text": "請 於 2019/07/10 當 大 使用 啟動 碼 , Μπ.",
+      "confidence": 73.0,
+      "bbox": [
+        44,
+        1327,
+        584,
+        41
+      ]
+    },
+    {
+      "region": 20,
+      "text": "詳情 請 瀏覽 www.CSlw1fl.Cc0fm",
+      "confidence": 79.25,
+      "bbox": [
+        149,
+        1360,
+        387,
+        39
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Please note that starting 1 May 2019,",
+      "confidence": 93.14,
+      "bbox": [
+        73,
+        1464,
+        547,
+        26
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Starbucks Card balances will expire",
+      "confidence": 94.6,
+      "bbox": [
+        74,
+        1497,
+        521,
+        26
+      ]
+    },
+    {
+      "region": 23,
+      "text": "three years after the date of the",
+      "confidence": 96.0,
+      "bbox": [
+        104,
+        1531,
+        491,
+        27
+      ]
+    },
+    {
+      "region": 24,
+      "text": "last transaction.",
+      "confidence": 92.0,
+      "bbox": [
+        226,
+        1564,
+        245,
+        25
+      ]
+    },
+    {
+      "region": 25,
+      "text": "For further information, please visit",
+      "confidence": 95.4,
+      "bbox": [
+        73,
+        1597,
+        552,
+        26
+      ]
+    },
+    {
+      "region": 26,
+      "text": "card. starbucks.com.hk",
+      "confidence": 60.0,
+      "bbox": [
+        193,
+        1631,
+        312,
+        24
+      ]
+    },
+    {
+      "region": 27,
+      "text": "由 2019 年 5 月 1 日 起 ， 星 巴克 BREET",
+      "confidence": 78.67,
+      "bbox": [
+        93,
+        1692,
+        500,
+        41
+      ]
+    },
+    {
+      "region": 28,
+      "text": "最 後 一 次 交易 日 起 計 三 年 後 到 期 .",
+      "confidence": 92.86,
+      "bbox": [
+        122,
+        1724,
+        421,
+        40
+      ]
+    },
+    {
+      "region": 29,
+      "text": "詳情 請 瀏覽 -ard.Starbucks,.Com,.hk",
+      "confidence": 72.5,
+      "bbox": [
+        107,
+        1758,
+        459,
+        38
+      ]
+    },
+    {
+      "region": 30,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 95.8,
+      "bbox": [
+        75,
+        1829,
+        521,
+        26
+      ]
+    },
+    {
+      "region": 31,
+      "text": "0200622069 2019/07/10 12:36 4422/1008852",
+      "confidence": 90.5,
+      "bbox": [
+        15,
+        1861,
+        655,
+        26
+      ]
+    }
+  ]
+}

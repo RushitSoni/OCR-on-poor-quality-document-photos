@@ -1,0 +1,325 @@
+{
+  "image_id": "neg_05_low_light_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.994,
+    "method": "edges",
+    "corners": [
+      [
+        286.7,
+        107.5
+      ],
+      [
+        1249.3,
+        120.3
+      ],
+      [
+        1190.4,
+        2014.7
+      ],
+      [
+        243.2,
+        1976.3
+      ]
+    ],
+    "quality": {
+      "blur": 159.1,
+      "brightness": 74.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 972
+    },
+    "fixes": [],
+    "time_s": 0.174
+  },
+  "text": "TRADER JOE'S _00 Front § street Santa Cruz, CA 5060 Store #0193 - 831- -425-0140 OPEN 8:CJAM TO 9:00PM DATLY TALE TRANSACTION WRAP ORG SOLTHWEST CHICK $5.99 CUT FRUITFUL MEDLEY 16 U0 $3.95 Items in Transaction:2 Balance to pay $9.9 MasterCard $9.9 PAYMENT CAR) PURCHASE TRANGAC LON CLSTOMER COPY Type: CONTACTLESS Auth Code: N64K4H TOTAL PURCHASE $9.98 Please ratain for your records N, Natalie\n\n0193 “ 393512 09-01-23 16:56 :\n\nTHANK YOU FOR SHOPPING AT TRADER JOE'S",
+  "text_raw": "TRADER JOE'S\n_00 Front § street\nSanta Cruz, CA 5060\nStore #0193 - 831- -425-0140\nOPEN 8:CJAM TO 9:00PM DATLY\nTALE TRANSACTION\nWRAP ORG SOLTHWEST CHICK $5.99\nCUT FRUITFUL MEDLEY 16 U0 $3.95\nItems in Transaction:2\nBalance to pay $9.9\nMasterCard $9.9\nPAYMENT CAR) PURCHASE TRANGAC LON\nCLSTOMER COPY\n:\nDEBIT MASTERGE 2D AREA A 72\nType: CONTACTLESS Auth Code: N64K4H\nMID: RRR? 313 110: “ck GH000\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN, Natalie\nSTORE 2 TRANS. OAIE :\n0193 “ 393512 09-01-23 16:56 :\nTHANK YOU FOR SHOPPING AT\nTRADER JOE'S\nWiw.traderjoes cui",
+  "n_regions": 25,
+  "n_accepted": 20,
+  "n_rejected": 5,
+  "mean_conf": 78.05,
+  "ocr_time_s": 1.066,
+  "prep_time_s": 0.174,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADER JOE'S",
+      "confidence": 68.5,
+      "bbox": [
+        71,
+        37,
+        845,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "_00 Front § street",
+      "confidence": 62.75,
+      "bbox": [
+        324,
+        290,
+        342,
+        67
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Santa Cruz, CA 5060",
+      "confidence": 75.75,
+      "bbox": [
+        141,
+        326,
+        597,
+        51
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store #0193 - 831- -425-0140",
+      "confidence": 80.6,
+      "bbox": [
+        216,
+        365,
+        555,
+        53
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN 8:CJAM TO 9:00PM DATLY",
+      "confidence": 73.8,
+      "bbox": [
+        166,
+        466,
+        576,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "TALE TRANSACTION",
+      "confidence": 55.0,
+      "bbox": [
+        324,
+        553,
+        342,
+        37
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOLTHWEST CHICK $5.99",
+      "confidence": 87.0,
+      "bbox": [
+        80,
+        682,
+        855,
+        47
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUT FRUITFUL MEDLEY 16 U0 $3.95",
+      "confidence": 80.33,
+      "bbox": [
+        80,
+        724,
+        855,
+        43
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 81.0,
+      "bbox": [
+        40,
+        811,
+        466,
+        38
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.9",
+      "confidence": 86.25,
+      "bbox": [
+        37,
+        852,
+        877,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.9",
+      "confidence": 74.5,
+      "bbox": [
+        38,
+        896,
+        876,
+        41
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAR) PURCHASE TRANGAC LON",
+      "confidence": 71.0,
+      "bbox": [
+        103,
+        1022,
+        704,
+        54
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMER COPY",
+      "confidence": 92.0,
+      "bbox": [
+        295,
+        1068,
+        277,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": ":",
+      "confidence": 0.0,
+      "bbox": [
+        760,
+        1119,
+        16,
+        7
+      ]
+    },
+    {
+      "region": 15,
+      "text": "DEBIT MASTERGE 2D AREA A 72",
+      "confidence": 46.5,
+      "bbox": [
+        38,
+        1147,
+        902,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 63.8,
+      "bbox": [
+        38,
+        1194,
+        897,
+        47
+      ]
+    },
+    {
+      "region": 17,
+      "text": "MID: RRR? 313 110: “ck GH000",
+      "confidence": 21.0,
+      "bbox": [
+        37,
+        1232,
+        898,
+        57
+      ]
+    },
+    {
+      "region": 18,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 81.67,
+      "bbox": [
+        38,
+        1280,
+        897,
+        40
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Please ratain for your records",
+      "confidence": 93.2,
+      "bbox": [
+        166,
+        1408,
+        641,
+        42
+      ]
+    },
+    {
+      "region": 20,
+      "text": "N, Natalie",
+      "confidence": 94.5,
+      "bbox": [
+        39,
+        1580,
+        208,
+        42
+      ]
+    },
+    {
+      "region": 21,
+      "text": "STORE 2 TRANS. OAIE :",
+      "confidence": 49.6,
+      "bbox": [
+        59,
+        1623,
+        639,
+        48
+      ]
+    },
+    {
+      "region": 22,
+      "text": "0193 “ 393512 09-01-23 16:56 :",
+      "confidence": 58.83,
+      "bbox": [
+        80,
+        1665,
+        834,
+        38
+      ]
+    },
+    {
+      "region": 23,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 94.6,
+      "bbox": [
+        228,
+        1750,
+        530,
+        49
+      ]
+    },
+    {
+      "region": 24,
+      "text": "TRADER JOE'S",
+      "confidence": 86.0,
+      "bbox": [
+        366,
+        1791,
+        254,
+        41
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Wiw.traderjoes cui",
+      "confidence": 25.5,
+      "bbox": [
+        300,
+        1832,
+        388,
+        50
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.177
+  },
+  "text": "tkader joes oo font strlet senta cru c sled store soi0 oi ms oeo r ols td suon daily ae laacio ca sinu uras oic in at 6 d n res ctinz lise to des mstercard tann alcac ascon con deoil catless cooe d o ouo oil uoa 3 d plcan son or un coots soie sics oig rsiz ao old oiso ae d de ring su roe jos s arles",
+  "text_raw": "tkader joes\noo font strlet\nsenta cru c sled\nstore soi0 oi ms oeo\nr ols td suon daily\nae laacio\nca sinu uras oic in\nat 6 d\nn res ctinz\nlise to des\nmstercard\ntann alcac ascon\ncon\ndeoil\ncatless cooe\nd o ouo\noil uoa 3 d\nplcan son or un coots\nsoie\nsics\noig rsiz ao old oiso\nae d de ring su\nroe jos s\narles",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.005,
+  "prep_time_s": 0.177,
+  "regions": [
+    {
+      "region": 1,
+      "text": "tkader joes",
+      "confidence": null,
+      "bbox": [
+        69,
+        36,
+        853,
+        95
+      ]
+    },
+    {
+      "region": 2,
+      "text": "oo font strlet",
+      "confidence": null,
+      "bbox": [
+        339,
+        291,
+        330,
+        44
+      ]
+    },
+    {
+      "region": 3,
+      "text": "senta cru c sled",
+      "confidence": null,
+      "bbox": [
+        134,
+        332,
+        608,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store soi0 oi ms oeo",
+      "confidence": null,
+      "bbox": [
+        206,
+        371,
+        573,
+        55
+      ]
+    },
+    {
+      "region": 5,
+      "text": "r ols td suon daily",
+      "confidence": null,
+      "bbox": [
+        160,
+        460,
+        593,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ae laacio",
+      "confidence": null,
+      "bbox": [
+        339,
+        548,
+        332,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ca sinu uras oic in",
+      "confidence": null,
+      "bbox": [
+        76,
+        676,
+        868,
+        96
+      ]
+    },
+    {
+      "region": 8,
+      "text": "at 6 d",
+      "confidence": null,
+      "bbox": [
+        73,
+        717,
+        526,
+        50
+      ]
+    },
+    {
+      "region": 9,
+      "text": "n res ctinz",
+      "confidence": null,
+      "bbox": [
+        169,
+        808,
+        345,
+        49
+      ]
+    },
+    {
+      "region": 10,
+      "text": "lise to des",
+      "confidence": null,
+      "bbox": [
+        28,
+        810,
+        307,
+        98
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mstercard",
+      "confidence": null,
+      "bbox": [
+        33,
+        896,
+        222,
+        44
+      ]
+    },
+    {
+      "region": 12,
+      "text": "tann alcac ascon",
+      "confidence": null,
+      "bbox": [
+        94,
+        1022,
+        723,
+        91
+      ]
+    },
+    {
+      "region": 13,
+      "text": "con",
+      "confidence": null,
+      "bbox": [
+        483,
+        1068,
+        91,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "deoil",
+      "confidence": null,
+      "bbox": [
+        33,
+        1152,
+        112,
+        48
+      ]
+    },
+    {
+      "region": 15,
+      "text": "catless cooe",
+      "confidence": null,
+      "bbox": [
+        156,
+        1147,
+        577,
+        126
+      ]
+    },
+    {
+      "region": 16,
+      "text": "d o ouo",
+      "confidence": null,
+      "bbox": [
+        33,
+        1196,
+        909,
+        87
+      ]
+    },
+    {
+      "region": 17,
+      "text": "oil uoa 3 d",
+      "confidence": null,
+      "bbox": [
+        37,
+        1277,
+        907,
+        48
+      ]
+    },
+    {
+      "region": 18,
+      "text": "plcan son or un coots",
+      "confidence": null,
+      "bbox": [
+        159,
+        1405,
+        651,
+        50
+      ]
+    },
+    {
+      "region": 19,
+      "text": "soie",
+      "confidence": null,
+      "bbox": [
+        98,
+        1585,
+        154,
+        48
+      ]
+    },
+    {
+      "region": 20,
+      "text": "sics",
+      "confidence": null,
+      "bbox": [
+        35,
+        1598,
+        132,
+        76
+      ]
+    },
+    {
+      "region": 21,
+      "text": "oig rsiz ao old oiso",
+      "confidence": null,
+      "bbox": [
+        74,
+        1618,
+        849,
+        93
+      ]
+    },
+    {
+      "region": 22,
+      "text": "ae d de ring su",
+      "confidence": null,
+      "bbox": [
+        225,
+        1746,
+        539,
+        63
+      ]
+    },
+    {
+      "region": 23,
+      "text": "roe jos s",
+      "confidence": null,
+      "bbox": [
+        364,
+        1790,
+        262,
+        48
+      ]
+    },
+    {
+      "region": 24,
+      "text": "arles",
+      "confidence": null,
+      "bbox": [
+        534,
+        1840,
+        157,
+        42
+      ]
+    }
+  ]
+}

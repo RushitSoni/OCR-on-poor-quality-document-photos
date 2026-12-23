@@ -1,0 +1,320 @@
+{
+  "image_id": "neg_05_blur_motion_s2",
+  "dataset": "receipt_motion",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.993,
+    "method": "edges",
+    "corners": [
+      [
+        281.6,
+        105.0
+      ],
+      [
+        1254.4,
+        125.4
+      ],
+      [
+        1195.5,
+        2017.3
+      ],
+      [
+        238.1,
+        1973.8
+      ]
+    ],
+    "motion": {
+      "blur_len": 26.8,
+      "blur_dir": 26.6,
+      "strength": 20.7,
+      "deblurred": true
+    },
+    "quality": {
+      "blur": 378.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 983
+    },
+    "fixes": [],
+    "time_s": 0.877
+  },
+  "text": "TRADERJOE'S 00Front street Sania Cru?CA 95060 Store#01932831-425-0140 OPEN8:CJAMTO900PMDATLY SALE TRANSACTION WRAP ORG SOL THHESTCHICK $5.39 CUTAFRUITFUILMEDLEY160 $3.99 Items in Transaction:2 Balance to pay $9.98 MasterCard $9.98 PAYMENT CAE PURCHASETRANSACTIUN CLSTOMERCOPY DEBITMASTERCARD **********702 Type:CONTACTL.ESS Auth Code: N64K4H MID*******27013 TID: **6000 TOTALPURCHASE $9.98 Pleaseratain for yourrecords NNatalie STORE THL TRANS. DATE\n\n0193 393512 09-01-2316:56\n\nTHANK YOU FORSHOPPING AT TRADERJOE'S Nw.taderjoes.cum",
+  "text_raw": "TRADERJOE'S\n00Front street\nSania Cru?CA 95060\nStore#01932831-425-0140\nOPEN8:CJAMTO900PMDATLY\nSALE TRANSACTION\nWRAP ORG SOL THHESTCHICK $5.39\nCUTAFRUITFUILMEDLEY160 $3.99\nItems in Transaction:2\nBalance to pay $9.98\nMasterCard $9.98\nPAYMENT CAE PURCHASETRANSACTIUN\nCLSTOMERCOPY\nDEBITMASTERCARD **********702\nType:CONTACTL.ESS Auth Code: N64K4H\nMID*******27013 TID: **6000\nTOTALPURCHASE $9.98\nPleaseratain for yourrecords\nNNatalie\nSTORE THL TRANS. DATE\n0193 393512 09-01-2316:56\nTHANK YOU FORSHOPPING AT\nTRADERJOE'S\nNw.taderjoes.cum",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 91.24,
+  "ocr_time_s": 2.455,
+  "prep_time_s": 0.877,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TRADERJOE'S",
+      "confidence": 87.94,
+      "bbox": [
+        82,
+        36,
+        836,
+        88
+      ]
+    },
+    {
+      "region": 2,
+      "text": "00Front street",
+      "confidence": 87.93,
+      "bbox": [
+        328,
+        289,
+        342,
+        42
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Sania Cru?CA 95060",
+      "confidence": 93.27,
+      "bbox": [
+        145,
+        331,
+        605,
+        45
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store#01932831-425-0140",
+      "confidence": 92.89,
+      "bbox": [
+        217,
+        374,
+        559,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPEN8:CJAMTO900PMDATLY",
+      "confidence": 79.28,
+      "bbox": [
+        168,
+        460,
+        582,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "SALE TRANSACTION",
+      "confidence": 92.0,
+      "bbox": [
+        326,
+        548,
+        346,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "WRAP ORG SOL THHESTCHICK $5.39",
+      "confidence": 90.26,
+      "bbox": [
+        82,
+        669,
+        864,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "CUTAFRUITFUILMEDLEY160 $3.99",
+      "confidence": 92.85,
+      "bbox": [
+        86,
+        711,
+        862,
+        52
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Items in Transaction:2",
+      "confidence": 91.19,
+      "bbox": [
+        39,
+        807,
+        473,
+        44
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Balance to pay $9.98",
+      "confidence": 91.85,
+      "bbox": [
+        39,
+        842,
+        909,
+        59
+      ]
+    },
+    {
+      "region": 11,
+      "text": "MasterCard $9.98",
+      "confidence": 99.38,
+      "bbox": [
+        39,
+        886,
+        909,
+        52
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYMENT CAE PURCHASETRANSACTIUN",
+      "confidence": 88.44,
+      "bbox": [
+        102,
+        1020,
+        713,
+        44
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMERCOPY",
+      "confidence": 95.72,
+      "bbox": [
+        293,
+        1066,
+        287,
+        41
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBITMASTERCARD **********702",
+      "confidence": 89.06,
+      "bbox": [
+        39,
+        1147,
+        901,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Type:CONTACTL.ESS Auth Code: N64K4H",
+      "confidence": 89.14,
+      "bbox": [
+        37,
+        1187,
+        907,
+        52
+      ]
+    },
+    {
+      "region": 16,
+      "text": "MID*******27013 TID: **6000",
+      "confidence": 82.73,
+      "bbox": [
+        39,
+        1229,
+        905,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTALPURCHASE $9.98",
+      "confidence": 98.93,
+      "bbox": [
+        41,
+        1271,
+        907,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Pleaseratain for yourrecords",
+      "confidence": 91.48,
+      "bbox": [
+        168,
+        1404,
+        645,
+        46
+      ]
+    },
+    {
+      "region": 19,
+      "text": "NNatalie",
+      "confidence": 94.23,
+      "bbox": [
+        37,
+        1579,
+        223,
+        42
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE THL TRANS. DATE",
+      "confidence": 93.18,
+      "bbox": [
+        55,
+        1613,
+        658,
+        53
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0193 393512 09-01-2316:56",
+      "confidence": 98.32,
+      "bbox": [
+        68,
+        1655,
+        852,
+        54
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THANK YOU FORSHOPPING AT",
+      "confidence": 88.42,
+      "bbox": [
+        231,
+        1745,
+        533,
+        44
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRADERJOE'S",
+      "confidence": 98.62,
+      "bbox": [
+        368,
+        1788,
+        263,
+        45
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Nw.taderjoes.cum",
+      "confidence": 82.61,
+      "bbox": [
+        299,
+        1834,
+        393,
+        42
+      ]
+    }
+  ]
+}

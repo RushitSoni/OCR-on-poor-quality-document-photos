@@ -32,7 +32,7 @@ from ocr_lab.extract_vlm import REVIEW_THRESHOLD, vlm_extract
 from ocr_lab.gold import DailyLimitReached
 
 logger = logging.getLogger("run_extraction")
-DATASET = "receipt_clean"          # flattened + cleaned photos only
+DATASET = "receipt_combined"          # flattened + cleaned photos only
 
 
 def image_path(dataset: str, image_id: str, info: dict):

@@ -1,0 +1,270 @@
+{
+  "image_id": "neg_03_perspective_tilt_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        396.8,
+        194.6
+      ],
+      [
+        1090.6,
+        84.5
+      ],
+      [
+        1187.8,
+        1978.9
+      ],
+      [
+        309.8,
+        1873.9
+      ]
+    ],
+    "quality": {
+      "blur": 822.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 893
+    },
+    "fixes": [],
+    "time_s": 0.185
+  },
+  "text": "OHMOY KATZAPTANHE EAPA:OINAQENGEIAZ & BPYUYNQN 125 o1ROOPA 2,50 13,00% MEPIKO EYNONO 4.708 APIGMU MHTPOOY. CCH 19001341 EYHAPIZTOYME - THANK YOU",
+  "text_raw": "OQOPONGF TKI: ANUOEL=H - ENAP=H\n~ ROTNQOENHE ENTE TPHH\nOHMOY KATZAPTANHE\nY/MA O3-RKANUMUYNA ANAYYRTHP TO\nEAPA:OINAQENGEIAZ & BPYUYNQN 125\nAOM: 090069706 ADY : BYPQNA\n12/09/2022 OPA: 12:37\no1ROOPA 2,50 13,00%\nOTROOPA 2,20 13,00\nMEPIKO EYNONO 4.708\nHON =D E410\nMETPHTR 4,0\nHMEP AP. ANUO EcUOQN: O00021\nNPUO AP ANU FZ0O0N OO066525\nAPIGMU MHTPOOY. CCH 19001341\n.\nNAHYE : Cer 2559FE 166495E 460\n960B8CEB42B159ACF BDA\nOOPONOFIKH AnOnEI: =H - fH=H\nEYHAPIZTOYME - THANK YOU",
+  "n_regions": 20,
+  "n_accepted": 6,
+  "n_rejected": 14,
+  "mean_conf": 61.89,
+  "ocr_time_s": 0.87,
+  "prep_time_s": 0.185,
+  "regions": [
+    {
+      "region": 1,
+      "text": "OQOPONGF TKI: ANUOEL=H - ENAP=H",
+      "confidence": 14.8,
+      "bbox": [
+        102,
+        42,
+        696,
+        70
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ ROTNQOENHE ENTE TPHH",
+      "confidence": 14.5,
+      "bbox": [
+        124,
+        112,
+        572,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "OHMOY KATZAPTANHE",
+      "confidence": 60.0,
+      "bbox": [
+        227,
+        179,
+        420,
+        49
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Y/MA O3-RKANUMUYNA ANAYYRTHP TO",
+      "confidence": 10.25,
+      "bbox": [
+        77,
+        242,
+        771,
+        71
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINAQENGEIAZ & BPYUYNQN 125",
+      "confidence": 59.25,
+      "bbox": [
+        51,
+        312,
+        797,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 ADY : BYPQNA",
+      "confidence": 23.0,
+      "bbox": [
+        151,
+        375,
+        597,
+        71
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 OPA: 12:37",
+      "confidence": 47.33,
+      "bbox": [
+        54,
+        467,
+        794,
+        96
+      ]
+    },
+    {
+      "region": 8,
+      "text": "o1ROOPA 2,50 13,00%",
+      "confidence": 57.33,
+      "bbox": [
+        49,
+        562,
+        800,
+        95
+      ]
+    },
+    {
+      "region": 9,
+      "text": "OTROOPA 2,20 13,00",
+      "confidence": 20.0,
+      "bbox": [
+        49,
+        670,
+        800,
+        55
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO EYNONO 4.708",
+      "confidence": 51.0,
+      "bbox": [
+        49,
+        739,
+        800,
+        53
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HON =D E410",
+      "confidence": 28.67,
+      "bbox": [
+        48,
+        872,
+        802,
+        91
+      ]
+    },
+    {
+      "region": 12,
+      "text": "METPHTR 4,0",
+      "confidence": 44.5,
+      "bbox": [
+        48,
+        972,
+        802,
+        91
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. ANUO EcUOQN: O00021",
+      "confidence": 44.6,
+      "bbox": [
+        48,
+        1071,
+        800,
+        49
+      ]
+    },
+    {
+      "region": 14,
+      "text": "NPUO AP ANU FZ0O0N OO066525",
+      "confidence": 23.8,
+      "bbox": [
+        47,
+        1137,
+        802,
+        51
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIGMU MHTPOOY. CCH 19001341",
+      "confidence": 61.25,
+      "bbox": [
+        72,
+        1203,
+        721,
+        51
+      ]
+    },
+    {
+      "region": 16,
+      "text": ".",
+      "confidence": 47.0,
+      "bbox": [
+        845,
+        1252,
+        3,
+        3
+      ]
+    },
+    {
+      "region": 17,
+      "text": "NAHYE : Cer 2559FE 166495E 460",
+      "confidence": 38.67,
+      "bbox": [
+        47,
+        1269,
+        676,
+        71
+      ]
+    },
+    {
+      "region": 18,
+      "text": "960B8CEB42B159ACF BDA",
+      "confidence": 37.5,
+      "bbox": [
+        223,
+        1336,
+        505,
+        71
+      ]
+    },
+    {
+      "region": 19,
+      "text": "OOPONOFIKH AnOnEI: =H - fH=H",
+      "confidence": 42.2,
+      "bbox": [
+        120,
+        1711,
+        653,
+        121
+      ]
+    },
+    {
+      "region": 20,
+      "text": "EYHAPIZTOYME - THANK YOU",
+      "confidence": 82.5,
+      "bbox": [
+        145,
+        1831,
+        602,
+        50
+      ]
+    }
+  ]
+}

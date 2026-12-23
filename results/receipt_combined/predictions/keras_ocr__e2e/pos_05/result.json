@@ -1,0 +1,296 @@
+{
+  "image_id": "pos_05",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": false,
+    "score": 0.0,
+    "method": null,
+    "quality": {
+      "blur": 1877.3,
+      "brightness": 255.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 855
+    },
+    "fixes": [],
+    "time_s": 0.098
+  },
+  "text": "atraiden joe c o0 front street santa cruz ca 95060 store ho1s7 831 47eo1 40 open eciam to gjuopm daily s ale transaction wrap org soil thuest chick pa 99 cut fruitful miedlfy 16 o 5 99 itens in traris act ionnz ba lance to pcly 59 90 mastercard 59 58 payment cafd purchiase transac lin cl stomer copy debit masterca 1d taatol contalct less auth coder neakah miye fakfakili 913 tids schafbooo total purchase s9 98 please retain for your recordes n natalie store till trans date\n\n0195 3955 12 dq01 23 18156\n\nthank you for shopping at trader joes s il wtranerjoes cilli",
+  "text_raw": "atraiden joe c\no0 front street\nsanta cruz ca 95060\nstore ho1s7 831 47eo1 40\nopen eciam to gjuopm daily\ns ale transaction\nwrap org soil thuest chick pa 99\ncut fruitful miedlfy 16 o 5 99\nitens in traris act ionnz\nba lance to pcly 59 90\nmastercard 59 58\npayment cafd purchiase transac lin\ncl stomer copy\ndebit masterca 1d taatol\ncontalct less auth coder neakah\nmiye fakfakili 913 tids schafbooo\ntotal purchase s9 98\nplease retain for your recordes\nn natalie\nstore till trans date\n0195 3955 12 dq01 23 18156\nthank you for shopping at\ntrader joes s\nil wtranerjoes cilli",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 15.886,
+  "prep_time_s": 0.098,
+  "regions": [
+    {
+      "region": 1,
+      "text": "atraiden joe c",
+      "confidence": null,
+      "bbox": [
+        57,
+        23,
+        761,
+        87
+      ]
+    },
+    {
+      "region": 2,
+      "text": "o0 front street",
+      "confidence": null,
+      "bbox": [
+        291,
+        248,
+        298,
+        39
+      ]
+    },
+    {
+      "region": 3,
+      "text": "santa cruz ca 95060",
+      "confidence": null,
+      "bbox": [
+        115,
+        288,
+        542,
+        37
+      ]
+    },
+    {
+      "region": 4,
+      "text": "store ho1s7 831 47eo1 40",
+      "confidence": null,
+      "bbox": [
+        180,
+        323,
+        503,
+        42
+      ]
+    },
+    {
+      "region": 5,
+      "text": "open eciam to gjuopm daily",
+      "confidence": null,
+      "bbox": [
+        138,
+        402,
+        522,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "s ale transaction",
+      "confidence": null,
+      "bbox": [
+        280,
+        476,
+        313,
+        43
+      ]
+    },
+    {
+      "region": 7,
+      "text": "wrap org soil thuest chick pa 99",
+      "confidence": null,
+      "bbox": [
+        60,
+        593,
+        771,
+        41
+      ]
+    },
+    {
+      "region": 8,
+      "text": "cut fruitful miedlfy 16 o 5 99",
+      "confidence": null,
+      "bbox": [
+        60,
+        633,
+        771,
+        42
+      ]
+    },
+    {
+      "region": 9,
+      "text": "itens in traris act ionnz",
+      "confidence": null,
+      "bbox": [
+        23,
+        708,
+        424,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ba lance to pcly 59 90",
+      "confidence": null,
+      "bbox": [
+        23,
+        748,
+        809,
+        44
+      ]
+    },
+    {
+      "region": 11,
+      "text": "mastercard 59 58",
+      "confidence": null,
+      "bbox": [
+        23,
+        787,
+        809,
+        37
+      ]
+    },
+    {
+      "region": 12,
+      "text": "payment cafd purchiase transac lin",
+      "confidence": null,
+      "bbox": [
+        80,
+        901,
+        639,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "cl stomer copy",
+      "confidence": null,
+      "bbox": [
+        252,
+        939,
+        255,
+        39
+      ]
+    },
+    {
+      "region": 14,
+      "text": "debit masterca 1d taatol",
+      "confidence": null,
+      "bbox": [
+        23,
+        1015,
+        811,
+        39
+      ]
+    },
+    {
+      "region": 15,
+      "text": "contalct less auth coder neakah",
+      "confidence": null,
+      "bbox": [
+        156,
+        1051,
+        676,
+        41
+      ]
+    },
+    {
+      "region": 16,
+      "text": "miye fakfakili 913 tids schafbooo",
+      "confidence": null,
+      "bbox": [
+        21,
+        1053,
+        809,
+        77
+      ]
+    },
+    {
+      "region": 17,
+      "text": "total purchase s9 98",
+      "confidence": null,
+      "bbox": [
+        24,
+        1129,
+        807,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "please retain for your recordes",
+      "confidence": null,
+      "bbox": [
+        136,
+        1243,
+        581,
+        42
+      ]
+    },
+    {
+      "region": 19,
+      "text": "n natalie",
+      "confidence": null,
+      "bbox": [
+        24,
+        1396,
+        193,
+        41
+      ]
+    },
+    {
+      "region": 20,
+      "text": "store till trans date",
+      "confidence": null,
+      "bbox": [
+        41,
+        1422,
+        581,
+        51
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0195 3955 12 dq01 23 18156",
+      "confidence": null,
+      "bbox": [
+        59,
+        1472,
+        754,
+        39
+      ]
+    },
+    {
+      "region": 22,
+      "text": "thank you for shopping at",
+      "confidence": null,
+      "bbox": [
+        192,
+        1547,
+        482,
+        41
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trader joes s",
+      "confidence": null,
+      "bbox": [
+        316,
+        1585,
+        234,
+        41
+      ]
+    },
+    {
+      "region": 24,
+      "text": "il wtranerjoes cilli",
+      "confidence": null,
+      "bbox": [
+        257,
+        1627,
+        349,
+        39
+      ]
+    }
+  ]
+}

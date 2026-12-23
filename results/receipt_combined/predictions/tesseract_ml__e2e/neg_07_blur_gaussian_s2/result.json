@@ -1,0 +1,250 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "quality": {
+      "blur": 7.5,
+      "brightness": 254.0,
+      "shade": 9.0,
+      "skew_deg": 0.0,
+      "width": 870
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.222
+  },
+  "text": "cen and david HH Jngfernstieg Cat Ballindase 40 20095 Ust.-Id.:0E 2827311424 Rechrungerummer: 164109 Rectrungedatue: 20.02.2019 19:03:24 ts bediente ‘ste Altes Steversatz metto mt Brutto 19% Mest 9,2 1,75 0,8 YOUR YEAR RIGHT!",
+  "text_raw": "cen and david HH Jngfernstieg Cat\nBallindase 40\n20095\nλα)\nUst.-Id.:0E 2827311424\nRechrungerummer: 164109\nRectrungedatue: 20.02.2019 19:03:24\nαγώνας: 75\nts bediente ‘ste Altes\nix techs ct ‘to\n,\nSteversatz metto mt Brutto\n19% Mest 9,2 1,75 0,8\nYOUR\nYEAR RIGHT!\nne\npara Bence te » Fede\n; ee Cece bene. be ane © Bebe.",
+  "n_regions": 18,
+  "n_accepted": 11,
+  "n_rejected": 7,
+  "mean_conf": 70.08,
+  "ocr_time_s": 3.615,
+  "prep_time_s": 0.222,
+  "regions": [
+    {
+      "region": 1,
+      "text": "cen and david HH Jngfernstieg Cat",
+      "confidence": 57.0,
+      "bbox": [
+        88,
+        34,
+        695,
+        108
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ballindase 40",
+      "confidence": 56.5,
+      "bbox": [
+        303,
+        162,
+        249,
+        38
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095",
+      "confidence": 73.0,
+      "bbox": [
+        323,
+        211,
+        95,
+        37
+      ]
+    },
+    {
+      "region": 4,
+      "text": "λα)",
+      "confidence": 11.0,
+      "bbox": [
+        95,
+        264,
+        683,
+        24
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id.:0E 2827311424",
+      "confidence": 58.5,
+      "bbox": [
+        226,
+        305,
+        402,
+        38
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechrungerummer: 164109",
+      "confidence": 71.5,
+      "bbox": [
+        37,
+        447,
+        438,
+        42
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rectrungedatue: 20.02.2019 19:03:24",
+      "confidence": 66.33,
+      "bbox": [
+        37,
+        495,
+        667,
+        42
+      ]
+    },
+    {
+      "region": 8,
+      "text": "αγώνας: 75",
+      "confidence": 32.5,
+      "bbox": [
+        33,
+        585,
+        461,
+        51
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ts bediente ‘ste Altes",
+      "confidence": 71.25,
+      "bbox": [
+        35,
+        693,
+        404,
+        95
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ix techs ct ‘to",
+      "confidence": 38.5,
+      "bbox": [
+        81,
+        773,
+        447,
+        82
+      ]
+    },
+    {
+      "region": 11,
+      "text": ",",
+      "confidence": 0.0,
+      "bbox": [
+        784,
+        835,
+        8,
+        11
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Steversatz metto mt Brutto",
+      "confidence": 59.5,
+      "bbox": [
+        39,
+        1038,
+        794,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "19% Mest 9,2 1,75 0,8",
+      "confidence": 66.8,
+      "bbox": [
+        62,
+        1083,
+        771,
+        53
+      ]
+    },
+    {
+      "region": 14,
+      "text": "YOUR",
+      "confidence": 95.0,
+      "bbox": [
+        317,
+        1307,
+        148,
+        93
+      ]
+    },
+    {
+      "region": 15,
+      "text": "YEAR RIGHT!",
+      "confidence": 95.5,
+      "bbox": [
+        111,
+        1410,
+        360,
+        96
+      ]
+    },
+    {
+      "region": 16,
+      "text": "ne",
+      "confidence": 12.0,
+      "bbox": [
+        40,
+        1289,
+        404,
+        400
+      ]
+    },
+    {
+      "region": 17,
+      "text": "para Bence te » Fede",
+      "confidence": 19.6,
+      "bbox": [
+        109,
+        1529,
+        374,
+        53
+      ]
+    },
+    {
+      "region": 18,
+      "text": "; ee Cece bene. be ane © Bebe.",
+      "confidence": 47.38,
+      "bbox": [
+        41,
+        1557,
+        523,
+        66
+      ]
+    }
+  ]
+}

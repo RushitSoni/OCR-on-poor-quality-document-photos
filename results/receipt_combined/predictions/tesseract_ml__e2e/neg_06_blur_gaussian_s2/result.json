@@ -1,0 +1,349 @@
+{
+  "image_id": "neg_06_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        399.4,
+        112.6
+      ],
+      [
+        1154.6,
+        71.7
+      ],
+      [
+        1195.5,
+        1976.3
+      ],
+      [
+        414.7,
+        1958.4
+      ]
+    ],
+    "quality": {
+      "blur": 7.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 789
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.167
+  },
+  "text": "Pro Viet UG 4 Co. κὸ Resteurent 5 Bar\n\n04109 Letozig\n\nTeleforn:0341-99 39 1747 Fax.: OMI-S BN Rechnung Nr. 51854 11) R11 Bo nao sa ot δεί und leit: 30.06.2025 18:51:13 Seq.-ir.: 126779 | SN 2691712 : 126467 | Signaturziler: Kasse Ἱ vieven Dank!\n\nOffn. Mo-So 1! Unr-23 Ur Ste besuchten ως as 30.6.2023",
+  "text_raw": "Pro Viet UG 4 Co. κὸ\nResteurent 5 Bar\nKather inenstr. 15\n04109 Letozig\nTeleforn:0341-99 39 1747\nFax.: OMI-S BN\nθε ας. 1/11/2806\nRechnung Nr. 51854\n0916 Hisbeere | isonede\n的 OVS: Mew CUOn Chay Gu fu\n11) R11 Bo nao sa ot\nδεί und leit: 30.06.2025 18:51:13\nape Bruttomsatz\nSeq.-ir.: 126779 | SN 2691712\nbegier/Erce: W.€.2073 18:16 6.\n: 126467 | Signaturziler:\nU rk? -artsy-72LF 1 tkeyl-gaus-\nTAPPR -CT Edw -GVOG+-SLDEw- Lf -ἁκαι 0-κδκ/-\nGit le-WtBle-yet 1 a-e)) -a7 25 -Εκλης -4οκ))-\n2B i ¢-08fL- Thro] -de/ke-790\n30.6.223 3 tei! 3\nKasse Ἱ\nvieven Dank!\nAf Wiedersehen\nOffn. Mo-So 1! Unr-23 Ur\nIhr tellner: Kell.\nSte besuchten ως as 30.6.2023",
+  "n_regions": 27,
+  "n_accepted": 14,
+  "n_rejected": 13,
+  "mean_conf": 70.59,
+  "ocr_time_s": 5.224,
+  "prep_time_s": 0.167,
+  "regions": [
+    {
+      "region": 1,
+      "text": "Pro Viet UG 4 Co. κὸ",
+      "confidence": 75.83,
+      "bbox": [
+        223,
+        36,
+        346,
+        36
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Resteurent 5 Bar",
+      "confidence": 75.0,
+      "bbox": [
+        257,
+        79,
+        276,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Kather inenstr. 15",
+      "confidence": 27.0,
+      "bbox": [
+        254,
+        119,
+        281,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "04109 Letozig",
+      "confidence": 56.0,
+      "bbox": [
+        275,
+        166,
+        226,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Teleforn:0341-99 39 1747",
+      "confidence": 68.0,
+      "bbox": [
+        191,
+        207,
+        395,
+        35
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Fax.: OMI-S BN",
+      "confidence": 61.67,
+      "bbox": [
+        207,
+        249,
+        361,
+        35
+      ]
+    },
+    {
+      "region": 7,
+      "text": "θε ας. 1/11/2806",
+      "confidence": 17.67,
+      "bbox": [
+        207,
+        286,
+        362,
+        48
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnung Nr. 51854",
+      "confidence": 89.67,
+      "bbox": [
+        68,
+        334,
+        620,
+        39
+      ]
+    },
+    {
+      "region": 9,
+      "text": "0916 Hisbeere | isonede",
+      "confidence": 46.25,
+      "bbox": [
+        35,
+        545,
+        395,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "的 OVS: Mew CUOn Chay Gu fu",
+      "confidence": 46.86,
+      "bbox": [
+        35,
+        587,
+        517,
+        47
+      ]
+    },
+    {
+      "region": 11,
+      "text": "11) R11 Bo nao sa ot",
+      "confidence": 75.0,
+      "bbox": [
+        35,
+        629,
+        375,
+        70
+      ]
+    },
+    {
+      "region": 12,
+      "text": "δεί und leit: 30.06.2025 18:51:13",
+      "confidence": 71.4,
+      "bbox": [
+        33,
+        1055,
+        605,
+        36
+      ]
+    },
+    {
+      "region": 13,
+      "text": "ape Bruttomsatz",
+      "confidence": 30.0,
+      "bbox": [
+        34,
+        1095,
+        326,
+        80
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Seq.-ir.: 126779 | SN 2691712",
+      "confidence": 65.2,
+      "bbox": [
+        34,
+        1140,
+        535,
+        36
+      ]
+    },
+    {
+      "region": 15,
+      "text": "begier/Erce: W.€.2073 18:16 6.",
+      "confidence": 36.5,
+      "bbox": [
+        30,
+        1160,
+        694,
+        101
+      ]
+    },
+    {
+      "region": 16,
+      "text": ": 126467 | Signaturziler:",
+      "confidence": 71.75,
+      "bbox": [
+        230,
+        1267,
+        438,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "U rk? -artsy-72LF 1 tkeyl-gaus-",
+      "confidence": 19.4,
+      "bbox": [
+        33,
+        1347,
+        722,
+        49
+      ]
+    },
+    {
+      "region": 18,
+      "text": "TAPPR -CT Edw -GVOG+-SLDEw- Lf -ἁκαι 0-κδκ/-",
+      "confidence": 11.86,
+      "bbox": [
+        29,
+        1387,
+        728,
+        48
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Git le-WtBle-yet 1 a-e)) -a7 25 -Εκλης -4οκ))-",
+      "confidence": 12.88,
+      "bbox": [
+        30,
+        1430,
+        726,
+        48
+      ]
+    },
+    {
+      "region": 20,
+      "text": "2B i ¢-08fL- Thro] -de/ke-790",
+      "confidence": 10.4,
+      "bbox": [
+        30,
+        1473,
+        470,
+        47
+      ]
+    },
+    {
+      "region": 21,
+      "text": "30.6.223 3 tei! 3",
+      "confidence": 44.5,
+      "bbox": [
+        35,
+        1555,
+        315,
+        49
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Kasse Ἱ",
+      "confidence": 84.0,
+      "bbox": [
+        34,
+        1605,
+        118,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "vieven Dank!",
+      "confidence": 58.5,
+      "bbox": [
+        296,
+        1645,
+        199,
+        33
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Af Wiedersehen",
+      "confidence": 36.5,
+      "bbox": [
+        259,
+        1687,
+        258,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Offn. Mo-So 1! Unr-23 Ur",
+      "confidence": 66.4,
+      "bbox": [
+        171,
+        1730,
+        431,
+        33
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Ihr tellner: Kell.",
+      "confidence": 33.0,
+      "bbox": [
+        226,
+        1812,
+        326,
+        35
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Ste besuchten ως as 30.6.2023",
+      "confidence": 69.8,
+      "bbox": [
+        137,
+        1855,
+        518,
+        34
+      ]
+    }
+  ]
+}

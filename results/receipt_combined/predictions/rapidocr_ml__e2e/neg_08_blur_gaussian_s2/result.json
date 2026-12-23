@@ -1,0 +1,404 @@
+{
+  "image_id": "neg_08_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        471.0,
+        71.7
+      ],
+      [
+        1126.4,
+        84.5
+      ],
+      [
+        1108.5,
+        1973.8
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 662
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.215
+  },
+  "text": "STARBUCKS Jordan Road ColdBrew:v $44.0 BlueberryMuffin $20.0 NotHot $0.0\n\n1 DineIn $0.0\n\n绝金制 64.0 A品数量 2 现≥($100.0 $54.0 $36.0 Enjoy a 30-minute free csl Wi fi service byenter ing below act ivat ion code.\n\n输入以下以费码可930分提先费csIWF1服病 SSID: StarbucksHKWiF: Activat ion Code: fx68fd82 Act ivat ion code 1s only valid on2019/07/10.\n\nVisitww.csivifi.com formoredetails.\n\n1A时12019/07/10盒天使用数勤码。占润加液。 AA1Aanww.cslvifi.com Pleasenote that starting 1 May2013.\n\nStarbucks Cardbalanceswillexpire three years after the dateofthe last transaction.\n\nForfurtherinformation.pleasevisit card.starbucks.com.hk 02019年5月1日起。星巴克0将 ars4laar.card.starb.ucks.com.rk Cof feeConcepts (Hong Kong) Limited 02006220692019/07/1012:36 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Road\nColdBrew:v $44.0\nBlueberryMuffin\n$20.0\nNotHot $0.0\n1 DineIn $0.0\n绝金制 64.0\nA品数量 2\n付款方式：\n现≥($100.0 $54.0\n$36.0\nEnjoy a 30-minute free csl Wi fi service\nbyenter ing below act ivat ion code.\n输入以下以费码可930分提先费csIWF1服病\nSSID: StarbucksHKWiF:\nActivat ion Code: fx68fd82\nAct ivat ion code 1s only valid on2019/07/10.\nVisitww.csivifi.com formoredetails.\n1A时12019/07/10盒天使用数勤码。占润加液。\nAA1Aanww.cslvifi.com\nPleasenote that starting 1 May2013.\nStarbucks Cardbalanceswillexpire\nthree years after the dateofthe\nlast transaction.\nForfurtherinformation.pleasevisit\ncard.starbucks.com.hk\n02019年5月1日起。星巴克0将\n最漫一大交易日起计三年代到期\nars4laar.card.starb.ucks.com.rk\nCof feeConcepts (Hong Kong) Limited\n02006220692019/07/1012:36 4422/1008852",
+  "n_regions": 32,
+  "n_accepted": 30,
+  "n_rejected": 2,
+  "mean_conf": 91.02,
+  "ocr_time_s": 2.622,
+  "prep_time_s": 0.215,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 100.0,
+      "bbox": [
+        203,
+        85,
+        429,
+        57
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Road",
+      "confidence": 93.97,
+      "bbox": [
+        235,
+        179,
+        166,
+        39
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 99.88,
+      "bbox": [
+        90,
+        240,
+        553,
+        74
+      ]
+    },
+    {
+      "region": 4,
+      "text": "BlueberryMuffin",
+      "confidence": 99.99,
+      "bbox": [
+        88,
+        344,
+        472,
+        72
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 99.99,
+      "bbox": [
+        483,
+        412,
+        160,
+        70
+      ]
+    },
+    {
+      "region": 6,
+      "text": "NotHot $0.0",
+      "confidence": 99.91,
+      "bbox": [
+        143,
+        479,
+        502,
+        73
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 DineIn $0.0",
+      "confidence": 94.65,
+      "bbox": [
+        72,
+        546,
+        573,
+        73
+      ]
+    },
+    {
+      "region": 8,
+      "text": "绝金制 64.0",
+      "confidence": 75.69,
+      "bbox": [
+        11,
+        718,
+        631,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "A品数量 2",
+      "confidence": 92.75,
+      "bbox": [
+        13,
+        788,
+        629,
+        41
+      ]
+    },
+    {
+      "region": 10,
+      "text": "付款方式：",
+      "confidence": 88.6,
+      "bbox": [
+        12,
+        826,
+        145,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "现≥($100.0 $54.0",
+      "confidence": 80.16,
+      "bbox": [
+        12,
+        853,
+        632,
+        45
+      ]
+    },
+    {
+      "region": 12,
+      "text": "$36.0",
+      "confidence": 89.96,
+      "bbox": [
+        557,
+        887,
+        85,
+        42
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Enjoy a 30-minute free csl Wi fi service",
+      "confidence": 89.82,
+      "bbox": [
+        38,
+        1021,
+        575,
+        44
+      ]
+    },
+    {
+      "region": 14,
+      "text": "byenter ing below act ivat ion code.",
+      "confidence": 94.51,
+      "bbox": [
+        79,
+        1058,
+        490,
+        43
+      ]
+    },
+    {
+      "region": 15,
+      "text": "输入以下以费码可930分提先费csIWF1服病",
+      "confidence": 69.27,
+      "bbox": [
+        41,
+        1092,
+        584,
+        43
+      ]
+    },
+    {
+      "region": 16,
+      "text": "SSID: StarbucksHKWiF:",
+      "confidence": 86.52,
+      "bbox": [
+        164,
+        1157,
+        320,
+        42
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Activat ion Code: fx68fd82",
+      "confidence": 92.61,
+      "bbox": [
+        152,
+        1192,
+        363,
+        41
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Act ivat ion code 1s only valid on2019/07/10.",
+      "confidence": 92.8,
+      "bbox": [
+        11,
+        1258,
+        627,
+        44
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Visitww.csivifi.com formoredetails.",
+      "confidence": 92.25,
+      "bbox": [
+        39,
+        1294,
+        557,
+        39
+      ]
+    },
+    {
+      "region": 20,
+      "text": "1A时12019/07/10盒天使用数勤码。占润加液。",
+      "confidence": 79.38,
+      "bbox": [
+        41,
+        1326,
+        558,
+        41
+      ]
+    },
+    {
+      "region": 21,
+      "text": "AA1Aanww.cslvifi.com",
+      "confidence": 76.05,
+      "bbox": [
+        140,
+        1361,
+        375,
+        39
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Pleasenote that starting 1 May2013.",
+      "confidence": 98.08,
+      "bbox": [
+        67,
+        1458,
+        529,
+        42
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Starbucks Cardbalanceswillexpire",
+      "confidence": 95.29,
+      "bbox": [
+        70,
+        1496,
+        501,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "three years after the dateofthe",
+      "confidence": 96.87,
+      "bbox": [
+        98,
+        1525,
+        472,
+        42
+      ]
+    },
+    {
+      "region": 25,
+      "text": "last transaction.",
+      "confidence": 98.43,
+      "bbox": [
+        211,
+        1562,
+        245,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Forfurtherinformation.pleasevisit",
+      "confidence": 96.36,
+      "bbox": [
+        67,
+        1593,
+        531,
+        40
+      ]
+    },
+    {
+      "region": 27,
+      "text": "card.starbucks.com.hk",
+      "confidence": 93.44,
+      "bbox": [
+        181,
+        1627,
+        307,
+        39
+      ]
+    },
+    {
+      "region": 28,
+      "text": "02019年5月1日起。星巴克0将",
+      "confidence": 77.49,
+      "bbox": [
+        85,
+        1691,
+        483,
+        42
+      ]
+    },
+    {
+      "region": 29,
+      "text": "最漫一大交易日起计三年代到期",
+      "confidence": 85.65,
+      "bbox": [
+        115,
+        1726,
+        402,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ars4laar.card.starb.ucks.com.rk",
+      "confidence": 81.08,
+      "bbox": [
+        101,
+        1759,
+        441,
+        39
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Cof feeConcepts (Hong Kong) Limited",
+      "confidence": 93.59,
+      "bbox": [
+        69,
+        1825,
+        505,
+        39
+      ]
+    },
+    {
+      "region": 32,
+      "text": "02006220692019/07/1012:36 4422/1008852",
+      "confidence": 99.93,
+      "bbox": [
+        13,
+        1858,
+        627,
+        38
+      ]
+    }
+  ]
+}

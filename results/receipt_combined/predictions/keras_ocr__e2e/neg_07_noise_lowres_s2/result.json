@@ -1,0 +1,360 @@
+{
+  "image_id": "neg_07_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "unsaturated",
+    "corners": [
+      [
+        166.8,
+        25.4
+      ],
+      [
+        530.3,
+        34.4
+      ],
+      [
+        510.5,
+        832.0
+      ],
+      [
+        147.1,
+        823.1
+      ]
+    ],
+    "quality": {
+      "blur": 1274.7,
+      "brightness": 253.0,
+      "shade": 2.0,
+      "skew_deg": 0.0,
+      "width": 367
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.176
+  },
+  "text": "dean and david hh jungfenstieg gilbh ballindamm 40\n\n20095 hamburg\n\nust idrade 282311424 tkki rechnung takt rechnungsnummerr 164109 rechnungsdatum 20022019 1940324 ausrufrummer 295 pageruinen s es bediente sie alisa g\n\n1 x lachs avocado bowl 1095\n\nrechnungsbetrag eur 1o 95 master 1095 s ss steuersatz netto must brutto\n\n194 must 9120 t 15 1095\n\nwir danken fur inren besuchh start your 2500 rabatt year righti dun rabalcode\n\n[Page number: 166]\n\neiumaliger kemmneahai juf ceine sattkus be urs dio welshet deananooavo delsnop galllg bis 90 cb e tag so ursic busoilng dur m dniceuner eoiog bel go aoge our worcal reicn scatbestess",
+  "text_raw": "dean and david hh jungfenstieg gilbh\nballindamm 40\n20095 hamburg\nust idrade 282311424\ntkki rechnung takt\nrechnungsnummerr 164109\nrechnungsdatum 20022019 1940324\nausrufrummer 295\npageruinen s\nes bediente sie alisa g\n1 x lachs avocado bowl 1095\nrechnungsbetrag eur 1o 95\nmaster 1095\ns ss\nsteuersatz netto must brutto\n194 must 9120 t 15 1095\nwir danken fur inren besuchh\nstart your 2500\nrabatt\nyear righti dun\nrabalcode\n166\neiumaliger kemmneahai\njuf ceine sattkus be urs dio welshet\ndeananooavo delsnop\ngalllg bis 90 cb e tag so ursic busoilng dur m\ndniceuner eoiog bel go aoge our worcal reicn\nscatbestess",
+  "n_regions": 28,
+  "n_accepted": 28,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 14.639,
+  "prep_time_s": 0.176,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david hh jungfenstieg gilbh",
+      "confidence": null,
+      "bbox": [
+        73,
+        29,
+        593,
+        72
+      ]
+    },
+    {
+      "region": 2,
+      "text": "ballindamm 40",
+      "confidence": null,
+      "bbox": [
+        253,
+        133,
+        215,
+        36
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 hamburg",
+      "confidence": null,
+      "bbox": [
+        269,
+        173,
+        215,
+        41
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ust idrade 282311424",
+      "confidence": null,
+      "bbox": [
+        187,
+        255,
+        346,
+        36
+      ]
+    },
+    {
+      "region": 5,
+      "text": "tkki rechnung takt",
+      "confidence": null,
+      "bbox": [
+        225,
+        295,
+        291,
+        33
+      ]
+    },
+    {
+      "region": 6,
+      "text": "rechnungsnummerr 164109",
+      "confidence": null,
+      "bbox": [
+        27,
+        372,
+        377,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "rechnungsdatum 20022019 1940324",
+      "confidence": null,
+      "bbox": [
+        26,
+        414,
+        571,
+        41
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ausrufrummer 295",
+      "confidence": null,
+      "bbox": [
+        28,
+        495,
+        391,
+        36
+      ]
+    },
+    {
+      "region": 9,
+      "text": "pageruinen s",
+      "confidence": null,
+      "bbox": [
+        21,
+        536,
+        364,
+        80
+      ]
+    },
+    {
+      "region": 10,
+      "text": "es bediente sie alisa g",
+      "confidence": null,
+      "bbox": [
+        29,
+        599,
+        643,
+        37
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1 x lachs avocado bowl 1095",
+      "confidence": null,
+      "bbox": [
+        64,
+        680,
+        642,
+        36
+      ]
+    },
+    {
+      "region": 12,
+      "text": "rechnungsbetrag eur 1o 95",
+      "confidence": null,
+      "bbox": [
+        28,
+        757,
+        675,
+        41
+      ]
+    },
+    {
+      "region": 13,
+      "text": "master 1095",
+      "confidence": null,
+      "bbox": [
+        28,
+        799,
+        676,
+        36
+      ]
+    },
+    {
+      "region": 14,
+      "text": "s ss",
+      "confidence": null,
+      "bbox": [
+        29,
+        850,
+        658,
+        15
+      ]
+    },
+    {
+      "region": 15,
+      "text": "steuersatz netto must brutto",
+      "confidence": null,
+      "bbox": [
+        28,
+        878,
+        675,
+        34
+      ]
+    },
+    {
+      "region": 16,
+      "text": "194 must 9120 t 15 1095",
+      "confidence": null,
+      "bbox": [
+        47,
+        917,
+        656,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "wir danken fur inren besuchh",
+      "confidence": null,
+      "bbox": [
+        140,
+        998,
+        448,
+        33
+      ]
+    },
+    {
+      "region": 18,
+      "text": "start your 2500",
+      "confidence": null,
+      "bbox": [
+        85,
+        1101,
+        528,
+        83
+      ]
+    },
+    {
+      "region": 19,
+      "text": "rabatt",
+      "confidence": null,
+      "bbox": [
+        468,
+        1147,
+        174,
+        84
+      ]
+    },
+    {
+      "region": 20,
+      "text": "year righti dun",
+      "confidence": null,
+      "bbox": [
+        85,
+        1190,
+        487,
+        85
+      ]
+    },
+    {
+      "region": 21,
+      "text": "rabalcode",
+      "confidence": null,
+      "bbox": [
+        472,
+        1221,
+        125,
+        54
+      ]
+    },
+    {
+      "region": 22,
+      "text": "166",
+      "confidence": null,
+      "bbox": [
+        515,
+        1261,
+        41,
+        27
+      ]
+    },
+    {
+      "region": 23,
+      "text": "eiumaliger kemmneahai",
+      "confidence": null,
+      "bbox": [
+        88,
+        1290,
+        321,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "juf ceine sattkus be urs dio welshet",
+      "confidence": null,
+      "bbox": [
+        88,
+        1314,
+        392,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "deananooavo delsnop",
+      "confidence": null,
+      "bbox": [
+        88,
+        1339,
+        235,
+        29
+      ]
+    },
+    {
+      "region": 26,
+      "text": "galllg bis 90 cb e tag so ursic busoilng dur m",
+      "confidence": null,
+      "bbox": [
+        61,
+        1380,
+        508,
+        28
+      ]
+    },
+    {
+      "region": 27,
+      "text": "dniceuner eoiog bel go aoge our worcal reicn",
+      "confidence": null,
+      "bbox": [
+        51,
+        1403,
+        476,
+        31
+      ]
+    },
+    {
+      "region": 28,
+      "text": "scatbestess",
+      "confidence": null,
+      "bbox": [
+        171,
+        1549,
+        387,
+        34
+      ]
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "image_id": "neg_08_low_light_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "bright",
+    "corners": [
+      [
+        471.0,
+        76.8
+      ],
+      [
+        1123.8,
+        89.6
+      ],
+      [
+        1103.4,
+        1971.2
+      ],
+      [
+        468.5,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 103.1,
+      "brightness": 74.0,
+      "shade": 0.0,
+      "skew_deg": 0.0,
+      "width": 659
+    },
+    "fixes": [],
+    "time_s": 0.218
+  },
+  "text": "STARBUCKS Jordan Foad ColdBrew:v $44.0 Blueberry Muffin $20.0 Not Hot $0.0\n\n1 Dine In $0.0\n\n總金額 $64.0 達晶數量 2 $100.0 $64.0 找麵 $36.0 Enjoy a 30-minute free cs1 Wi-Fi service by Pnter T beluu activat tinn eode 動入以下數動媽町學30分鐘記費eS1 F1服務 SSIU StarbucksHK WIFI ActiwatIgn Code fx68fd82 Activation code 一 Valid 2019707/10.\n\nVisit www.cslwifi.com for more details 請放2013/07/10醬天硬用段動碼 www.cslwifi.com Please note that starting Yay 2019 Starbucks Cart balances W1 expiFE threE Years atfter the date Jf the last transaction.\n\nFor further Hf arratiol. please wIsit card.starbucks.com.hk H2019年5月111起 皇良先 acard.starbucks.com.hk Coffee Concepts (Hong Kong) Limited\n\n0200622069 2019707/16 12136 4422/1008852",
+  "text_raw": "STARBUCKS\nJordan Foad\nColdBrew:v $44.0\nBlueberry Muffin\n$20.0\nNot Hot $0.0\n1 Dine In $0.0\n+***\n總金額 $64.0\n達晶數量 2\n付款方北\n$100.0 $64.0\n找麵 $36.0\nEnjoy a 30-minute free cs1 Wi-Fi service\nby Pnter T beluu activat tinn eode\n動入以下數動媽町學30分鐘記費eS1 F1服務\nSSIU StarbucksHK WIFI\nActiwatIgn Code fx68fd82\nActivation code 一 Valid 2019707/10.\nVisit www.cslwifi.com for more details\n請放2013/07/10醬天硬用段動碼\nwww.cslwifi.com\nPlease note that starting Yay 2019\nStarbucks Cart balances W1 expiFE\nthreE Years atfter the date Jf the\nlast transaction.\nFor further Hf arratiol. please wIsit\ncard.starbucks.com.hk\nH2019年5月111起 皇良先\n最後 一大易日起計 五年後金非其\nacard.starbucks.com.hk\nCoffee Concepts (Hong Kong) Limited\n0200622069 2019707/16 12136 4422/1008852",
+  "n_regions": 33,
+  "n_accepted": 30,
+  "n_rejected": 3,
+  "mean_conf": 89.63,
+  "ocr_time_s": 4.413,
+  "prep_time_s": 0.218,
+  "regions": [
+    {
+      "region": 1,
+      "text": "STARBUCKS",
+      "confidence": 99.41,
+      "bbox": [
+        208,
+        80,
+        416,
+        52
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Jordan Foad",
+      "confidence": 89.1,
+      "bbox": [
+        239,
+        178,
+        158,
+        30
+      ]
+    },
+    {
+      "region": 3,
+      "text": "ColdBrew:v $44.0",
+      "confidence": 96.61,
+      "bbox": [
+        91,
+        240,
+        545,
+        59
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Blueberry Muffin",
+      "confidence": 98.91,
+      "bbox": [
+        99,
+        341,
+        453,
+        61
+      ]
+    },
+    {
+      "region": 5,
+      "text": "$20.0",
+      "confidence": 99.09,
+      "bbox": [
+        485,
+        407,
+        152,
+        63
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Not Hot $0.0",
+      "confidence": 98.84,
+      "bbox": [
+        150,
+        472,
+        489,
+        68
+      ]
+    },
+    {
+      "region": 7,
+      "text": "1 Dine In $0.0",
+      "confidence": 97.9,
+      "bbox": [
+        74,
+        540,
+        565,
+        65
+      ]
+    },
+    {
+      "region": 8,
+      "text": "+***",
+      "confidence": 76.56,
+      "bbox": [
+        227,
+        681,
+        197,
+        34
+      ]
+    },
+    {
+      "region": 9,
+      "text": "總金額 $64.0",
+      "confidence": 96.42,
+      "bbox": [
+        12,
+        713,
+        631,
+        39
+      ]
+    },
+    {
+      "region": 10,
+      "text": "達晶數量 2",
+      "confidence": 90.41,
+      "bbox": [
+        16,
+        780,
+        627,
+        36
+      ]
+    },
+    {
+      "region": 11,
+      "text": "付款方北",
+      "confidence": 69.51,
+      "bbox": [
+        18,
+        820,
+        126,
+        32
+      ]
+    },
+    {
+      "region": 12,
+      "text": "$100.0 $64.0",
+      "confidence": 97.31,
+      "bbox": [
+        12,
+        846,
+        633,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "找麵 $36.0",
+      "confidence": 77.46,
+      "bbox": [
+        16,
+        880,
+        627,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Enjoy a 30-minute free cs1 Wi-Fi service",
+      "confidence": 92.81,
+      "bbox": [
+        37,
+        1016,
+        573,
+        38
+      ]
+    },
+    {
+      "region": 15,
+      "text": "by Pnter T beluu activat tinn eode",
+      "confidence": 80.77,
+      "bbox": [
+        84,
+        1051,
+        474,
+        37
+      ]
+    },
+    {
+      "region": 16,
+      "text": "動入以下數動媽町學30分鐘記費eS1 F1服務",
+      "confidence": 80.38,
+      "bbox": [
+        39,
+        1086,
+        587,
+        40
+      ]
+    },
+    {
+      "region": 17,
+      "text": "SSIU StarbucksHK WIFI",
+      "confidence": 78.23,
+      "bbox": [
+        169,
+        1154,
+        315,
+        34
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ActiwatIgn Code fx68fd82",
+      "confidence": 83.33,
+      "bbox": [
+        157,
+        1184,
+        354,
+        35
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Activation code 一 Valid 2019707/10.",
+      "confidence": 81.95,
+      "bbox": [
+        16,
+        1251,
+        620,
+        38
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Visit www.cslwifi.com for more details",
+      "confidence": 96.33,
+      "bbox": [
+        43,
+        1287,
+        542,
+        32
+      ]
+    },
+    {
+      "region": 21,
+      "text": "請放2013/07/10醬天硬用段動碼",
+      "confidence": 80.09,
+      "bbox": [
+        41,
+        1319,
+        410,
+        38
+      ]
+    },
+    {
+      "region": 22,
+      "text": "www.cslwifi.com",
+      "confidence": 89.34,
+      "bbox": [
+        142,
+        1353,
+        371,
+        36
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Please note that starting Yay 2019",
+      "confidence": 88.78,
+      "bbox": [
+        67,
+        1455,
+        522,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Starbucks Cart balances W1 expiFE",
+      "confidence": 79.38,
+      "bbox": [
+        70,
+        1489,
+        500,
+        34
+      ]
+    },
+    {
+      "region": 25,
+      "text": "threE Years atfter the date Jf the",
+      "confidence": 82.63,
+      "bbox": [
+        97,
+        1523,
+        473,
+        34
+      ]
+    },
+    {
+      "region": 26,
+      "text": "last transaction.",
+      "confidence": 97.97,
+      "bbox": [
+        214,
+        1559,
+        237,
+        28
+      ]
+    },
+    {
+      "region": 27,
+      "text": "For further Hf arratiol. please wIsit",
+      "confidence": 84.6,
+      "bbox": [
+        70,
+        1589,
+        525,
+        34
+      ]
+    },
+    {
+      "region": 28,
+      "text": "card.starbucks.com.hk",
+      "confidence": 99.25,
+      "bbox": [
+        183,
+        1623,
+        303,
+        32
+      ]
+    },
+    {
+      "region": 29,
+      "text": "H2019年5月111起 皇良先",
+      "confidence": 71.68,
+      "bbox": [
+        86,
+        1686,
+        342,
+        39
+      ]
+    },
+    {
+      "region": 30,
+      "text": "最後 一大易日起計 五年後金非其",
+      "confidence": 66.51,
+      "bbox": [
+        115,
+        1722,
+        400,
+        32
+      ]
+    },
+    {
+      "region": 31,
+      "text": "acard.starbucks.com.hk",
+      "confidence": 96.06,
+      "bbox": [
+        103,
+        1756,
+        435,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Coffee Concepts (Hong Kong) Limited",
+      "confidence": 93.46,
+      "bbox": [
+        72,
+        1822,
+        498,
+        30
+      ]
+    },
+    {
+      "region": 33,
+      "text": "0200622069 2019707/16 12136 4422/1008852",
+      "confidence": 90.38,
+      "bbox": [
+        16,
+        1856,
+        622,
+        34
+      ]
+    }
+  ]
+}

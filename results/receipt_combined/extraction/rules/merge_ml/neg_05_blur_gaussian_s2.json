@@ -1,0 +1,62 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "TRADER JOE'S",
+    "confidence": 0.843,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "TRADER JOE'S",
+      "paddleocr_ml": "TRADER JOE'S",
+      "tesseract_ml": "TRADER JOE'S"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2023-09-01",
+    "confidence": 0.602,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "2023-09-01",
+      "paddleocr_ml": null,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "only rapidocr_ml found a value (no confirmation)"
+    ]
+  },
+  "address": {
+    "value": "00 Front Street, Santa Cruf, CA 95060",
+    "confidence": 0.637,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "00 Front Street, Santa Cruf, CA 95060",
+      "paddleocr_ml": "00 Frant Street",
+      "tesseract_ml": "Seva Crus, CA Fi"
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml='Seva Crus, CA Fi'"
+    ]
+  },
+  "total": {
+    "value": 9.98,
+    "confidence": 0.87,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": 9.98,
+      "paddleocr_ml": 9.98,
+      "tesseract_ml": null
+    },
+    "notes": [
+      "2 of 3 engines agree"
+    ]
+  }
+}

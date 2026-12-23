@@ -1,0 +1,536 @@
+{
+  "image_id": "neg_09_noise_lowres_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.967,
+    "method": "edges",
+    "corners": [
+      [
+        360.5,
+        39.5
+      ],
+      [
+        715.7,
+        30.5
+      ],
+      [
+        699.6,
+        1366.8
+      ],
+      [
+        331.8,
+        1347.1
+      ]
+    ],
+    "quality": {
+      "blur": 1001.8,
+      "brightness": 252.0,
+      "shade": 5.0,
+      "skew_deg": 0.0,
+      "width": 372
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.184
+  },
+  "text": "JOSEPH PUB Olaf Winkler doseohstrasse 44 - 46\n\n4177 Leipzig\n\nGaststatte Rechnung-Nr. 67461\n\n20.12.2023 22:02 1-2\n\nTisch 34 Es bediente Sie Kellner 2 Artikel HH BRATKARTOFFELN 2x 15,90 JOS US 品 WURZFLEISCH GROSS 品 GUINNESS 0.4] PITCHER GUINNESS x FASSBRAUSE 0,331 ο bo] MILCH SHAKES ABERLOUR 12 Y. 4ο] ως ow x , KUCHE Divers 品 o 19,0% 23,65 Netto 124,45 watt 4,79 Netto 68,41 Suinme MuSt 28,44 Netto 192,86 ben: 221,30 ree : 0,00 Auf Wiedersehen !\n\nSh: \"939/287 /04830 κ σος -pub.de taglich getffnet !\n\nEAS-SerNr: 11104-01585-001 TSE-SerNr: 67255CB9DFBEEAB8D9 in: 2023-12-20Τ16:91:28.0007 : 2023-12-20121 :02:50 .0002Z : 236206 : 492564",
+  "text_raw": "JOSEPH PUB\nOlaf Winkler\ndoseohstrasse 44 - 46\n4177 Leipzig\nGaststatte\nRechnung-Nr. 67461\n20.12.2023 22:02 1-2\nTisch 34\nEs bediente Sie Kellner 2\nArtikel\nHH BRATKARTOFFELN\n2x 15,90\nJOS US 品\nWURZFLEISCH GROSS 品\nSCHNITZEL AU FOUR 品 信介 ooccuw\nGUINNESS 0.4]\nPITCHER GUINNESS\nx\nFASSBRAUSE 0,331 ο bo]\nMILCH SHAKES\nABERLOUR 12 Y. 4ο] ως ow\nx ,\nKUCHE Divers 品 o\nSUE EUR\n19,0% 23,65 Netto 124,45\nwatt 4,79 Netto 68,41\nSuinme MuSt 28,44 Netto 192,86\nBAR-Zah]ung\nben: 221,30\nree : 0,00\nAuf Wiedersehen !\nSh: \"939/287 /04830\nκ σος -pub.de taglich getffnet !\nEAS-SerNr: 11104-01585-001\nTSE-SerNr: 67255CB9DFBEEAB8D9\nο ας\nin: 2023-12-20Τ16:91:28.0007\n: 2023-12-20121 1:02:49 0001\n: 2023-12-20121 :02:50 .0002Z\n: 236206\n: 492564\nEa\negooSekct0vsolPy4rtopYucrGsld\nBgaciay 2D) cVO¢RPpNIHKr Ocoee THe",
+  "n_regions": 44,
+  "n_accepted": 36,
+  "n_rejected": 8,
+  "mean_conf": 80.79,
+  "ocr_time_s": 4.589,
+  "prep_time_s": 0.184,
+  "regions": [
+    {
+      "region": 1,
+      "text": "JOSEPH PUB",
+      "confidence": 84.0,
+      "bbox": [
+        42,
+        44,
+        168,
+        86
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Olaf Winkler",
+      "confidence": 83.5,
+      "bbox": [
+        42,
+        113,
+        200,
+        60
+      ]
+    },
+    {
+      "region": 3,
+      "text": "doseohstrasse 44 - 46",
+      "confidence": 74.75,
+      "bbox": [
+        42,
+        177,
+        352,
+        87
+      ]
+    },
+    {
+      "region": 4,
+      "text": "4177 Leipzig",
+      "confidence": 64.0,
+      "bbox": [
+        41,
+        248,
+        218,
+        67
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Gaststatte",
+      "confidence": 88.0,
+      "bbox": [
+        41,
+        314,
+        167,
+        30
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnung-Nr. 67461",
+      "confidence": 91.5,
+      "bbox": [
+        41,
+        414,
+        298,
+        35
+      ]
+    },
+    {
+      "region": 7,
+      "text": "20.12.2023 22:02 1-2",
+      "confidence": 75.0,
+      "bbox": [
+        41,
+        480,
+        403,
+        31
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Tisch 34",
+      "confidence": 89.5,
+      "bbox": [
+        42,
+        513,
+        167,
+        30
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Es bediente Sie Kellner 2",
+      "confidence": 81.8,
+      "bbox": [
+        42,
+        579,
+        419,
+        32
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Artikel",
+      "confidence": 96.0,
+      "bbox": [
+        41,
+        645,
+        113,
+        31
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HH BRATKARTOFFELN",
+      "confidence": 92.0,
+      "bbox": [
+        41,
+        712,
+        285,
+        31
+      ]
+    },
+    {
+      "region": 12,
+      "text": "2x 15,90",
+      "confidence": 89.0,
+      "bbox": [
+        58,
+        746,
+        133,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "JOS US 品",
+      "confidence": 73.33,
+      "bbox": [
+        41,
+        763,
+        614,
+        59
+      ]
+    },
+    {
+      "region": 14,
+      "text": "WURZFLEISCH GROSS 品",
+      "confidence": 93.33,
+      "bbox": [
+        41,
+        799,
+        614,
+        44
+      ]
+    },
+    {
+      "region": 15,
+      "text": "SCHNITZEL AU FOUR 品 信介 ooccuw",
+      "confidence": 48.67,
+      "bbox": [
+        41,
+        780,
+        639,
+        164
+      ]
+    },
+    {
+      "region": 16,
+      "text": "GUINNESS 0.4]",
+      "confidence": 90.0,
+      "bbox": [
+        41,
+        878,
+        214,
+        32
+      ]
+    },
+    {
+      "region": 17,
+      "text": "PITCHER GUINNESS",
+      "confidence": 96.0,
+      "bbox": [
+        40,
+        912,
+        268,
+        31
+      ]
+    },
+    {
+      "region": 18,
+      "text": "x",
+      "confidence": 85.0,
+      "bbox": [
+        75,
+        953,
+        14,
+        22
+      ]
+    },
+    {
+      "region": 19,
+      "text": "FASSBRAUSE 0,331 ο bo]",
+      "confidence": 58.5,
+      "bbox": [
+        42,
+        969,
+        643,
+        45
+      ]
+    },
+    {
+      "region": 20,
+      "text": "MILCH SHAKES",
+      "confidence": 93.0,
+      "bbox": [
+        41,
+        1032,
+        200,
+        56
+      ]
+    },
+    {
+      "region": 21,
+      "text": "ABERLOUR 12 Y. 4ο] ως ow",
+      "confidence": 82.67,
+      "bbox": [
+        41,
+        1048,
+        638,
+        63
+      ]
+    },
+    {
+      "region": 22,
+      "text": "x ,",
+      "confidence": 56.5,
+      "bbox": [
+        74,
+        1120,
+        62,
+        26
+      ]
+    },
+    {
+      "region": 23,
+      "text": "KUCHE Divers 品 o",
+      "confidence": 77.0,
+      "bbox": [
+        41,
+        1146,
+        639,
+        31
+      ]
+    },
+    {
+      "region": 24,
+      "text": "SUE EUR",
+      "confidence": 45.0,
+      "bbox": [
+        41,
+        1214,
+        150,
+        59
+      ]
+    },
+    {
+      "region": 25,
+      "text": "19,0% 23,65 Netto 124,45",
+      "confidence": 86.0,
+      "bbox": [
+        44,
+        1312,
+        585,
+        34
+      ]
+    },
+    {
+      "region": 26,
+      "text": "watt 4,79 Netto 68,41",
+      "confidence": 80.0,
+      "bbox": [
+        141,
+        1313,
+        484,
+        67
+      ]
+    },
+    {
+      "region": 27,
+      "text": "Suinme MuSt 28,44 Netto 192,86",
+      "confidence": 67.6,
+      "bbox": [
+        41,
+        1368,
+        588,
+        46
+      ]
+    },
+    {
+      "region": 28,
+      "text": "BAR-Zah]ung",
+      "confidence": 31.0,
+      "bbox": [
+        40,
+        1445,
+        185,
+        36
+      ]
+    },
+    {
+      "region": 29,
+      "text": "ben: 221,30",
+      "confidence": 95.5,
+      "bbox": [
+        107,
+        1513,
+        185,
+        34
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ree : 0,00",
+      "confidence": 67.67,
+      "bbox": [
+        40,
+        1509,
+        251,
+        78
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Auf Wiedersehen !",
+      "confidence": 91.0,
+      "bbox": [
+        293,
+        1612,
+        281,
+        32
+      ]
+    },
+    {
+      "region": 32,
+      "text": "Sh: \"939/287 /04830",
+      "confidence": 58.33,
+      "bbox": [
+        41,
+        1614,
+        301,
+        76
+      ]
+    },
+    {
+      "region": 33,
+      "text": "κ σος -pub.de taglich getffnet !",
+      "confidence": 57.33,
+      "bbox": [
+        45,
+        1647,
+        630,
+        67
+      ]
+    },
+    {
+      "region": 34,
+      "text": "EAS-SerNr: 11104-01585-001",
+      "confidence": 83.5,
+      "bbox": [
+        42,
+        1778,
+        431,
+        31
+      ]
+    },
+    {
+      "region": 35,
+      "text": "TSE-SerNr: 67255CB9DFBEEAB8D9",
+      "confidence": 82.0,
+      "bbox": [
+        42,
+        1811,
+        486,
+        32
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ο ας",
+      "confidence": 20.5,
+      "bbox": [
+        227,
+        1813,
+        402,
+        96
+      ]
+    },
+    {
+      "region": 37,
+      "text": "in: 2023-12-20Τ16:91:28.0007",
+      "confidence": 74.5,
+      "bbox": [
+        161,
+        1911,
+        466,
+        31
+      ]
+    },
+    {
+      "region": 38,
+      "text": ": 2023-12-20121 1:02:49 0001",
+      "confidence": 48.5,
+      "bbox": [
+        198,
+        1944,
+        429,
+        32
+      ]
+    },
+    {
+      "region": 39,
+      "text": ": 2023-12-20121 :02:50 .0002Z",
+      "confidence": 67.75,
+      "bbox": [
+        197,
+        1976,
+        431,
+        33
+      ]
+    },
+    {
+      "region": 40,
+      "text": ": 236206",
+      "confidence": 92.0,
+      "bbox": [
+        197,
+        2011,
+        129,
+        30
+      ]
+    },
+    {
+      "region": 41,
+      "text": ": 492564",
+      "confidence": 91.0,
+      "bbox": [
+        197,
+        2044,
+        128,
+        30
+      ]
+    },
+    {
+      "region": 42,
+      "text": "Ea",
+      "confidence": 10.0,
+      "bbox": [
+        40,
+        2076,
+        28,
+        30
+      ]
+    },
+    {
+      "region": 43,
+      "text": "egooSekct0vsolPy4rtopYucrGsld",
+      "confidence": 0.0,
+      "bbox": [
+        97,
+        2078,
+        613,
+        95
+      ]
+    },
+    {
+      "region": 44,
+      "text": "Bgaciay 2D) cVO¢RPpNIHKr Ocoee THe",
+      "confidence": 10.2,
+      "bbox": [
+        120,
+        2137,
+        551,
+        87
+      ]
+    }
+  ]
+}

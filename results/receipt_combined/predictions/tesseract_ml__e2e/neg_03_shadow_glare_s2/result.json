@@ -1,0 +1,272 @@
+{
+  "image_id": "neg_03_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        125.4
+      ],
+      [
+        1134.1,
+        69.1
+      ],
+      [
+        1182.7,
+        1976.3
+      ],
+      [
+        358.4,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 477.3,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 835
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.242
+  },
+  "text": "QHMOY KAIZAPTANHE EQPA:OINAQENOEIAZ & BPYUYAQN 125 AOM: 090069706 ACY: BYPONA 12/09/2022 QPA: 12:37 HMEP AP. ANGO E20OON: 人 00el IPUU6 AP ANUO ΕΣΠΛΙΙΝ 00066525 APIGMU MHTPQOY. CCH 19001341 EYHRPIZTOYME - THANK YOU",
+  "text_raw": "他 PU IN ANUOEL=H - ENAP=H\n~ ROTNQOENHE ENTHEIPHEH\nQHMOY KAIZAPTANHE\n本 /M 03-KAAUMUYAA ANAYYRTHPIO\nEQPA:OINAQENOEIAZ & BPYUYAQN 125\nAOM: 090069706 ACY: BYPONA\n12/09/2022 QPA: 12:37\nQIAGOPA\nQTAQOPA\nMEPIKO £YNONO\nYW ) E40\nΜΜ! 人\nHMEP AP. ANGO E20OON: 人 00el\nIPUU6 AP ANUO ΕΣΠΛΙΙΝ 00066525\nAPIGMU MHTPQOY. CCH 19001341\n.\nΠβΗΨΣ: Cer 2oS9FE 1664956 460\n9o0B8CEB42B1 SSACF BDA\nGOPONOFIKH\nEYHRPIZTOYME - THANK YOU",
+  "n_regions": 20,
+  "n_accepted": 8,
+  "n_rejected": 12,
+  "mean_conf": 66.34,
+  "ocr_time_s": 3.572,
+  "prep_time_s": 0.242,
+  "regions": [
+    {
+      "region": 1,
+      "text": "他 PU IN ANUOEL=H - ENAP=H",
+      "confidence": 21.0,
+      "bbox": [
+        96,
+        47,
+        648,
+        70
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ ROTNQOENHE ENTHEIPHEH",
+      "confidence": 19.0,
+      "bbox": [
+        117,
+        118,
+        533,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KAIZAPTANHE",
+      "confidence": 61.5,
+      "bbox": [
+        213,
+        184,
+        391,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "本 /M 03-KAAUMUYAA ANAYYRTHPIO",
+      "confidence": 38.0,
+      "bbox": [
+        73,
+        252,
+        717,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EQPA:OINAQENOEIAZ & BPYUYAQN 125",
+      "confidence": 64.25,
+      "bbox": [
+        49,
+        318,
+        742,
+        50
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 ACY: BYPONA",
+      "confidence": 62.75,
+      "bbox": [
+        143,
+        385,
+        555,
+        49
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/2022 QPA: 12:37",
+      "confidence": 72.67,
+      "bbox": [
+        53,
+        473,
+        738,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAGOPA",
+      "confidence": 28.0,
+      "bbox": [
+        48,
+        610,
+        161,
+        48
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QTAQOPA",
+      "confidence": 37.0,
+      "bbox": [
+        48,
+        677,
+        161,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO £YNONO",
+      "confidence": 33.5,
+      "bbox": [
+        48,
+        746,
+        300,
+        47
+      ]
+    },
+    {
+      "region": 11,
+      "text": "YW ) E40",
+      "confidence": 44.0,
+      "bbox": [
+        48,
+        878,
+        744,
+        92
+      ]
+    },
+    {
+      "region": 12,
+      "text": "ΜΜ! 人",
+      "confidence": 24.5,
+      "bbox": [
+        47,
+        979,
+        745,
+        90
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. ANGO E20OON: 人 00el",
+      "confidence": 57.33,
+      "bbox": [
+        47,
+        1077,
+        743,
+        50
+      ]
+    },
+    {
+      "region": 14,
+      "text": "IPUU6 AP ANUO ΕΣΠΛΙΙΝ 00066525",
+      "confidence": 52.2,
+      "bbox": [
+        47,
+        1143,
+        744,
+        51
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APIGMU MHTPQOY. CCH 19001341",
+      "confidence": 72.75,
+      "bbox": [
+        70,
+        1209,
+        669,
+        51
+      ]
+    },
+    {
+      "region": 16,
+      "text": ".",
+      "confidence": 71.0,
+      "bbox": [
+        786,
+        1258,
+        4,
+        3
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ΠβΗΨΣ: Cer 2oS9FE 1664956 460",
+      "confidence": 32.0,
+      "bbox": [
+        47,
+        1274,
+        626,
+        72
+      ]
+    },
+    {
+      "region": 18,
+      "text": "9o0B8CEB42B1 SSACF BDA",
+      "confidence": 34.67,
+      "bbox": [
+        210,
+        1341,
+        464,
+        72
+      ]
+    },
+    {
+      "region": 19,
+      "text": "GOPONOFIKH",
+      "confidence": 12.0,
+      "bbox": [
+        115,
+        1770,
+        230,
+        47
+      ]
+    },
+    {
+      "region": 20,
+      "text": "EYHRPIZTOYME - THANK YOU",
+      "confidence": 87.25,
+      "bbox": [
+        138,
+        1834,
+        557,
+        50
+      ]
+    }
+  ]
+}

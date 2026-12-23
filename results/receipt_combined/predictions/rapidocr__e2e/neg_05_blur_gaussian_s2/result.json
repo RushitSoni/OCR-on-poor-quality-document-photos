@@ -1,0 +1,316 @@
+{
+  "image_id": "neg_05_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        289.3,
+        107.5
+      ],
+      [
+        1249.3,
+        122.9
+      ],
+      [
+        1187.8,
+        2014.7
+      ],
+      [
+        243.2,
+        1973.8
+      ]
+    ],
+    "quality": {
+      "blur": 8.0,
+      "brightness": 254.0,
+      "shade": 8.0,
+      "skew_deg": 0.0,
+      "width": 970
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.184
+  },
+  "text": "TKADERJOE'S \"oo Front Street SantaCrutC 9:060 Store80190-831-425-0140 OPENB:CAMTO9:UOPMDAILY ALETRANGACIION RAOOKGSLTHMESIOHIOX QUTFRUTTFULHEDLFY160 ItesinTraresctln:2 AlancptoDey HasterCard PAYHENI CS)PUOASE IRACIN CLSTOMERCOPY DEBITSTERCOD 8888888838884702 PE:CONTACTLESS uth Code: 888808870013 TOTALPUROHAGT 9.90 Pleaserstain for yur records Natalte STORE TEANS DATE\n\n0190 383612 09-01-2316:56\n\nTHAAKYOUFORSHOPPINGAT TRAOERJOE\"S Mn.ttaerjoes.aa",
+  "text_raw": "TKADERJOE'S\n\"oo Front Street\nSantaCrutC 9:060\nStore80190-831-425-0140\nOPENB:CAMTO9:UOPMDAILY\nALETRANGACIION\nRAOOKGSLTHMESIOHIOX\nQUTFRUTTFULHEDLFY160\nItesinTraresctln:2\nAlancptoDey\nHasterCard\nPAYHENI CS)PUOASE IRACIN\nCLSTOMERCOPY\nDEBITSTERCOD 8888888838884702\nPE:CONTACTLESS uth Code:\n888808870013\nTOTALPUROHAGT 9.90\nPleaserstain for yur records\nNatalte\nSTORE TEANS DATE\n0190 383612 09-01-2316:56\nTHAAKYOUFORSHOPPINGAT\nTRAOERJOE\"S\nMn.ttaerjoes.aa",
+  "n_regions": 24,
+  "n_accepted": 24,
+  "n_rejected": 0,
+  "mean_conf": 74.43,
+  "ocr_time_s": 2.455,
+  "prep_time_s": 0.184,
+  "regions": [
+    {
+      "region": 1,
+      "text": "TKADERJOE'S",
+      "confidence": 87.36,
+      "bbox": [
+        66,
+        30,
+        851,
+        117
+      ]
+    },
+    {
+      "region": 2,
+      "text": "\"oo Front Street",
+      "confidence": 73.32,
+      "bbox": [
+        314,
+        285,
+        352,
+        53
+      ]
+    },
+    {
+      "region": 3,
+      "text": "SantaCrutC 9:060",
+      "confidence": 73.78,
+      "bbox": [
+        135,
+        330,
+        607,
+        52
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Store80190-831-425-0140",
+      "confidence": 82.9,
+      "bbox": [
+        207,
+        368,
+        568,
+        59
+      ]
+    },
+    {
+      "region": 5,
+      "text": "OPENB:CAMTO9:UOPMDAILY",
+      "confidence": 80.28,
+      "bbox": [
+        163,
+        462,
+        577,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ALETRANGACIION",
+      "confidence": 84.71,
+      "bbox": [
+        317,
+        549,
+        348,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "RAOOKGSLTHMESIOHIOX",
+      "confidence": 65.2,
+      "bbox": [
+        77,
+        676,
+        514,
+        43
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QUTFRUTTFULHEDLFY160",
+      "confidence": 79.91,
+      "bbox": [
+        77,
+        722,
+        516,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ItesinTraresctln:2",
+      "confidence": 77.53,
+      "bbox": [
+        41,
+        806,
+        466,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "AlancptoDey",
+      "confidence": 62.95,
+      "bbox": [
+        40,
+        848,
+        296,
+        54
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HasterCard",
+      "confidence": 81.52,
+      "bbox": [
+        32,
+        895,
+        225,
+        46
+      ]
+    },
+    {
+      "region": 12,
+      "text": "PAYHENI CS)PUOASE IRACIN",
+      "confidence": 77.0,
+      "bbox": [
+        95,
+        1016,
+        714,
+        53
+      ]
+    },
+    {
+      "region": 13,
+      "text": "CLSTOMERCOPY",
+      "confidence": 79.73,
+      "bbox": [
+        287,
+        1062,
+        287,
+        52
+      ]
+    },
+    {
+      "region": 14,
+      "text": "DEBITSTERCOD 8888888838884702",
+      "confidence": 65.38,
+      "bbox": [
+        33,
+        1144,
+        903,
+        49
+      ]
+    },
+    {
+      "region": 15,
+      "text": "PE:CONTACTLESS uth Code:",
+      "confidence": 78.46,
+      "bbox": [
+        68,
+        1186,
+        680,
+        56
+      ]
+    },
+    {
+      "region": 16,
+      "text": "888808870013",
+      "confidence": 60.43,
+      "bbox": [
+        116,
+        1235,
+        290,
+        43
+      ]
+    },
+    {
+      "region": 17,
+      "text": "TOTALPUROHAGT 9.90",
+      "confidence": 62.89,
+      "bbox": [
+        36,
+        1267,
+        909,
+        61
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Pleaserstain for yur records",
+      "confidence": 82.67,
+      "bbox": [
+        162,
+        1404,
+        646,
+        50
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Natalte",
+      "confidence": 66.35,
+      "bbox": [
+        44,
+        1573,
+        207,
+        53
+      ]
+    },
+    {
+      "region": 20,
+      "text": "STORE TEANS DATE",
+      "confidence": 70.57,
+      "bbox": [
+        54,
+        1614,
+        649,
+        55
+      ]
+    },
+    {
+      "region": 21,
+      "text": "0190 383612 09-01-2316:56",
+      "confidence": 71.92,
+      "bbox": [
+        72,
+        1660,
+        842,
+        51
+      ]
+    },
+    {
+      "region": 22,
+      "text": "THAAKYOUFORSHOPPINGAT",
+      "confidence": 87.75,
+      "bbox": [
+        224,
+        1741,
+        539,
+        55
+      ]
+    },
+    {
+      "region": 23,
+      "text": "TRAOERJOE\"S",
+      "confidence": 71.44,
+      "bbox": [
+        359,
+        1787,
+        268,
+        49
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Mn.ttaerjoes.aa",
+      "confidence": 62.34,
+      "bbox": [
+        297,
+        1837,
+        389,
+        44
+      ]
+    }
+  ]
+}

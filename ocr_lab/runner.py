@@ -26,6 +26,7 @@ from . import border, clean, config, stages
 from .config import DATASETS, PARAMS, RESULTS_DIR
 from .data_sources import Item
 from .engines import group_into_lines, load_engine
+from .motion_deblur import remove_motion_blur
 from .layout import assign_columns, reorder_records_by_column
 from .postprocess import postprocess
 
@@ -49,6 +50,8 @@ def load_image(item: Item):
     if quad is not None:
         image = border.flatten(image, quad)
         info["corners"] = [[round(float(x), 1), round(float(y), 1)] for x, y in quad]
+    if DATASETS[item.dataset].motion_deblur:
+        image, info["motion"] = remove_motion_blur(image)
     if DATASETS[item.dataset].clean:
         image, info["quality"], info["fixes"] = clean.clean_image(image)
     info["time_s"] = round(time.time() - t0, 3)

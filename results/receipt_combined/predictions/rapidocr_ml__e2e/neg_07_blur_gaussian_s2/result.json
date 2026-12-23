@@ -1,0 +1,283 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "unsaturated",
+    "corners": [
+      [
+        394.9,
+        59.2
+      ],
+      [
+        1256.1,
+        81.9
+      ],
+      [
+        1206.4,
+        1969.5
+      ],
+      [
+        345.2,
+        1946.9
+      ]
+    ],
+    "quality": {
+      "blur": 7.5,
+      "brightness": 254.0,
+      "shade": 9.0,
+      "skew_deg": 0.0,
+      "width": 870
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.345
+  },
+  "text": "dean and daid Jungfenstieg GatbH Ba11indamm40\n\n20095 Hamburg\n\nUst.-Id.:DE 282311424 BEDNNG Rechnungsnummer:164109 Rechnungsdatum:20.02.201919:03:24 Ausrufnummer: 295 Pagernummer: 6 Es bedtente Sie Alisa 19\n\n1 x Lachs Avocado Bow1 10,95\n\nRechrungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MSt Brutto 19% Mast 02'6 1,75 10.95 Wir danken für Ihren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT! Ratartcade Dee af Cene Satkur be ats a Wetshes 8d9ca178belaf95925c79527dlelb655",
+  "text_raw": "dean and daid  Jungfenstieg GatbH\nBa11indamm40\n20095 Hamburg\nUst.-Id.:DE 282311424\nBEDNNG\nRechnungsnummer:164109\nRechnungsdatum:20.02.201919:03:24\nAusrufnummer: 295\nPagernummer: 6\nEs bedtente Sie Alisa 19\n1 x Lachs Avocado Bow1 10,95\nRechrungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MSt Brutto\n19% Mast 02'6 1,75 10.95\nWir danken für Ihren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT! Ratartcade Dee\naf Cene Satkur be ats a Wetshes\n8d9ca178belaf95925c79527dlelb655",
+  "n_regions": 21,
+  "n_accepted": 21,
+  "n_rejected": 0,
+  "mean_conf": 91.37,
+  "ocr_time_s": 2.737,
+  "prep_time_s": 0.345,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and daid  Jungfenstieg GatbH",
+      "confidence": 75.12,
+      "bbox": [
+        74,
+        17,
+        725,
+        117
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Ba11indamm40",
+      "confidence": 94.63,
+      "bbox": [
+        294,
+        151,
+        270,
+        57
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 96.62,
+      "bbox": [
+        314,
+        203,
+        265,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "Ust.-Id.:DE 282311424",
+      "confidence": 98.3,
+      "bbox": [
+        218,
+        299,
+        417,
+        50
+      ]
+    },
+    {
+      "region": 5,
+      "text": "BEDNNG",
+      "confidence": 67.42,
+      "bbox": [
+        260,
+        351,
+        357,
+        39
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Rechnungsnummer:164109",
+      "confidence": 98.2,
+      "bbox": [
+        26,
+        437,
+        458,
+        56
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsdatum:20.02.201919:03:24",
+      "confidence": 99.59,
+      "bbox": [
+        27,
+        487,
+        684,
+        53
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.67,
+      "bbox": [
+        28,
+        577,
+        476,
+        61
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Pagernummer: 6",
+      "confidence": 94.76,
+      "bbox": [
+        21,
+        629,
+        447,
+        94
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Es bedtente Sie Alisa 19",
+      "confidence": 93.64,
+      "bbox": [
+        30,
+        703,
+        778,
+        56
+      ]
+    },
+    {
+      "region": 11,
+      "text": "1 x Lachs Avocado Bow1 10,95",
+      "confidence": 97.49,
+      "bbox": [
+        69,
+        795,
+        778,
+        62
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Rechrungsbetrag EUR 10,95",
+      "confidence": 99.22,
+      "bbox": [
+        27,
+        890,
+        815,
+        61
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Master 10,95",
+      "confidence": 97.32,
+      "bbox": [
+        26,
+        938,
+        818,
+        58
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Steuersatz Netto MSt Brutto",
+      "confidence": 99.18,
+      "bbox": [
+        29,
+        1032,
+        816,
+        56
+      ]
+    },
+    {
+      "region": 15,
+      "text": "19% Mast 02'6 1,75 10.95",
+      "confidence": 86.61,
+      "bbox": [
+        52,
+        1077,
+        792,
+        61
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Wir danken für Ihren Besuch!",
+      "confidence": 96.86,
+      "bbox": [
+        162,
+        1173,
+        543,
+        55
+      ]
+    },
+    {
+      "region": 17,
+      "text": "START YOUR 25%",
+      "confidence": 98.9,
+      "bbox": [
+        89,
+        1286,
+        656,
+        132
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RABATT",
+      "confidence": 98.34,
+      "bbox": [
+        545,
+        1344,
+        226,
+        121
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIGHT! Ratartcade Dee",
+      "confidence": 78.62,
+      "bbox": [
+        90,
+        1391,
+        625,
+        131
+      ]
+    },
+    {
+      "region": 20,
+      "text": "af Cene Satkur be ats a Wetshes",
+      "confidence": 64.07,
+      "bbox": [
+        105,
+        1555,
+        466,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "8d9ca178belaf95925c79527dlelb655",
+      "confidence": 84.11,
+      "bbox": [
+        202,
+        1831,
+        464,
+        43
+      ]
+    }
+  ]
+}

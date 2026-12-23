@@ -1,0 +1,347 @@
+{
+  "image_id": "neg_07_crease_wrinkle_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "colour",
+    "corners": [
+      [
+        399.4,
+        64.0
+      ],
+      [
+        1251.8,
+        92.2
+      ],
+      [
+        1193.0,
+        1961.0
+      ],
+      [
+        355.8,
+        1940.5
+      ]
+    ],
+    "quality": {
+      "blur": 765.6,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 861
+    },
+    "fixes": [],
+    "time_s": 0.2
+  },
+  "text": "dean and david HH Jungfernstieg GmbH Bal1indamm 40\n\n20095 Hamburg\n\nUst.-Id. :0E 282311424 ****RECHNUNG**** Rechnungsnummer: 16410g Rechnurrgsdatum 20.02.2019 19:03:24 Ausrufnummer: 295 Pagernummer: ES bedierte sie Alisa # 9 X Lachs Avocado Bowl 10,95 Rechnungsbetrag EUR 10 ，95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 1,75 10,95 Wir danken fur Ihren Besuch!\n\nSTART YOUR 25% RABATT YEAR RIGHT!E Rabalcode Einmaliger Kenrenlern-Rgball auf Deine Saftkur Oe uns Webshgr deananddavid.de/sop Gullig bis 30:C319 Tu. OIE ers!E Bestallung. u in Onlir:eshiop S0 lrge dei Torrai reicnl 8d9ca178be6af95925c79527d6e6b655",
+  "text_raw": "dean and david HH Jungfernstieg GmbH\nBal1indamm 40\n20095 Hamburg\n************************************\nUst.-Id. :0E 282311424\n****RECHNUNG****\nRechnungsnummer: 16410g\nRechnurrgsdatum 20.02.2019 19:03:24\nAusrufnummer: 295\nPagernummer:\nES bedierte sie Alisa # 9\nX Lachs Avocado Bowl 10,95\nRechnungsbetrag EUR 10 ，95\nMaster 10,95\n二二二二二二二二二二二二二\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 1,75 10,95\nWir danken fur Ihren Besuch!\nSTART YOUR 25%\nRABATT\nYEAR RIGHT!E Rabalcode\nEinmaliger Kenrenlern-Rgball\nauf Deine Saftkur Oe uns Webshgr\ndeananddavid.de/sop\nGullig bis 30:C319 Tu. OIE ers!E Bestallung. u in\nOnlir:eshiop S0 lrge dei Torrai reicnl\n8d9ca178be6af95925c79527d6e6b655",
+  "n_regions": 27,
+  "n_accepted": 25,
+  "n_rejected": 2,
+  "mean_conf": 94.97,
+  "ocr_time_s": 3.786,
+  "prep_time_s": 0.2,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david HH Jungfernstieg GmbH",
+      "confidence": 96.8,
+      "bbox": [
+        90,
+        32,
+        683,
+        69
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bal1indamm 40",
+      "confidence": 97.31,
+      "bbox": [
+        296,
+        146,
+        254,
+        48
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Hamburg",
+      "confidence": 97.03,
+      "bbox": [
+        319,
+        191,
+        249,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 99.15,
+      "bbox": [
+        86,
+        243,
+        689,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.-Id. :0E 282311424",
+      "confidence": 97.53,
+      "bbox": [
+        221,
+        290,
+        402,
+        42
+      ]
+    },
+    {
+      "region": 6,
+      "text": "****RECHNUNG****",
+      "confidence": 92.91,
+      "bbox": [
+        258,
+        342,
+        347,
+        33
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 16410g",
+      "confidence": 98.1,
+      "bbox": [
+        31,
+        428,
+        441,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnurrgsdatum 20.02.2019 19:03:24",
+      "confidence": 98.2,
+      "bbox": [
+        31,
+        472,
+        670,
+        58
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.53,
+      "bbox": [
+        31,
+        564,
+        462,
+        53
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer:",
+      "confidence": 98.08,
+      "bbox": [
+        27,
+        628,
+        238,
+        69
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ES bedierte sie Alisa # 9",
+      "confidence": 93.08,
+      "bbox": [
+        33,
+        693,
+        765,
+        48
+      ]
+    },
+    {
+      "region": 12,
+      "text": "X Lachs Avocado Bowl 10,95",
+      "confidence": 90.39,
+      "bbox": [
+        104,
+        786,
+        734,
+        51
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10 ，95",
+      "confidence": 97.72,
+      "bbox": [
+        29,
+        881,
+        801,
+        53
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.9,
+      "bbox": [
+        33,
+        924,
+        805,
+        54
+      ]
+    },
+    {
+      "region": 15,
+      "text": "二二二二二二二二二二二二二",
+      "confidence": 70.34,
+      "bbox": [
+        37,
+        989,
+        242,
+        26
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.67,
+      "bbox": [
+        26,
+        1021,
+        808,
+        50
+      ]
+    },
+    {
+      "region": 17,
+      "text": "19% Mwst 9,20 1,75 10,95",
+      "confidence": 97.2,
+      "bbox": [
+        54,
+        1068,
+        788,
+        53
+      ]
+    },
+    {
+      "region": 18,
+      "text": "Wir danken fur Ihren Besuch!",
+      "confidence": 97.07,
+      "bbox": [
+        158,
+        1165,
+        538,
+        48
+      ]
+    },
+    {
+      "region": 19,
+      "text": "START YOUR 25%",
+      "confidence": 98.38,
+      "bbox": [
+        98,
+        1291,
+        632,
+        96
+      ]
+    },
+    {
+      "region": 20,
+      "text": "RABATT",
+      "confidence": 99.66,
+      "bbox": [
+        556,
+        1346,
+        201,
+        93
+      ]
+    },
+    {
+      "region": 21,
+      "text": "YEAR RIGHT!E Rabalcode",
+      "confidence": 93.63,
+      "bbox": [
+        96,
+        1396,
+        618,
+        103
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Einmaliger Kenrenlern-Rgball",
+      "confidence": 93.25,
+      "bbox": [
+        100,
+        1511,
+        384,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "auf Deine Saftkur Oe uns Webshgr",
+      "confidence": 86.04,
+      "bbox": [
+        104,
+        1546,
+        461,
+        32
+      ]
+    },
+    {
+      "region": 24,
+      "text": "deananddavid.de/sop",
+      "confidence": 93.56,
+      "bbox": [
+        96,
+        1574,
+        285,
+        36
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Gullig bis 30:C319 Tu. OIE ers!E Bestallung. u in",
+      "confidence": 80.63,
+      "bbox": [
+        65,
+        1623,
+        610,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Onlir:eshiop S0 lrge dei Torrai reicnl",
+      "confidence": 80.28,
+      "bbox": [
+        55,
+        1651,
+        573,
+        34
+      ]
+    },
+    {
+      "region": 27,
+      "text": "8d9ca178be6af95925c79527d6e6b655",
+      "confidence": 98.42,
+      "bbox": [
+        200,
+        1833,
+        459,
+        33
+      ]
+    }
+  ]
+}

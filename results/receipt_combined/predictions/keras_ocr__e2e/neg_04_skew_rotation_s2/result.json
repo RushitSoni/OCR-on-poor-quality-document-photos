@@ -1,0 +1,646 @@
+{
+  "image_id": "neg_04_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.928,
+    "method": "colour",
+    "corners": [
+      [
+        346.0,
+        139.9
+      ],
+      [
+        742.2,
+        33.2
+      ],
+      [
+        1227.6,
+        1836.2
+      ],
+      [
+        831.5,
+        1942.9
+      ]
+    ],
+    "quality": {
+      "blur": 657.8,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 414
+    },
+    "fixes": [
+      "enlarge"
+    ],
+    "time_s": 0.188
+  },
+  "text": "hugendubelde dle welt der bicher hugendubel in leipzig petersstrasse 12 14 0a109 leipz ig tel 089 30 15 75 75 whatsapp 0171 75 75 17\n\n24 stunden fiur sie geoffnet\n\nwww hugendubel de rechnung koeatcoane ne le kleine prob\n\n976 34 869712406 2300\n\ntotal 200 eur masters 231 o0 eur zuricks ot o0 eur typ mast netto brutto\n\n14 7 oox t 150 21 50 2300\n\nkundenbe leg deatuni 25 10 2023 unhrzeit 16125 uhr beleg nro 265 trace nr 0j361 bezahlung contact less debit mastercard beid ta702 oooo vunre 1568107 genehaigungs nro 59121 teroinal id 690s549 pos info 00 075 00 asleit 25 10 1612 unhr enu daten oooobomo nbfooolmobibcicn betrag eur 221 00 autoristerng erfolgt bitte beleg aufbewahren steuernummer 14515281 10088 ust idnr 130499s67 kassenide isntecnirganisazothe\n\n25 10 2023 166 1245 22332974\n\no008 tse daten transakt ion 326362 start 25 102023 166 1244 ende 25 10 2023 161 1244 signa turzahler 1963876 ser iennummer sdazaaecidfzedzozz 4468 1b967 5b63321 482690769af i 1d91825454436 signa tur bpocao zwbr titcgpmycvsos ynvxmmessj idacoz aufqi3b nxhashabikbssc xayfigomkas mit diesen einkauf hatten sie\n\n20 esennkte nesamme",
+  "text_raw": "hugendubelde\ndle welt der bicher\nhugendubel in leipzig\npetersstrasse 12 14\n0a109 leipz ig\ntel 089 30 15 75 75\nwhatsapp 0171 75 75 17\n24 stunden fiur sie geoffnet\nwww hugendubel de\nrechnung\nkoeatcoane ne le\nkleine prob\n976 34 869712406 2300\ntotal 200 eur\nmasters 231 o0 eur\nzuricks ot o0 eur\ntyp mast netto brutto\n14 7 oox t 150 21 50 2300\nkundenbe leg\ndeatuni 25 10 2023\nunhrzeit 16125 uhr\nbeleg nro 265\ntrace nr 0j361\nbezahlung\ncontact less\ndebit mastercard\nbeid ta702 oooo\nvunre 1568107\ngenehaigungs nro 59121\nteroinal id 690s549\npos info 00 075 00\nasleit 25 10 1612 unhr\nenu daten oooobomo\nnbfooolmobibcicn\nbetrag eur 221 00\nautoristerng erfolgt\nbitte beleg aufbewahren\nsteuernummer 14515281 10088\nust idnr 130499s67\nkassenide isntecnirganisazothe\n25 10 2023 166 1245 22332974\no008\ntse daten\ntransakt ion 326362\nstart 25 102023 166 1244\nende 25 10 2023 161 1244\nsigna turzahler 1963876\nser iennummer sdazaaecidfzedzozz 4468 1b967\n5b63321 482690769af i 1d91825454436\nsigna tur bpocao zwbr titcgpmycvsos ynvxmmessj\nidacoz aufqi3b nxhashabikbssc\nxayfigomkas\nmit diesen einkauf hatten sie\n20 esennkte nesamme",
+  "n_regions": 54,
+  "n_accepted": 54,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 16.854,
+  "prep_time_s": 0.188,
+  "regions": [
+    {
+      "region": 1,
+      "text": "hugendubelde",
+      "confidence": null,
+      "bbox": [
+        55,
+        66,
+        725,
+        106
+      ]
+    },
+    {
+      "region": 2,
+      "text": "dle welt der bicher",
+      "confidence": null,
+      "bbox": [
+        77,
+        166,
+        284,
+        41
+      ]
+    },
+    {
+      "region": 3,
+      "text": "hugendubel in leipzig",
+      "confidence": null,
+      "bbox": [
+        198,
+        209,
+        375,
+        44
+      ]
+    },
+    {
+      "region": 4,
+      "text": "petersstrasse 12 14",
+      "confidence": null,
+      "bbox": [
+        217,
+        254,
+        342,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "0a109 leipz ig",
+      "confidence": null,
+      "bbox": [
+        272,
+        294,
+        232,
+        44
+      ]
+    },
+    {
+      "region": 6,
+      "text": "tel 089 30 15 75 75",
+      "confidence": null,
+      "bbox": [
+        187,
+        338,
+        405,
+        40
+      ]
+    },
+    {
+      "region": 7,
+      "text": "whatsapp 0171 75 75 17",
+      "confidence": null,
+      "bbox": [
+        165,
+        379,
+        442,
+        44
+      ]
+    },
+    {
+      "region": 8,
+      "text": "24 stunden fiur sie geoffnet",
+      "confidence": null,
+      "bbox": [
+        151,
+        459,
+        494,
+        53
+      ]
+    },
+    {
+      "region": 9,
+      "text": "www hugendubel de",
+      "confidence": null,
+      "bbox": [
+        239,
+        507,
+        302,
+        45
+      ]
+    },
+    {
+      "region": 10,
+      "text": "rechnung",
+      "confidence": null,
+      "bbox": [
+        254,
+        593,
+        276,
+        73
+      ]
+    },
+    {
+      "region": 11,
+      "text": "koeatcoane ne le",
+      "confidence": null,
+      "bbox": [
+        47,
+        666,
+        305,
+        81
+      ]
+    },
+    {
+      "region": 12,
+      "text": "kleine prob",
+      "confidence": null,
+      "bbox": [
+        47,
+        710,
+        198,
+        40
+      ]
+    },
+    {
+      "region": 13,
+      "text": "976 34 869712406 2300",
+      "confidence": null,
+      "bbox": [
+        47,
+        751,
+        622,
+        40
+      ]
+    },
+    {
+      "region": 14,
+      "text": "total 200 eur",
+      "confidence": null,
+      "bbox": [
+        47,
+        791,
+        692,
+        77
+      ]
+    },
+    {
+      "region": 15,
+      "text": "masters 231 o0 eur",
+      "confidence": null,
+      "bbox": [
+        47,
+        906,
+        692,
+        44
+      ]
+    },
+    {
+      "region": 16,
+      "text": "zuricks ot o0 eur",
+      "confidence": null,
+      "bbox": [
+        51,
+        990,
+        688,
+        44
+      ]
+    },
+    {
+      "region": 17,
+      "text": "typ mast netto brutto",
+      "confidence": null,
+      "bbox": [
+        51,
+        1079,
+        688,
+        44
+      ]
+    },
+    {
+      "region": 18,
+      "text": "14 7 oox t 150 21 50 2300",
+      "confidence": null,
+      "bbox": [
+        55,
+        1123,
+        685,
+        44
+      ]
+    },
+    {
+      "region": 19,
+      "text": "kundenbe leg",
+      "confidence": null,
+      "bbox": [
+        327,
+        1256,
+        202,
+        40
+      ]
+    },
+    {
+      "region": 20,
+      "text": "deatuni 25 10 2023",
+      "confidence": null,
+      "bbox": [
+        169,
+        1340,
+        324,
+        33
+      ]
+    },
+    {
+      "region": 21,
+      "text": "unhrzeit 16125 uhr",
+      "confidence": null,
+      "bbox": [
+        169,
+        1381,
+        324,
+        36
+      ]
+    },
+    {
+      "region": 22,
+      "text": "beleg nro 265",
+      "confidence": null,
+      "bbox": [
+        169,
+        1425,
+        324,
+        36
+      ]
+    },
+    {
+      "region": 23,
+      "text": "trace nr 0j361",
+      "confidence": null,
+      "bbox": [
+        169,
+        1469,
+        324,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "bezahlung",
+      "confidence": null,
+      "bbox": [
+        349,
+        1558,
+        162,
+        44
+      ]
+    },
+    {
+      "region": 25,
+      "text": "contact less",
+      "confidence": null,
+      "bbox": [
+        331,
+        1606,
+        198,
+        40
+      ]
+    },
+    {
+      "region": 26,
+      "text": "debit mastercard",
+      "confidence": null,
+      "bbox": [
+        287,
+        1646,
+        287,
+        40
+      ]
+    },
+    {
+      "region": 27,
+      "text": "beid ta702 oooo",
+      "confidence": null,
+      "bbox": [
+        176,
+        1779,
+        279,
+        33
+      ]
+    },
+    {
+      "region": 28,
+      "text": "vunre 1568107",
+      "confidence": null,
+      "bbox": [
+        173,
+        1819,
+        320,
+        36
+      ]
+    },
+    {
+      "region": 29,
+      "text": "genehaigungs nro 59121",
+      "confidence": null,
+      "bbox": [
+        169,
+        1863,
+        324,
+        36
+      ]
+    },
+    {
+      "region": 30,
+      "text": "teroinal id 690s549",
+      "confidence": null,
+      "bbox": [
+        169,
+        1908,
+        327,
+        36
+      ]
+    },
+    {
+      "region": 31,
+      "text": "pos info 00 075 00",
+      "confidence": null,
+      "bbox": [
+        169,
+        1952,
+        327,
+        36
+      ]
+    },
+    {
+      "region": 32,
+      "text": "asleit 25 10 1612 unhr",
+      "confidence": null,
+      "bbox": [
+        169,
+        2000,
+        324,
+        33
+      ]
+    },
+    {
+      "region": 33,
+      "text": "enu daten oooobomo",
+      "confidence": null,
+      "bbox": [
+        173,
+        2084,
+        320,
+        36
+      ]
+    },
+    {
+      "region": 34,
+      "text": "nbfooolmobibcicn",
+      "confidence": null,
+      "bbox": [
+        173,
+        2129,
+        283,
+        36
+      ]
+    },
+    {
+      "region": 35,
+      "text": "betrag eur 221 00",
+      "confidence": null,
+      "bbox": [
+        169,
+        2221,
+        327,
+        33
+      ]
+    },
+    {
+      "region": 36,
+      "text": "autoristerng erfolgt",
+      "confidence": null,
+      "bbox": [
+        238,
+        2306,
+        384,
+        80
+      ]
+    },
+    {
+      "region": 37,
+      "text": "bitte beleg aufbewahren",
+      "confidence": null,
+      "bbox": [
+        224,
+        2423,
+        412,
+        44
+      ]
+    },
+    {
+      "region": 38,
+      "text": "steuernummer 14515281 10088",
+      "confidence": null,
+      "bbox": [
+        47,
+        2596,
+        696,
+        51
+      ]
+    },
+    {
+      "region": 39,
+      "text": "ust idnr 130499s67",
+      "confidence": null,
+      "bbox": [
+        47,
+        2641,
+        699,
+        47
+      ]
+    },
+    {
+      "region": 40,
+      "text": "kassenide isntecnirganisazothe",
+      "confidence": null,
+      "bbox": [
+        47,
+        2689,
+        692,
+        44
+      ]
+    },
+    {
+      "region": 41,
+      "text": "25 10 2023 166 1245 22332974",
+      "confidence": null,
+      "bbox": [
+        47,
+        2733,
+        696,
+        44
+      ]
+    },
+    {
+      "region": 42,
+      "text": "o008",
+      "confidence": null,
+      "bbox": [
+        666,
+        2777,
+        81,
+        44
+      ]
+    },
+    {
+      "region": 43,
+      "text": "tse daten",
+      "confidence": null,
+      "bbox": [
+        47,
+        2869,
+        165,
+        44
+      ]
+    },
+    {
+      "region": 44,
+      "text": "transakt ion 326362",
+      "confidence": null,
+      "bbox": [
+        47,
+        2910,
+        696,
+        47
+      ]
+    },
+    {
+      "region": 45,
+      "text": "start 25 102023 166 1244",
+      "confidence": null,
+      "bbox": [
+        44,
+        2957,
+        696,
+        40
+      ]
+    },
+    {
+      "region": 46,
+      "text": "ende 25 10 2023 161 1244",
+      "confidence": null,
+      "bbox": [
+        44,
+        3002,
+        696,
+        44
+      ]
+    },
+    {
+      "region": 47,
+      "text": "signa turzahler 1963876",
+      "confidence": null,
+      "bbox": [
+        40,
+        3046,
+        699,
+        44
+      ]
+    },
+    {
+      "region": 48,
+      "text": "ser iennummer sdazaaecidfzedzozz 4468 1b967",
+      "confidence": null,
+      "bbox": [
+        44,
+        3090,
+        747,
+        47
+      ]
+    },
+    {
+      "region": 49,
+      "text": "5b63321 482690769af i 1d91825454436",
+      "confidence": null,
+      "bbox": [
+        40,
+        3134,
+        633,
+        47
+      ]
+    },
+    {
+      "region": 50,
+      "text": "signa tur bpocao zwbr titcgpmycvsos ynvxmmessj",
+      "confidence": null,
+      "bbox": [
+        40,
+        3177,
+        752,
+        48
+      ]
+    },
+    {
+      "region": 51,
+      "text": "idacoz aufqi3b nxhashabikbssc",
+      "confidence": null,
+      "bbox": [
+        44,
+        3223,
+        747,
+        47
+      ]
+    },
+    {
+      "region": 52,
+      "text": "xayfigomkas",
+      "confidence": null,
+      "bbox": [
+        36,
+        3271,
+        239,
+        40
+      ]
+    },
+    {
+      "region": 53,
+      "text": "mit diesen einkauf hatten sie",
+      "confidence": null,
+      "bbox": [
+        117,
+        3672,
+        523,
+        44
+      ]
+    },
+    {
+      "region": 54,
+      "text": "20 esennkte nesamme",
+      "confidence": null,
+      "bbox": [
+        151,
+        3716,
+        397,
+        40
+      ]
+    }
+  ]
+}

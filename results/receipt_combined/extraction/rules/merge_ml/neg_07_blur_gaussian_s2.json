@@ -1,0 +1,63 @@
+{
+  "image_id": "neg_07_blur_gaussian_s2",
+  "method": "rules/merge_ml",
+  "engines": [
+    "rapidocr_ml",
+    "paddleocr_ml",
+    "tesseract_ml"
+  ],
+  "company": {
+    "value": "dean and david HHJungfernstieg GH",
+    "confidence": 0.809,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "dean and daid  Jungfenstieg GatbH",
+      "paddleocr_ml": "dean and david HHJungfernstieg GH",
+      "tesseract_ml": "cen and david HH Jngfernstieg Cat"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "date": {
+    "value": "2019-02-20",
+    "confidence": 0.895,
+    "needs_review": false,
+    "votes": {
+      "rapidocr_ml": "2019-02-20",
+      "paddleocr_ml": "2019-02-20",
+      "tesseract_ml": "2019-02-20"
+    },
+    "notes": [
+      "3 of 3 engines agree"
+    ]
+  },
+  "address": {
+    "value": "Ba11indamm40, 20095 Hamburg",
+    "confidence": 0.454,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": "Ba11indamm40, 20095 Hamburg",
+      "paddleocr_ml": "20095 Henburg",
+      "tesseract_ml": null
+    },
+    "notes": [
+      "engines disagree, no majority",
+      "losing readings: paddleocr_ml='20095 Henburg'"
+    ]
+  },
+  "total": {
+    "value": 10.95,
+    "confidence": 0.608,
+    "needs_review": true,
+    "votes": {
+      "rapidocr_ml": 10.95,
+      "paddleocr_ml": 10.95,
+      "tesseract_ml": 20.02
+    },
+    "notes": [
+      "2 of 3 engines agree",
+      "losing readings: tesseract_ml=20.02"
+    ]
+  }
+}

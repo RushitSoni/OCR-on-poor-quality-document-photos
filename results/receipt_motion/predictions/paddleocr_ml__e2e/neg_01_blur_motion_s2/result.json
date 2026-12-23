@@ -1,0 +1,463 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_motion",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "motion": {
+      "blur_len": 24.5,
+      "blur_dir": 78.2,
+      "strength": 22.3,
+      "deblurred": true
+    },
+    "quality": {
+      "blur": 802.2,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 1.053
+  },
+  "text": "WHOLE FOODS MARKET Pasadena PAS.626-351-5994 3751E Foothi1Blvd PasadenaCA 91107 OPPY COTTON CANDY GRAPES $4.99F ANNIE WHT CHDR MAC CHEESE $1.99 E ANNIE CLASSIC MAC CHEESE $2.19F TER SWEETAPLCINNA CHIPS $3.99F Subtotal: $13.16 Net Sales: $13.16 Total: $13.16 Sold Items: 4 Paid MasterCard *5562 $13.16 Chip Card:DEBITMASTERCARD Chip Card AID:A0000000041010 RETURNS Feturms T300176 reeelpt Noreturns on itenis purchased after\n\n90 days.For addit ionalinformation\n\npleasevisit wfm.com/returns, ime membel W01 000S Market and get Free ShippingVideo Music& more Learn more at amazon.com/PrimeSavings Back Whol F0oo. Market WT Ama20 Rewa Visa Learn more at amazon.com/wfmvisa HOW WAS YOUR SHOPPING EXPERIENCE?\n\nGo to:/http//www.wfm.com/feedback ENTER UR CANCE WTN A$250 GTFT CARO 2068101711/27/202107:41PM 63011010820681017112720210 928PQAY1FS Thanks for Shopping Whol F003 Market WholeFoodsMarket.com",
+  "text_raw": "WHOLE FOODS\nMARKET\nPasadena PAS.626-351-5994\n3751E Foothi1Blvd\nPasadenaCA 91107\nOPPY COTTON CANDY GRAPES $4.99F\nANNIE WHT CHDR MAC CHEESE $1.99 E\nANNIE CLASSIC MAC CHEESE $2.19F\nTER SWEETAPLCINNA CHIPS $3.99F\nSubtotal: $13.16\nNet Sales: $13.16\nTotal: $13.16\nSold Items: 4\nPaid\nMasterCard *5562 $13.16\nChip Card:DEBITMASTERCARD\nChip Card AID:A0000000041010\nRETURNS Feturms T300176 reeelpt\nNoreturns on itenis purchased after\n90 days.For addit ionalinformation\npleasevisit wfm.com/returns,\n******************************\nime membel W01 000S Market\nand get Free ShippingVideo Music& more\nLearn more at amazon.com/PrimeSavings\nBack Whol F0oo. Market\nWT Ama20 Rewa Visa\nLearn more at amazon.com/wfmvisa\n*****************************\nHOW WAS YOUR SHOPPING EXPERIENCE?\nGo to:/http//www.wfm.com/feedback\nENTER UR CANCE WTN A$250 GTFT CARO\n2068101711/27/202107:41PM\n63011010820681017112720210\n928PQAY1FS\nThanks for Shopping Whol F003 Market\nWholeFoodsMarket.com",
+  "n_regions": 37,
+  "n_accepted": 35,
+  "n_rejected": 2,
+  "mean_conf": 92.34,
+  "ocr_time_s": 6.504,
+  "prep_time_s": 1.053,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 95.91,
+      "bbox": [
+        99,
+        60,
+        753,
+        90
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 99.7,
+      "bbox": [
+        293,
+        168,
+        357,
+        52
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Pasadena PAS.626-351-5994",
+      "confidence": 94.37,
+      "bbox": [
+        191,
+        262,
+        518,
+        46
+      ]
+    },
+    {
+      "region": 4,
+      "text": "3751E Foothi1Blvd",
+      "confidence": 89.12,
+      "bbox": [
+        251,
+        308,
+        420,
+        44
+      ]
+    },
+    {
+      "region": 5,
+      "text": "PasadenaCA 91107",
+      "confidence": 97.23,
+      "bbox": [
+        265,
+        350,
+        383,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "OPPY COTTON CANDY GRAPES $4.99F",
+      "confidence": 93.91,
+      "bbox": [
+        26,
+        390,
+        828,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ANNIE WHT CHDR MAC CHEESE $1.99 E",
+      "confidence": 85.38,
+      "bbox": [
+        29,
+        440,
+        823,
+        46
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ANNIE CLASSIC MAC CHEESE $2.19F",
+      "confidence": 92.93,
+      "bbox": [
+        26,
+        480,
+        832,
+        55
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TER SWEETAPLCINNA CHIPS $3.99F",
+      "confidence": 94.6,
+      "bbox": [
+        28,
+        522,
+        826,
+        50
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Subtotal: $13.16",
+      "confidence": 97.28,
+      "bbox": [
+        232,
+        570,
+        579,
+        48
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Net Sales: $13.16",
+      "confidence": 95.62,
+      "bbox": [
+        230,
+        608,
+        581,
+        50
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Total: $13.16",
+      "confidence": 95.07,
+      "bbox": [
+        312,
+        656,
+        501,
+        46
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Sold Items: 4",
+      "confidence": 96.55,
+      "bbox": [
+        309,
+        692,
+        508,
+        54
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Paid",
+      "confidence": 99.36,
+      "bbox": [
+        228,
+        740,
+        114,
+        44
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MasterCard *5562 $13.16",
+      "confidence": 98.09,
+      "bbox": [
+        230,
+        784,
+        604,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Chip Card:DEBITMASTERCARD",
+      "confidence": 95.17,
+      "bbox": [
+        269,
+        828,
+        542,
+        45
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Chip Card AID:A0000000041010",
+      "confidence": 95.56,
+      "bbox": [
+        269,
+        870,
+        581,
+        47
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RETURNS Feturms T300176 reeelpt",
+      "confidence": 66.85,
+      "bbox": [
+        57,
+        928,
+        799,
+        57
+      ]
+    },
+    {
+      "region": 19,
+      "text": "Noreturns on itenis purchased after",
+      "confidence": 95.0,
+      "bbox": [
+        98,
+        978,
+        727,
+        47
+      ]
+    },
+    {
+      "region": 20,
+      "text": "90 days.For addit ionalinformation",
+      "confidence": 89.83,
+      "bbox": [
+        100,
+        1020,
+        725,
+        47
+      ]
+    },
+    {
+      "region": 21,
+      "text": "pleasevisit wfm.com/returns,",
+      "confidence": 96.53,
+      "bbox": [
+        159,
+        1065,
+        603,
+        44
+      ]
+    },
+    {
+      "region": 22,
+      "text": "******************************",
+      "confidence": 96.33,
+      "bbox": [
+        155,
+        1109,
+        615,
+        38
+      ]
+    },
+    {
+      "region": 23,
+      "text": "ime membel W01 000S Market",
+      "confidence": 79.89,
+      "bbox": [
+        75,
+        1156,
+        814,
+        57
+      ]
+    },
+    {
+      "region": 24,
+      "text": "and get Free ShippingVideo Music& more",
+      "confidence": 94.45,
+      "bbox": [
+        30,
+        1203,
+        867,
+        46
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Learn more at amazon.com/PrimeSavings",
+      "confidence": 96.87,
+      "bbox": [
+        75,
+        1245,
+        771,
+        48
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Back Whol F0oo. Market",
+      "confidence": 79.69,
+      "bbox": [
+        261,
+        1292,
+        543,
+        57
+      ]
+    },
+    {
+      "region": 27,
+      "text": "WT Ama20 Rewa Visa",
+      "confidence": 84.38,
+      "bbox": [
+        100,
+        1341,
+        714,
+        51
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Learn more at amazon.com/wfmvisa",
+      "confidence": 94.97,
+      "bbox": [
+        130,
+        1387,
+        667,
+        44
+      ]
+    },
+    {
+      "region": 29,
+      "text": "*****************************",
+      "confidence": 96.48,
+      "bbox": [
+        161,
+        1443,
+        601,
+        34
+      ]
+    },
+    {
+      "region": 30,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 94.51,
+      "bbox": [
+        116,
+        1481,
+        685,
+        44
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Go to:/http//www.wfm.com/feedback",
+      "confidence": 94.69,
+      "bbox": [
+        110,
+        1529,
+        703,
+        40
+      ]
+    },
+    {
+      "region": 32,
+      "text": "ENTER UR CANCE WTN A$250 GTFT CARO",
+      "confidence": 77.86,
+      "bbox": [
+        29,
+        1564,
+        869,
+        52
+      ]
+    },
+    {
+      "region": 33,
+      "text": "2068101711/27/202107:41PM",
+      "confidence": 97.6,
+      "bbox": [
+        151,
+        1611,
+        605,
+        42
+      ]
+    },
+    {
+      "region": 34,
+      "text": "63011010820681017112720210",
+      "confidence": 98.0,
+      "bbox": [
+        187,
+        1703,
+        549,
+        44
+      ]
+    },
+    {
+      "region": 35,
+      "text": "928PQAY1FS",
+      "confidence": 98.36,
+      "bbox": [
+        357,
+        1749,
+        210,
+        40
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Thanks for Shopping Whol F003 Market",
+      "confidence": 78.87,
+      "bbox": [
+        41,
+        1797,
+        846,
+        54
+      ]
+    },
+    {
+      "region": 37,
+      "text": "WholeFoodsMarket.com",
+      "confidence": 97.82,
+      "bbox": [
+        250,
+        1843,
+        423,
+        48
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "image_id": "neg_01_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.99,
+    "method": "edges",
+    "corners": [
+      [
+        581.1,
+        102.4
+      ],
+      [
+        1364.5,
+        297.0
+      ],
+      [
+        924.2,
+        1996.8
+      ],
+      [
+        117.8,
+        1761.3
+      ]
+    ],
+    "quality": {
+      "blur": 1410.7,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 848
+    },
+    "fixes": [],
+    "time_s": 0.194
+  },
+  "text": "WHOLE FOODS MARKET Pasadena PAS 626-351-5994\n\n3751 E Foothil1 B]yd\n\nPasadena,CA 91107 OPPY COTTON CANDY GRAPES $4.99F ANNIE WHT CHDR MAC CHEESE $1.99F ANNIE CLASSIC MAC CHEESE $2.19 F TER SWEET APL CINNA CHIPS $3.99 F Subtotal: $13.16 Net Sales: $13.16 Total: $13.16 Sold Items: 4 Paid: MasterCard *5562 $13.16 Chip Card:DEBIT MASTERCARD ChipCardAID:A0000000041010 RETuRNs: A1l returns require a receipt.\n\nNo returns on itenis purchased after\n\n90 days. For additional information\n\nplease visit wfm.com/returns.\n\nPrime members save at Whole Foods Market, and get Free Shipping, Video, Music & more Learn more at amazon.com/PrimeSavings Earn 5% Back at Whole Foods Market with the Amazon Prime Rewards Visa.\n\nLearn more at amazon.com/wfmvisa HOW WAS YOUR SHOPPING EXPERIENCE?\n\nGo to:http://www.wfm.com/feedback ENTER FOR A CHANCE TO WIN A $25O GIFT CARD\n\n206 81017 11/27/2021 07:41 PM\n\n63011010820681017112720210 928PQAY1FS Thanks for shopping at Whole Foods Market WholeFoodsMarket.com",
+  "text_raw": "WHOLE FOODS\nMARKET\nPasadena PAS 626-351-5994\n3751 E Foothil1 B]yd\nPasadena,CA 91107\nOPPY COTTON CANDY GRAPES $4.99F\nANNIE WHT CHDR MAC CHEESE $1.99F\nANNIE CLASSIC MAC CHEESE $2.19 F\nTER SWEET APL CINNA CHIPS $3.99 F\nSubtotal: $13.16\nNet Sales: $13.16\nTotal: $13.16\nSold Items: 4\nPaid:\nMasterCard *5562 $13.16\nChip Card:DEBIT MASTERCARD\nChipCardAID:A0000000041010\nRETuRNs: A1l returns require a receipt.\nNo returns on itenis purchased after\n90 days. For additional information\nplease visit wfm.com/returns.\n******************************\nPrime members save at Whole Foods Market,\nand get Free Shipping, Video, Music & more\nLearn more at amazon.com/PrimeSavings\nEarn 5% Back at Whole Foods Market\nwith the Amazon Prime Rewards Visa.\nLearn more at amazon.com/wfmvisa\n*****************************\nHOW WAS YOUR SHOPPING EXPERIENCE?\nGo to:http://www.wfm.com/feedback\nENTER FOR A CHANCE TO WIN A $25O GIFT CARD\n206 81017 11/27/2021 07:41 PM\n63011010820681017112720210\n928PQAY1FS\nThanks for shopping at Whole Foods Market\nWholeFoodsMarket.com",
+  "n_regions": 37,
+  "n_accepted": 35,
+  "n_rejected": 2,
+  "mean_conf": 95.52,
+  "ocr_time_s": 3.341,
+  "prep_time_s": 0.194,
+  "regions": [
+    {
+      "region": 1,
+      "text": "WHOLE FOODS",
+      "confidence": 95.4,
+      "bbox": [
+        81,
+        55,
+        708,
+        80
+      ]
+    },
+    {
+      "region": 2,
+      "text": "MARKET",
+      "confidence": 73.4,
+      "bbox": [
+        269,
+        153,
+        333,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "Pasadena PAS 626-351-5994",
+      "confidence": 95.65,
+      "bbox": [
+        176,
+        251,
+        479,
+        32
+      ]
+    },
+    {
+      "region": 4,
+      "text": "3751 E Foothil1 B]yd",
+      "confidence": 88.21,
+      "bbox": [
+        231,
+        286,
+        384,
+        37
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Pasadena,CA 91107",
+      "confidence": 94.17,
+      "bbox": [
+        248,
+        329,
+        354,
+        37
+      ]
+    },
+    {
+      "region": 6,
+      "text": "OPPY COTTON CANDY GRAPES $4.99F",
+      "confidence": 97.07,
+      "bbox": [
+        23,
+        364,
+        771,
+        45
+      ]
+    },
+    {
+      "region": 7,
+      "text": "ANNIE WHT CHDR MAC CHEESE $1.99F",
+      "confidence": 96.24,
+      "bbox": [
+        23,
+        408,
+        770,
+        41
+      ]
+    },
+    {
+      "region": 8,
+      "text": "ANNIE CLASSIC MAC CHEESE $2.19 F",
+      "confidence": 95.01,
+      "bbox": [
+        26,
+        449,
+        767,
+        41
+      ]
+    },
+    {
+      "region": 9,
+      "text": "TER SWEET APL CINNA CHIPS $3.99 F",
+      "confidence": 95.81,
+      "bbox": [
+        23,
+        486,
+        771,
+        45
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Subtotal: $13.16",
+      "confidence": 99.34,
+      "bbox": [
+        214,
+        530,
+        539,
+        39
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Net Sales: $13.16",
+      "confidence": 99.7,
+      "bbox": [
+        212,
+        569,
+        539,
+        41
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Total: $13.16",
+      "confidence": 99.97,
+      "bbox": [
+        285,
+        606,
+        471,
+        45
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Sold Items: 4",
+      "confidence": 99.98,
+      "bbox": [
+        286,
+        647,
+        473,
+        43
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Paid:",
+      "confidence": 98.0,
+      "bbox": [
+        210,
+        689,
+        102,
+        41
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MasterCard *5562 $13.16",
+      "confidence": 99.93,
+      "bbox": [
+        212,
+        726,
+        562,
+        45
+      ]
+    },
+    {
+      "region": 16,
+      "text": "Chip Card:DEBIT MASTERCARD",
+      "confidence": 95.64,
+      "bbox": [
+        252,
+        771,
+        501,
+        37
+      ]
+    },
+    {
+      "region": 17,
+      "text": "ChipCardAID:A0000000041010",
+      "confidence": 98.39,
+      "bbox": [
+        254,
+        815,
+        533,
+        31
+      ]
+    },
+    {
+      "region": 18,
+      "text": "RETuRNs: A1l returns require a receipt.",
+      "confidence": 90.41,
+      "bbox": [
+        55,
+        868,
+        746,
+        39
+      ]
+    },
+    {
+      "region": 19,
+      "text": "No returns on itenis purchased after",
+      "confidence": 95.6,
+      "bbox": [
+        98,
+        915,
+        667,
+        31
+      ]
+    },
+    {
+      "region": 20,
+      "text": "90 days. For additional information",
+      "confidence": 95.28,
+      "bbox": [
+        98,
+        954,
+        669,
+        31
+      ]
+    },
+    {
+      "region": 21,
+      "text": "please visit wfm.com/returns.",
+      "confidence": 97.76,
+      "bbox": [
+        151,
+        990,
+        559,
+        37
+      ]
+    },
+    {
+      "region": 22,
+      "text": "******************************",
+      "confidence": 94.53,
+      "bbox": [
+        148,
+        1033,
+        569,
+        26
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Prime members save at Whole Foods Market,",
+      "confidence": 95.71,
+      "bbox": [
+        38,
+        1077,
+        780,
+        37
+      ]
+    },
+    {
+      "region": 24,
+      "text": "and get Free Shipping, Video, Music & more",
+      "confidence": 92.72,
+      "bbox": [
+        30,
+        1116,
+        803,
+        37
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Learn more at amazon.com/PrimeSavings",
+      "confidence": 97.86,
+      "bbox": [
+        74,
+        1159,
+        712,
+        37
+      ]
+    },
+    {
+      "region": 26,
+      "text": "Earn 5% Back at Whole Foods Market",
+      "confidence": 94.12,
+      "bbox": [
+        96,
+        1203,
+        652,
+        41
+      ]
+    },
+    {
+      "region": 27,
+      "text": "with the Amazon Prime Rewards Visa.",
+      "confidence": 95.93,
+      "bbox": [
+        96,
+        1245,
+        669,
+        39
+      ]
+    },
+    {
+      "region": 28,
+      "text": "Learn more at amazon.com/wfmvisa",
+      "confidence": 95.57,
+      "bbox": [
+        123,
+        1290,
+        615,
+        31
+      ]
+    },
+    {
+      "region": 29,
+      "text": "*****************************",
+      "confidence": 99.17,
+      "bbox": [
+        149,
+        1334,
+        561,
+        33
+      ]
+    },
+    {
+      "region": 30,
+      "text": "HOW WAS YOUR SHOPPING EXPERIENCE?",
+      "confidence": 96.31,
+      "bbox": [
+        112,
+        1373,
+        634,
+        39
+      ]
+    },
+    {
+      "region": 31,
+      "text": "Go to:http://www.wfm.com/feedback",
+      "confidence": 95.65,
+      "bbox": [
+        106,
+        1412,
+        651,
+        41
+      ]
+    },
+    {
+      "region": 32,
+      "text": "ENTER FOR A CHANCE TO WIN A $25O GIFT CARD",
+      "confidence": 90.67,
+      "bbox": [
+        30,
+        1451,
+        803,
+        40
+      ]
+    },
+    {
+      "region": 33,
+      "text": "206 81017 11/27/2021 07:41 PM",
+      "confidence": 93.33,
+      "bbox": [
+        144,
+        1491,
+        562,
+        41
+      ]
+    },
+    {
+      "region": 34,
+      "text": "63011010820681017112720210",
+      "confidence": 99.86,
+      "bbox": [
+        178,
+        1576,
+        507,
+        41
+      ]
+    },
+    {
+      "region": 35,
+      "text": "928PQAY1FS",
+      "confidence": 99.22,
+      "bbox": [
+        335,
+        1619,
+        193,
+        37
+      ]
+    },
+    {
+      "region": 36,
+      "text": "Thanks for shopping at Whole Foods Market",
+      "confidence": 96.66,
+      "bbox": [
+        38,
+        1665,
+        785,
+        42
+      ]
+    },
+    {
+      "region": 37,
+      "text": "WholeFoodsMarket.com",
+      "confidence": 98.69,
+      "bbox": [
+        240,
+        1709,
+        385,
+        37
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "image_id": "neg_07_shadow_glare_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "paddleocr_ml",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        401.9,
+        64.0
+      ],
+      [
+        1251.8,
+        94.7
+      ],
+      [
+        1190.4,
+        1961.0
+      ],
+      [
+        355.8,
+        1937.9
+      ]
+    ],
+    "quality": {
+      "blur": 611.0,
+      "brightness": 254.0,
+      "shade": 126.0,
+      "skew_deg": 0.0,
+      "width": 859
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.244
+  },
+  "text": "dean and david 王 Jungfernstieg Bal1indamm 40\n\n20095 Harburg\n\nUst.- Id. :0E 282311424 木木木木 RECHNUNG Rechnungsnummer: 164109 Rechnungsdatum: 20.02.2019 19:03:24 Ausrufnummer: 295 Pagernummer: 6 ES bedi enite sie Alisa # 9 Lachs Avocado Bow] 10,95 Rechnungsbetrag EUR 10,95 Master 10,95 Steuersatz Netto MwSt Brutto 19% Mwst 9,20 175 10,95 Wir darken fur Thren Besuch!\n\nSTART YOUR 25% YEAR RIGHT! Den\n\n[Page number: 166]\n\nEinmaliger Kenrignleri-Rabal Deine 5aftkur be! uns Webshcp deananddavid.de/snop Gulig 30:03.19 lu die ers!e Besiellung nur im Onlir:eshop SU larg? deI vorral reicint 8d9ca1 78be6af95925c79527d6e6b655",
+  "text_raw": "dean and david 王 Jungfernstieg\nBal1indamm 40\n20095 Harburg\n************************************\nUst.- Id. :0E 282311424\n木木木木 RECHNUNG\nRechnungsnummer: 164109\nRechnungsdatum: 20.02.2019 19:03:24\nAusrufnummer: 295\nPagernummer: 6\nES bedi enite sie Alisa # 9\nLachs Avocado Bow] 10,95\nRechnungsbetrag EUR 10,95\nMaster 10,95\nSteuersatz Netto MwSt Brutto\n19% Mwst 9,20 175 10,95\nWir darken fur Thren Besuch!\nSTART YOUR 25%\nYEAR RIGHT! Den\n166\nEinmaliger Kenrignleri-Rabal\nDeine 5aftkur be! uns Webshcp\ndeananddavid.de/snop\nGulig 30:03.19 lu die ers!e Besiellung nur im\nOnlir:eshop SU larg? deI vorral reicint\n8d9ca1 78be6af95925c79527d6e6b655",
+  "n_regions": 26,
+  "n_accepted": 25,
+  "n_rejected": 1,
+  "mean_conf": 93.24,
+  "ocr_time_s": 4.225,
+  "prep_time_s": 0.244,
+  "regions": [
+    {
+      "region": 1,
+      "text": "dean and david 王 Jungfernstieg",
+      "confidence": 92.33,
+      "bbox": [
+        82,
+        23,
+        601,
+        90
+      ]
+    },
+    {
+      "region": 2,
+      "text": "Bal1indamm 40",
+      "confidence": 94.47,
+      "bbox": [
+        293,
+        146,
+        253,
+        49
+      ]
+    },
+    {
+      "region": 3,
+      "text": "20095 Harburg",
+      "confidence": 95.97,
+      "bbox": [
+        316,
+        191,
+        248,
+        50
+      ]
+    },
+    {
+      "region": 4,
+      "text": "************************************",
+      "confidence": 97.68,
+      "bbox": [
+        84,
+        242,
+        691,
+        38
+      ]
+    },
+    {
+      "region": 5,
+      "text": "Ust.- Id. :0E 282311424",
+      "confidence": 93.6,
+      "bbox": [
+        219,
+        290,
+        402,
+        41
+      ]
+    },
+    {
+      "region": 6,
+      "text": "木木木木 RECHNUNG",
+      "confidence": 78.15,
+      "bbox": [
+        261,
+        341,
+        249,
+        36
+      ]
+    },
+    {
+      "region": 7,
+      "text": "Rechnungsnummer: 164109",
+      "confidence": 99.8,
+      "bbox": [
+        29,
+        430,
+        441,
+        49
+      ]
+    },
+    {
+      "region": 8,
+      "text": "Rechnungsdatum: 20.02.2019 19:03:24",
+      "confidence": 99.64,
+      "bbox": [
+        31,
+        473,
+        669,
+        54
+      ]
+    },
+    {
+      "region": 9,
+      "text": "Ausrufnummer: 295",
+      "confidence": 99.04,
+      "bbox": [
+        29,
+        570,
+        458,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "Pagernummer: 6",
+      "confidence": 77.04,
+      "bbox": [
+        27,
+        619,
+        427,
+        79
+      ]
+    },
+    {
+      "region": 11,
+      "text": "ES bedi enite sie Alisa # 9",
+      "confidence": 91.5,
+      "bbox": [
+        33,
+        692,
+        763,
+        49
+      ]
+    },
+    {
+      "region": 12,
+      "text": "Lachs Avocado Bow] 10,95",
+      "confidence": 95.28,
+      "bbox": [
+        139,
+        785,
+        697,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Rechnungsbetrag EUR 10,95",
+      "confidence": 99.83,
+      "bbox": [
+        29,
+        877,
+        805,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Master 10,95",
+      "confidence": 99.87,
+      "bbox": [
+        29,
+        925,
+        807,
+        51
+      ]
+    },
+    {
+      "region": 15,
+      "text": "Steuersatz Netto MwSt Brutto",
+      "confidence": 99.42,
+      "bbox": [
+        27,
+        1019,
+        807,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "19% Mwst 9,20 175 10,95",
+      "confidence": 99.03,
+      "bbox": [
+        54,
+        1065,
+        786,
+        53
+      ]
+    },
+    {
+      "region": 17,
+      "text": "Wir darken fur Thren Besuch!",
+      "confidence": 94.13,
+      "bbox": [
+        159,
+        1163,
+        537,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "START YOUR 25%",
+      "confidence": 93.53,
+      "bbox": [
+        96,
+        1288,
+        634,
+        108
+      ]
+    },
+    {
+      "region": 19,
+      "text": "YEAR RIGHT! Den",
+      "confidence": 96.91,
+      "bbox": [
+        98,
+        1390,
+        581,
+        113
+      ]
+    },
+    {
+      "region": 20,
+      "text": "166",
+      "confidence": 98.93,
+      "bbox": [
+        610,
+        1476,
+        50,
+        38
+      ]
+    },
+    {
+      "region": 21,
+      "text": "Einmaliger Kenrignleri-Rabal",
+      "confidence": 95.68,
+      "bbox": [
+        102,
+        1516,
+        381,
+        30
+      ]
+    },
+    {
+      "region": 22,
+      "text": "Deine 5aftkur be! uns Webshcp",
+      "confidence": 88.25,
+      "bbox": [
+        142,
+        1544,
+        424,
+        32
+      ]
+    },
+    {
+      "region": 23,
+      "text": "deananddavid.de/snop",
+      "confidence": 98.63,
+      "bbox": [
+        96,
+        1573,
+        284,
+        36
+      ]
+    },
+    {
+      "region": 24,
+      "text": "Gulig 30:03.19 lu die ers!e Besiellung nur im",
+      "confidence": 79.71,
+      "bbox": [
+        63,
+        1618,
+        612,
+        37
+      ]
+    },
+    {
+      "region": 25,
+      "text": "Onlir:eshop SU larg? deI vorral reicint",
+      "confidence": 75.66,
+      "bbox": [
+        55,
+        1652,
+        574,
+        36
+      ]
+    },
+    {
+      "region": 26,
+      "text": "8d9ca1 78be6af95925c79527d6e6b655",
+      "confidence": 94.63,
+      "bbox": [
+        201,
+        1832,
+        459,
+        35
+      ]
+    }
+  ]
+}

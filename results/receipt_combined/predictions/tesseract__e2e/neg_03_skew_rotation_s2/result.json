@@ -1,0 +1,270 @@
+{
+  "image_id": "neg_03_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        145.9,
+        294.4
+      ],
+      [
+        890.9,
+        64.0
+      ],
+      [
+        1354.2,
+        1802.2
+      ],
+      [
+        591.4,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 784.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 789
+    },
+    "fixes": [],
+    "time_s": 0.196
+  },
+  "text": "12/09/e0ee QPA: Ie: MEPIKO £YNONO APLOMOE MATPOOY. CCH 19001341 GOPONOT TKH H - MH=H EYHAPTZTOYME - THANK YOU",
+  "text_raw": "QOPONOFIKN ANUOEL=H ~ ENAPZH\n~ -ROTNQOENHE ENTIRE IPHEH\nQHMOY KATZAPIANHE\nYMA 03-KANONOYAA ANAYYRTHPIU\nEAPA:OINAQENOEIAZ & BPYUYNQN 129\nAOM: 090069706 ACY: BYPQNA\n12/09/e0ee QPA: Ie:\nQIAOPA\nQTAQOPA\nMEPIKO £YNONO\nTn aT\nNETPHTR £470\nHMEP AP. AMO EEOOQN: 00021\nnoon aP ANoo FE0ONN doDE6seS\nAPLOMOE MATPOOY. CCH 19001341\nNAHE: aDaFeLSOFE 166495460\n960BBCEB42B159AOF OA\nAnonE\nGOPONOT TKH H - MH=H\nEYHAPTZTOYME - THANK YOU",
+  "n_regions": 20,
+  "n_accepted": 5,
+  "n_rejected": 15,
+  "mean_conf": 66.29,
+  "ocr_time_s": 1.023,
+  "prep_time_s": 0.196,
+  "regions": [
+    {
+      "region": 1,
+      "text": "QOPONOFIKN ANUOEL=H ~ ENAPZH",
+      "confidence": 37.25,
+      "bbox": [
+        89,
+        47,
+        611,
+        49
+      ]
+    },
+    {
+      "region": 2,
+      "text": "~ -ROTNQOENHE ENTIRE IPHEH",
+      "confidence": 11.75,
+      "bbox": [
+        109,
+        108,
+        503,
+        69
+      ]
+    },
+    {
+      "region": 3,
+      "text": "QHMOY KATZAPIANHE",
+      "confidence": 43.5,
+      "bbox": [
+        199,
+        175,
+        369,
+        48
+      ]
+    },
+    {
+      "region": 4,
+      "text": "YMA 03-KANONOYAA ANAYYRTHPIU",
+      "confidence": 28.33,
+      "bbox": [
+        68,
+        238,
+        677,
+        48
+      ]
+    },
+    {
+      "region": 5,
+      "text": "EAPA:OINAQENOEIAZ & BPYUYNQN 129",
+      "confidence": 38.5,
+      "bbox": [
+        46,
+        301,
+        699,
+        48
+      ]
+    },
+    {
+      "region": 6,
+      "text": "AOM: 090069706 ACY: BYPQNA",
+      "confidence": 19.25,
+      "bbox": [
+        134,
+        365,
+        523,
+        47
+      ]
+    },
+    {
+      "region": 7,
+      "text": "12/09/e0ee QPA: Ie:",
+      "confidence": 68.33,
+      "bbox": [
+        49,
+        447,
+        645,
+        50
+      ]
+    },
+    {
+      "region": 8,
+      "text": "QIAOPA",
+      "confidence": 27.0,
+      "bbox": [
+        46,
+        579,
+        151,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "QTAQOPA",
+      "confidence": 37.0,
+      "bbox": [
+        46,
+        643,
+        151,
+        47
+      ]
+    },
+    {
+      "region": 10,
+      "text": "MEPIKO £YNONO",
+      "confidence": 75.0,
+      "bbox": [
+        46,
+        706,
+        283,
+        46
+      ]
+    },
+    {
+      "region": 11,
+      "text": "Tn aT",
+      "confidence": 15.0,
+      "bbox": [
+        46,
+        789,
+        701,
+        127
+      ]
+    },
+    {
+      "region": 12,
+      "text": "NETPHTR £470",
+      "confidence": 17.5,
+      "bbox": [
+        46,
+        923,
+        701,
+        106
+      ]
+    },
+    {
+      "region": 13,
+      "text": "HMEP AP. AMO EEOOQN: 00021",
+      "confidence": 39.0,
+      "bbox": [
+        46,
+        1018,
+        700,
+        47
+      ]
+    },
+    {
+      "region": 14,
+      "text": "noon aP ANoo FE0ONN doDE6seS",
+      "confidence": 15.0,
+      "bbox": [
+        47,
+        1081,
+        700,
+        46
+      ]
+    },
+    {
+      "region": 15,
+      "text": "APLOMOE MATPOOY. CCH 19001341",
+      "confidence": 58.0,
+      "bbox": [
+        68,
+        1143,
+        630,
+        48
+      ]
+    },
+    {
+      "region": 16,
+      "text": "NAHE: aDaFeLSOFE 166495460",
+      "confidence": 4.33,
+      "bbox": [
+        47,
+        1174,
+        590,
+        105
+      ]
+    },
+    {
+      "region": 17,
+      "text": "960BBCEB42B159AOF OA",
+      "confidence": 31.0,
+      "bbox": [
+        200,
+        1237,
+        443,
+        105
+      ]
+    },
+    {
+      "region": 18,
+      "text": "AnonE",
+      "confidence": 27.0,
+      "bbox": [
+        353,
+        1622,
+        152,
+        92
+      ]
+    },
+    {
+      "region": 19,
+      "text": "GOPONOT TKH H - MH=H",
+      "confidence": 54.6,
+      "bbox": [
+        113,
+        1671,
+        568,
+        44
+      ]
+    },
+    {
+      "region": 20,
+      "text": "EYHAPTZTOYME - THANK YOU",
+      "confidence": 75.5,
+      "bbox": [
+        135,
+        1727,
+        524,
+        68
+      ]
+    }
+  ]
+}

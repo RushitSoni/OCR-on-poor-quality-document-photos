@@ -1,0 +1,360 @@
+{
+  "image_id": "neg_05_combined_hard_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "tesseract",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.989,
+    "method": "edges",
+    "corners": [
+      [
+        174.1,
+        378.9
+      ],
+      [
+        862.7,
+        53.8
+      ],
+      [
+        1474.6,
+        1830.4
+      ],
+      [
+        460.8,
+        1958.4
+      ]
+    ],
+    "quality": {
+      "blur": 185.7,
+      "brightness": 77.0,
+      "shade": 30.0,
+      "skew_deg": 0.0,
+      "width": 1032
+    },
+    "fixes": [
+      "shadow"
+    ],
+    "time_s": 0.188
+  },
+  "text": "READER JOE'S ~00 Front Street Santa Cruz, CA O60 “Store #0199 - 831-425-0140 OPEN 8:CJAM TO 9:00PM DATLY ALE TRANSACTION WRAP ORG SOLTHWEST CHICK CUT FRUITFUL MEDLEY 16 0 Items in Transaction:2 Balance to pay PA Ow LOW jeeres MasterCar PAYMENT CAR) PURCHASE TRANGAC, LUN CLSTOMER COPY Type: CONTACTLESS Auth Code: N64K4H TOTAL PURCHASE $9.98 Please ratain for your records N, Natalie STORE TILL TRANS. DATE\n\n0193 “. 393512 09-01-23 16:56\n\nTHANK YOU FOR SHOPPING AT",
+  "text_raw": "|\nREADER JOE'S\n|\n~00 Front Street\n_\nSanta Cruz, CA O60\n“Store #0199 - 831-425-0140\nOPEN 8:CJAM TO 9:00PM DATLY\nf\nALE TRANSACTION\nWRAP ORG SOLTHWEST CHICK\nCUT FRUITFUL MEDLEY 16 0\nItems in Transaction:2\nBalance to pay PA Ow LOW jeeres\nMasterCar\n, ( i\nPAYMENT CAR) PURCHASE TRANGAC, LUN\nCLSTOMER COPY\nDEBIT MASTERGE 20) BRERA ERE | IZ\nType: CONTACTLESS Auth Code: N64K4H\nMID: #KRERKZ] 13 TI0: ck ‘HOO0\nTOTAL PURCHASE $9.98\nPlease ratain for your records\nN, Natalie\nSTORE TILL TRANS. DATE\n0193 “. 393512 09-01-23 16:56\nTHANK YOU FOR SHOPPING AT\nhee ER JOE’ -",
+  "n_regions": 28,
+  "n_accepted": 20,
+  "n_rejected": 8,
+  "mean_conf": 75.59,
+  "ocr_time_s": 1.227,
+  "prep_time_s": 0.188,
+  "regions": [
+    {
+      "region": 1,
+      "text": "|",
+      "confidence": 64.0,
+      "bbox": [
+        25,
+        1,
+        9,
+        5
+      ]
+    },
+    {
+      "region": 2,
+      "text": "READER JOE'S",
+      "confidence": 65.5,
+      "bbox": [
+        64,
+        0,
+        908,
+        157
+      ]
+    },
+    {
+      "region": 3,
+      "text": "|",
+      "confidence": 40.0,
+      "bbox": [
+        544,
+        207,
+        2,
+        2
+      ]
+    },
+    {
+      "region": 4,
+      "text": "~00 Front Street",
+      "confidence": 67.33,
+      "bbox": [
+        343,
+        292,
+        359,
+        40
+      ]
+    },
+    {
+      "region": 5,
+      "text": "_",
+      "confidence": 6.0,
+      "bbox": [
+        118,
+        331,
+        2,
+        2
+      ]
+    },
+    {
+      "region": 6,
+      "text": "Santa Cruz, CA O60",
+      "confidence": 59.0,
+      "bbox": [
+        147,
+        325,
+        636,
+        78
+      ]
+    },
+    {
+      "region": 7,
+      "text": "“Store #0199 - 831-425-0140",
+      "confidence": 80.75,
+      "bbox": [
+        205,
+        362,
+        612,
+        55
+      ]
+    },
+    {
+      "region": 8,
+      "text": "OPEN 8:CJAM TO 9:00PM DATLY",
+      "confidence": 82.2,
+      "bbox": [
+        176,
+        440,
+        611,
+        62
+      ]
+    },
+    {
+      "region": 9,
+      "text": "f",
+      "confidence": 0.0,
+      "bbox": [
+        272,
+        537,
+        2,
+        2
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ALE TRANSACTION",
+      "confidence": 56.0,
+      "bbox": [
+        342,
+        532,
+        368,
+        55
+      ]
+    },
+    {
+      "region": 11,
+      "text": "WRAP ORG SOLTHWEST CHICK",
+      "confidence": 78.0,
+      "bbox": [
+        84,
+        664,
+        543,
+        51
+      ]
+    },
+    {
+      "region": 12,
+      "text": "CUT FRUITFUL MEDLEY 16 0",
+      "confidence": 75.6,
+      "bbox": [
+        84,
+        719,
+        571,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "Items in Transaction:2",
+      "confidence": 80.33,
+      "bbox": [
+        42,
+        805,
+        494,
+        38
+      ]
+    },
+    {
+      "region": 14,
+      "text": "Balance to pay PA Ow LOW jeeres",
+      "confidence": 57.71,
+      "bbox": [
+        39,
+        846,
+        955,
+        83
+      ]
+    },
+    {
+      "region": 15,
+      "text": "MasterCar",
+      "confidence": 89.0,
+      "bbox": [
+        40,
+        890,
+        200,
+        38
+      ]
+    },
+    {
+      "region": 16,
+      "text": ", ( i",
+      "confidence": 24.0,
+      "bbox": [
+        869,
+        948,
+        100,
+        5
+      ]
+    },
+    {
+      "region": 17,
+      "text": "PAYMENT CAR) PURCHASE TRANGAC, LUN",
+      "confidence": 56.4,
+      "bbox": [
+        108,
+        1013,
+        749,
+        54
+      ]
+    },
+    {
+      "region": 18,
+      "text": "CLSTOMER COPY",
+      "confidence": 89.5,
+      "bbox": [
+        312,
+        1059,
+        294,
+        39
+      ]
+    },
+    {
+      "region": 19,
+      "text": "DEBIT MASTERGE 20) BRERA ERE | IZ",
+      "confidence": 49.71,
+      "bbox": [
+        39,
+        1140,
+        957,
+        56
+      ]
+    },
+    {
+      "region": 20,
+      "text": "Type: CONTACTLESS Auth Code: N64K4H",
+      "confidence": 78.0,
+      "bbox": [
+        40,
+        1185,
+        954,
+        46
+      ]
+    },
+    {
+      "region": 21,
+      "text": "MID: #KRERKZ] 13 TI0: ck ‘HOO0",
+      "confidence": 24.33,
+      "bbox": [
+        38,
+        1224,
+        956,
+        57
+      ]
+    },
+    {
+      "region": 22,
+      "text": "TOTAL PURCHASE $9.98",
+      "confidence": 68.67,
+      "bbox": [
+        46,
+        1270,
+        947,
+        40
+      ]
+    },
+    {
+      "region": 23,
+      "text": "Please ratain for your records",
+      "confidence": 93.6,
+      "bbox": [
+        175,
+        1398,
+        682,
+        41
+      ]
+    },
+    {
+      "region": 24,
+      "text": "N, Natalie",
+      "confidence": 94.0,
+      "bbox": [
+        39,
+        1568,
+        222,
+        41
+      ]
+    },
+    {
+      "region": 25,
+      "text": "STORE TILL TRANS. DATE",
+      "confidence": 84.25,
+      "bbox": [
+        60,
+        1611,
+        680,
+        37
+      ]
+    },
+    {
+      "region": 26,
+      "text": "0193 “. 393512 09-01-23 16:56",
+      "confidence": 68.2,
+      "bbox": [
+        82,
+        1650,
+        889,
+        54
+      ]
+    },
+    {
+      "region": 27,
+      "text": "THANK YOU FOR SHOPPING AT",
+      "confidence": 87.8,
+      "bbox": [
+        240,
+        1738,
+        564,
+        72
+      ]
+    },
+    {
+      "region": 28,
+      "text": "hee ER JOE’ -",
+      "confidence": 49.0,
+      "bbox": [
+        386,
+        1779,
+        305,
+        81
+      ]
+    }
+  ]
+}

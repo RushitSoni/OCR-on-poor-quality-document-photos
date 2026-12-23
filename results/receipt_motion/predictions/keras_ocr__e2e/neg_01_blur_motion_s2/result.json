@@ -1,0 +1,452 @@
+{
+  "image_id": "neg_01_blur_motion_s2",
+  "dataset": "receipt_motion",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.985,
+    "method": "bright",
+    "corners": [
+      [
+        317.4,
+        107.5
+      ],
+      [
+        1193.0,
+        92.2
+      ],
+      [
+        1190.4,
+        1994.2
+      ],
+      [
+        286.7,
+        1968.6
+      ]
+    ],
+    "motion": {
+      "blur_len": 24.5,
+      "blur_dir": 78.2,
+      "strength": 22.3,
+      "deblurred": true
+    },
+    "quality": {
+      "blur": 802.2,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 913
+    },
+    "fixes": [],
+    "time_s": 1.128
+  },
+  "text": "whole foods mar ket pasadena pas 626 asl 6954 ste1 l foothill bivd pasadena ca 8110z opey cotton candy grapes 5a 99 annie wht chor mad cheese s annie glassic mac cheest s ter sweet apl linna chips subtotal s s e net sa les s lota r sold itemst 4 paid mastercard 1561 518 16 chip lard dedit mastercard chip card aidt aoooodoa010 returns s all returns requi re rece ipt no returns on itenls purchased after\n\n90 days for addit tond i informat ton\n\nplease visit wfm con returns prime members save at whole foods market and get free shipping video mus 1c 6 more learn more at amazon con ipr i mesav ings earn 54 back at whole foods market with the amazon prine rewards visa learn more at amazon com wfivisa tt how was your shopping experiences go to http s d www wfm con feedback enter for chance to win a 5250 gift card\n\n205 81017 v211207 07741 pm\n\nbononooon 71 22021 gxopnayies thanks for shopping at whole foods market who lefoodsmarket coim",
+  "text_raw": "whole foods\nmar ket\npasadena pas 626 asl 6954\nste1 l foothill bivd\npasadena ca 8110z\nopey cotton candy grapes 5a 99\nannie wht chor mad cheese s\nannie glassic mac cheest s\nter sweet apl linna chips\nsubtotal s s e\nnet sa les s\nlota r\nsold itemst 4\npaid\nmastercard 1561 518 16\nchip lard dedit mastercard\nchip card aidt aoooodoa010\nreturns s all returns requi re rece ipt\nno returns on itenls purchased after\n90 days for addit tond i informat ton\nplease visit wfm con returns\nprime members save at whole foods market\nand get free shipping video mus 1c 6 more\nlearn more at amazon con ipr i mesav ings\nearn 54 back at whole foods market\nwith the amazon prine rewards visa\nlearn more at amazon com wfivisa\ntt\nhow was your shopping experiences\ngo to http s d www wfm con feedback\nenter for chance to win a 5250 gift card\n205 81017 v211207 07741 pm\nbononooon 71 22021\ngxopnayies\nthanks for shopping at whole foods market\nwho lefoodsmarket coim",
+  "n_regions": 36,
+  "n_accepted": 36,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 23.488,
+  "prep_time_s": 1.128,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole foods",
+      "confidence": null,
+      "bbox": [
+        100,
+        37,
+        768,
+        118
+      ]
+    },
+    {
+      "region": 2,
+      "text": "mar ket",
+      "confidence": null,
+      "bbox": [
+        300,
+        168,
+        356,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "pasadena pas 626 asl 6954",
+      "confidence": null,
+      "bbox": [
+        191,
+        266,
+        521,
+        45
+      ]
+    },
+    {
+      "region": 4,
+      "text": "ste1 l foothill bivd",
+      "confidence": null,
+      "bbox": [
+        251,
+        307,
+        418,
+        46
+      ]
+    },
+    {
+      "region": 5,
+      "text": "pasadena ca 8110z",
+      "confidence": null,
+      "bbox": [
+        272,
+        352,
+        379,
+        46
+      ]
+    },
+    {
+      "region": 6,
+      "text": "opey cotton candy grapes 5a 99",
+      "confidence": null,
+      "bbox": [
+        24,
+        388,
+        789,
+        53
+      ]
+    },
+    {
+      "region": 7,
+      "text": "annie wht chor mad cheese s",
+      "confidence": null,
+      "bbox": [
+        26,
+        437,
+        722,
+        54
+      ]
+    },
+    {
+      "region": 8,
+      "text": "annie glassic mac cheest s",
+      "confidence": null,
+      "bbox": [
+        24,
+        480,
+        705,
+        46
+      ]
+    },
+    {
+      "region": 9,
+      "text": "ter sweet apl linna chips",
+      "confidence": null,
+      "bbox": [
+        26,
+        521,
+        521,
+        48
+      ]
+    },
+    {
+      "region": 10,
+      "text": "subtotal s s e",
+      "confidence": null,
+      "bbox": [
+        230,
+        441,
+        588,
+        262
+      ]
+    },
+    {
+      "region": 11,
+      "text": "net sa les s",
+      "confidence": null,
+      "bbox": [
+        232,
+        613,
+        478,
+        45
+      ]
+    },
+    {
+      "region": 12,
+      "text": "lota r",
+      "confidence": null,
+      "bbox": [
+        313,
+        655,
+        102,
+        44
+      ]
+    },
+    {
+      "region": 13,
+      "text": "sold itemst 4",
+      "confidence": null,
+      "bbox": [
+        313,
+        697,
+        502,
+        45
+      ]
+    },
+    {
+      "region": 14,
+      "text": "paid",
+      "confidence": null,
+      "bbox": [
+        228,
+        741,
+        103,
+        43
+      ]
+    },
+    {
+      "region": 15,
+      "text": "mastercard 1561 518 16",
+      "confidence": null,
+      "bbox": [
+        228,
+        786,
+        605,
+        49
+      ]
+    },
+    {
+      "region": 16,
+      "text": "chip lard dedit mastercard",
+      "confidence": null,
+      "bbox": [
+        267,
+        824,
+        546,
+        52
+      ]
+    },
+    {
+      "region": 17,
+      "text": "chip card aidt aoooodoa010",
+      "confidence": null,
+      "bbox": [
+        267,
+        868,
+        587,
+        50
+      ]
+    },
+    {
+      "region": 18,
+      "text": "returns s all returns requi re rece ipt",
+      "confidence": null,
+      "bbox": [
+        60,
+        934,
+        789,
+        48
+      ]
+    },
+    {
+      "region": 19,
+      "text": "no returns on itenls purchased after",
+      "confidence": null,
+      "bbox": [
+        101,
+        979,
+        726,
+        47
+      ]
+    },
+    {
+      "region": 20,
+      "text": "90 days for addit tond i informat ton",
+      "confidence": null,
+      "bbox": [
+        101,
+        1020,
+        726,
+        48
+      ]
+    },
+    {
+      "region": 21,
+      "text": "please visit wfm con returns",
+      "confidence": null,
+      "bbox": [
+        161,
+        1063,
+        583,
+        45
+      ]
+    },
+    {
+      "region": 22,
+      "text": "prime members save at whole foods market",
+      "confidence": null,
+      "bbox": [
+        37,
+        1159,
+        831,
+        45
+      ]
+    },
+    {
+      "region": 23,
+      "text": "and get free shipping video mus 1c 6 more",
+      "confidence": null,
+      "bbox": [
+        28,
+        1199,
+        872,
+        53
+      ]
+    },
+    {
+      "region": 24,
+      "text": "learn more at amazon con ipr i mesav ings",
+      "confidence": null,
+      "bbox": [
+        77,
+        1246,
+        772,
+        50
+      ]
+    },
+    {
+      "region": 25,
+      "text": "earn 54 back at whole foods market",
+      "confidence": null,
+      "bbox": [
+        98,
+        1296,
+        707,
+        48
+      ]
+    },
+    {
+      "region": 26,
+      "text": "with the amazon prine rewards visa",
+      "confidence": null,
+      "bbox": [
+        101,
+        1341,
+        707,
+        45
+      ]
+    },
+    {
+      "region": 27,
+      "text": "learn more at amazon com wfivisa",
+      "confidence": null,
+      "bbox": [
+        129,
+        1387,
+        665,
+        42
+      ]
+    },
+    {
+      "region": 28,
+      "text": "tt",
+      "confidence": null,
+      "bbox": [
+        703,
+        1450,
+        60,
+        26
+      ]
+    },
+    {
+      "region": 29,
+      "text": "how was your shopping experiences",
+      "confidence": null,
+      "bbox": [
+        118,
+        1480,
+        690,
+        46
+      ]
+    },
+    {
+      "region": 30,
+      "text": "go to http s d www wfm con feedback",
+      "confidence": null,
+      "bbox": [
+        108,
+        1523,
+        707,
+        50
+      ]
+    },
+    {
+      "region": 31,
+      "text": "enter for chance to win a 5250 gift card",
+      "confidence": null,
+      "bbox": [
+        28,
+        1565,
+        874,
+        49
+      ]
+    },
+    {
+      "region": 32,
+      "text": "205 81017 v211207 07741 pm",
+      "confidence": null,
+      "bbox": [
+        150,
+        1611,
+        607,
+        45
+      ]
+    },
+    {
+      "region": 33,
+      "text": "bononooon 71 22021",
+      "confidence": null,
+      "bbox": [
+        191,
+        1705,
+        521,
+        41
+      ]
+    },
+    {
+      "region": 34,
+      "text": "gxopnayies",
+      "confidence": null,
+      "bbox": [
+        356,
+        1748,
+        213,
+        45
+      ]
+    },
+    {
+      "region": 35,
+      "text": "thanks for shopping at whole foods market",
+      "confidence": null,
+      "bbox": [
+        37,
+        1800,
+        849,
+        49
+      ]
+    },
+    {
+      "region": 36,
+      "text": "who lefoodsmarket coim",
+      "confidence": null,
+      "bbox": [
+        251,
+        1845,
+        421,
+        43
+      ]
+    }
+  ]
+}

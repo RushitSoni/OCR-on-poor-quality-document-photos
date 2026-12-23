@@ -1,0 +1,613 @@
+{
+  "image_id": "neg_02_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.955,
+    "method": "edges",
+    "corners": [
+      [
+        517.1,
+        69.1
+      ],
+      [
+        1026.6,
+        38.4
+      ],
+      [
+        995.8,
+        1945.6
+      ],
+      [
+        499.2,
+        1909.8
+      ]
+    ],
+    "quality": {
+      "blur": 15.7,
+      "brightness": 254.0,
+      "shade": 3.0,
+      "skew_deg": 0.0,
+      "width": 515
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.187
+  },
+  "text": "whole foods market iranlin res calllenio s son frucisco a sos sison coo uaen ao tam oo e s ss lo so c sog sace cre sa c or ua oss d i le ss lore calen oi d sototols ns sb soless ns tao eco oco lotols sais sola sccos j poles ostcrtora ms coanod soo os oocrra iids o2s ondiy co poust co io ole gara dorseras ole care ads oonooncaioio aics coos cs ceasamoe ss lcoo lcs von woig sodianes aoroo cuoes wos iin stos onctles or icaer ne san sa s mod bv ss sin sio on rus eat mo trelge slerd tore irce aobn arica criol claron colno efossto by lon on ion can dt vole lanes mruet tin fle loofn rica ceaores wieo lcarn on ca ca a das a sos unie co tos ntlolles dfo conea den co oa o o co osn aon cononanod cs sas tos icr aaolrg d5 role foos caroe rolcoocsane coo",
+  "text_raw": "whole\nfoods\nmarket\niranlin\nres calllenio s\nson frucisco a sos\nsison coo\nuaen ao tam\noo e s ss lo so c\nsog sace cre sa c\nor ua\noss d i le ss\nlore calen oi d\nsototols ns\nsb soless ns\ntao eco oco\nlotols sais\nsola sccos j\npoles\nostcrtora ms\ncoanod soo\nos oocrra iids\no2s\nondiy co\npoust\nco io\nole gara dorseras\nole care ads oonooncaioio\naics coos\ncs ceasamoe\nss lcoo lcs von\nwoig sodianes\naoroo cuoes wos\niin stos onctles\nor icaer\nne san sa s\nmod bv ss\nsin sio on rus eat mo trelge\nslerd tore irce aobn arica criol\nclaron colno efossto by lon on\nion can dt vole lanes mruet\ntin fle loofn rica ceaores wieo\nlcarn on ca ca\na das a sos unie\nco tos ntlolles dfo conea\nden co oa o o co\nosn aon\ncononanod cs\nsas\ntos icr aaolrg d5 role foos caroe\nrolcoocsane coo",
+  "n_regions": 51,
+  "n_accepted": 51,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 16.122,
+  "prep_time_s": 0.187,
+  "regions": [
+    {
+      "region": 1,
+      "text": "whole",
+      "confidence": null,
+      "bbox": [
+        129,
+        35,
+        281,
+        94
+      ]
+    },
+    {
+      "region": 2,
+      "text": "foods",
+      "confidence": null,
+      "bbox": [
+        134,
+        127,
+        290,
+        84
+      ]
+    },
+    {
+      "region": 3,
+      "text": "market",
+      "confidence": null,
+      "bbox": [
+        167,
+        205,
+        193,
+        33
+      ]
+    },
+    {
+      "region": 4,
+      "text": "iranlin",
+      "confidence": null,
+      "bbox": [
+        195,
+        276,
+        97,
+        26
+      ]
+    },
+    {
+      "region": 5,
+      "text": "res calllenio s",
+      "confidence": null,
+      "bbox": [
+        162,
+        299,
+        206,
+        31
+      ]
+    },
+    {
+      "region": 6,
+      "text": "son frucisco a sos",
+      "confidence": null,
+      "bbox": [
+        127,
+        325,
+        263,
+        28
+      ]
+    },
+    {
+      "region": 7,
+      "text": "sison coo",
+      "confidence": null,
+      "bbox": [
+        195,
+        350,
+        141,
+        28
+      ]
+    },
+    {
+      "region": 8,
+      "text": "uaen ao tam",
+      "confidence": null,
+      "bbox": [
+        28,
+        398,
+        173,
+        26
+      ]
+    },
+    {
+      "region": 9,
+      "text": "oo e s ss lo so c",
+      "confidence": null,
+      "bbox": [
+        48,
+        425,
+        429,
+        28
+      ]
+    },
+    {
+      "region": 10,
+      "text": "sog sace cre sa c",
+      "confidence": null,
+      "bbox": [
+        28,
+        446,
+        449,
+        33
+      ]
+    },
+    {
+      "region": 11,
+      "text": "or ua",
+      "confidence": null,
+      "bbox": [
+        28,
+        472,
+        84,
+        26
+      ]
+    },
+    {
+      "region": 12,
+      "text": "oss d i le ss",
+      "confidence": null,
+      "bbox": [
+        48,
+        498,
+        430,
+        30
+      ]
+    },
+    {
+      "region": 13,
+      "text": "lore calen oi d",
+      "confidence": null,
+      "bbox": [
+        50,
+        508,
+        218,
+        43
+      ]
+    },
+    {
+      "region": 14,
+      "text": "sototols ns",
+      "confidence": null,
+      "bbox": [
+        143,
+        549,
+        314,
+        28
+      ]
+    },
+    {
+      "region": 15,
+      "text": "sb soless ns",
+      "confidence": null,
+      "bbox": [
+        141,
+        573,
+        316,
+        28
+      ]
+    },
+    {
+      "region": 16,
+      "text": "tao eco oco",
+      "confidence": null,
+      "bbox": [
+        141,
+        600,
+        316,
+        26
+      ]
+    },
+    {
+      "region": 17,
+      "text": "lotols sais",
+      "confidence": null,
+      "bbox": [
+        184,
+        624,
+        272,
+        28
+      ]
+    },
+    {
+      "region": 18,
+      "text": "sola sccos j",
+      "confidence": null,
+      "bbox": [
+        182,
+        647,
+        272,
+        29
+      ]
+    },
+    {
+      "region": 19,
+      "text": "poles",
+      "confidence": null,
+      "bbox": [
+        137,
+        671,
+        62,
+        28
+      ]
+    },
+    {
+      "region": 20,
+      "text": "ostcrtora ms",
+      "confidence": null,
+      "bbox": [
+        139,
+        698,
+        318,
+        28
+      ]
+    },
+    {
+      "region": 21,
+      "text": "coanod soo",
+      "confidence": null,
+      "bbox": [
+        25,
+        719,
+        452,
+        31
+      ]
+    },
+    {
+      "region": 22,
+      "text": "os oocrra iids",
+      "confidence": null,
+      "bbox": [
+        28,
+        744,
+        372,
+        30
+      ]
+    },
+    {
+      "region": 23,
+      "text": "o2s",
+      "confidence": null,
+      "bbox": [
+        28,
+        769,
+        71,
+        26
+      ]
+    },
+    {
+      "region": 24,
+      "text": "ondiy co",
+      "confidence": null,
+      "bbox": [
+        193,
+        820,
+        129,
+        26
+      ]
+    },
+    {
+      "region": 25,
+      "text": "poust",
+      "confidence": null,
+      "bbox": [
+        193,
+        869,
+        95,
+        26
+      ]
+    },
+    {
+      "region": 26,
+      "text": "co io",
+      "confidence": null,
+      "bbox": [
+        26,
+        918,
+        419,
+        24
+      ]
+    },
+    {
+      "region": 27,
+      "text": "ole gara dorseras",
+      "confidence": null,
+      "bbox": [
+        26,
+        943,
+        452,
+        32
+      ]
+    },
+    {
+      "region": 28,
+      "text": "ole care ads oonooncaioio",
+      "confidence": null,
+      "bbox": [
+        26,
+        968,
+        451,
+        29
+      ]
+    },
+    {
+      "region": 29,
+      "text": "aics coos",
+      "confidence": null,
+      "bbox": [
+        28,
+        991,
+        449,
+        30
+      ]
+    },
+    {
+      "region": 30,
+      "text": "cs ceasamoe",
+      "confidence": null,
+      "bbox": [
+        28,
+        1018,
+        447,
+        28
+      ]
+    },
+    {
+      "region": 31,
+      "text": "ss lcoo lcs von",
+      "confidence": null,
+      "bbox": [
+        28,
+        1042,
+        447,
+        30
+      ]
+    },
+    {
+      "region": 32,
+      "text": "woig sodianes",
+      "confidence": null,
+      "bbox": [
+        28,
+        1065,
+        447,
+        30
+      ]
+    },
+    {
+      "region": 33,
+      "text": "aoroo cuoes wos",
+      "confidence": null,
+      "bbox": [
+        27,
+        1088,
+        448,
+        30
+      ]
+    },
+    {
+      "region": 34,
+      "text": "iin stos onctles",
+      "confidence": null,
+      "bbox": [
+        26,
+        1114,
+        449,
+        31
+      ]
+    },
+    {
+      "region": 35,
+      "text": "or icaer",
+      "confidence": null,
+      "bbox": [
+        33,
+        1144,
+        442,
+        26
+      ]
+    },
+    {
+      "region": 36,
+      "text": "ne san sa s",
+      "confidence": null,
+      "bbox": [
+        26,
+        1189,
+        451,
+        30
+      ]
+    },
+    {
+      "region": 37,
+      "text": "mod bv ss",
+      "confidence": null,
+      "bbox": [
+        139,
+        1215,
+        205,
+        26
+      ]
+    },
+    {
+      "region": 38,
+      "text": "sin sio on rus eat mo trelge",
+      "confidence": null,
+      "bbox": [
+        47,
+        1362,
+        383,
+        28
+      ]
+    },
+    {
+      "region": 39,
+      "text": "slerd tore irce aobn arica criol",
+      "confidence": null,
+      "bbox": [
+        77,
+        1387,
+        418,
+        31
+      ]
+    },
+    {
+      "region": 40,
+      "text": "claron colno efossto by lon on",
+      "confidence": null,
+      "bbox": [
+        75,
+        1413,
+        418,
+        29
+      ]
+    },
+    {
+      "region": 41,
+      "text": "ion can dt vole lanes mruet",
+      "confidence": null,
+      "bbox": [
+        69,
+        1462,
+        382,
+        28
+      ]
+    },
+    {
+      "region": 42,
+      "text": "tin fle loofn rica ceaores wieo",
+      "confidence": null,
+      "bbox": [
+        79,
+        1488,
+        376,
+        26
+      ]
+    },
+    {
+      "region": 43,
+      "text": "lcarn on ca ca",
+      "confidence": null,
+      "bbox": [
+        68,
+        1512,
+        369,
+        23
+      ]
+    },
+    {
+      "region": 44,
+      "text": "a das a sos unie",
+      "confidence": null,
+      "bbox": [
+        79,
+        1582,
+        329,
+        24
+      ]
+    },
+    {
+      "region": 45,
+      "text": "co tos ntlolles dfo conea",
+      "confidence": null,
+      "bbox": [
+        73,
+        1601,
+        346,
+        31
+      ]
+    },
+    {
+      "region": 46,
+      "text": "den co oa o o co",
+      "confidence": null,
+      "bbox": [
+        31,
+        1631,
+        470,
+        26
+      ]
+    },
+    {
+      "region": 47,
+      "text": "osn aon",
+      "confidence": null,
+      "bbox": [
+        176,
+        1680,
+        169,
+        24
+      ]
+    },
+    {
+      "region": 48,
+      "text": "cononanod cs",
+      "confidence": null,
+      "bbox": [
+        150,
+        1701,
+        241,
+        31
+      ]
+    },
+    {
+      "region": 49,
+      "text": "sas",
+      "confidence": null,
+      "bbox": [
+        208,
+        1799,
+        114,
+        20
+      ]
+    },
+    {
+      "region": 50,
+      "text": "tos icr aaolrg d5 role foos caroe",
+      "confidence": null,
+      "bbox": [
+        38,
+        1844,
+        458,
+        28
+      ]
+    },
+    {
+      "region": 51,
+      "text": "rolcoocsane coo",
+      "confidence": null,
+      "bbox": [
+        152,
+        1867,
+        226,
+        29
+      ]
+    }
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "image_id": "neg_08_blur_motion_s2",
+  "dataset": "receipt_motion",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.992,
+    "method": "edges",
+    "corners": [
+      [
+        465.9,
+        71.7
+      ],
+      [
+        1126.4,
+        87.0
+      ],
+      [
+        1111.0,
+        1978.9
+      ],
+      [
+        465.9,
+        1978.9
+      ]
+    ],
+    "motion": {
+      "blur_len": 18.4,
+      "blur_dir": 60.6,
+      "strength": 28.6,
+      "deblurred": true
+    },
+    "quality": {
+      "blur": 291.9,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 667
+    },
+    "fixes": [],
+    "time_s": 0.663
+  },
+  "text": "starbucks jordan road coldbrewiv 5a40 blueberry muffin szono not hot soro dine in soo r thal so4 d es sunin 2 fiatinn n h stood sed o ixin ssto injoy a 10 dinute free csl ni fi service dy enter ing de low act vat lon cuge un al d lon dl soobi t cicsl ni fapes ssid starbuckshk nifl act lvat on code xoofoe act vat lon code s only val id on usaio visit waw cslwify con for more detall lst dsotaos nuluevas sua s stin smin wuw cslwfl coim please note that start ing may 2014 sthnducks card halances wl l expire three yeas af ter tne date of tne last transact on for further uformat lon please vislt card starbucks con rk ostatl ehiy un foraih culineat tstun millucard staroucks con hk cot fee concets cong kong lim tea ouuozz005 usulto 1rs 50 japl looo57",
+  "text_raw": "starbucks\njordan road\ncoldbrewiv 5a40\nblueberry muffin\nszono\nnot hot soro\ndine in soo\nr\nthal so4 d\nes\nsunin 2\nfiatinn\nn h stood sed o\nixin ssto\ninjoy a 10 dinute free csl ni fi service\ndy enter ing de low act vat lon cuge\nun al d lon dl soobi t cicsl ni fapes\nssid starbuckshk nifl\nact lvat on code xoofoe\nact vat lon code s only val id on usaio\nvisit waw cslwify con for more detall lst\ndsotaos nuluevas sua s\nstin smin wuw cslwfl coim\nplease note that start ing may 2014\nsthnducks card halances wl l expire\nthree yeas af ter tne date of tne\nlast transact on\nfor further uformat lon please vislt\ncard starbucks con rk\nostatl ehiy un foraih\nculineat tstun\nmillucard staroucks con hk\ncot fee concets cong kong lim tea\nouuozz005 usulto 1rs 50 japl looo57",
+  "n_regions": 34,
+  "n_accepted": 34,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 16.444,
+  "prep_time_s": 0.663,
+  "regions": [
+    {
+      "region": 1,
+      "text": "starbucks",
+      "confidence": null,
+      "bbox": [
+        214,
+        87,
+        421,
+        53
+      ]
+    },
+    {
+      "region": 2,
+      "text": "jordan road",
+      "confidence": null,
+      "bbox": [
+        244,
+        184,
+        159,
+        30
+      ]
+    },
+    {
+      "region": 3,
+      "text": "coldbrewiv 5a40",
+      "confidence": null,
+      "bbox": [
+        101,
+        243,
+        541,
+        63
+      ]
+    },
+    {
+      "region": 4,
+      "text": "blueberry muffin",
+      "confidence": null,
+      "bbox": [
+        101,
+        349,
+        457,
+        60
+      ]
+    },
+    {
+      "region": 5,
+      "text": "szono",
+      "confidence": null,
+      "bbox": [
+        495,
+        414,
+        147,
+        59
+      ]
+    },
+    {
+      "region": 6,
+      "text": "not hot soro",
+      "confidence": null,
+      "bbox": [
+        156,
+        484,
+        486,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "dine in soo",
+      "confidence": null,
+      "bbox": [
+        157,
+        552,
+        483,
+        56
+      ]
+    },
+    {
+      "region": 8,
+      "text": "r",
+      "confidence": null,
+      "bbox": [
+        410,
+        697,
+        16,
+        15
+      ]
+    },
+    {
+      "region": 9,
+      "text": "thal so4 d",
+      "confidence": null,
+      "bbox": [
+        20,
+        722,
+        618,
+        37
+      ]
+    },
+    {
+      "region": 10,
+      "text": "es",
+      "confidence": null,
+      "bbox": [
+        24,
+        771,
+        37,
+        15
+      ]
+    },
+    {
+      "region": 11,
+      "text": "sunin 2",
+      "confidence": null,
+      "bbox": [
+        21,
+        789,
+        619,
+        38
+      ]
+    },
+    {
+      "region": 12,
+      "text": "fiatinn",
+      "confidence": null,
+      "bbox": [
+        22,
+        827,
+        118,
+        31
+      ]
+    },
+    {
+      "region": 13,
+      "text": "n h stood sed o",
+      "confidence": null,
+      "bbox": [
+        20,
+        855,
+        618,
+        37
+      ]
+    },
+    {
+      "region": 14,
+      "text": "ixin ssto",
+      "confidence": null,
+      "bbox": [
+        20,
+        889,
+        620,
+        40
+      ]
+    },
+    {
+      "region": 15,
+      "text": "injoy a 10 dinute free csl ni fi service",
+      "confidence": null,
+      "bbox": [
+        47,
+        1026,
+        568,
+        33
+      ]
+    },
+    {
+      "region": 16,
+      "text": "dy enter ing de low act vat lon cuge",
+      "confidence": null,
+      "bbox": [
+        88,
+        1060,
+        470,
+        34
+      ]
+    },
+    {
+      "region": 17,
+      "text": "un al d lon dl soobi t cicsl ni fapes",
+      "confidence": null,
+      "bbox": [
+        48,
+        1092,
+        581,
+        38
+      ]
+    },
+    {
+      "region": 18,
+      "text": "ssid starbuckshk nifl",
+      "confidence": null,
+      "bbox": [
+        173,
+        1160,
+        314,
+        31
+      ]
+    },
+    {
+      "region": 19,
+      "text": "act lvat on code xoofoe",
+      "confidence": null,
+      "bbox": [
+        159,
+        1194,
+        355,
+        31
+      ]
+    },
+    {
+      "region": 20,
+      "text": "act vat lon code s only val id on usaio",
+      "confidence": null,
+      "bbox": [
+        20,
+        1260,
+        615,
+        35
+      ]
+    },
+    {
+      "region": 21,
+      "text": "visit waw cslwify con for more detall lst",
+      "confidence": null,
+      "bbox": [
+        46,
+        1295,
+        549,
+        35
+      ]
+    },
+    {
+      "region": 22,
+      "text": "dsotaos nuluevas sua s",
+      "confidence": null,
+      "bbox": [
+        105,
+        1327,
+        481,
+        34
+      ]
+    },
+    {
+      "region": 23,
+      "text": "stin smin wuw cslwfl coim",
+      "confidence": null,
+      "bbox": [
+        148,
+        1361,
+        368,
+        33
+      ]
+    },
+    {
+      "region": 24,
+      "text": "please note that start ing may 2014",
+      "confidence": null,
+      "bbox": [
+        75,
+        1459,
+        520,
+        35
+      ]
+    },
+    {
+      "region": 25,
+      "text": "sthnducks card halances wl l expire",
+      "confidence": null,
+      "bbox": [
+        77,
+        1497,
+        494,
+        31
+      ]
+    },
+    {
+      "region": 26,
+      "text": "three yeas af ter tne date of tne",
+      "confidence": null,
+      "bbox": [
+        105,
+        1527,
+        466,
+        33
+      ]
+    },
+    {
+      "region": 27,
+      "text": "last transact on",
+      "confidence": null,
+      "bbox": [
+        218,
+        1562,
+        231,
+        30
+      ]
+    },
+    {
+      "region": 28,
+      "text": "for further uformat lon please vislt",
+      "confidence": null,
+      "bbox": [
+        75,
+        1594,
+        525,
+        34
+      ]
+    },
+    {
+      "region": 29,
+      "text": "card starbucks con rk",
+      "confidence": null,
+      "bbox": [
+        188,
+        1630,
+        299,
+        28
+      ]
+    },
+    {
+      "region": 30,
+      "text": "ostatl ehiy un foraih",
+      "confidence": null,
+      "bbox": [
+        92,
+        1693,
+        470,
+        35
+      ]
+    },
+    {
+      "region": 31,
+      "text": "culineat tstun",
+      "confidence": null,
+      "bbox": [
+        240,
+        1727,
+        280,
+        32
+      ]
+    },
+    {
+      "region": 32,
+      "text": "millucard staroucks con hk",
+      "confidence": null,
+      "bbox": [
+        174,
+        1758,
+        368,
+        34
+      ]
+    },
+    {
+      "region": 33,
+      "text": "cot fee concets cong kong lim tea",
+      "confidence": null,
+      "bbox": [
+        75,
+        1827,
+        498,
+        34
+      ]
+    },
+    {
+      "region": 34,
+      "text": "ouuozz005 usulto 1rs 50 japl looo57",
+      "confidence": null,
+      "bbox": [
+        20,
+        1856,
+        620,
+        37
+      ]
+    }
+  ]
+}

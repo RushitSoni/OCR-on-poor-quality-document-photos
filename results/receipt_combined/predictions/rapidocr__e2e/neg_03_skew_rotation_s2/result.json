@@ -1,0 +1,226 @@
+{
+  "image_id": "neg_03_skew_rotation_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "rapidocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.991,
+    "method": "edges",
+    "corners": [
+      [
+        145.9,
+        294.4
+      ],
+      [
+        890.9,
+        64.0
+      ],
+      [
+        1354.2,
+        1802.2
+      ],
+      [
+        591.4,
+        1971.2
+      ]
+    ],
+    "quality": {
+      "blur": 784.4,
+      "brightness": 255.0,
+      "shade": 1.0,
+      "skew_deg": 0.0,
+      "width": 789
+    },
+    "fixes": [],
+    "time_s": 0.179
+  },
+  "text": "KOINQOEOH ENIXEIPHZH YN/MA 03.KAAONOYNA ANAWYKTHPI0 EOPR:ΦINAOENDEIA2 & BPYOYNSON 125 AM:090069706 00Y: BYPQNA 12/09/2022 OPA: 12:37 01A中OPA 2,50 13,00% QIADOPA 2,20 13,00% MEPIKO ZYNOAO 4. 70E OVONA? 4, 70 ME TPHTA 4,70 HMEP AP. AN00 EZ000N: 000021 NP000AP AN00. E2009N 00066525 AP18MU2 MHTPQ0Y. CCH 19001341 NAHZ : 202F2559FE166495E460 960B8CEB42B159A2F6DA DOPOOOCIKH ANOOEIEH - AHEH",
+  "text_raw": "KOINQOEOH ENIXEIPHZH\nYN/MA 03.KAAONOYNA ANAWYKTHPI0\nEOPR:ΦINAOENDEIA2 & BPYOYNSON 125\nAM:090069706 00Y: BYPQNA\n12/09/2022 OPA: 12:37\n01A中OPA 2,50 13,00%\nQIADOPA 2,20 13,00%\nMEPIKO ZYNOAO 4. 70E\nOVONA? 4, 70\nME TPHTA 4,70\nHMEP AP. AN00 EZ000N: 000021\nNP000AP AN00. E2009N 00066525\nAP18MU2 MHTPQ0Y. CCH 19001341\nNAHZ : 202F2559FE166495E460\n960B8CEB42B159A2F6DA\nDOPOOOCIKH ANOOEIEH - AHEH",
+  "n_regions": 16,
+  "n_accepted": 16,
+  "n_rejected": 0,
+  "mean_conf": 80.45,
+  "ocr_time_s": 2.368,
+  "prep_time_s": 0.179,
+  "regions": [
+    {
+      "region": 1,
+      "text": "KOINQOEOH ENIXEIPHZH",
+      "confidence": 82.06,
+      "bbox": [
+        154,
+        108,
+        460,
+        51
+      ]
+    },
+    {
+      "region": 2,
+      "text": "YN/MA 03.KAAONOYNA ANAWYKTHPI0",
+      "confidence": 80.93,
+      "bbox": [
+        67,
+        236,
+        666,
+        50
+      ]
+    },
+    {
+      "region": 3,
+      "text": "EOPR:ΦINAOENDEIA2 & BPYOYNSON 125",
+      "confidence": 76.54,
+      "bbox": [
+        45,
+        298,
+        702,
+        53
+      ]
+    },
+    {
+      "region": 4,
+      "text": "AM:090069706 00Y: BYPQNA",
+      "confidence": 89.97,
+      "bbox": [
+        130,
+        361,
+        529,
+        56
+      ]
+    },
+    {
+      "region": 5,
+      "text": "12/09/2022 OPA: 12:37",
+      "confidence": 85.66,
+      "bbox": [
+        46,
+        444,
+        699,
+        54
+      ]
+    },
+    {
+      "region": 6,
+      "text": "01A中OPA 2,50 13,00%",
+      "confidence": 73.3,
+      "bbox": [
+        43,
+        571,
+        708,
+        57
+      ]
+    },
+    {
+      "region": 7,
+      "text": "QIADOPA 2,20 13,00%",
+      "confidence": 72.07,
+      "bbox": [
+        42,
+        635,
+        708,
+        61
+      ]
+    },
+    {
+      "region": 8,
+      "text": "MEPIKO ZYNOAO 4. 70E",
+      "confidence": 77.69,
+      "bbox": [
+        42,
+        700,
+        710,
+        62
+      ]
+    },
+    {
+      "region": 9,
+      "text": "OVONA? 4, 70",
+      "confidence": 65.46,
+      "bbox": [
+        38,
+        819,
+        720,
+        97
+      ]
+    },
+    {
+      "region": 10,
+      "text": "ME TPHTA 4,70",
+      "confidence": 77.4,
+      "bbox": [
+        39,
+        919,
+        719,
+        93
+      ]
+    },
+    {
+      "region": 11,
+      "text": "HMEP AP. AN00 EZ000N: 000021",
+      "confidence": 80.88,
+      "bbox": [
+        41,
+        1012,
+        709,
+        56
+      ]
+    },
+    {
+      "region": 12,
+      "text": "NP000AP AN00. E2009N 00066525",
+      "confidence": 81.63,
+      "bbox": [
+        41,
+        1078,
+        709,
+        52
+      ]
+    },
+    {
+      "region": 13,
+      "text": "AP18MU2 MHTPQ0Y. CCH 19001341",
+      "confidence": 89.66,
+      "bbox": [
+        65,
+        1138,
+        636,
+        56
+      ]
+    },
+    {
+      "region": 14,
+      "text": "NAHZ : 202F2559FE166495E460",
+      "confidence": 88.05,
+      "bbox": [
+        44,
+        1206,
+        594,
+        49
+      ]
+    },
+    {
+      "region": 15,
+      "text": "960B8CEB42B159A2F6DA",
+      "confidence": 89.49,
+      "bbox": [
+        200,
+        1270,
+        437,
+        49
+      ]
+    },
+    {
+      "region": 16,
+      "text": "DOPOOOCIKH ANOOEIEH - AHEH",
+      "confidence": 76.41,
+      "bbox": [
+        112,
+        1667,
+        569,
+        47
+      ]
+    }
+  ]
+}

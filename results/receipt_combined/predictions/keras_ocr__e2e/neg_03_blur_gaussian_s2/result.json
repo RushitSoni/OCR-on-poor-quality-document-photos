@@ -1,0 +1,261 @@
+{
+  "image_id": "neg_03_blur_gaussian_s2",
+  "dataset": "receipt_clean",
+  "split": "positive",
+  "engine": "keras_ocr",
+  "mode": "e2e",
+  "error": null,
+  "border": {
+    "found": true,
+    "score": 0.988,
+    "method": "edges",
+    "corners": [
+      [
+        309.8,
+        128.0
+      ],
+      [
+        1129.0,
+        69.1
+      ],
+      [
+        1180.2,
+        1976.3
+      ],
+      [
+        355.8,
+        1963.5
+      ]
+    ],
+    "quality": {
+      "blur": 10.5,
+      "brightness": 254.0,
+      "shade": 20.0,
+      "skew_deg": 0.0,
+      "width": 833
+    },
+    "fixes": [
+      "sharpen"
+    ],
+    "time_s": 0.199
+  },
+  "text": "coponor in noceiem enapen noindcene enireipeh onioy mniemiane nva 08 mooma nigmipio eopa olnnneein l bpoynon 125 ren osostos ooy sypona enoveee pa 2 7 oireon e s0 13 oox olropa 1 80 15 o dos epind yono 9 0c lynd ean eiphia ean hep p rmo etoon ooorei poo r ao eatoon diboses pib ipooy oh soizal lan crrssigase 160 sbecebbissmeso coponolin anoeieh nhel empinome hak yo",
+  "text_raw": "coponor in noceiem enapen\nnoindcene enireipeh\nonioy mniemiane\nnva 08 mooma nigmipio\neopa olnnneein l bpoynon 125\nren osostos ooy sypona\nenoveee pa 2 7\noireon e s0 13 oox\nolropa 1 80 15 o dos\nepind yono 9 0c\nlynd ean\neiphia ean\nhep p rmo etoon ooorei\npoo r ao eatoon diboses\npib ipooy oh soizal\nlan crrssigase 160\nsbecebbissmeso\ncoponolin anoeieh nhel\nempinome hak yo",
+  "n_regions": 19,
+  "n_accepted": 19,
+  "n_rejected": 0,
+  "mean_conf": null,
+  "ocr_time_s": 12.586,
+  "prep_time_s": 0.199,
+  "regions": [
+    {
+      "region": 1,
+      "text": "coponor in noceiem enapen",
+      "confidence": null,
+      "bbox": [
+        94,
+        47,
+        662,
+        52
+      ]
+    },
+    {
+      "region": 2,
+      "text": "noindcene enireipeh",
+      "confidence": null,
+      "bbox": [
+        159,
+        110,
+        504,
+        59
+      ]
+    },
+    {
+      "region": 3,
+      "text": "onioy mniemiane",
+      "confidence": null,
+      "bbox": [
+        207,
+        178,
+        410,
+        58
+      ]
+    },
+    {
+      "region": 4,
+      "text": "nva 08 mooma nigmipio",
+      "confidence": null,
+      "bbox": [
+        73,
+        248,
+        705,
+        54
+      ]
+    },
+    {
+      "region": 5,
+      "text": "eopa olnnneein l bpoynon 125",
+      "confidence": null,
+      "bbox": [
+        45,
+        312,
+        756,
+        61
+      ]
+    },
+    {
+      "region": 6,
+      "text": "ren osostos ooy sypona",
+      "confidence": null,
+      "bbox": [
+        139,
+        380,
+        570,
+        58
+      ]
+    },
+    {
+      "region": 7,
+      "text": "enoveee pa 2 7",
+      "confidence": null,
+      "bbox": [
+        47,
+        470,
+        752,
+        58
+      ]
+    },
+    {
+      "region": 8,
+      "text": "oireon e s0 13 oox",
+      "confidence": null,
+      "bbox": [
+        43,
+        607,
+        758,
+        63
+      ]
+    },
+    {
+      "region": 9,
+      "text": "olropa 1 80 15 o dos",
+      "confidence": null,
+      "bbox": [
+        41,
+        673,
+        760,
+        63
+      ]
+    },
+    {
+      "region": 10,
+      "text": "epind yono 9 0c",
+      "confidence": null,
+      "bbox": [
+        43,
+        743,
+        760,
+        54
+      ]
+    },
+    {
+      "region": 11,
+      "text": "lynd ean",
+      "confidence": null,
+      "bbox": [
+        39,
+        878,
+        760,
+        90
+      ]
+    },
+    {
+      "region": 12,
+      "text": "eiphia ean",
+      "confidence": null,
+      "bbox": [
+        38,
+        975,
+        762,
+        91
+      ]
+    },
+    {
+      "region": 13,
+      "text": "hep p rmo etoon ooorei",
+      "confidence": null,
+      "bbox": [
+        43,
+        1076,
+        754,
+        54
+      ]
+    },
+    {
+      "region": 14,
+      "text": "poo r ao eatoon diboses",
+      "confidence": null,
+      "bbox": [
+        42,
+        1142,
+        759,
+        56
+      ]
+    },
+    {
+      "region": 15,
+      "text": "pib ipooy oh soizal",
+      "confidence": null,
+      "bbox": [
+        65,
+        1210,
+        684,
+        54
+      ]
+    },
+    {
+      "region": 16,
+      "text": "lan crrssigase 160",
+      "confidence": null,
+      "bbox": [
+        45,
+        1277,
+        637,
+        54
+      ]
+    },
+    {
+      "region": 17,
+      "text": "sbecebbissmeso",
+      "confidence": null,
+      "bbox": [
+        206,
+        1341,
+        476,
+        58
+      ]
+    },
+    {
+      "region": 18,
+      "text": "coponolin anoeieh nhel",
+      "confidence": null,
+      "bbox": [
+        112,
+        1765,
+        617,
+        58
+      ]
+    },
+    {
+      "region": 19,
+      "text": "empinome hak yo",
+      "confidence": null,
+      "bbox": [
+        133,
+        1831,
+        572,
+        56
+      ]
+    }
+  ]
+}
